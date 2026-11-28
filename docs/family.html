@@ -82,13 +82,12 @@
 <body class="fam">
 <header>
   <a class="logo" href="index.html" aria-label="Seq-Browser home"><img src="brand/seqbrowser-icon-dark.svg" alt="Seq-Browser logo"></a>
-  <div><h1>Seq-Browser</h1><p>Each circle is a method: left to right by year, in a lane for what it measures, sized by citations (literature attention, not quality). Lines link a method to its parent.</p></div>
+  <div><h1>Seq-Browser</h1><p>Circles represent methods: left to right by year, sized by citations. Lanes denote molecular modality, and lines link methods to parents.</p></div>
   <div id="fsearch"><div class="sbox"><input id="fq" placeholder="Find a method" autocomplete="off" aria-label="Find a method in the family graph"><div id="fsuggest" hidden></div></div><button class="ib" id="zout" type="button" aria-label="Zoom out" title="Zoom out">−</button><button class="ib" id="zin" type="button" aria-label="Zoom in" title="Zoom in">+</button><button class="ib" id="zfit" type="button" aria-label="Reset view" title="Reset view"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></button></div>
   <nav><a href="index.html">Table</a><a href="family.html" aria-current="page">Family</a><a href="analysis.html">Analysis</a><a href="about.html">About</a><a href="submit.html">Submit</a></nav>
 </header>
 <div id="stage">
   <svg id="g" role="img" aria-label="Family graph of sequencing methods"></svg>
-  <div class="legend" id="legend"></div>
   <div id="loading"><img src="brand/seqbrowser-icon-dark.svg" alt=""><div class="bar"><i></i></div><p>Laying out the family tree…</p></div>
 </div>
 <div id="card"></div>
@@ -196,16 +195,25 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
   const yg = root.append("g").attr("class", "year");
   d3.range(years[0], years[1] + 1).forEach(yr => {
     const w = yw.get(yr), labelled = w > 46 || yr % 2 === 0;
-    yg.append("line").attr("x1", xStart(yr)).attr("x2", xStart(yr)).attr("y1", top + 14).attr("y2", bottom).attr("opacity", labelled ? 1 : .5);
-    if (labelled) yg.append("text").attr("x", x(yr)).attr("y", top).attr("text-anchor", "middle").text(yr);
+    yg.append("line").attr("x1", xStart(yr)).attr("x2", xStart(yr)).attr("y1", top - 30).attr("y2", bottom).attr("opacity", labelled ? 1 : .5);
     if (w > 160) [1, 2, 3].forEach(q => yg.append("line").attr("class", "q").attr("x1", xStart(yr) + q * w / 4).attr("x2", xStart(yr) + q * w / 4)
-      .attr("y1", top + 14).attr("y2", bottom));  // quarter guides in the spread-out recent years
+      .attr("y1", top - 30).attr("y2", bottom));  // quarter guides in the spread-out recent years
   });
+  // frozen time ruler: the year labels live in a band pinned to the top of the canvas (they follow horizontal zoom/pan only),
+  // so the years stay visible however far down the lanes you scroll; the plot is clipped below it
+  const YH = 34, rul = svg.append("g").attr("class", "ruler year");
+  rul.append("rect").attr("x", 0).attr("y", 0).attr("width", "100%").attr("height", YH).attr("fill", "#0b0e1a");
+  rul.append("line").attr("x1", 0).attr("x2", "100%").attr("y1", YH).attr("y2", YH).style("stroke", "#232946");
+  const yrLabs = d3.range(years[0], years[1] + 1).filter(yr => yw.get(yr) > 46 || yr % 2 === 0)
+    .map(yr => ({yr, el: rul.append("text").attr("y", 22).attr("text-anchor", "middle").text(yr).node()}));
+  // follow horizontal zoom/pan; drop any label that would touch the previous one (the early, narrow years used to overprint)
+  function updRuler(t) { let last = -1e9;
+    yrLabs.forEach(o => { const sx = x(o.yr) * t.k + t.x, ok = sx > PANEL + 16 && sx - last >= 40; o.el.setAttribute("x", sx); o.el.style.display = ok ? "" : "none"; if (ok) last = sx; }); }
   // frozen left panel: domain + lane labels follow vertical zoom/pan only; the plot scrolls horizontally underneath
-  const PANEL = innerWidth < 700 ? 122 : 170, lhsBg = svg.append("rect").attr("class", "lhs-bg").attr("x", 0).attr("y", 0).attr("width", PANEL).attr("height", "100%");
-  svg.append("defs").append("clipPath").attr("id", "plotclip").append("rect").attr("x", PANEL).attr("y", 0).attr("width", 1e6).attr("height", 1e6);
+  const PANEL = innerWidth < 700 ? 122 : 170, lhsBg = svg.append("rect").attr("class", "lhs-bg").attr("x", 0).attr("y", YH).attr("width", PANEL).attr("height", "100%");
+  svg.append("defs").append("clipPath").attr("id", "plotclip").append("rect").attr("x", PANEL).attr("y", YH).attr("width", 1e6).attr("height", 1e6);
   clipG.attr("clip-path", "url(#plotclip)");  // nothing pokes out under or past the frozen left panel
-  svg.select("defs").append("clipPath").attr("id", "lhsclip").append("rect").attr("x", 0).attr("y", 0).attr("width", PANEL - 4).attr("height", 1e6);
+  svg.select("defs").append("clipPath").attr("id", "lhsclip").append("rect").attr("x", 0).attr("y", YH).attr("width", PANEL - 4).attr("height", 1e6);
   const lhs = svg.append("g").attr("class", "lhs").attr("clip-path", "url(#lhsclip)");
   domains.forEach(d => {
     const [y0, y1, lanes] = domainSpan[d];
@@ -240,14 +248,7 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
     g.append("text").attr("x", d.r + 7).attr("y", 4).text(d.name);
   });
 
-  // legend
-  document.getElementById("legend").innerHTML =
-    domains.map(d => { const n = Object.values(tax.readouts).filter(x => x === d).length, cs = d3.range(n).map(i => laneColour(d, i, n));
-      return `<span><i style="display:inline-block;width:30px;height:10px;border-radius:5px;background:linear-gradient(90deg,${(cs.length > 1 ? cs : [cs[0], cs[0]]).join(",")})"></i>${d[0].toUpperCase() + d.slice(1)}</span>`; }).join("") +
-    `<span><i class="ln"></i>variant of</span><span><i class="ln d"></i>builds on</span>` +
-    `<span>citations (area) ${[[100, "100"], [1000, "1k"], [5000, "5k"], [cmax, d3.format(".2~s")(cmax).replace("k", "k")]].map(([c, lab]) =>
-      `<svg width="${2 * r(c) + 4}" height="${2 * r(cmax) + 6}" style="vertical-align:middle"><circle cx="${r(c) + 2}" cy="${r(cmax) + 3}" r="${r(c)}" fill="none" stroke="#8a90ab" stroke-width="1.5"/></svg>${lab}`).join(" ")}</span>` +
-    `<span class="hint">hover a method to trace its lineage · click to pin it (click again, empty space or Esc to release) · double-click to open in the table · scroll to move through time · pinch or ctrl+scroll to zoom</span>`;
+  // (no legend banner: the header line says what circles, lanes and lines mean; the hover card says how to pin / open)
 
   // hover: highlight every ancestor + descendant, show the card
   const up = new Map(nodes.map(n => [n.id, links.filter(l => l.c === n.id).map(l => l.p)]));
@@ -285,7 +286,7 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
 
   // zoom/pan: start fitted to the full HEIGHT (all lanes visible), plot starts right of the frozen panel; wheel/trackpad
   // scrolls through time with eased motion, pinch / ctrl+wheel zooms
-  const bb = root.node().getBBox(), pad = 30, topPad = document.getElementById("legend").offsetHeight + 34;
+  const bb = root.node().getBBox(), pad = 30, topPad = YH + 12;   // plot starts just under the frozen year ruler
   // open at a readable size (text >= ~11px); lanes that do not fit scroll vertically, time scrolls sideways
   const kFit = Math.max(.85, Math.min((H - topPad - pad) / (bb.height + pad), 1.25)), kMin = .45;
   // left panel stays full size: labels only follow the plot's vertical position
@@ -294,7 +295,7 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
   const top0 = Math.min(bb.y, d3.min(lhsItems.nodes(), n => +n.getAttribute("data-y")) - 16);
   const zoom = d3.zoom().scaleExtent([kMin, 4])
     .translateExtent([[bb.x - pad - PANEL / kMin, top0 - topPad / kMin], [bb.x + bb.width + pad, bb.y + bb.height + pad]])
-    .on("zoom", e => { const t = e.transform; root.attr("transform", t); cull(t); declutterSoon(t); if (pinned) placeCard(pinned);
+    .on("zoom", e => { const t = e.transform; root.attr("transform", t); updRuler(t); cull(t); declutterSoon(t); if (pinned) placeCard(pinned);
       lhsItems.each(function () { const el = d3.select(this), v = +el.attr("data-y") * t.k + t.y; el.attr(this.tagName === "circle" ? "cy" : "y", v); }); });
   // viewport culling: only nodes/edges on screen stay in the render tree (a few hundred SVG elements instead of ~1,500), which stops the repaint lag
   const nodeEls = node.nodes(), edgeEls = edge.nodes(), nb = nodes.map(n => [n.x - n.r - 6, n.x + n.r + n.lw + 8, n.y - n.r - 8, n.y + n.r + 8]),
@@ -318,7 +319,10 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
       if (labOn[i] === hit) { labOn[i] = !hit; nodeEls[i].classList.toggle("nolabel", hit); nodeEls[i].querySelector('.hit').setAttribute('width', 2 * n.r + 12 + (hit ? 0 : n.lw)); } } }
   const declutterSoon = t => { dT = t; if (!dRaf) dRaf = requestAnimationFrame(declutter); };
   // never pan the plot's left edge away from the label panel: no empty buffer on the left
-  { const base = zoom.constrain(); zoom.constrain((t, ex, te) => { t = base(t, ex, te); const mx = PANEL + 10 - (bb.x - pad) * t.k; return t.x > mx ? d3.zoomIdentity.translate(mx, t.y).scale(t.k) : t; }); }
+  // ...and never pan the top of the map (first domain label) down past the year ruler: no empty band above the years at any zoom
+  { const base = zoom.constrain(); zoom.constrain((t, ex, te) => { t = base(t, ex, te);
+      const mx = PANEL + 10 - (bb.x - pad) * t.k, my = topPad - top0 * t.k;
+      return t.x > mx || t.y > my ? d3.zoomIdentity.translate(Math.min(t.x, mx), Math.min(t.y, my)).scale(t.k) : t; }); }
   zoom.filter(e => (e.type !== "wheel" || e.ctrlKey) && !e.button);
   let want = null, raf = 0;  // eased scrolling: wheel sets a target, frames glide toward it
   const glide = () => { const t = d3.zoomTransform(svg.node()), dx = want[0] - t.x, dy = want[1] - t.y;

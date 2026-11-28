@@ -1,0 +1,29 @@
+name: CAD-C (Delamarre 2025)
+full_name: Caspase-activated DNase chromatin conformation capture
+category: wet
+summary: Proximity ligation after fragmenting chromatin to nucleosomes with caspase-activated DNase; nanopore reads of the
+  long multi-nucleosome ligation products give single-nucleosome contact maps and resolve sister-chromatid interactions.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- dnase-digestion
+- proximity-ligation
+- long-read-sequencing
+variant_of:
+- micro-c
+reference:
+  doi: 10.64898/2025.12.18.694906
+  year: 2025
+  journal: bioRxiv
+  first_author: Delamarre A
+  last_author: Whitehouse I
+  title: CAD-C reveals centromere pairing and near-perfect alignment of sister chromatids
+links: {}
+added: '2026-11-28'
+evidence: We present CAD-C, a new chromatin-conformation capture strategy that uses Caspase-Activated DNase (CAD) to fragment
+  chromatin; nanopore sequencing of the long ligation products gives single-nucleosome contact maps and identifies sister-chromatid
+  interactions (independent of the Soroczynski & Risca CAD-C)
