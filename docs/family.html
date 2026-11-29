@@ -141,13 +141,16 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
   nodes.forEach(n => { const q = split(n.readouts)[0], k = `${q}|${Math.floor(n.year / 2)}`; busiest[k] = (busiest[k] || 0) + 1; });
   const laneH = q => !used.has(q) ? 40 : Math.max(72, 26 * Math.max(0, ...Object.entries(busiest).filter(([k]) => k.startsWith(q + "|")).map(([, v]) => v)));
   const laneY = {}, domainSpan = {}, laneCol = {};
+  let placed = null;   // set of lanes that hold at least one circle (filled after the first layout pass)
   // lays the lanes out top to bottom with a given height per lane; called twice: first with the estimate above, then again
   // with the REAL vertical spread of each lane after the simulation (the estimate over-allocates crowded lanes: it assumes
   // every method in a 2-year window stacks in one column, but they spread across the window's width)
   function placeLanes(heightOf) {
     let y = 120;
     domains.forEach(d => {
-      const lanes = Object.entries(tax.readouts).filter(([, dd]) => dd === d).map(([r]) => r);
+      // a lane is drawn only if some circle actually sits in it (e.g. the per-mark RNA-modification sub-lanes hold nothing: those
+      // methods live in the main "RNA modification" lane), so no empty rows. `placed` is known after the first pass.
+      const lanes = Object.entries(tax.readouts).filter(([r, dd]) => dd === d && (!placed || placed.has(r))).map(([r]) => r);
       const y0 = y;
       lanes.forEach((q, i) => {
         const h = heightOf(q); laneY[q] = y + h / 2; y += h;
@@ -195,6 +198,7 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
   {
     const ext = {}, groups = d3.group(nodes, n => n.lane);
     groups.forEach(group => packFamilyLane(group));
+    placed = new Set(groups.keys());
     nodes.forEach(n => { const e = ext[n.lane] || (ext[n.lane] = [Infinity, -Infinity]); e[0] = Math.min(e[0], n.y - n.r - 6); e[1] = Math.max(e[1], n.y + n.r + 6); });
     placeLanes(q => used.has(q) && ext[q] ? Math.max(72, ext[q][1] - ext[q][0] + 56) : (used.has(q) ? 72 : 40));
     nodes.forEach(n => { const e = ext[n.lane]; n.y += laneY[n.lane] - (e[0] + e[1]) / 2; });
