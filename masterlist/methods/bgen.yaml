@@ -1,0 +1,20 @@
+name: BGEN
+category: dry
+summary: Compressed binary file format for imputed genotype and haplotype data at biobank scale.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/308296
+  year: 2018
+  journal: bioRxiv
+  first_author: Band G
+  last_author: Marchini J
+  title: 'BGEN: a binary file format for imputed genotype and haplotype data'
+links: {}
+added: '2026-11-29'
+evidence: Here we present a binary file format (the BGEN format) that can store both directly-typed and statistically imputed
+  genotype data, and achieves substantial space savings by data compression and the use of an efficient representation for
+  probabilities.

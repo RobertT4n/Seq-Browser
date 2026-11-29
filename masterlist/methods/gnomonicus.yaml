@@ -1,0 +1,23 @@
+name: gnomonicus
+category: dry
+summary: Predicts antibiotic resistance of M. tuberculosis from sequenced genomes using a variant catalogue.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2024.11.08.622466
+  year: 2024
+  journal: bioRxiv
+  first_author: Westhead J
+  last_author: Fowler PW
+  title: Characterising the performance of an antibiotic resistance prediction tool, gnomonicus, using a diverse testset of
+    2,663  <i>Mycobacterium tuberculosis</i>  samples
+links: {}
+added: '2026-11-29'
+evidence: Here we characterise how well a freely-available tool we have developed, gnomonicus, predicts the antibiotic resistance
+  profile of a sample (given its variant call file) using our implementation of the second edition of the WHO catalogue of
+  resistance-associated variants (WHOv2).

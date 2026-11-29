@@ -1,0 +1,25 @@
+name: shiver
+full_name: Sequences from HIV Easily Reconstructed
+category: dry
+summary: Reconstructs whole viral genomes from short reads in highly diverse samples.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/ve/vey007
+  year: 2018
+  journal: Virus Evol
+  first_author: Wymant C
+  last_author: BEEHIVE Collaboration
+  pmid: '29876136'
+  pmcid: PMC5961307
+  title: Easy and accurate reconstruction of whole HIV genomes from short-read sequence data with shiver
+links: {}
+added: '2026-11-29'
+evidence: To address these problems we developed the tool shiver to pre-process reads for quality and contamination, then
+  map them to a reference tailored to the sample using corrected contigs supplemented with the user's choice of existing reference
+  sequences.

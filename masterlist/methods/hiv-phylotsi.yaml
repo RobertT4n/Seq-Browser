@@ -1,0 +1,25 @@
+name: HIV-phyloTSI
+category: dry
+summary: Estimates time since HIV-1 infection from viral deep-sequencing data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1186/s12859-025-06189-y
+  year: 2025
+  journal: BMC Bioinformatics
+  first_author: Golubchik T
+  last_author: the BEEHIVE consortium and the PANGEA consortium
+  pmid: '40813968'
+  pmcid: PMC12351810
+  title: 'HIV-phyloTSI: subtype-independent estimation of time since HIV-1 infection for cross-sectional measures of population
+    incidence using deep sequence data'
+links: {}
+added: '2026-11-29'
+evidence: Results We developed a Random Forest Regression model, HIV-phyloTSI, which combines measures of within-host diversity
+  and divergence to generate continuous TSI estimates directly from viral deep-sequencing data, with no need for additional
+  variables.

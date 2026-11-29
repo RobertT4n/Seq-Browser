@@ -1,0 +1,21 @@
+name: rastair
+category: dry
+summary: Joint SNP and methylation caller for sequencing that converts only methylated cytosines (TAPS-like).
+readouts:
+- dna-methylation
+- dna-5mc
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.19.712983
+  year: 2026
+  journal: bioRxiv
+  first_author: Etzioni Z
+  last_author: Schuster-Boeckler B
+  title: 'Rastair: an integrated variant and methylation caller'
+links: {}
+added: '2026-11-29'
+evidence: Here we present rastair, an integrated software toolkit for simultaneous SNP detection and methylation calling from
+  mC→T sequencing data such as those created with Watchmaker’s TAPS+ and Illumina’s 5-Base chemistries.

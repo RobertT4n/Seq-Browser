@@ -1,0 +1,23 @@
+name: REgulamentary
+category: dry
+summary: Rule-based Snakemake workflow that classifies cis-regulatory elements from chromatin profiling data.
+readouts:
+- chromatin-accessibility
+- histone-modification
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbag079
+  year: 2026
+  journal: Bioinform Adv
+  first_author: Riva SG
+  last_author: Hughes JR
+  pmid: '41943802'
+  pmcid: PMC13050536
+  title: Deciphering &lt;i&gt;cis&lt;/i&gt;-regulatory elements using REgulamentary
+links: {}
+added: '2026-11-29'
+evidence: REgulamentary is introduced as a rule-based framework for de novo , genome-wide annotation of cis -regulatory elements
+  in a cell type-specific manner.

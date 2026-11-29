@@ -1,0 +1,22 @@
+name: SW-ARRAY
+category: dry
+summary: Smith-Waterman-style dynamic programming to find copy-number changes in array CGH data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gki643
+  year: 2005
+  journal: Nucleic Acids Res
+  first_author: Price TS
+  last_author: Knight SJ
+  pmid: '15961730'
+  pmcid: PMC1151590
+  title: 'SW-ARRAY: a dynamic programming solution for the identification of copy-number changes in genomic DNA using array
+    comparative genome hybridization data'
+links: {}
+added: '2026-11-29'
+evidence: Here, we adapt the Smith-Waterman dynamic-programming algorithm to provide a sensitive and robust analytic approach
+  (SW-ARRAY) for detecting copy-number changes in array CGH data.

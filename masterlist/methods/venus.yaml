@@ -1,0 +1,23 @@
+name: Venus
+category: dry
+summary: Web tool assessing how missense variants affect protein structure and function beyond stability.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.jmb.2022.167567
+  year: 2022
+  journal: J Mol Biol
+  first_author: Ferla MP
+  last_author: Marsden BD
+  pmid: '35662467'
+  pmcid: PMC9742853
+  title: 'Venus: Elucidating the Impact of Amino Acid Variants on Protein Function Beyond Structure Destabilisation'
+links: {}
+added: '2026-11-29'
+evidence: Venus is a web application which, given a protein substitution, rapidly estimates the predicted effect on protein
+  stability of the variant, flags if the variant affects a post-translational modification site, a predicted linear motif
+  or known annotation, and determines the effect on protein stability of variants which affect nearby residues and have been
+  identified in healthy populations.

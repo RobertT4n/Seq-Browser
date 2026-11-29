@@ -1,0 +1,21 @@
+name: CoalNN
+category: dry
+summary: Convolutional neural network predicting pairwise coalescence times and variant ages.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/molbev/msad211
+  year: 2023
+  journal: Mol Biol Evol
+  first_author: Nait Saada J
+  last_author: Palamara PF
+  pmid: '37738175'
+  pmcid: PMC10581698
+  title: Inference of Coalescence Times and Variant Ages Using Convolutional Neural Networks
+links: {}
+added: '2026-11-29'
+evidence: We developed a likelihood-free approach, called CoalNN, which uses a convolutional neural network to predict pairwise
+  TMRCAs and allele ages from sequencing or SNP array data.

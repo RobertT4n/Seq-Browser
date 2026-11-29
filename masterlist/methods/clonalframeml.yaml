@@ -1,0 +1,23 @@
+name: ClonalFrameML
+category: dry
+summary: Maximum-likelihood detection of recombination in whole bacterial genomes with corrected phylogenies.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1371/journal.pcbi.1004041
+  year: 2015
+  journal: PLoS Comput Biol
+  first_author: Didelot X
+  last_author: Wilson DJ
+  pmid: '25675341'
+  pmcid: PMC4326465
+  title: 'ClonalFrameML: efficient inference of recombination in whole bacterial genomes'
+links: {}
+added: '2026-11-29'
+evidence: Here we present ClonalFrameML, which uses maximum likelihood inference to simultaneously detect recombination in
+  bacterial genomes and account for it in phylogenetic reconstruction.

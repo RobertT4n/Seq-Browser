@@ -1,0 +1,29 @@
+name: NuTi Capture-C
+full_name: Nuclear-titrated Capture-C
+category: wet
+summary: Optimised Capture-C that raises 3C resolution and reproducibility, applied to thousands of gene promoters in one
+  experiment.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- restriction-digest
+- proximity-ligation
+- oligo-capture
+variant_of:
+- ng-capture-c
+reference:
+  doi: 10.1038/s41467-020-20809-6
+  year: 2021
+  journal: Nat Commun
+  first_author: Downes DJ
+  last_author: Hughes JR
+  pmid: '33483495'
+  pmcid: PMC7822813
+  title: High-resolution targeted 3C interrogation of cis-regulatory element organization at genome-wide scale
+links: {}
+added: '2026-11-29'
+evidence: We show that up to 30% of reporter events generated using the popular in situ 3C method arise from ligations between
+  two individual nuclei, but this noise can be almost entirely eliminated by isolating intact nuclei after ligation.

@@ -1,0 +1,23 @@
+name: Sasquatch
+category: dry
+summary: Uses cell-type DNase footprints to predict how non-coding variants change transcription-factor binding.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.220202.117
+  year: 2017
+  journal: Genome Res
+  first_author: Schwessinger R
+  last_author: Hughes JR
+  pmid: '28904015'
+  pmcid: PMC5630036
+  title: 'Sasquatch: predicting the impact of regulatory SNPs on transcription factor binding from cell- and tissue-specific
+    DNase footprints'
+links: {}
+added: '2026-11-29'
+evidence: Here, we present Sasquatch, a new computational approach that uses DNase footprint data to estimate and visualize
+  the effects of noncoding variants on transcription factor binding.

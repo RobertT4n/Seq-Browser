@@ -1,0 +1,21 @@
+name: msprime
+category: dry
+summary: Efficient coalescent simulation and genealogical analysis for very large sample sizes using tree sequences.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1004842
+  year: 2016
+  journal: PLoS Comput Biol
+  first_author: Kelleher J
+  last_author: McVean G
+  pmid: '27145223'
+  pmcid: PMC4856371
+  title: Efficient Coalescent Simulation and Genealogical Analysis for Large Sample Sizes
+links: {}
+added: '2026-11-29'
+evidence: Present day coalescent simulations do not scale well, or use approximations that fail to capture important long-range
+  linkage properties.

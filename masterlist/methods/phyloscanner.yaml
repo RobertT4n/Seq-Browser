@@ -1,0 +1,24 @@
+name: phyloscanner
+category: dry
+summary: Analyses within- and between-host pathogen diversity from deep sequencing to infer transmission.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/molbev/msx304
+  year: 2018
+  journal: Mol Biol Evol
+  first_author: Wymant C
+  last_author: and The BEEHIVE Collaboration
+  pmid: '29186559'
+  pmcid: PMC5850600
+  title: 'PHYLOSCANNER: Inferring Transmission from Within- and Between-Host Pathogen Genetic Diversity'
+links: {}
+added: '2026-11-29'
+evidence: Here, we present a new software tool, phyloscanner, which analyses pathogen diversity from multiple infected hosts.
+  phyloscanner provides unprecedented resolution into the transmission process, allowing inference of the direction of transmission
+  from sequence data alone.

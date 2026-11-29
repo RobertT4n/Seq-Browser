@@ -1,0 +1,22 @@
+name: GWASJET
+full_name: Block jackknife GWAS joint enrichment test
+category: dry
+summary: Combines LDSC, MAGMA and SNPsea signals to find cell types enriched for disease risk genes.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.06.13.544716
+  year: 2023
+  journal: bioRxiv
+  first_author: Voda A
+  last_author: Jostins-Dean L
+  title: Novel joint enrichment test demonstrates high performance in simulations and identifies cell-types with enriched
+    expression of inflammatory bowel disease risk loci
+links: {}
+added: '2026-11-29'
+evidence: We devise a novel statistical test that combines independent signals from each of three commonly-used enrichment
+  tests (LDSC, MAGMA & SNPsea) into a single P-value, called the block jackknife GWAS joint enrichment test (GWASJET).

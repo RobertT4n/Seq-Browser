@@ -1,0 +1,22 @@
+name: UTRannotator
+category: dry
+summary: Variant Effect Predictor plugin annotating 5' UTR variants that create or disrupt upstream open reading frames.
+readouts:
+- genome-sequence
+- translation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa783
+  year: 2021
+  journal: Bioinformatics
+  first_author: Zhang X
+  last_author: Whiffin N
+  pmid: '32926138'
+  pmcid: PMC8150139
+  title: Annotating high-impact 5'untranslated region variants with the UTRannotator
+links: {}
+added: '2026-11-29'
+evidence: We have developed a plugin to the Ensembl Variant Effect Predictor, the UTRannotator, that annotates variants in
+  5'untranslated regions (5'UTR) that create or disrupt upstream open reading frames.

@@ -1,0 +1,23 @@
+name: cov-LDSC
+full_name: Covariate-adjusted LD score regression
+category: dry
+summary: Estimates heritability and tissue enrichment in admixed populations from summary statistics.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/hmg/ddab130
+  year: 2021
+  journal: Hum Mol Genet
+  first_author: Luo Y
+  last_author: Raychaudhuri S
+  pmid: '33987664'
+  pmcid: PMC8330913
+  title: Estimating heritability and its enrichment in tissue-specific gene sets in admixed populations
+links: {}
+added: '2026-11-29'
+evidence: Here, we introduce covariate-adjusted linkage disequilibrium (LD) score regression (cov-LDSC), a method to estimate
+  SNP-heritability (${\boldsymbol{h}}_{\boldsymbol{g}}^{\mathbf{2}})$ and its enrichment in homogenous and admixed populations
+  with summary statistics and in-sample LD estimates.

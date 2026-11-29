@@ -1,0 +1,22 @@
+name: eQTLseq
+category: dry
+summary: Hierarchical count models for detecting multiple eQTLs from paired DNA-seq and RNA-seq.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btx355
+  year: 2017
+  journal: Bioinformatics
+  first_author: Vavoulis DV
+  last_author: Schuh A
+  pmid: '28575251'
+  pmcid: PMC5637939
+  title: Hierarchical probabilistic models for multiple gene/variant associations based on next-generation sequencing data
+links: {}
+added: '2026-11-29'
+evidence: Results We develop tractable count-based models, which are amenable to efficient estimation through the introduction
+  of latent variables and the appropriate application of recent statistical theory in a sparse Bayesian modelling framework.

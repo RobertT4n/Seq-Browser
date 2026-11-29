@@ -1,0 +1,23 @@
+name: harmonic mean p-value
+aliases:
+- harmonicmeanp
+category: dry
+summary: Combines dependent tests while controlling family-wise error, for genome-scale association analyses.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1073/pnas.1814092116
+  year: 2019
+  journal: Proc Natl Acad Sci U S A
+  first_author: Wilson DJ
+  last_author: Wilson DJ
+  pmid: '30610179'
+  pmcid: PMC6347718
+  title: The harmonic mean &lt;i&gt;p&lt;/i&gt;-value for combining dependent tests
+links: {}
+added: '2026-11-29'
+evidence: Here, I introduce the harmonic mean p -value (HMP), which controls the FWER while greatly improving statistical
+  power by combining dependent tests using generalized central limit theorem.

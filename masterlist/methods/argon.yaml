@@ -1,0 +1,22 @@
+name: ARGON
+category: dry
+summary: Fast whole-genome simulator of the discrete-time Wright-Fisher process for large samples.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btw355
+  year: 2016
+  journal: Bioinformatics
+  first_author: Palamara PF
+  last_author: Palamara PF
+  pmid: '27312410'
+  pmcid: PMC6191159
+  title: 'ARGON: fast, whole-genome simulation of the discrete time Wright-fisher process'
+links: {}
+added: '2026-11-29'
+evidence: Results We present a simulator (ARGON) for the DTWF process that scales up to hundreds of thousands of samples and
+  whole-chromosome lengths, with a time/memory performance comparable or superior to currently available methods for coalescent
+  simulation.

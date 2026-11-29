@@ -1,0 +1,23 @@
+name: Double-jeopardy
+category: dry
+summary: Machine-learning doublet and multiplet detection in scRNA-seq using paired VDJ-seq or CITE-seq information.
+readouts:
+- rna
+- immune-repertoire
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2021.100008
+  year: 2021
+  journal: Cell Rep Methods
+  first_author: Sun B
+  last_author: Bashford-Rogers RJM
+  pmid: '34278374'
+  pmcid: PMC8262260
+  title: 'Double-jeopardy: scRNA-seq doublet/multiplet detection using multi-omic profiling'
+links: {}
+added: '2026-11-29'
+evidence: Here, we describe a machine learning approach for doublet/multiplet detection utilizing VDJ-seq and/or CITE-seq
+  data to predict their presence based on transcriptional features associated with identified hybrid droplets.

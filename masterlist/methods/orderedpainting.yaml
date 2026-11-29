@@ -1,0 +1,23 @@
+name: orderedPainting
+category: dry
+summary: Fast detection of recombination hot regions in bacterial genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/molbev/msu082
+  year: 2014
+  journal: Mol Biol Evol
+  first_author: Yahara K
+  last_author: Falush D
+  pmid: '24586045'
+  pmcid: PMC4032127
+  title: Efficient inference of recombination hot regions in bacterial genomes
+links: {}
+added: '2026-11-29'
+evidence: We present a computationally efficient algorithm based on the recently developed "chromosome painting" algorithm,
+  which characterizes patterns of haplotype sharing across a genome.

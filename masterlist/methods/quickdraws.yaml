@@ -1,0 +1,22 @@
+name: Quickdraws
+category: dry
+summary: Variational mixed-model association with a spike-and-slab prior for biobank-scale traits.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41588-024-02044-7
+  year: 2025
+  journal: Nat Genet
+  first_author: Loya H
+  last_author: Palamara PF
+  pmid: '39789286'
+  pmcid: PMC11821521
+  title: A scalable variational inference approach for increased mixed-model association power
+links: {}
+added: '2026-11-29'
+evidence: We developed Quickdraws, a method that increases association power in quantitative and binary traits without sacrificing
+  computational efficiency, leveraging a spike-and-slab prior on variant effects, stochastic variational inference and graphics
+  processing unit acceleration.

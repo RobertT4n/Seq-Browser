@@ -1,0 +1,22 @@
+name: CELLeBT
+category: dry
+summary: Infers B cell-T cell interactions from droplets carrying both receptor types in single-cell multi-omics data.
+readouts:
+- immune-repertoire
+- rna
+- cell-cell-contact
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.21203/rs.3.rs-4437721/v1
+  year: 2024
+  journal: Research Square
+  first_author: Bashford-Rogers R
+  last_author: Koohy H
+  title: 'CELLeBT: exploring physical B cell-T cell clonal interactions through single-cell multi-omics'
+links: {}
+added: '2026-11-29'
+evidence: Abstract CELLeBT is a novel machine learning tool to decipher B cell-T cell interactions from single cell multi-omics
+  data through leveraging droplets containing both a B cell receptor (BCR) and T cell receptor (TCR), thus containing both
+  a B and a T cell.

@@ -1,0 +1,23 @@
+name: CATCH-UP
+category: dry
+summary: Scalable upstream pipeline for bulk ATAC-seq and ChIP-seq data.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3791/65633
+  year: 2023
+  journal: J Vis Exp
+  first_author: Riva SG
+  last_author: Hughes JR
+  pmid: '37811941'
+  pmcid: PMC7618610
+  title: 'CATCH-UP: A High-Throughput Upstream-Pipeline for Bulk ATAC-Seq and ChIP-Seq Data'
+links: {}
+added: '2026-11-29'
+evidence: We address these issues with a complete assay for transposase-accessible chromatin sequencing (ATAC-seq) and chromatin
+  immunoprecipitation sequencing (ChIP-seq) upstream pipeline (CATCH-UP), an easy-to-use, Python-based pipeline for the analysis
+  of bulk ChIP-seq and ATAC-seq datasets from raw fastq files to visualizable bigwig tracks and peaks calls.

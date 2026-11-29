@@ -1,0 +1,23 @@
+name: LanceOtron
+category: dry
+summary: Deep-learning peak caller for genome sequencing signal tracks such as ChIP-seq and ATAC-seq.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac525
+  year: 2022
+  journal: Bioinformatics
+  first_author: Hentges LD
+  last_author: Taylor S
+  pmid: '35866989'
+  pmcid: PMC9477537
+  title: 'LanceOtron: a deep learning peak caller for genome sequencing experiments'
+links: {}
+added: '2026-11-29'
+evidence: Results We present the peak calling framework LanceOtron, which combines deep learning for recognizing peak shape
+  with multifaceted enrichment calculations for assessing significance.

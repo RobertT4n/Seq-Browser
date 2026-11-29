@@ -1,0 +1,22 @@
+name: NucleoFinder
+category: dry
+summary: Statistical detection of nucleosome positions from MNase-based sequencing, correcting for experimental bias.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bts719
+  year: 2013
+  journal: Bioinformatics
+  first_author: Becker J
+  last_author: Holmes CC
+  pmid: '23297036'
+  pmcid: PMC3597142
+  title: 'NucleoFinder: a statistical approach for the detection of nucleosome positions'
+links: {}
+added: '2026-11-29'
+evidence: Results In this article, we propose a new approach, termed NucleoFinder, that addresses both the positional heterogeneity
+  across cells and experimental biases by seeking nucleosomes consistently positioned in a cell population and showing a significant
+  enrichment relative to a control sample.

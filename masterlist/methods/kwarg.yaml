@@ -1,0 +1,22 @@
+name: KwARG
+category: dry
+summary: Parsimony-based reconstruction of ancestral recombination graphs allowing recurrent mutation.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab351
+  year: 2021
+  journal: Bioinformatics
+  first_author: Ignatieva A
+  last_author: Hein J
+  pmid: '33970217'
+  pmcid: PMC8504621
+  title: 'KwARG: parsimonious reconstruction of ancestral recombination graphs with recurrent mutation'
+links: {}
+added: '2026-11-29'
+evidence: We present KwARG, which implements a parsimony-based greedy heuristic algorithm for finding plausible genealogical
+  histories (ancestral recombination graphs) that are minimal or near-minimal in the number of posited recombination and mutation
+  events.

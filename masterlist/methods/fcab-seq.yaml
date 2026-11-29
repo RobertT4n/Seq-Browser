@@ -1,0 +1,25 @@
+name: fCAB-Seq
+full_name: 5fC chemically assisted bisulfite sequencing
+category: wet
+summary: Chemical protection of 5fC from bisulfite deamination, reading 5-formylcytosine at base resolution.
+readouts:
+- dna-methylation
+- dna-5fc
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- bisulfite-or-enzymatic-conversion
+shared_doi: fC-Seal and fCAB-Seq are two methods introduced in the same paper
+reference:
+  doi: 10.1016/j.cell.2013.04.001
+  year: 2013
+  journal: Cell
+  first_author: Song CX
+  last_author: He C
+  pmid: '23602153'
+  pmcid: PMC3657391
+  title: Genome-wide profiling of 5-formylcytosine reveals its roles in epigenetic priming
+links: {}
+added: '2026-11-29'
+evidence: Here, we show that the genomic locations of 5fC can be determined by coupling chemical reduction with biotin tagging.

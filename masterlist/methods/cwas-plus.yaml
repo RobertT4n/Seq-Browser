@@ -1,0 +1,26 @@
+name: CWAS-Plus
+full_name: Category-wide association study Plus
+category: dry
+summary: Category-wide association of rare non-coding variants using cell-type-specific functional annotations.
+readouts:
+- genome-sequence
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+variant_of:
+- cwas-werling-2018
+reference:
+  doi: 10.1093/bib/bbae323
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Kim Y
+  last_author: An JY
+  pmid: '38966948'
+  pmcid: PMC11224609
+  title: 'CWAS-Plus: estimating category-wide association of rare noncoding variation from whole-genome sequencing data with
+    cell-type-specific functional data'
+links: {}
+added: '2026-11-29'
+evidence: CWAS-Plus, adapted from a Python package for category-wide association testing (CWAS), enhances noncoding variant
+  analysis by integrating both whole-genome sequencing (WGS) and user-provided functional data.

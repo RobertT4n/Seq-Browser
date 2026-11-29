@@ -1,0 +1,20 @@
+name: Maximum credible allele frequency
+category: dry
+summary: Statistical framework deciding whether a variant is too common to cause a given Mendelian disorder.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/gim.2017.26
+  year: 2017
+  journal: Genet Med
+  first_author: Whiffin N
+  last_author: Ware JS
+  pmid: '28518168'
+  pmcid: PMC5563454
+  title: Using high-resolution variant frequencies to empower clinical genome interpretation
+links: {}
+added: '2026-11-29'
+evidence: We present precomputed allele frequency cutoffs for all variants in the ExAC dataset.
