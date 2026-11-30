@@ -1,0 +1,22 @@
+name: COMPETE
+full_name: Ensemble model of competitive multi-factor binding of the genome
+category: dry
+summary: Thermodynamic-style model of competition among nucleosomes and DNA-binding factors along the genome.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.093450.109
+  year: 2009
+  journal: Genome Res
+  first_author: Wasson T
+  last_author: Hartemink AJ
+  pmid: '19720867'
+  pmcid: PMC2775586
+  title: An ensemble model of competitive multi-factor binding of the genome
+links: {}
+added: '2026-11-30'
+evidence: DBFs compete with one another for binding along the genome, yet many current models of genome binding do not consider
+  different types of DBFs together simultaneously.

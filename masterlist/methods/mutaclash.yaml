@@ -1,0 +1,22 @@
+name: MUTACLASH
+category: dry
+summary: Analyses crosslinking-induced mutations in CLASH data to locate small RNA target sites.
+readouts:
+- rna-rna-interaction
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1261/rna.080482.125
+  year: 2026
+  journal: RNA
+  first_author: Wu WS
+  last_author: Lee HC
+  pmid: '41330639'
+  pmcid: PMC12810180
+  title: 'MUTACLASH: identifying functional small RNA target sites using crosslinking-induced mutations'
+links: {}
+added: '2026-11-30'
+evidence: Given that crosslinking-induced mutations (CIMs) provide single-nucleotide resolution molecular footprints of RNA-binding
+  proteins, we developed MUTACLASH, a bioinformatics tool for systematically analyzing CIMs in CLASH data sets.

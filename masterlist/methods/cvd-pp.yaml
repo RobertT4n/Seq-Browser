@@ -1,0 +1,24 @@
+name: CVD-PP
+full_name: Cardiovascular disease pathogenicity predictor
+category: dry
+summary: Cardiac-specific model prioritising variants of uncertain significance.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1161/circgen.123.004464
+  year: 2024
+  journal: Circ Genom Precis Med
+  first_author: Ramaker ME
+  last_author: Shah SH
+  pmid: '39469763'
+  title: 'Cardiovascular Disease Pathogenicity Predictor (CVD-PP): A Tissue-Specific In Silico Tool for Discriminating Pathogenicity
+    of Variants of Unknown Significance in Cardiovascular Disease Genes'
+links: {}
+added: '2026-11-30'
+evidence: This model (CVD pathogenicity predictor [CVD-PP]) also had high accuracy in prioritizing VUS with functional effects
+  in vivo (precision-recall area under the curve, 0.58).

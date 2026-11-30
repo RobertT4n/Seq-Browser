@@ -1,0 +1,21 @@
+name: Dynamic mu-PBWT
+category: dry
+summary: Run-length compressed, updatable positional Burrows-Wheeler transform for haplotype matching.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1177/15578666251385570
+  year: 2026
+  journal: J Comput Biol
+  first_author: Shakya P
+  last_author: Zhang S
+  pmid: '41168980'
+  pmcid: PMC13159979
+  title: An Efficient Dynamic Data Structure for Haplotype Matching and Compression on Biobank-Scale Data
+links: {}
+added: '2026-11-30'
+evidence: In this article, we present Dynamic μ-PBWT (which can also be seen as compressed d-PBWT) that is memory efficient
+  and supports dynamic updates.

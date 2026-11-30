@@ -1,0 +1,22 @@
+name: Capricorn
+category: dry
+summary: Diffusion model that enhances low-coverage Hi-C matrices to improve loop detection.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae211
+  year: 2024
+  journal: Bioinformatics
+  first_author: Fang T
+  last_author: Wang S
+  pmid: '38940142'
+  pmcid: PMC11211821
+  title: 'Enhancing Hi-C contact matrices for loop detection with Capricorn: a multiview diffusion model'
+links: {}
+added: '2026-11-30'
+evidence: Results We present Capricorn, a machine learning model for Hi-C resolution enhancement that incorporates small-scale
+  chromatin features as additional views of the input Hi-C contact matrix and leverages a diffusion probability model backbone
+  to generate a high-coverage matrix.

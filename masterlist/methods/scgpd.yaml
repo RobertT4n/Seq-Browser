@@ -1,0 +1,26 @@
+name: scGPD
+full_name: Single-cell informed gene panel design
+category: dry
+summary: Designs compact gene panels for targeted spatial transcriptomics from single-cell RNA-seq.
+readouts:
+- rna
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag160
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Guo Y
+  last_author: Zhao H
+  pmid: '41996577'
+  pmcid: PMC13089504
+  title: 'scGPD: single-cell informed gene panel design for targeted spatial transcriptomics'
+links: {}
+added: '2026-11-30'
+evidence: To address the limitations of the existing methods, we introduce single-cell informed Gene Panel Design (scGPD),
+  a deep learning-based framework for gene panel design that leverages single-cell RNA-seq data to identify compact, nonredundant
+  sets of genes for spatial profiling. scGPD uses a gene-gene correlation-aware gating mechanism to extract informative features
+  from data, encouraging diversity

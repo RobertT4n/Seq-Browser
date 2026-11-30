@@ -1,0 +1,21 @@
+name: spRefine
+category: dry
+summary: Denoises and imputes spatial transcriptomic data using genomic language models.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.281001.125
+  year: 2026
+  journal: Genome Research
+  first_author: Liu T
+  last_author: Zhao H
+  title: spRefine denoises and imputes spatial transcriptomic data with a reference-free framework powered by genomic language
+    model
+links: {}
+added: '2026-11-30'
+evidence: To overcome this challenge, we introduce spRefine, a deep learning framework that leverages genomic language models
+  to jointly denoise and impute spatial transcriptomic data.

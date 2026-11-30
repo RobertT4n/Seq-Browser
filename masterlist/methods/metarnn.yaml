@@ -1,0 +1,24 @@
+name: MetaRNN
+category: dry
+summary: Deep learning pathogenicity scores for rare missense variants and in-frame indels.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13073-022-01120-z
+  year: 2022
+  journal: Genome Med
+  first_author: Li C
+  last_author: Liu X
+  pmid: '36209109'
+  pmcid: PMC9548151
+  title: 'MetaRNN: differentiating rare pathogenic and rare benign missense SNVs and InDels using deep learning'
+links: {}
+added: '2026-11-30'
+evidence: Using context annotations and deep learning methods, we present pathogenicity prediction models, MetaRNN and MetaRNN-indel,
+  to help identify and prioritize rare nonsynonymous single nucleotide variants (nsSNVs) and non-frameshift insertion/deletions
+  (nfINDELs).

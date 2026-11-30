@@ -1,0 +1,21 @@
+name: scGraph
+category: dry
+summary: Graph neural network for automatic cell type identification using gene interactions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac199
+  year: 2022
+  journal: Bioinformatics
+  first_author: Yin Q
+  last_author: Lv H
+  pmid: '35394015'
+  title: 'scGraph: a graph neural network-based approach to automatically identify cell types'
+links: {}
+added: '2026-11-30'
+evidence: Results We propose scGraph, an automatic cell identification algorithm leveraging gene interaction relationships
+  to enhance the performance of the cell-type identification. scGraph is based on a graph neural network to aggregate the
+  information of interacting genes.

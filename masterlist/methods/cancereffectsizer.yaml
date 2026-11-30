@@ -1,0 +1,20 @@
+name: cancereffectsizeR
+category: dry
+summary: R package estimating site-specific mutation rates and the selective effect of somatic variants.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1158/0008-5472.can-22-1508
+  year: 2022
+  journal: Cancer Research
+  first_author: Mandell JD
+  last_author: Townsend JP
+  title: Estimation of Neutral Mutation Rates and Quantification of Somatic Variant Selection Using cancereffectsizeR
+links: {}
+added: '2026-11-30'
+evidence: To enable researchers to estimate these cancer effects, we developed cancereffectsizeR, an R package that organizes
+  somatic variant data, facilitates mutational signature analysis, calculates site-specific mutation rates, and tests models
+  of selection.

@@ -1,0 +1,27 @@
+name: Charged DM-tRNA-seq
+category: wet
+summary: Measures the aminoacylated fraction of each tRNA by sequencing after a step that removes the terminal base only from
+  uncharged tRNA.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- chemical-cleavage
+- reverse-transcription
+variant_of:
+- dm-trna-seq
+reference:
+  doi: 10.1093/nar/gkx514
+  year: 2017
+  journal: Nucleic Acids Res
+  first_author: Evans ME
+  last_author: Pan T
+  pmid: '28586482'
+  pmcid: PMC5737633
+  title: Determination of tRNA aminoacylation levels by high-throughput sequencing
+links: {}
+added: '2026-11-30'
+evidence: Here we develop a high-throughput sequencing method that enables accurate determination of charged tRNA fractions
+  at single-base resolution (Charged DM-tRNA-seq).

@@ -1,0 +1,22 @@
+name: EpiGePT
+category: dry
+summary: Transformer that predicts context-specific epigenomic signals using sequence, factor activity and 3D interactions.
+readouts:
+- chromatin-accessibility
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-024-03449-7
+  year: 2024
+  journal: Genome Biol
+  first_author: Gao Z
+  last_author: Wong WH
+  pmid: '39696471'
+  pmcid: PMC11657395
+  title: 'EpiGePT: a pretrained transformer-based language model for context-specific human epigenomics'
+links: {}
+added: '2026-11-30'
+evidence: To address this, we propose EpiGePT, a transformer-based model designed for predicting context-specific human epigenomic
+  signals.

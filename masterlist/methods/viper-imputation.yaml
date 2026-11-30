@@ -1,0 +1,22 @@
+name: VIPER (imputation)
+full_name: Variability-preserving imputation for expression recovery
+category: dry
+summary: Imputes zeros in single-cell RNA-seq from sparse sets of neighbouring cells while preserving expression variability.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-018-1575-1
+  year: 2018
+  journal: Genome Biol
+  first_author: Chen M
+  last_author: Zhou X
+  pmid: '30419955'
+  pmcid: PMC6233584
+  title: 'VIPER: variability-preserving imputation for accurate gene expression recovery in single-cell RNA sequencing studies'
+links: {}
+added: '2026-11-30'
+evidence: We develop a method, VIPER, to impute the zero values in single-cell RNA sequencing studies to facilitate accurate
+  transcriptome quantification at the single-cell level.

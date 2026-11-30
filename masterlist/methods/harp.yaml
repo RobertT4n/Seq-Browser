@@ -1,0 +1,22 @@
+name: HARP
+full_name: Haplotype analysis of reads in pools
+category: dry
+summary: Maximum-likelihood estimation of known haplotype frequencies from pooled sequencing reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/molbev/mst016
+  year: 2013
+  journal: Mol Biol Evol
+  first_author: Kessner D
+  last_author: Novembre J
+  pmid: '23364324'
+  pmcid: PMC3670732
+  title: Maximum likelihood estimation of frequencies of known haplotypes from pooled sequence data
+links: {}
+added: '2026-11-30'
+evidence: We present an expectation-maximization algorithm for estimating haplotype frequencies in a pooled sample directly
+  from mapped sequence reads, in the case where the possible haplotypes are known.

@@ -1,0 +1,22 @@
+name: MILLIPEDE
+category: dry
+summary: Logistic regression on DNase digestion profiles to identify transcription factor binding sites.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1142/9789814447973_0009
+  year: 2013
+  journal: Pac Symp Biocomput
+  first_author: Luo K
+  last_author: Hartemink AJ
+  pmid: '23424114'
+  pmcid: PMC3716004
+  title: Using DNase digestion data to accurately identify transcription factor binding sites
+links: {}
+added: '2026-11-30'
+evidence: Here, we present a simple such method that outperforms a leading recent method, centipede, marginally in human but
+  dramatically in yeast (average auROC across 20 TFs increases from 74% to 94%).

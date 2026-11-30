@@ -1,0 +1,21 @@
+name: Dmatch
+category: dry
+summary: Aligns single-cell RNA-seq samples by kernel density matching against an expression atlas without overcorrection.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.261115.120
+  year: 2021
+  journal: Genome Res
+  first_author: Chen M
+  last_author: Li YI
+  pmid: '33741686'
+  pmcid: PMC8015859
+  title: Alignment of single-cell RNA-seq samples without overcorrection using kernel density matching
+links: {}
+added: '2026-11-30'
+evidence: Here, we present Dmatch, a method that leverages an external expression atlas of human primary cells and kernel
+  density matching to align multiple scRNA-seq experiments for downstream biological analysis.

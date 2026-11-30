@@ -1,0 +1,27 @@
+name: Protoscript II m3C detection
+full_name: Protoscript II read-through detection of N3-methylcytidine
+category: wet
+summary: Uses the read-through and mutation signature of Protoscript II reverse transcriptase, with AlkB demethylation, to
+  call m3C at single-base resolution.
+readouts:
+- rna-modification
+- rna-m3c
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+reference:
+  doi: 10.1002/jccs.70259
+  year: 2026
+  journal: J Chin Chem Soc
+  first_author: Dai Q
+  last_author: He C
+  pmid: '42991164'
+  pmcid: PMC13735427
+  title: Detection of &lt;i&gt;N&lt;/i&gt; &lt;sup&gt;3&lt;/sup&gt;-methylcytidine in RNA at single base resolution using
+    Protoscript II to read through and generate high mutation rates
+links: {}
+added: '2026-11-30'
+evidence: Here we describe a new approach which utilizes the high readthrough and mutation rates of Protoscript II (PSII)
+  at m 3 C sites in combination with AlkB demethylation to detect m 3 C at single-base resolution.

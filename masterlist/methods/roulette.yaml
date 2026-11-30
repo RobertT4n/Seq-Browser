@@ -1,0 +1,23 @@
+name: Roulette
+category: dry
+summary: Base-pair resolution model of the human germline mutation rate.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41588-023-01562-0
+  year: 2023
+  journal: Nat Genet
+  first_author: Seplyarskiy V
+  last_author: Sunyaev SR
+  pmid: '38036792'
+  pmcid: PMC11348951
+  title: A mutation rate model at the basepair resolution identifies the mutagenic effect of polymerase III transcription
+links: {}
+added: '2026-11-30'
+evidence: Here we present Roulette, a genome-wide mutation rate model at basepair resolution that incorporates known determinants
+  of local mutation rate.

@@ -1,0 +1,23 @@
+name: LocHap
+category: dry
+summary: Fast calling of local haplotypes from paired-end reads to reveal somatic mosaicism.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkv953
+  year: 2016
+  journal: Nucleic Acids Res
+  first_author: Sengupta S
+  last_author: Ji Y
+  pmid: '26420835'
+  pmcid: PMC4756850
+  title: Ultra-fast local-haplotype variant calling using paired-end DNA-sequencing data reveals somatic mosaicism in tumor
+    and normal blood samples
+links: {}
+added: '2026-11-30'
+evidence: Through novel statistical modeling of paired-end DNA-sequencing data using blood-derived DNA from healthy donors
+  as well as DNA from tumor samples, we present an ultra-fast computational pipeline, LocHap that searches for multiple single
+  nucleotide variants (SNVs) that are scaffolded by the same reads.

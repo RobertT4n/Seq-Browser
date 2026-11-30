@@ -1,0 +1,22 @@
+name: SFyNCS
+category: dry
+summary: Detects fusions involving coding and non-coding sequences from transcriptomes, validated against structural variants.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkad705
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Zhong X
+  last_author: Yang L
+  pmid: '37638762'
+  pmcid: PMC10570049
+  title: SFyNCS detects oncogenic fusions involving non-coding sequences in cancer
+links: {}
+added: '2026-11-30'
+evidence: We develop SFyNCS to detect fusions of both protein-coding genes and non-coding sequences from transcriptomic sequencing
+  data.

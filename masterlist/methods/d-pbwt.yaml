@@ -1,0 +1,22 @@
+name: d-PBWT
+full_name: Dynamic positional Burrows-Wheeler transform
+category: dry
+summary: PBWT data structure supporting insertion and deletion of haplotypes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab117
+  year: 2021
+  journal: Bioinformatics
+  first_author: Sanaullah A
+  last_author: Zhang S
+  pmid: '33624749'
+  pmcid: PMC12158185
+  title: 'd-PBWT: dynamic positional Burrows-Wheeler transform'
+links: {}
+added: '2026-11-30'
+evidence: Results Here, we generalize the static PBWT to a dynamic data structure, d-PBWT, where the reverse prefix sorting
+  at each position is stored with linked lists.

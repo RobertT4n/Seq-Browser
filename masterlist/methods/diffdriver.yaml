@@ -1,0 +1,20 @@
+name: DiffDriver
+category: dry
+summary: Tests whether selection on cancer driver genes differs with individual-level context such as clinical or immune features.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1158/0008-5472.can-26-1527
+  year: 2026
+  journal: Cancer Res
+  first_author: Zhou J
+  last_author: Zhao S
+  pmid: '43070797'
+  title: DiffDriver Detects Context-Associated Selection of Cancer Driver Genes
+links: {}
+added: '2026-11-30'
+evidence: To address this, we developed a powerful statistical method, DiffDriver, that identifies associations between contexts
+  and selection strength of a driver gene across individuals.

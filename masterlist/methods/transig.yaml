@@ -1,0 +1,21 @@
+name: tranSig
+category: dry
+summary: Borrows expression information across tissues and studies to improve cell type deconvolution signatures.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac616
+  year: 2023
+  journal: Briefings in Bioinformatics
+  first_author: Deng W
+  last_author: Zhao H
+  title: A novel Bayesian framework for harmonizing information across tissues and studies to increase cell type deconvolution
+    accuracy
+links: {}
+added: '2026-11-30'
+evidence: In this article, we introduce a novel Bayesian framework, tranSig, to improve signature matrix inference from scRNA-seq
+  by leveraging shared cell type-specific expression patterns across different tissues and studies.

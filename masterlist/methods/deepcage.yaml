@@ -1,0 +1,22 @@
+name: DeepCAGE
+category: dry
+summary: Deep network predicting accessible regions from sequence and transcription factor status.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.gpb.2021.08.015
+  year: 2022
+  journal: Genomics Proteomics Bioinformatics
+  first_author: Liu Q
+  last_author: Jiang R
+  pmid: '35293310'
+  pmcid: PMC9801045
+  title: 'DeepCAGE: Incorporating Transcription Factors in Genome-wide Prediction of Chromatin Accessibility'
+links: {}
+added: '2026-11-30'
+evidence: To solve this problem, we propose DeepCAGE, a deep learning framework that integrates sequence information and binding
+  statuses of TFs, for the accurate prediction of chromatin accessible regions at a genome-wide scale in a variety of cell
+  types.

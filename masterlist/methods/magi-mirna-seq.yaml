@@ -1,0 +1,21 @@
+name: MAGI (miRNA-seq)
+category: dry
+summary: GPU-accelerated web service for microRNA-seq analysis.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btu377
+  year: 2014
+  journal: Bioinformatics
+  first_author: Kim J
+  last_author: Ohno-Machado L
+  pmid: '24907367'
+  pmcid: PMC4173015
+  title: 'MAGI: a Node.js web service for fast microRNA-Seq analysis in a GPU infrastructure'
+links: {}
+added: '2026-11-30'
+evidence: Using just a browser, users have access to results as web reports in just a few hours->600% end-to-end performance
+  improvement over state of the art.

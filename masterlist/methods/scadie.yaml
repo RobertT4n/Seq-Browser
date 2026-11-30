@@ -1,0 +1,20 @@
+name: SCADIE
+category: dry
+summary: Jointly estimates cell type proportions and cell type-specific expression for group differential analysis.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-022-02688-w
+  year: 2022
+  journal: Genome Biology
+  first_author: Tang D
+  last_author: Zhao H
+  title: 'SCADIE: simultaneous estimation of cell type proportions and cell type-specific gene expressions using SCAD-based
+    iterative estimating procedure'
+links: {}
+added: '2026-11-30'
+evidence: SCADIE is an iterative algorithm that simultaneously estimates cell type-specific gene expression profiles and cell
+  type proportions, and performs cell type-specific differential expression analysis at the group level.

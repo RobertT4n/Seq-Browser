@@ -1,0 +1,23 @@
+name: Selene
+category: dry
+summary: PyTorch library for training and applying deep learning models on biological sequences.
+readouts:
+- genome-sequence
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-019-0360-8
+  year: 2019
+  journal: Nat Methods
+  first_author: Chen KM
+  last_author: Troyanskaya OG
+  pmid: '30923381'
+  pmcid: PMC7148117
+  title: 'Selene: a PyTorch-based deep learning library for sequence data'
+links: {}
+added: '2026-11-30'
+evidence: To enable the application of deep learning in biology, we present Selene (https://selene.flatironinstitute.org/),
+  a PyTorch-based deep learning library for fast and easy development, training, and application of deep learning model architectures
+  for any biological sequence data.

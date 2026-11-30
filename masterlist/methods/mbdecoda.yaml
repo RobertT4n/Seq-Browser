@@ -1,0 +1,23 @@
+name: mbDecoda
+category: dry
+summary: Debiased differential abundance analysis of sparse microbiome compositions.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/bib/bbae205
+  year: 2024
+  journal: Briefings in Bioinformatics
+  first_author: Zong Y
+  last_author: Wang T
+  title: 'mbDecoda: a debiased approach to compositional data analysis for microbiome surveys'
+links: {}
+added: '2026-11-30'
+evidence: To carry out differential abundance analysis while addressing these challenges, we introduce mbDecoda, a model-based
+  approach for debiased analysis of sparse compositions of microbiomes. mbDecoda employs a zero-inflated negative binomial
+  model, linking mean abundance to the variable of interest through a log link function, and it accommodates the adjustment
+  for confounding factors.

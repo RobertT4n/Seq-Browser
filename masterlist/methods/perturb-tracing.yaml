@@ -1,0 +1,29 @@
+name: Perturb-tracing
+category: wet
+summary: Image-based CRISPR screen combining a FISH barcode readout (BARC-FISH) with chromatin tracing to find regulators
+  of 3D genome folding.
+readouts:
+- 3d-genome
+- functional-screen
+resolution:
+- single-cell
+- spatial-imaging
+scope: targeted
+chemistry:
+- in-situ-hybridization
+perturbation:
+- crispr-knockout
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1038/s41592-025-02652-z
+  year: 2025
+  journal: Nat Methods
+  first_author: Cheng Y
+  last_author: Wang S
+  pmid: '40211002'
+  pmcid: PMC12074983
+  title: Perturb-tracing enables high-content screening of multi-scale 3D genome regulators
+links: {}
+added: '2026-11-30'
+evidence: Here, we developed an image-based high-content screening platform (Perturb-tracing) that combines pooled CRISPR
+  screens, a cellular barcode readout method (BARC-FISH) and chromatin tracing.

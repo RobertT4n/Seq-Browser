@@ -1,0 +1,22 @@
+name: Pseudocell Tracer
+category: dry
+summary: Supervised framework that infers trajectories in pseudospace from single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1008094
+  year: 2021
+  journal: PLoS Comput Biol
+  first_author: Reiman D
+  last_author: Khan AA
+  pmid: '33939691'
+  pmcid: PMC8118552
+  title: Pseudocell Tracer-A method for inferring dynamic trajectories using scRNAseq and its application to B cells undergoing
+    immunoglobulin class switch recombination
+links: {}
+added: '2026-11-30'
+evidence: To overcome these limitations, we develop a supervised machine learning framework, called Pseudocell Tracer, which
+  infers trajectories in pseudospace rather than in pseudotime.

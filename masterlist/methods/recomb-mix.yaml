@@ -1,0 +1,22 @@
+name: Recomb-Mix
+category: dry
+summary: Local ancestry inference with a collapsed Li and Stephens graph.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf227
+  year: 2025
+  journal: Bioinformatics
+  first_author: Wei Y
+  last_author: Zhang S
+  pmid: '40662780'
+  pmcid: PMC12261469
+  title: 'Recomb-Mix: fast and accurate local ancestry inference'
+links: {}
+added: '2026-11-30'
+evidence: Results In this work, we present Recomb-Mix, a new LAI method which integrates elements from the site-based Li and
+  Stephens model and introduces a new graph collapsing techniques to simplify counting paths with the same ancestry label
+  readout.

@@ -1,0 +1,29 @@
+name: tRNA-seq (microbial)
+full_name: Direct tRNA sequencing with tRNA-seq-tools
+category: wet
+summary: Direct sequencing and software to recover sequence, abundance and modification profiles of microbial tRNAs.
+readouts:
+- rna
+- rna-modification
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- adapter-ligation
+species:
+- microbe
+reference:
+  doi: 10.1038/s41467-018-07675-z
+  year: 2018
+  journal: Nat Commun
+  first_author: Schwartz MH
+  last_author: Eren AM
+  pmid: '30559359'
+  pmcid: PMC6297222
+  title: Microbiome characterization by high-throughput transfer RNA sequencing and modification analysis
+links: {}
+added: '2026-11-30'
+evidence: Here we report a direct sequencing approach, tRNA-seq, and a software suite, tRNA-seq-tools, to recover sequences,
+  abundance profiles, and post-transcriptional modifications of microbial tRNA transcripts.

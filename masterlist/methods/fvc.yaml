@@ -1,0 +1,20 @@
+name: FVC
+full_name: Filtering for variant calls
+category: dry
+summary: Adaptive quality filtering of variants from common sequencing pipelines.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-022-03397-7
+  year: 2022
+  journal: Communications Biology
+  first_author: Ren Y
+  last_author: Lu H
+  title: FVC as an adaptive and accurate method for filtering variants from popular NGS analysis pipelines
+links: {}
+added: '2026-11-30'
+evidence: Here, we present an adaptive method for quality control on genetic variants from different analysis pipelines, and
+  validate it on the variants generated from four popular variant callers (GATK HaplotypeCaller, Mutect2, Varscan2, and DeepVariant).

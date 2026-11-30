@@ -1,0 +1,22 @@
+name: Schema
+category: dry
+summary: Metric learning that combines heterogeneous single-cell modalities into one interpretable representation.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02313-2
+  year: 2021
+  journal: Genome Biol
+  first_author: Singh R
+  last_author: Berger B
+  pmid: '33941239'
+  pmcid: PMC8091541
+  title: 'Schema: metric learning enables interpretable synthesis of heterogeneous single-cell modalities'
+links: {}
+added: '2026-11-30'
+evidence: We present Schema, which uses a principled metric learning strategy that identifies informative features in a modality
+  to synthesize disparate modalities into a single coherent interpretation.

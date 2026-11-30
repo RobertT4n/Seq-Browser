@@ -1,0 +1,21 @@
+name: P-smoother
+category: dry
+summary: Corrects mismatches in haplotype panels using bidirectional PBWT scanning.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbac045
+  year: 2022
+  journal: Bioinform Adv
+  first_author: Yue W
+  last_author: Zhi D
+  pmid: '35785021'
+  pmcid: PMC9245627
+  title: 'P-smoother: efficient PBWT smoothing of large haplotype panels'
+links: {}
+added: '2026-11-30'
+evidence: Results Here, we propose a PBWT-based smoothing algorithm, P-smoother, to actively 'correct' these mismatches and
+  thus 'smooth' the panel.

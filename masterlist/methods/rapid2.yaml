@@ -1,0 +1,23 @@
+name: RaPID2
+category: dry
+summary: Parallel identity-by-descent segment detection for biobank-scale haplotype panels.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+variant_of:
+- rapid-ibd
+reference:
+  doi: 10.1093/bioadv/vbag078
+  year: 2026
+  journal: Bioinform Adv
+  first_author: Tang K
+  last_author: Zhang S
+  pmid: '41938592'
+  pmcid: PMC13049448
+  title: 'RaPID2: a parallel scalable framework for identity-by-descent segment detection via parallel PBWT'
+links: {}
+added: '2026-11-30'
+evidence: Results We present RaPID2, a redesigned and scalable IBD detection framework built for both HPC and memory-constrained
+  environments.

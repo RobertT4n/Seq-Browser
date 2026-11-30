@@ -1,0 +1,20 @@
+name: BEDTools
+category: dry
+summary: Suite of command-line utilities for intersecting and comparing genomic intervals.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btq033
+  year: 2010
+  journal: Bioinformatics
+  first_author: Quinlan AR
+  last_author: Hall IM
+  pmid: '20110278'
+  pmcid: PMC2832824
+  title: 'BEDTools: a flexible suite of utilities for comparing genomic features'
+links: {}
+added: '2026-11-30'
+evidence: BEDTools also supports the comparison of sequence alignments in BAM format to both BED and GFF features.

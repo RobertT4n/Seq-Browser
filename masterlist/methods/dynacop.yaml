@@ -1,0 +1,22 @@
+name: DynaCOP
+category: dry
+summary: Detects differential factor binding and nucleosome changes from time-series chromatin occupancy profiles.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbaf080
+  year: 2025
+  journal: Bioinform Adv
+  first_author: Mitra S
+  last_author: Hartemink AJ
+  pmid: '40297777'
+  pmcid: PMC12037103
+  title: Inferring differential protein binding from time-series chromatin accessibility data
+links: {}
+added: '2026-11-30'
+evidence: Here, we present a new method called DynaCOP that takes multiple chromatin occupancy profiles and uses them to generate
+  a series of nucleosome-guided difference profiles.

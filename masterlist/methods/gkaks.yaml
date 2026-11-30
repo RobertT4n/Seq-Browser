@@ -1,0 +1,22 @@
+name: gKaKs
+category: dry
+summary: Pipeline for genome-level Ka/Ks calculation, including poorly annotated genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btt009
+  year: 2013
+  journal: Bioinformatics
+  first_author: Zhang C
+  last_author: Fan C
+  pmid: '23314322'
+  title: 'gKaKs: the pipeline for genome-level Ka/Ks calculation'
+links: {}
+added: '2026-11-30'
+evidence: 'Summary gKaKs is a codon-based genome-level Ka/Ks computation pipeline developed and based on programs from four
+  widely used packages: BLAT, BLASTALL (including bl2seq, formatdb and fastacmd), PAML (including codeml and yn00) and KaKs_Calculator
+  (including 10 substitution rate estimation methods). gKaKs can automatically detect and eliminate frameshift mutations and
+  premature stop codons to comput'

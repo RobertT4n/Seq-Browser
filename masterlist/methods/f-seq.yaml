@@ -1,0 +1,23 @@
+name: F-Seq
+category: dry
+summary: Turns sequence tags into a continuous density estimate to identify and display enriched sites.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btn480
+  year: 2008
+  journal: Bioinformatics
+  first_author: Boyle AP
+  last_author: Furey TS
+  pmid: '18784119'
+  pmcid: PMC2732284
+  title: 'F-Seq: a feature density estimator for high-throughput sequence tags'
+links: {}
+added: '2026-11-30'
+evidence: To intuitively summarize and display individual sequence data as an accurate and interpretable signal, we developed
+  F-Seq, a software package that generates a continuous tag sequence density estimation allowing identification of biologically
+  meaningful sites whose output can be displayed directly in the UCSC Genome Browser.

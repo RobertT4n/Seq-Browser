@@ -1,0 +1,27 @@
+name: hifiasm-meta
+category: dry
+summary: Metagenome assembler for accurate long reads.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- long-read
+variant_of:
+- hifiasm
+reference:
+  doi: 10.1038/s41592-022-01478-3
+  year: 2022
+  journal: Nat Methods
+  first_author: Feng X
+  last_author: Li H
+  pmid: '35534630'
+  pmcid: PMC9343089
+  title: Metagenome assembly of high-fidelity long reads with hifiasm-meta
+links: {}
+added: '2026-11-30'
+evidence: We thus developed hifiasm-meta, a metagenome assembler that exploits the high accuracy of recent data.

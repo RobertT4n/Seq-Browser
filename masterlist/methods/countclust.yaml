@@ -1,0 +1,21 @@
+name: CountClust
+category: dry
+summary: Grade-of-membership models to visualise the structure of RNA-seq data.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pgen.1006599
+  year: 2017
+  journal: PLoS Genet
+  first_author: Dey KK
+  last_author: Stephens M
+  pmid: '28333934'
+  pmcid: PMC5363805
+  title: Visualizing the structure of RNA-seq expression data using grade of membership models
+links: {}
+added: '2026-11-30'
+evidence: The methods are implemented in the Bioconductor package CountClust.

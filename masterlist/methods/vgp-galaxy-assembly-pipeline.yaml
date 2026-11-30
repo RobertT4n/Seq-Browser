@@ -1,0 +1,25 @@
+name: VGP Galaxy assembly pipeline
+full_name: Vertebrate Genomes Project assembly pipeline in Galaxy
+category: dry
+summary: Workflow combining HiFi long reads and Hi-C phasing to build and evaluate reference-quality genome assemblies.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- other-vertebrate
+reference:
+  doi: 10.1038/s41587-023-02100-3
+  year: 2024
+  journal: Nat Biotechnol
+  first_author: Larivière D
+  last_author: Formenti G
+  pmid: '38278971'
+  pmcid: PMC11462542
+  title: Scalable, accessible and reproducible reference genome assembly and evaluation in Galaxy
+  preprint_doi: 10.1101/2023.06.28.546576
+links: {}
+added: '2026-11-30'
+evidence: Here we present the latest Vertebrate Genomes Project assembly pipeline and demonstrate that it delivers high-quality
+  reference genomes at scale across a set of vertebrate species arising over the last ∼500 million years.

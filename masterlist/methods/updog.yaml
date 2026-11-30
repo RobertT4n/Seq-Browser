@@ -1,0 +1,23 @@
+name: updog
+category: dry
+summary: Genotypes polyploids from noisy sequencing data, modelling allelic bias and overdispersion.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1534/genetics.118.301468
+  year: 2018
+  journal: Genetics
+  first_author: Gerard D
+  last_author: Stephens M
+  title: Genotyping Polyploids from Messy Sequencing Data
+links: {}
+added: '2026-11-30'
+evidence: 'Our contributions in this paper are fourfold: (i) We draw attention to, and then model, common aspects of NGS data:
+  sequencing error, allelic bias, overdispersion, and outlying observations. (ii) Many datasets feature related individuals,
+  and so we use the structure of Mendelian segregation to build an empirical Bayes approach for genotyping polyploid individuals.
+  (iii) We develop novel models to '

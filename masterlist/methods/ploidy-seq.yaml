@@ -1,0 +1,23 @@
+name: Ploidy-Seq
+category: wet
+summary: Flow sorting of tumour subpopulations by ploidy before genome sequencing to infer the order of mutations.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- facs-sorting
+reference:
+  doi: 10.1186/s13073-015-0127-5
+  year: 2015
+  journal: Genome Med
+  first_author: Malhotra A
+  last_author: Navin NE
+  pmid: '25729435'
+  pmcid: PMC4343275
+  title: 'Ploidy-Seq: inferring mutational chronology by sequencing polyploid tumor subpopulations'
+links: {}
+added: '2026-11-30'
+evidence: We developed an experimental method called Ploidy-Seq that uses flow-sorting to isolate and enrich subpopulations
+  with different ploidy prior to next-generation genome sequencing.

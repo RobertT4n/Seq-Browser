@@ -1,0 +1,21 @@
+name: kmerForest
+category: dry
+summary: Random forest on k-mer counts predicting accessible chromatin and the effect of regulatory variants.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12918-017-0389-1
+  year: 2017
+  journal: BMC Syst Biol
+  first_author: Liu Q
+  last_author: Jiang R
+  pmid: '28361702'
+  pmcid: PMC5374684
+  title: A sequence-based method to predict the impact of regulatory variants using random forest
+links: {}
+added: '2026-11-30'
+evidence: Results We developed a method named kmerForest that used a random forest classifier with k-mer counts to predict
+  accessible chromatin regions purely based on DNA sequences.

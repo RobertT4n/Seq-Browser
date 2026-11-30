@@ -1,0 +1,21 @@
+name: HapSeq (genotype calling)
+category: dry
+summary: Genotype calling from sequencing data using haplotype information carried by reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bts047
+  year: 2012
+  journal: Bioinformatics
+  first_author: Zhi D
+  last_author: Zhang K
+  pmid: '22285565'
+  pmcid: PMC3493122
+  title: Genotype calling from next-generation sequencing data using haplotype information of reads
+links: {}
+added: '2026-11-30'
+evidence: Results In this article, we introduce a new Hidden Markov Model (HMM)-based method that can take into account jumping
+  reads information across adjacent PPSs and implement it in the HapSeq program.

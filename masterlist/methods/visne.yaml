@@ -1,0 +1,22 @@
+name: viSNE
+category: dry
+summary: t-SNE-based mapping of high-dimensional single-cell cytometry data into two dimensions.
+readouts:
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/nbt.2594
+  year: 2013
+  journal: Nat Biotechnol
+  first_author: Amir el-AD
+  last_author: Pe'er D
+  pmid: '23685480'
+  pmcid: PMC4076922
+  title: viSNE enables visualization of high dimensional single-cell data and reveals phenotypic heterogeneity of leukemia
+links: {}
+added: '2026-11-30'
+evidence: Here we present viSNE, a tool that allows one to map high-dimensional cytometry data onto two dimensions, yet conserve
+  the high-dimensional structure of the data. viSNE plots individual cells in a visual similar to a scatter plot, while using
+  all pairwise distances in high dimension to determine each cell's location in the plot.

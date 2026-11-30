@@ -1,0 +1,25 @@
+name: freCLIP-seq
+full_name: Fractionated eCLIP-seq
+category: wet
+summary: eCLIP variant that fractionates crosslinked complexes to resolve protein-RNA contacts at single-nucleotide level.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+reference:
+  doi: 10.1016/j.xpro.2022.101823
+  year: 2022
+  journal: STAR Protoc
+  first_author: Biancon G
+  last_author: Tebaldi T
+  pmid: '36595959'
+  pmcid: PMC9676202
+  title: Deconvolution of in vivo protein-RNA contacts using fractionated eCLIP-seq
+links: {}
+added: '2026-11-30'
+evidence: Here, we present experimental and computational analysis pipelines of fractionated eCLIP-seq (freCLIP-seq), a modification
+  of enhanced UV-crosslinking and RNA immunoprecipitation followed by sequencing.

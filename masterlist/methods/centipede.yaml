@@ -1,0 +1,22 @@
+name: CENTIPEDE
+category: dry
+summary: Probabilistic model that infers transcription factor binding sites from sequence motifs and chromatin accessibility
+  data.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.112623.110
+  year: 2010
+  journal: Genome Research
+  first_author: Pique-Regi R
+  last_author: Pritchard JK
+  title: Accurate inference of transcription factor binding from DNA sequence and chromatin accessibility data
+links: {}
+added: '2026-11-30'
+evidence: Here, we report a genome-wide map of 827,000 transcription factor binding sites in human lymphoblastoid cell lines,
+  which is comprised of sites corresponding to 239 position weight matrices of known transcription factor binding motifs,
+  and 49 novel sequence motifs.

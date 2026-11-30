@@ -1,0 +1,22 @@
+name: PRIME (16S database)
+category: dry
+summary: Database of harmonised 16S rRNA samples with phenotype metadata.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/nar/gkaf1057
+  year: 2025
+  journal: Nucleic Acids Research
+  first_author: Zhang Z
+  last_author: Wang T
+  title: 'PRIME: a database for 16S rRNA microbiome data with phenotypic reference and comprehensive metadata'
+links: {}
+added: '2026-11-30'
+evidence: PRIME aggregates 53 449 samples from 111 public studies, covering 93 body sites and 101 phenotypic categories, with
+  detailed harmonization of sample-level metadata such as disease status, demographics, body sites, sequencing protocols,
+  and experimental design.

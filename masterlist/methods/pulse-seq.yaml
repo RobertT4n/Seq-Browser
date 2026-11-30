@@ -1,0 +1,24 @@
+name: Pulse-seq
+category: wet
+summary: Combines single-cell RNA-seq with in vivo lineage tracing to follow how cell types are replenished from progenitors.
+readouts:
+- rna
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+reference:
+  doi: 10.1038/s41586-018-0393-7
+  year: 2018
+  journal: Nature
+  first_author: Montoro DT
+  last_author: Rajagopal J
+  pmid: '30069044'
+  pmcid: PMC6295155
+  title: A revised airway epithelial hierarchy includes CFTR-expressing ionocytes
+links: {}
+added: '2026-11-30'
+evidence: We developed 'pulse-seq', combining scRNA-seq and lineage tracing, to show that tuft, neuroendocrine and ionocyte
+  cells are continually and directly replenished by basal progenitor cells.

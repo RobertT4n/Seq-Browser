@@ -1,0 +1,22 @@
+name: SmartMap
+category: dry
+summary: Bayesian weighting of ambiguously mapped reads so that they contribute to genomic coverage.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1008926
+  year: 2021
+  journal: PLoS Comput Biol
+  first_author: Shah RN
+  last_author: Ruthenburg AJ
+  pmid: '33872311'
+  pmcid: PMC8084338
+  title: 'Sequence deeper without sequencing more: Bayesian resolution of ambiguously mapped reads'
+links: {}
+added: '2026-11-30'
+evidence: 'In this work, we present SmartMap: an algorithm that augments industry-standard aligners to enable usage of ambiguously
+  mapped reads by assigning weights to each alignment with Bayesian analysis of the read distribution and alignment quality.'
