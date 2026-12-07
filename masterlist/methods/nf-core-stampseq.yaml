@@ -1,0 +1,24 @@
+name: nf-core/stampseq
+full_name: Nextflow pipeline for STAMP analysis
+category: dry
+summary: Nextflow pipeline for STAMP data chaining alignment, edit calling and false-discovery control of APOBEC C-to-U editing
+  events.
+readouts:
+- rna-protein-interaction
+- translation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.04.771166
+  year: 2026
+  journal: bioRxiv
+  first_author: Sundaravadivelu A
+  last_author: Brannan KW
+  title: 'nf-core/stampseq: a Nextflow pipeline for STAMP analysis'
+links: {}
+added: '2026-12-07'
+evidence: 'Results: We present nf-core/stampseq, a Nextflow pipeline that unifies the analysis of both RBP-STAMP and Ribo-STAMP
+  datasets in bulk and single-cell modes. nf-core/stampseq integrates two orthogonal edit-calling strategies into a single
+  interface, applies a common, fully configurable filtering framework to their output, and optionally identifies significant
+  edit clusters.'

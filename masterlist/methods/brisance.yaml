@@ -1,0 +1,23 @@
+name: BRISANCE
+category: dry
+summary: GPU-accelerated pipeline based on NVIDIA Parabricks for somatic short-variant detection in tumour-normal whole-genome
+  sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.11.24.768872
+  year: 2026
+  journal: bioRxiv
+  first_author: Porfírio de Aguiar M
+  last_author: Santos LGC
+  title: 'BRISANCE: A GPU-Accelerated Pipeline for Somatic Short-Variant Detection in Whole-Genome Sequencing Data'
+links: {}
+added: '2026-12-07'
+evidence: We developed and evaluated BRISANCE, a graphics processing unit (GPU)-accelerated pipeline based on NVIDIA Parabricks
+  for detecting somatic single-nucleotide variants and short insertions/deletions, using matched tumor-normal WGS data from
+  the Cancer Genome in a Bottle HG008 pancreatic ductal adenocarcinoma model.

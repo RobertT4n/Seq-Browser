@@ -1,0 +1,20 @@
+name: BYSTER
+category: dry
+summary: Multimodal graph learning that separates bystander from tumour-specific T-cell states in the tumour microenvironment.
+readouts:
+- rna
+- immune-repertoire
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.24.769066
+  year: 2026
+  journal: bioRxiv
+  first_author: Xu H
+  last_author: Zhou X
+  title: 'BYSTER: multimodal graph learning resolves bystander versus tumor-specific T cell states in the tumor immune microenvironment'
+links: {}
+added: '2026-12-07'
+evidence: Here, we developed BYSTER, a heterogeneous graph neural network that integrates transcriptional representations
+  with paired TCR representations through cross-modal message passing at metacell and metaTCR resolution.

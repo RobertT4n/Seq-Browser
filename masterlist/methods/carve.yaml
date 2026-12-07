@@ -1,0 +1,20 @@
+name: CARVE
+category: dry
+summary: State-aware single-cell eQTL mapping that guides cell-type resolution in the human prefrontal cortex.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.30.770350
+  year: 2026
+  journal: bioRxiv
+  first_author: Chu Z
+  last_author: Gerstein M
+  title: 'CARVE: State-Aware Single-Cell eQTL Mapping Guides Cell-Type Resolution in the Human Prefrontal Cortex'
+links: {}
+added: '2026-12-07'
+evidence: Here, we present CARVE (Cell-state-Aware Regulatory Variant-Expression mapping), a scalable Poisson mixed-effects
+  framework that models eQTLs directly at true single-cell resolution and uses batched score testing for rapid cis-variant
+  screening.

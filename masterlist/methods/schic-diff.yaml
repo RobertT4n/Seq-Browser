@@ -1,0 +1,21 @@
+name: scHiC-Diff
+category: dry
+summary: Conditional diffusion model for imputing and enhancing sparse single-cell Hi-C contact maps.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.281897.126
+  year: 2026
+  journal: Genome Res
+  first_author: Liu W
+  last_author: Li M
+  pmid: '42888029'
+  title: Conditional diffusion for single-cell Hi-C data imputation and enhancement with scHiC-Diff
+links: {}
+added: '2026-12-07'
+evidence: Here, we present scHiC-Diff, a conditional diffusion-based framework for scHi-C data imputation and enhancement.
+  scHiC-Diff employs a forward process that progressively perturbs contact maps and a reverse denoising process that reconstructs
+  chromatin interactions from noisy observations.

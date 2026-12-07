@@ -1,0 +1,20 @@
+name: ModFormer
+category: dry
+summary: Structure-aware model predicting transcriptome-wide A-to-I RNA editing sites and the effect of mutations on editing.
+readouts:
+- rna-modification
+- rna-a-to-i
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.23.768611
+  year: 2026
+  journal: bioRxiv
+  first_author: Slater C
+  last_author: Vicković S
+  title: 'ModFormer: A unified structure-aware model of transcriptome-wide A-to-I RNA editing'
+links: {}
+added: '2026-12-07'
+evidence: Here, we present ModFormer, a model that integrates RNA sequence representations with predicted secondary structure
+  to predict ADAR-mediated editing.

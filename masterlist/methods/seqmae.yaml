@@ -1,0 +1,22 @@
+name: seqMAE
+category: dry
+summary: Sequence-based multiomics autoencoder that infers cellular transcription-factor binding landscapes from paired RNA
+  and ATAC data.
+readouts:
+- rna
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.29.769941
+  year: 2026
+  journal: bioRxiv
+  first_author: Cai F
+  last_author: Huang Y
+  title: 'seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes'
+links: {}
+added: '2026-12-07'
+evidence: Here, we introduce seqMAE, a DNA sequence-based deep learning method that utilizes TF's RNAs and chromatin accessibility
+  in scMultiomics to decode the binding of hundreds of TFs in each cell and each region.

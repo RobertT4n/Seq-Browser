@@ -1,0 +1,21 @@
+name: mETHYLotest
+category: dry
+summary: Unified toolkit for reproducible DNA methylation analysis across arrays, short-read and long-read sequencing.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag884
+  year: 2026
+  journal: Bioinformatics
+  first_author: Doldi N
+  last_author: Lombardi EP
+  pmid: '43108742'
+  title: 'mETHYLotest: a unified toolkit for reproducible multi-platform DNA methylation analysis'
+links: {}
+added: '2026-12-07'
+evidence: 'We developed mETHYLotest, an R package that standardizes methylation analysis workflows through two coordinated
+  modules: an EPIC-array pipeline built on ChAMP and an NGS pipeline built on methylKit for WGBS, EM-seq and long-read methylation
+  calls; as well as a released Episignatures module for EPIC-based signature scoring.'

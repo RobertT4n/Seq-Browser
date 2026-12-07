@@ -1,0 +1,22 @@
+name: Ragnarok
+category: dry
+summary: Rapid Nextflow gene annotation pipeline for genome assemblies and pan-genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1002/tpg2.70338
+  year: 2026
+  journal: Plant Genome
+  first_author: Kuster RD
+  last_author: Gottschalk C
+  pmid: '43033449'
+  pmcid: PMC13769401
+  title: 'Ragnarok: A flexible and RApid GeNe annotation (ROcKs) pipeline deployed through Nextflow'
+links: {}
+added: '2026-12-07'
+evidence: We developed RAGNAROK (RApid GeNe Annotation ROcKs), a modular annotation pipeline built on Nextflow and Apptainer
+  that integrates ab initio prediction, transcriptome and protein evidence, repeat annotation, functional assignment, and
+  quality assessment into a single reproducible workflow for plant genomes.

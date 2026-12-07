@@ -1,0 +1,21 @@
+name: HarmonyEMA
+category: dry
+summary: R/C++ Harmony implementation using exponential moving average mini-batch updates for efficient large-atlas integration.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+variant_of:
+- harmony
+reference:
+  doi: 10.64898/2026.11.29.769963
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu F
+  last_author: Cui X
+  title: Memory-guided soft clustering for efficient single-cell integration with HarmonyEMA
+links: {}
+added: '2026-12-07'
+evidence: We introduce HarmonyEMA, an R/C++ implementation that adapts exponential moving average (EMA) mini-batch updates
+  to Harmony's batch-aware soft clustering.

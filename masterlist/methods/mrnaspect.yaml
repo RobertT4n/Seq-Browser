@@ -1,0 +1,25 @@
+name: mRNAspect
+category: dry
+summary: 'Real-time quality control of therapeutic mRNA from nanopore direct RNA sequencing: sequence identity, completeness
+  and poly(A) length with N1-methylpseudouridine bias correction.'
+readouts:
+- rna
+- rna-psi
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.11.24.768843
+  year: 2026
+  journal: bioRxiv
+  first_author: Lee S
+  last_author: Lee S
+  title: 'mRNAspect: Real-Time Quality Control of Therapeutic mRNA with  <i>N</i>  <sup>1</sup>  -Methylpseudouridine Bias
+    Correction Using Nanopore Direct RNA Sequencing'
+links: {}
+added: '2026-12-07'
+evidence: We present mRNAspect, a pipeline combining real-time analysis and m1{Psi} bias correction. mRNAspect includes a
+  fine-tuned basecaller and a poly(A) correction based on the reference sequence. mRNAspect is a packaged macOS app that ingests
+  POD5 or BAM files by watching the MinKNOW output directory as sequencing proceeds.

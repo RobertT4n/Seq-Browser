@@ -1,0 +1,30 @@
+name: NanoNASC-seq
+category: wet
+summary: Single-cell long-read nascent RNA sequencing that combines metabolic labeling and thiol-linked alkylation to profile
+  new and pre-existing RNA at allele-, isoform- and strand-specific resolution.
+readouts:
+- nascent-rna
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- long-read-sequencing
+- reverse-transcription
+partition_unknown: not stated in the abstract
+platform:
+- long-read
+reference:
+  doi: 10.1038/s41589-026-02407-7
+  year: 2026
+  journal: Nat Chem Biol
+  first_author: Liu J
+  last_author: Tang F
+  pmid: '43113783'
+  title: Single-cell full-length nascent RNA-seq reveals allele, isoform and strand dynamics
+links: {}
+added: '2026-12-07'
+evidence: Here, we present NanoNASC-seq, integrating single-molecule long-read sequencing, metabolic labeling and thiol-linked
+  alkylation to profile nascent and preexisting RNAs at allele-specific, isoform-specific and strand-specific resolution within
+  individual cells, achieving a signal-to-noise ratio of 39.4, markedly higher than that of NASC-seq (7.5).

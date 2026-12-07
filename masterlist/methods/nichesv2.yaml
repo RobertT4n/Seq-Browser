@@ -1,0 +1,24 @@
+name: NICHESv2
+category: dry
+summary: Edge-level ligand-receptor communication analysis with deterministic scoring for single-cell and spatial transcriptomics.
+readouts:
+- rna
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+variant_of:
+- niches
+reference:
+  doi: 10.64898/2026.12.02.770588
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang N
+  last_author: Raredon MSB
+  title: 'NICHESv2: edge-level ligand-receptor communication analysis with deterministic scoring and flexible neighborhood
+    aggregation'
+links: {}
+added: '2026-12-07'
+evidence: We present NICHESv2, a redesign of NICHES (NICHESv1) that scores communication deterministically at cell-cell pair
+  resolution, using a sparse model that scales to tissue atlas size.

@@ -1,0 +1,25 @@
+name: rnaModScan
+category: dry
+summary: Deep learning filter that removes false-positive nanopore direct RNA m6A and inosine calls using Dorado scores, sequence
+  and alignment features.
+readouts:
+- rna-modification
+- rna-m6a
+- rna-a-to-i
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.11.25.769317
+  year: 2026
+  journal: bioRxiv
+  first_author: Ueda H
+  last_author: Kaneda A
+  title: 'rnaModScan: context-aware deep learning-based filtering of nanopore m6A and inosine calls'
+links: {}
+added: '2026-12-07'
+evidence: We developed rnaModScan,a deep learning filter that integrates Dorado scores for all eight modification types with
+  local sequence, repeat, and per-read alignment features to distinguish N6-methyladenosine (m6A) and inosine candidates from
+  background calls.

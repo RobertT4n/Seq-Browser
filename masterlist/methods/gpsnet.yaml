@@ -1,0 +1,22 @@
+name: GPSNet
+category: dry
+summary: Transformer with KNN-restricted attention and learnable gene queries to classify subcellular RNA localization patterns
+  from imaging-based spatial transcriptomics.
+readouts:
+- rna
+- spatial-position
+resolution:
+- subcellular
+- spatial-imaging
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.29.769714
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang J
+  last_author: Heng P
+  title: 'GPSNet: Locality-Aware Gene Queries for Scalable Subcellular Gene Spatial Pattern Classification'
+links: {}
+added: '2026-12-07'
+evidence: We introduce \textit{GPSNet}, an encoder--decoder transformer that combines KNN-restricted attention for dense molecular
+  point sets with learnable gene queries for gene-level prediction.

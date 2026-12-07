@@ -1,0 +1,21 @@
+name: mirCCC
+category: dry
+summary: Repression-aware graph learning that infers microRNA-mediated cell-cell communication from standard single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014494
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Chen Y
+  last_author: Chen M
+  pmid: '43084638'
+  title: 'mirCCC: Repression-aware graph learning for miRNA-mediated cell-cell communication inference'
+links: {}
+added: '2026-12-07'
+evidence: We developed mirCCC, a computational framework that estimates cell-specific microRNA activity, models cellular sending
+  and receiving capacity for extracellular vesicle transfer, and learns microRNA-resolved communication graphs from transcriptomic
+  data.

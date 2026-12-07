@@ -1,0 +1,21 @@
+name: spDecon
+category: dry
+summary: Unified model for reference-free, reference-based and histology-informed spatial omics deconvolution.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.03.771269
+  year: 2026
+  journal: bioRxiv
+  first_author: Xu S
+  last_author: Song D
+  title: 'spDecon: a simple, unified model for spatial omics deconvolution'
+links: {}
+added: '2026-12-07'
+evidence: Here, we introduce spDecon, a unified framework for reference-free, reference-based, histology-informed, multi-sample
+  and paired multi-omics deconvolution. spDecon accounts for the total signal at each spot using a non-negative mixture model
+  with a generalized Kullback-Leibler objective.

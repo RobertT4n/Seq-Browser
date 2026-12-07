@@ -1,0 +1,22 @@
+name: STEP (spatial multi-omics mapping)
+category: dry
+summary: Integrates histology, spatial transcriptomics and single-cell multi-omics to map whole-tissue omics at single-cell
+  resolution.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41588-026-02846-x
+  year: 2026
+  journal: Nat Genet
+  first_author: Hu Z
+  last_author: Zhang Y
+  pmid: '43126901'
+  title: Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP
+links: {}
+added: '2026-12-07'
+evidence: Here we introduce STEP, a computational framework that integrates probabilistic inference with deep learning for
+  flexible integration of histology, spatially resolved transcriptomics (SRT) and single-cell and/or multi-omics data.

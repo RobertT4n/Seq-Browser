@@ -1,0 +1,23 @@
+name: CoreProfiler
+full_name: Core genome multilocus sequence typing profiler
+category: dry
+summary: Core genome multilocus sequence typing that combines local allele calling with reference-based nomenclature for bacterial
+  strain genotyping.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.11.26.769085
+  year: 2026
+  journal: bioRxiv
+  first_author: de Thoisy A
+  last_author: Brisse S
+  title: 'CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization'
+links: {}
+added: '2026-12-07'
+evidence: Here, we introduce CoreProfiler, a tool for (cg)MLST-based typing of large batches of bacterial genomes using an
+  efficient two-step BLAST approach.

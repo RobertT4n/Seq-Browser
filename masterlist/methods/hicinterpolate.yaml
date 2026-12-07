@@ -1,0 +1,21 @@
+name: HiCInterpolate
+category: dry
+summary: 4D spatiotemporal interpolation and analysis of Hi-C data for dynamic genome architecture.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag890
+  year: 2026
+  journal: Bioinformatics
+  first_author: Chowdhury HMAM
+  last_author: Oluwadare O
+  pmid: '43108472'
+  title: 'HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture'
+links: {}
+added: '2026-12-07'
+evidence: In this study, we developed HiCInterpolate, a 4D spatiotemporal interpolation architecture that uses Hi-C contact
+  matrices from two observed time points to predict an intermediate Hi-C contact matrix through a deep-learning-based flow
+  predictor, feature encoder, and decoder.

@@ -1,0 +1,33 @@
+name: CC-Perturb-seq
+full_name: Circular capture Perturb-seq
+category: wet
+summary: Split-pool Perturb-seq variant that circularizes gRNA cDNA during library prep and recovers it by inverse PCR, improving
+  detection of Pol III-driven gRNAs from any Cas9 vector.
+readouts:
+- functional-screen
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- combinatorial-indexing
+- reverse-transcription
+- adapter-ligation
+- amplicon-pcr
+species:
+- human
+perturbation:
+- crispr-interference
+variant_of:
+- perturb-seq
+reference:
+  doi: 10.64898/2026.11.04.763740
+  year: 2026
+  journal: bioRxiv
+  first_author: Nguyen TC
+  last_author: Engreitz JM
+  title: Mapping the regulatory wiring of endothelial cell differentiation reveals a critical role for Hippo mechanosignaling
+links: {}
+added: '2026-12-07'
+evidence: Here, we introduce a framework combining genome-wide CRISPR screens, single-cell readouts, and gene program inference
+  to systematically discover and characterize regulators of cell differentiation.

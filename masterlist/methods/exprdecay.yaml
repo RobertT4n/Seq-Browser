@@ -1,0 +1,21 @@
+name: ExprDecay
+category: dry
+summary: Integrates public expression atlases with rank calibration to predict gene-level RNA half-life.
+readouts:
+- rna
+- rna-degradation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.30.770108
+  year: 2026
+  journal: bioRxiv
+  first_author: Bulut T
+  last_author: Sefer E
+  title: 'ExprDecay: Source-Specific Rank-Calibrated Integration of Cross-Context Expression Profiles for Gene-Level Relative
+    RNA Half-Life Ranking'
+links: {}
+added: '2026-12-07'
+evidence: We developed ExprDecay to integrate public expression atlases and test whether they predict a separately derived,
+  unitless consensus ranking of gene-level RNA half-life.

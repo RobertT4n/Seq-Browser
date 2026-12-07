@@ -1,0 +1,21 @@
+name: scXOrGAN
+category: dry
+summary: Generative adversarial framework that translates single-cell transcriptomes across organs, for example from blood
+  to inaccessible tissues.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.25.769347
+  year: 2026
+  journal: bioRxiv
+  first_author: Afnan F
+  last_author: Rahman A
+  title: 'scXOrGAN: A Generative Framework for Cross-Organ Single-Cell Transcriptomic Translation'
+links: {}
+added: '2026-12-07'
+evidence: Here, we present scXOrGAN, a generative model that translates single-cell transcriptomes between two organs of the
+  same individual using data that are unpaired at the cell level. scXOrGAN combines two variational autoencoders that share
+  a latent space with cycle consistency, adversarial training and distribution matching.

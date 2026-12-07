@@ -1,0 +1,22 @@
+name: HapAdapter
+category: dry
+summary: Transfer learning protocol that adapts DNA foundation models to diploid personal epigenomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.11.25.769310
+  year: 2026
+  journal: bioRxiv
+  first_author: Rozowsky J
+  last_author: Gerstein M
+  title: 'HapAdapter: A Transfer Learning Protocol for DNA Foundation Models Adapted to Diploid Personal Epigenomes'
+links: {}
+added: '2026-12-07'
+evidence: To help reconcile this disconnect between the current available use-cases of DNA foundation models with the modern
+  direction of genomic sequence analysis, we present HapAdapter, a transfer-learning protocol that builds a small Siamese
+  network on top of any pre-trained foundation model to enable inference from full diploid personal genome context.

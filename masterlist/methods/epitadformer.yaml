@@ -1,0 +1,21 @@
+name: EpiTADformer
+category: dry
+summary: Transformer model for high-resolution TAD boundary detection that uses epigenomic profiles rather than Hi-C contact
+  maps alone.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag892
+  year: 2026
+  journal: Bioinformatics
+  first_author: Nguyen M
+  last_author: Dozmorov MG
+  pmid: '43108756'
+  title: 'EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings'
+links: {}
+added: '2026-12-07'
+evidence: We present EpiTADformer, a Transformer-based model that takes as input the transcriptional and histone modification
+  signals of neighboring regions centered around TAD boundaries.

@@ -1,0 +1,22 @@
+name: nf-hlamajority
+category: dry
+summary: Nextflow pipeline for consensus HLA genotyping from bulk DNA and RNA sequencing for neoantigen prediction.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bioinformatics/btag891
+  year: 2026
+  journal: Bioinformatics
+  first_author: Ryan K
+  last_author: Broin PÓ
+  pmid: '43108739'
+  title: 'nf-hlamajority: an automated Nextflow pipeline for consensus HLA genotyping in neoantigen prediction workflows'
+links: {}
+added: '2026-12-07'
+evidence: We developed nf-hlamajority, a Nextflow pipeline that performs HLA Class I genotyping on DNA sequencing data using
+  Optitype, Polysolver, HLA*LA, and Kourami.

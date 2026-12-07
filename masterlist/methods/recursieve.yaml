@@ -1,0 +1,21 @@
+name: RecurSieve
+category: dry
+summary: Python package for single-cell RNA-seq differential expression that detects joint and distribution-shape differences
+  beyond mean shifts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.24.768193
+  year: 2026
+  journal: bioRxiv
+  first_author: Mittal A
+  last_author: Pavan K
+  title: 'RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Cell RNA-seq Comparisons
+    Using Iterative Machine Learning'
+links: {}
+added: '2026-12-07'
+evidence: To address this limitation, we developed RecurSieve, an iterative ensemble learning method that combines shared
+  expression classification with unsupervised clustering to recursively identify gene sets with group-based expression differences.

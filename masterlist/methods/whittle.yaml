@@ -1,0 +1,22 @@
+name: whittle
+category: dry
+summary: Trimming and filtering of nanopore and PacBio long reads that preserves per-base annotations such as modification
+  calls, kinetics and move tables.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.11.27.769621
+  year: 2026
+  journal: bioRxiv
+  first_author: Kılıç E
+  last_author: Otlu B
+  title: 'whittle: annotation-preserving trimming and filtering of long reads'
+links: {}
+added: '2026-12-07'
+evidence: We present whittle, which removes adapters, barcodes and primers, splits chimeric reads, filters reads by quality
+  and length, and rewrites the supported annotations of each retained segment.

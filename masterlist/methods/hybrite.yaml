@@ -1,0 +1,24 @@
+name: HybriTE
+full_name: Hybrid Translation Efficiency
+category: dry
+summary: Structure-informed multimodal graph model predicting mRNA translation efficiency from sequence, RNA structure and
+  biochemical features.
+readouts:
+- translation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.30.770136
+  year: 2026
+  journal: bioRxiv
+  first_author: Bulut T
+  last_author: Sefer E
+  title: 'HybriTE: Unifying RNA Secondary Structure and Biochemical Priors for Translation Efficiency Prediction via Graph
+    Neural Networks'
+links: {}
+added: '2026-12-07'
+evidence: We introduce HybriTE (Hybrid Translation Efficiency), a structure-informed multimodal graph model that represents
+  each transcript with region-aware bins connected by sequential and RNAplfold-derived edges and combines graph embeddings
+  with biochemical annotations.

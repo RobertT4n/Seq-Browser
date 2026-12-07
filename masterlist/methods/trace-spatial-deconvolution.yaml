@@ -1,0 +1,22 @@
+name: TRACE (spatial deconvolution)
+full_name: Tissue-aware Reference-Anchored Composition Estimation
+category: dry
+summary: Semi-supervised deconvolution integrating single-cell references with spatial transcriptomics to estimate cellular
+  composition.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.28.768767
+  year: 2026
+  journal: bioRxiv
+  first_author: Alif MN
+  last_author: Zhang W
+  title: TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization
+links: {}
+added: '2026-12-07'
+evidence: We introduce TRACE (Tissue-aware Reference-Anchored Composition Estimation), a semi-supervised framework integrating
+  single-cell RNA-seq references with spatial transcriptomics through graph-based variational representation learning.

@@ -1,0 +1,22 @@
+name: SAVI (spatial gene-enhancer)
+category: dry
+summary: Learns spatially varying gene-enhancer interactions from spatial multi-modal RNA plus chromatin accessibility data.
+readouts:
+- rna
+- chromatin-accessibility
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag867
+  year: 2026
+  journal: Bioinformatics
+  first_author: Chen S
+  last_author: Keleş S
+  pmid: '43109737'
+  title: Learning spatially varying gene-enhancer interactions from spatial multi-modal data with SAVI
+links: {}
+added: '2026-12-07'
+evidence: Results We introduce SAVI, a graph-guided fused lasso framework that integrates spatial context with latent cellular
+  state to infer gene-enhancer interactions from spatial multi-modal data.
