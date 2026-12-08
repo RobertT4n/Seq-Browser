@@ -1,0 +1,20 @@
+name: STITCHIT
+category: dry
+summary: Links regulatory regions to genes by segmenting epigenetic signal tracks against gene expression across samples.
+readouts:
+- chromatin-accessibility
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkab798
+  year: 2021
+  journal: Nucleic Acids Research
+  first_author: Schmidt F
+  last_author: Schulz MH
+  title: Integrative analysis of epigenetics data identifies gene-specific regulatory elements
+links: {}
+added: '2026-12-08'
+evidence: We present StitchIt, an approach to dissect epigenetic variation in a gene-specific manner for the detection of
+  regulatory elements (REMs) without relying on peak calls in individual samples.

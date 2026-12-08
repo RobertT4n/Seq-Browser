@@ -1,0 +1,21 @@
+name: EpiMCI
+category: dry
+summary: Predicts multi-way chromatin interactions of the kind measured by HiPore-C from epigenomic signals.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3390/biology12091203
+  year: 2023
+  journal: Biology (Basel)
+  first_author: Xu J
+  last_author: Li L
+  pmid: '37759602'
+  pmcid: PMC10525350
+  title: 'EpiMCI: Predicting Multi-Way Chromatin Interactions from Epigenomic Signals'
+links: {}
+added: '2026-12-08'
+evidence: To alleviate this problem, we proposed the EpiMCI, a model for multi-way chromatin interaction prediction based
+  on a hypergraph neural network with epigenomic signals as the input.

@@ -1,0 +1,22 @@
+name: preciseTAD
+category: dry
+summary: Transfer-learning framework predicting 3D domain boundaries such as TAD and loop boundaries at base-pair resolution
+  from CTCF and cohesin binding and other annotations.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab743
+  year: 2022
+  journal: Bioinformatics
+  first_author: Stilianoudakis SC
+  last_author: Dozmorov MG
+  pmid: '34741515'
+  pmcid: PMC8756196
+  title: 'preciseTAD: a transfer learning framework for 3D domain boundary prediction at base-pair resolution'
+links: {}
+added: '2026-12-08'
+evidence: 'RESULTS: To predict domain boundaries at base-pair resolution, we developed preciseTAD, an optimized transfer learning
+  framework trained on high-resolution genome annotation data.'

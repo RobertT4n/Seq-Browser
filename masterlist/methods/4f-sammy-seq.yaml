@@ -1,0 +1,26 @@
+name: 4f-SAMMY-seq
+full_name: Four-fraction SAMMY-seq
+category: wet
+summary: SAMMY-seq variant that sequences chromatin fractions defined by their biochemical properties to map euchromatin and
+  heterochromatin compartments.
+readouts:
+- chromatin-accessibility
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- dnase-digestion
+variant_of:
+- sammy-seq
+reference:
+  doi: 10.1093/nar/gkae454
+  year: 2024
+  journal: Nucleic Acids Research
+  first_author: Lucini F
+  last_author: Ferrari F
+  title: Biochemical properties of chromatin domains define genome compartmentalization
+links: {}
+added: '2026-12-08'
+evidence: Based on this rationale, we developed the 4f-SAMMY-seq to map euchromatin and heterochromatin based on their accessibility
+  and solubility, starting from as little as 10 000 cells.
