@@ -1,0 +1,34 @@
+name: scNOMe-HiC
+full_name: single-cell nucleosome occupancy and methylome sequencing with Hi-C
+category: wet
+summary: Single-nucleus assay that jointly profiles DNA methylation, chromatin accessibility and 3D genome contacts in the
+  same nucleus, reading both epigenetic marks at the two ends of each contact.
+readouts:
+- 3d-genome
+- dna-methylation
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- proximity-ligation
+- restriction-digest
+- bisulfite-or-enzymatic-conversion
+partition_unknown: not stated in the abstract
+species:
+- human
+- mouse
+variant_of:
+- methyl-hic
+reference:
+  doi: 10.64898/2026.12.05.770534
+  year: 2026
+  journal: bioRxiv
+  first_author: Fu H
+  last_author: Liu Y
+  title: Joint single-cell profiling of DNA methylation, chromatin accessibility, and 3D genome architecture reveals pervasive
+    and context-dependent epigenetic concordance across long-range contacts
+links: {}
+added: '2026-12-08'
+evidence: We introduce scNOMe-HiC, which jointly profiles DNA methylation, chromatin accessibility and the 3D genome in single
+  nuclei, measuring both epigenetic marks at contact ends.

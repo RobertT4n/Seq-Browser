@@ -1,6 +1,6 @@
 # Seq-Browser masterlist
 
-Sequencing-based assays, one row per method. Updated 2026-12-08. 2899 wet-lab methods, 7610 computational (under construction).
+Sequencing-based assays, one row per method. Updated 2026-12-08. 2900 wet-lab methods, 7610 computational (under construction).
 
 **For LLMs / tools:** this file is the complete database. Columns use a fixed vocabulary (see `taxonomy.yaml`). `Variant of` gives the parent method's id (lowercase-hyphenated name). Machine-readable copies: `docs/methods.json`, `docs/methods.csv`. Raw URL: https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md
 
@@ -2263,6 +2263,7 @@ Sequencing-based assays, one row per method. Updated 2026-12-08. 2899 wet-lab me
 | **scNanoSeq-CUT&Tag** (Single-cell long-read CUT&Tag sequencing) `SBW0699` |  | histone-modification; protein-dna-binding | single-cell; single-molecule |  | genome-wide | antibody-tethered-enzyme; tn5; long-read-sequencing | variant of cut-and-tag | Li Q 2024, Nat Methods, [doi:10.1038/s41592-024-02453-w](https://doi.org/10.1038/s41592-024-02453-w) | 22 | CUT&Tag adapted to nanopore long-read sequencing to profile histone marks and TF occupancy in single cells, including repeats and allele-specific signal. |
 | **ScNaUmi-seq** (single-cell Nanopore UMI sequencing) `SBW0385` |  | rna | single-cell; single-molecule |  | genome-wide | long-read-sequencing; reverse-transcription; droplet-microfluidics |  | Lebrigand K 2020, Nat Commun, [doi:10.1038/s41467-020-17800-6](https://doi.org/10.1038/s41467-020-17800-6) | 253 | Long-read single-cell transcriptome method combining Oxford Nanopore sequencing with cell barcode and UMI assignment for error-corrected full-length reads. |
 | **scNMT-seq** (Single-cell nucleosome, methylation and transcription sequencing) `SBW0240` |  | chromatin-accessibility; dna-methylation; dna-5mc; rna | single-cell |  | genome-wide | bisulfite-or-enzymatic-conversion; reverse-transcription; plate-based | variant of scmt-seq; builds on scnome-seq; smart-seq2 | Clark SJ 2018, Nat Commun, [doi:10.1038/s41467-018-03149-4](https://doi.org/10.1038/s41467-018-03149-4) | 639 | A GpC methyltransferase marks open chromatin before bisulfite conversion, and RNA is split off, giving accessibility, methylation and transcriptome from one cell. |
+| **scNOMe-HiC** (single-cell nucleosome occupancy and methylome sequencing with Hi-C) `SBW2910` |  | 3d-genome; dna-methylation; chromatin-accessibility | single-cell |  | genome-wide | proximity-ligation; restriction-digest; bisulfite-or-enzymatic-conversion | variant of methyl-hic | Fu H 2026, bioRxiv, [doi:10.64898/2026.12.05.770534](https://doi.org/10.64898/2026.12.05.770534) |  | Single-nucleus assay that jointly profiles DNA methylation, chromatin accessibility and 3D genome contacts in the same nucleus, reading both epigenetic marks at the two ends of each contact. |
 | **scNOMe-seq** `SBW0194` |  | chromatin-accessibility; dna-methylation; dna-5mc | single-cell |  | genome-wide | bisulfite-or-enzymatic-conversion; plate-based; facs-sorting | builds on scbs-seq; nome-seq | Pott S 2017, Elife, [doi:10.7554/eLife.23203](https://doi.org/10.7554/eLife.23203) | 219 | NOMe-seq adapted to single cells: a GpC methyltransferase marks accessible DNA, and bisulfite sequencing reads accessibility and methylation together. |
 | **scNT-seq** (Single-cell metabolically labeled new RNA tagging sequencing) `SBW0386` |  | nascent-rna; rna | single-cell | metabolic-labeling | genome-wide | nucleotide-labeling; reverse-transcription; droplet-microfluidics | builds on single-cell-rna-seq; timelapse-seq | Qiu Q 2020, Nat Methods, [doi:10.1038/s41592-020-0935-4](https://doi.org/10.1038/s41592-020-0935-4) | 192 | Droplet-based single-cell RNA-seq that chemically marks newly transcribed mRNA with T-to-C substitutions on barcoded beads to profile new and old transcriptomes together. |
 | **scNT-seq2** `SBW2721` |  | nascent-rna; rna | single-cell |  | genome-wide | nucleotide-labeling; reverse-transcription; droplet-microfluidics (unverified) |  | Qiu Q 2025, bioRxiv, [doi:10.1101/2025.06.03.657745](https://doi.org/10.1101/2025.06.03.657745) | 1 | Single-cell time-resolved RNA-seq with optimized second-strand synthesis that separates newly synthesized from pre-existing RNA by 4sU labeling. |
@@ -3382,6 +3383,7 @@ Sequencing-based assays, one row per method. Updated 2026-12-08. 2899 wet-lab me
 - scmt-seq -> scnmt-seq (variant)
 - scnome-seq -> scnmt-seq (builds on)
 - smart-seq2 -> scnmt-seq (builds on)
+- methyl-hic -> scnome-hic (variant)
 - scbs-seq -> scnome-seq (builds on)
 - nome-seq -> scnome-seq (builds on)
 - single-cell-rna-seq -> scnt-seq (builds on)
