@@ -1,0 +1,21 @@
+name: HOPE
+category: dry
+summary: Learns tumour microenvironment signatures from paired H&E and spatial omics then applies them to H&E alone.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.06.03.729847
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang T
+  last_author: Wu Z
+  title: 'HOPE: Interpretable Histology Analysis with Spatial Omics-Derived Signatures for Precision Oncology'
+links: {}
+added: '2026-12-11'
+evidence: In this study, we present HOPE, a lightweight framework that learns TME signatures from paired H&E and spatial omics
+  data during training, then applies these to H&E alone at inference.

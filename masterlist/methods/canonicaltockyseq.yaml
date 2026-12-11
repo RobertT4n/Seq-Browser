@@ -1,0 +1,26 @@
+name: CanonicalTockySeq
+category: wet
+summary: Combines a Fluorescent Timer reporter of TCR signalling with scRNA-seq to anchor T cell fate decisions in time.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- facs-sorting
+- reverse-transcription
+partition_unknown: not stated in the abstract
+species:
+- mouse
+reference:
+  doi: 10.64898/2026.03.10.710825
+  year: 2026
+  journal: bioRxiv
+  first_author: Hassan J
+  last_author: Ono M
+  title: Temporal Mechanisms of T-Cell Fate Decisions under Immune Checkpoint Blockade Resolved by CanonicalTockySeq
+links: {}
+added: '2026-12-11'
+evidence: Here, we developed CanonicalTockySeq, which integrates a molecular clock of T-cell receptor (TCR) signalling based
+  on the Fluorescent Timer reporter Nr4a3-Tocky (Timer-of-cell-kinetics-and-activity) with scRNA-seq to establish an experimentally
+  anchored temporal reference.

@@ -1,0 +1,21 @@
+name: CausCell
+category: dry
+summary: Causal disentanglement with diffusion model for controllable counterfactual single-cell generation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.12.11.628077
+  year: 2024
+  journal: bioRxiv
+  first_author: Gao Y
+  last_author: Liu Q
+  title: Causal disentanglement for single-cell representations and controllable counterfactual generation
+links: {}
+added: '2026-12-11'
+evidence: We present CausCell, which incorporates the causal relationships among disentangled concepts within a diffusion
+  model to perform disentanglement learning, with the aim of increasing the explainability, generalizability and controllability
+  of single-cell data, including spatial and temporal omics data, relative to those of the existing black-box representation
+  learning models.

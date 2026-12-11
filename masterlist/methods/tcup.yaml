@@ -1,0 +1,22 @@
+name: TCUP
+category: dry
+summary: Ensemble classifier predicting tissue of origin for cancer of unknown primary.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.08.08.669066
+  year: 2025
+  journal: bioRxiv
+  first_author: Landau O
+  last_author: Rubin E
+  title: TCUP – An Open Access Tool to Predict Tissue of Origin and Cancer of Unknown Primary (CUP)
+links: {}
+added: '2026-12-11'
+evidence: We present TCUP, an ensemble learning framework that combines Contrastive Autoencoders (CAE) and Siamese Neural
+  Networks (SNN) with base classifiers and a meta-learning layer to classify and interpret CUP, adding biological insight
+  through Monte-Carlo ablations.

@@ -1,0 +1,29 @@
+name: BIP-seq
+full_name: barcode-indexed PCR with HiFi long-read sequencing
+category: wet
+summary: Library-versus-library yeast two-hybrid mating read out by barcode-indexed PCR and long reads.
+readouts:
+- protein-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+species:
+- plant
+platform:
+- pacbio
+reference:
+  doi: 10.1002/advs.202416243
+  year: 2025
+  journal: Adv Sci (Weinh)
+  first_author: Liu X
+  last_author: Zhang J
+  pmid: '39840553'
+  pmcid: PMC11923860
+  title: Global Protein Interactome Mapping in Rice Using Barcode-Indexed PCR Coupled with HiFi Long-Read Sequencing
+links: {}
+added: '2026-12-11'
+evidence: Here, the development of a barcode-indexed PCR coupled with HiFi long-read sequencing pipeline (BIP-seq) is reported
+  for high throughput Protein Protein Interaction (PPI)identification.

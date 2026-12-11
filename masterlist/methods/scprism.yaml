@@ -1,0 +1,24 @@
+name: scPRISM
+full_name: single cell Predictive Reconstitution Immune Status Model
+category: dry
+summary: Joint scRNA and scATAC model separating disease states and predicting expression from accessibility.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.21.726797
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang Y
+  last_author: Liu C
+  title: Decoding Immune Reconstitution Failure in People Living with HIV through Single-cell Genomics
+links: {}
+added: '2026-12-11'
+evidence: We developed scPRISM (single cell Predictive Reconstitution Immune Status Model), a multi-modal framework that integrates
+  scRNA-seq and scATAC-seq data to perform the dual tasks of differentiating disease states and predicting gene expression
+  from chromatin accessibility, thereby deciphering the cell type-specific cis-regulatory basis of the disease.

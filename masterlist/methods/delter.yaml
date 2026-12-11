@@ -1,0 +1,24 @@
+name: Delter
+full_name: Deletion filter
+category: dry
+summary: Filters low-frequency artificial short deletions in nanopore sequencing.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/gigascience/giaf018
+  year: 2025
+  journal: Gigascience
+  first_author: Ye F
+  last_author: Ni M
+  pmid: '40117177'
+  pmcid: PMC11927395
+  title: Characteristics and filtering of low-frequency artificial short deletion variations based on nanopore sequencing
+links: {}
+added: '2026-12-11'
+evidence: We developed Delter (Deletion filter) to filter low-frequency FP deletions of nanopore sequencing in single samples,
+  which removed 60.98% to 100% of artificial homopolymeric deletions in real samples.

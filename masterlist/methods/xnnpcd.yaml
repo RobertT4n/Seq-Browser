@@ -1,0 +1,25 @@
+name: xNNPCD
+category: dry
+summary: Interpretable network linking perturbation signatures to dependency profiles to find programmed cell death regulators.
+readouts:
+- rna
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.64898/2026.05.10.724150
+  year: 2026
+  journal: bioRxiv
+  first_author: Yin Q
+  last_author: Chen L
+  title: xNNPCD identifies regulators of programmed cell death by integrating perturbation transcriptomes with cancer dependency
+    profiles
+links: {}
+added: '2026-12-11'
+evidence: We developed xNNPCD, an interpretable neural-network framework that links CRISPR-Cas9 perturbation signatures from
+  CMap to gene dependency profiles from DepMap.

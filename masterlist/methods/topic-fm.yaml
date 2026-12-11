@@ -1,0 +1,20 @@
+name: Topic-FM
+category: dry
+summary: Dirichlet-prior topic VAE with flow-matching refinement for interpretable single-cell representation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.26.714651
+  year: 2026
+  journal: bioRxiv
+  first_author: Fu Z
+  last_author: Fu Z
+  title: Simplex-Constrained Neural Topic VAEs with Flow Refinement for Interpretable Single-Cell Gene-Program Discovery
+links: {}
+added: '2026-12-11'
+evidence: We introduce Topic-FM, a family of neural topic VAEs in which a logistic-normal Dirichlet prior constrains the latent
+  vector to the probability simplex, turning each coordinate into a topic proportion and the decoder weight matrix into a
+  directly readable topic-gene signature.

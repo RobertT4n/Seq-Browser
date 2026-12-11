@@ -1,0 +1,25 @@
+name: WAVE
+full_name: Wave Action-of-Drug with Variational Encoder
+category: dry
+summary: Predicts expression responses to chemicals from structure and basal cell state.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.1038/s41467-026-77645-3
+  year: 2026
+  journal: Nat Commun
+  first_author: Lv T
+  last_author: Fan X
+  pmid: '42901891'
+  pmcid: PMC13683412
+  title: Learning chemical-induced gene expression perturbations with WAVE
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed a deep learning framework named WAVE (Wave Action-of-Drug with Variational Encoder),
+  which predicts gene expression profiles from chemical structures and the basal states of cell lines and single cells.

@@ -1,0 +1,22 @@
+name: MicroBayesAge
+category: dry
+summary: Maximum likelihood epigenetic age prediction from microarray methylation data.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1007/s11357-025-01716-4
+  year: 2026
+  journal: Geroscience
+  first_author: Nolan N
+  last_author: Pellegrini M
+  pmid: '40447915'
+  pmcid: PMC12972212
+  title: 'MicroBayesAge: a maximum likelihood approach to predict epigenetic age using microarray data'
+links: {}
+added: '2026-12-11'
+evidence: Previously, we introduced the BayesAge frameworks for accurate age prediction through the use of locally weighted
+  scatterplot smoothing (LOWESS) to capture the nonlinear relationship between methylation or gene expression and age, and
+  maximum likelihood estimation (MLE) for bulk bisulfite and RNA sequencing data.

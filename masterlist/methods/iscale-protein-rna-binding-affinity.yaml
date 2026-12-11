@@ -1,0 +1,19 @@
+name: iSCALE (protein-RNA binding affinity)
+category: dry
+summary: State space model predicting mutation-induced protein-RNA binding affinity changes.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.23.745486
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen R
+  last_author: Zhang S
+  title: Predicting Protein-RNA Binding Affinity Changes via Spatial Coupling-Aware State Space Modeling
+links: {}
+added: '2026-12-11'
+evidence: We present iSCALE, an interpretable and generalizable deep learning method that adopts an implicit Spatial Coupling-Aware
+  Ligand Encoding strategy to predict mutation-induced binding affinity changes.

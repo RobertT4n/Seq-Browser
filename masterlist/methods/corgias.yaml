@@ -1,0 +1,24 @@
+name: CORGIAS
+category: dry
+summary: Finds correlated gene pairs in prokaryotic genomes accounting for evolutionary history.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/nargab/lqaf182
+  year: 2025
+  journal: NAR Genom Bioinform
+  first_author: Nishimura Y
+  last_author: Iwasaki W
+  pmid: '41393342'
+  pmcid: PMC12699329
+  title: 'CORGIAS: identifying correlated gene pairs by considering evolutionary history in a large-scale prokaryotic genome
+    dataset'
+links: {}
+added: '2026-12-11'
+evidence: Here, we proposed two new phylogenetic methods for large-scale data, Ancestral State Adjustment (ASA) and Simultaneous
+  EVolution test (SEV), which consider the ancestral state of OG presence/absence.

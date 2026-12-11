@@ -1,0 +1,22 @@
+name: TeloXplorer
+category: dry
+summary: Profiles telomere length variant repeats and methylation at haplotype resolution from long reads.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.08.19.745664
+  year: 2026
+  journal: bioRxiv
+  first_author: Li H
+  last_author: Yue J
+  title: Multidimensional telomere diversity and inheritance at individual and population scales
+links: {}
+added: '2026-12-11'
+evidence: Here we present TeloXplorer, a computational framework for long-read data that jointly profiles telomere length,
+  telomere variant repeats (TVRs) and DNA methylation at chromosome-end and haplotype resolution.

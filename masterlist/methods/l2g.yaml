@@ -1,0 +1,20 @@
+name: L2G
+category: dry
+summary: Repurposes pretrained language models for genomics tasks.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.12.09.627422
+  year: 2024
+  journal: bioRxiv
+  first_author: Cheng W
+  last_author: Talwalkar A
+  title: 'L2G: Repurposing Language Models for Genomics Tasks'
+links: {}
+added: '2026-12-11'
+evidence: Inspired by the recently observed cross-modal transfer phenomenon - where transformers pre-trained on natural language
+  can generalize to other modalities - we introduce L2G, which adapts a pre-trained LLM architecture for genomics using neural
+  architecture search (NAS) and a novel three-stage training procedure.

@@ -1,0 +1,22 @@
+name: TCR-Track
+category: dry
+summary: Maps phenotypically sorted T helper subsets onto scRNA-seq using repertoire data.
+readouts:
+- immune-repertoire
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3389/fimmu.2025.1536302
+  year: 2025
+  journal: Front Immunol
+  first_author: Lukyanov DK
+  last_author: Chudakov DM
+  pmid: '40255395'
+  pmcid: PMC12006041
+  title: Repertoire-based mapping and time-tracking of T helper cell subsets in scRNA-Seq
+links: {}
+added: '2026-12-11'
+evidence: Methods In this study, we introduce TCR-Track, a method leveraging immune repertoire data to map phenotypically
+  sorted Th subsets onto scRNA-Seq profiles.

@@ -1,0 +1,21 @@
+name: MutationProjector
+category: dry
+summary: Foundation model converting tumour mutation profiles into a cancer subtype representation.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.09.08.674723
+  year: 2025
+  journal: bioRxiv
+  first_author: Kong J
+  last_author: Ideker T
+  title: Translating clinical gene sequencing into a foundational representation of tumor subtype
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce MutationProjector, an AI foundation model that transforms tumor mutation profiles into a compact
+  representation of cancer subtype, with broad implications for diagnosis and therapy.

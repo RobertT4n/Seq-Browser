@@ -1,0 +1,23 @@
+name: BoltzNet
+category: dry
+summary: Neural network predicting transcription factor binding energy from sequence trained on E. coli ChIP-seq.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1038/s41467-025-58862-8
+  year: 2025
+  journal: Nat Commun
+  first_author: Lally P
+  last_author: Galagan JE
+  pmid: '40335485'
+  pmcid: PMC12059191
+  title: Predictive biophysical neural network modeling of a compendium of in vivo transcription factor DNA binding profiles
+    for Escherichia coli
+links: {}
+added: '2026-12-11'
+evidence: We report the global mapping of in vivo DNA binding for 139 E. coli TFs using ChIP-Seq.

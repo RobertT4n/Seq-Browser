@@ -1,0 +1,20 @@
+name: GeneLift
+category: dry
+summary: Generative augmentation of underpowered transcriptomic datasets with literature dating of recovered genes.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.23.720348
+  year: 2026
+  journal: bioRxiv
+  first_author: Anand A
+  last_author: Sethi T
+  title: Generative augmentation recovers prognostic disease signatures from underpowered transcriptomic datasets
+links: {}
+added: '2026-12-11'
+evidence: We present GeneLift, a framework that augments underpowered datasets using Gaussian mixture modelling in an analytically
+  invertible latent space, retains genes reproducibly recovered across augmentations, and dates each against the literature
+  using EvidenceClock, a Bayesian PubMed co-occurrence score, as antecedent, subsequent or unreported.

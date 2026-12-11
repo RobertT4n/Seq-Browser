@@ -1,0 +1,19 @@
+name: FlashDeconv
+category: dry
+summary: Sketching-based spatial deconvolution scaling to millions of bins.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.22.696108
+  year: 2025
+  journal: bioRxiv
+  first_author: Yang C
+  last_author: Chen J
+  title: FlashDeconv reveals resolution horizons in atlas-scale spatial transcriptomics
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce FlashDeconv, which combines leverage-score importance sampling with sparse spatial regularization
+  to achieve competitive benchmark accuracy while processing 1.6 million bins in 153 seconds on commodity hardware.

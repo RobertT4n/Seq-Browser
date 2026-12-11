@@ -1,0 +1,22 @@
+name: ChemoCalib
+category: dry
+summary: Multiblock PLS calibration of genome-scale metabolic models with multi-omics data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.28.741216
+  year: 2026
+  journal: bioRxiv
+  first_author: Xin Z
+  last_author: Xin Z
+  title: 'ChemoCalib: multiblock PLS calibration of genome-scale metabolic models improves flux prediction over expression-only
+    integration'
+links: {}
+added: '2026-12-11'
+evidence: On 11 E. coli 13C-MFA reference conditions spanning the Keio fluxome and Holm 2010 datasets, ChemoCalib constrained
+  FBA on iJO1366 achieves a Spearman{rho} = 0.461 overall (up to 0.523 in PPP) and Pearson r of 0.49-0.58 across central carbon
+  pathways, with statistically significant improvement over expression-only baselines including E-Flux2 and SPOT (p < 0.05,
+  Holm-corrected).

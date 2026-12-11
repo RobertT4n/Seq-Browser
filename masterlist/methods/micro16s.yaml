@@ -1,0 +1,21 @@
+name: Micro16S
+category: dry
+summary: Phylogeny-aware embeddings of 16S rRNA sequences for deep learning on microbiome data.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.03.21.713432
+  year: 2026
+  journal: bioRxiv
+  first_author: Bishop HV
+  last_author: Ogilvie OJ
+  title: 'Micro16S: Universal Phylogenetic 16S rRNA Gene Representations for Deep Learning of the Microbiome'
+links: {}
+added: '2026-12-11'
+evidence: Here we present Micro16S, a deep learning approach that embeds 16S ribosomal RNA gene sequences into a continuous
+  vector space according to phylogenetic relationships derived from the Genome Taxonomy Database.

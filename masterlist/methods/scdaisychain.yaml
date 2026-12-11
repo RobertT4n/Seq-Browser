@@ -1,0 +1,24 @@
+name: scDaisyChain
+category: dry
+summary: Reconstructs chromosome-scale X haplotypes from heterozygous SNPs and single-cell long-read transcriptomes.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.08.26.739472
+  year: 2026
+  journal: bioRxiv
+  first_author: Kavanagh D
+  last_author: Skvortsova K
+  title: Lineage-specific X chromosome inactivation escape and skew underlie sex-biased immune gene dosage and deleterious
+    variant exposure
+links: {}
+added: '2026-12-11'
+evidence: Here we present scDaisyChain, a graph-based framework that reconstructs chromosome-scale X haplotypes directly from
+  heterozygous SNPs and single-cell long-read transcriptomes. scDaisyChain achieves near-ground-truth accuracy in highly polymorphic
+  mouse hybrids and shows strong concordance with orthogonal long-read whole-genome phasing in human samples.

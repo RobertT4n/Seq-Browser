@@ -1,0 +1,25 @@
+name: PathPCNet
+category: dry
+summary: Interpretable pathway-based deep learning of drug sensitivity from multi-omics.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.1101/2025.08.20.668802
+  year: 2025
+  journal: bioRxiv
+  first_author: Adhikari B
+  last_author: Mondal AM
+  title: 'PathPCNet: Pathway Principal Component-Based Interpretable Framework for Drug Sensitivity Prediction'
+links: {}
+added: '2026-12-11'
+evidence: In this study, we present PathPCNet, a novel interpretable deep learning framework that integrates multi-omics data
+  (copy number variation, mutation, and RNA sequencing) fused with biological pathways, drug molecular structure, and Principal
+  Component Analysis for drug response prediction.

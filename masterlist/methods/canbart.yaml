@@ -1,0 +1,23 @@
+name: CanBART
+category: dry
+summary: Generative foundation model of cancer molecular alterations for synthetic patient generation.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.11.04.25339512
+  year: 2025
+  journal: medRxiv
+  first_author: Chebanov D
+  last_author: Morris Q
+  title: 'CanBART: A Generative Foundation Model of Cancer Molecular Alterations for Synthetic Patient Generation and Genomic
+    Profile Completion'
+links: {}
+added: '2026-12-11'
+evidence: CanBART, a generative foundation model trained on 144,000 tumor profiles, learns tokenized representations of somatic
+  alterations and supports genomic completion, tumor classification, and synthetic-patient generation via a masked-language
+  architecture.

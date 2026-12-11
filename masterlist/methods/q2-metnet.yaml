@@ -1,0 +1,23 @@
+name: q2-metnet
+category: dry
+summary: QIIME2 plugin scoring metabolic reactions from 16S data using AGORA reconstructions.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/bioinformatics/btae455
+  year: 2024
+  journal: Bioinformatics
+  first_author: Balzerani F
+  last_author: Planes FJ
+  pmid: '39018187'
+  pmcid: PMC11561042
+  title: 'q2-metnet: QIIME2 package to analyse 16S rRNA data via high-quality metabolic reconstructions of the human gut microbiota'
+links: {}
+added: '2026-12-11'
+evidence: Results Here, we present q2-metnet, a QIIME2 plugin that enables the contextualization of 16S rRNA gene sequencing
+  data into AGORA and AGREDA.

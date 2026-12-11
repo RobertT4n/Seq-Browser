@@ -1,0 +1,23 @@
+name: PGSXplorer
+category: dry
+summary: Nextflow pipeline for genomic QC phasing imputation and polygenic score model building.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.7717/peerj.18973
+  year: 2025
+  journal: PeerJ
+  first_author: Yaraş T
+  last_author: Karakülah G
+  pmid: '39959831'
+  pmcid: PMC11829630
+  title: 'PGSXplorer: an integrated nextflow pipeline for comprehensive quality control and polygenic score model development'
+links: {}
+added: '2026-12-11'
+evidence: Herein, we introduce PGSXplorer, a comprehensive Nextflow DSL2 pipeline that enables quality control of genomic
+  data and automates the phasing, imputation, and construction of PGS models using reference GWAS data.

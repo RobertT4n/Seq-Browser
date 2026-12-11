@@ -1,0 +1,22 @@
+name: CloneSearch
+category: dry
+summary: Identifies expanding and contracting T cell clones from longitudinal TCR sequencing.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.29.728700
+  year: 2026
+  journal: bioRxiv
+  first_author: Milighetti M
+  last_author: Mora T
+  title: Computational identification of responding T cell clones from longitudinal repertoire sequencing
+links: {}
+added: '2026-12-11'
+evidence: We showcase how to address these needs by proposing CloneSearch, a method to identify expanding and contracting
+  T cell clones from longitudinal TCR sequencing which is agnostic to the time of stimulus and can account for the noise these
+  clones are subject to.

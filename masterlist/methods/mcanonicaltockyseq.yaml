@@ -1,0 +1,28 @@
+name: mCanonicalTockySeq
+category: wet
+summary: Combines Fluorescent Timer signalling history with scRNA-seq to reconstruct temporally resolved developmental state
+  spaces.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- facs-sorting
+- reverse-transcription
+partition_unknown: not stated in the abstract
+species:
+- mouse
+variant_of:
+- canonicaltockyseq
+reference:
+  doi: 10.64898/2026.03.16.711988
+  year: 2026
+  journal: bioRxiv
+  first_author: Irie N
+  last_author: Ono M
+  title: Canonical Analysis of Fluorescent Timer-Anchored Transcriptomes Resolves Joint Temporal and Developmental Progression
+links: {}
+added: '2026-12-11'
+evidence: We developed mCanonicalTockySeq, a systems-level framework that reconstructs temporally resolved developmental state
+  spaces by combining signalling history with single-cell RNA sequencing.

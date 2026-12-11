@@ -1,0 +1,23 @@
+name: STORM (spatial topology motifs)
+full_name: Spatial Topology analysis of Recurrent Motifs
+category: dry
+summary: Graph-attention VAE learning recurrent spatial motifs from cell graphs without cell-type labels.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.07.09.737584
+  year: 2026
+  journal: bioRxiv
+  first_author: Yao J
+  last_author: Xie Y
+  title: Spatial Topology Reveals Biologically Distinct Recurrent Motifs in Colorectal Cancer
+links: {}
+added: '2026-12-11'
+evidence: We developed STORM (Spatial Topology analysis of Recurrent Motifs), an unsupervised graph-attention variational
+  autoencoder that learns recurrent spatial motifs directly from cell-level graph structure and molecular profiles without
+  cell-type labels, manual annotation, or predefined compartments.

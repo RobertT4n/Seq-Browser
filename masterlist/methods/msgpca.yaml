@@ -1,0 +1,21 @@
+name: MSGPCA
+full_name: Multi-Slice Graph PCA
+category: dry
+summary: Separates shared and slice-specific spatial factors across replicate spatial omics slices.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.05.743056
+  year: 2026
+  journal: bioRxiv
+  first_author: Chakraborty A
+  last_author: Seal S
+  title: 'MSGPCA: Multi-Slice Graph PCA for replicate-aware Spatial Omics analysis'
+links: {}
+added: '2026-12-11'
+evidence: To address this limitation, we propose Multi-Slice Graph Principal Component Analysis (MSGPCA), which decomposes
+  molecular variation into shared spatial factors conserved across slices and slice-specific factors that capture local tissue
+  microarchitecture.

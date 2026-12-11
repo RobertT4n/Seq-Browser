@@ -1,0 +1,23 @@
+name: GTX-GUT
+category: dry
+summary: Containerised Snakemake pipeline for 16S gut microbiome profiling and clinical association.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.08.12.744496
+  year: 2026
+  journal: bioRxiv
+  first_author: Andrade RL
+  last_author: de Souza SJ
+  title: 'GTX-GUT: A Standardized Metagenomic Workflow for Gut Microbiome Profiling and Clinical Associations'
+links: {}
+added: '2026-12-11'
+evidence: Here we present GTX-GUT, a fully automated, containerized Snakemake pipeline for 16S rRNA gut microbiome profiling
+  that integrates quality control, taxonomic classification (QIIME2/DADA2 against Greengenes 13.8), diversity and compositional
+  metrics benchmarked against a curated healthy reference population, enterotype classification, a clinical association module
+  spanning 11 disease categories, an

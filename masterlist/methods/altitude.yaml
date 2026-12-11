@@ -1,0 +1,22 @@
+name: ALTitude
+category: dry
+summary: Tabular foundation model inferring alternative lengthening of telomeres from whole genome data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.03.04.709438
+  year: 2026
+  journal: bioRxiv
+  first_author: Bennett D
+  last_author: Guenther L
+  title: Tabular foundation model predicts alternative lengthening of telomeres (ALT) and identifies SMARCAL1 as a target
+    in ALT-driven cancers
+links: {}
+added: '2026-12-11'
+evidence: Here, we developed ALTitude, a machine learning method from a tabular foundation model that infers ALT from cell
+  line whole genome sequencing data, without need for paired germline analysis.

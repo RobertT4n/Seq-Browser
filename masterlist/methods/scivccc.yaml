@@ -1,0 +1,24 @@
+name: scIVCCC
+category: dry
+summary: Instrumental variable causal inference of cell-cell communication networks across treatment.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbag139
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Qiu A
+  last_author: Lu X
+  pmid: '42001468'
+  pmcid: PMC13092271
+  title: Causal modeling reveals cell-cell communication dynamics in the tumor microenvironment during anti-PD-1 therapy in
+    breast cancer patients
+links: {}
+added: '2026-12-11'
+evidence: Here, we present a causal inference framework that uses single-cell data and leverages treatment as an instrumental
+  variable to identify genuine CCC networks, referred to as scIVCCC, which infers causal signal transduction across cell types.
