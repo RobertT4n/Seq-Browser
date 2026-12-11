@@ -1,0 +1,25 @@
+name: DMRU
+full_name: DNA Methylation Recognition Unit
+category: dry
+summary: Generative encoder-decoder learning the relationship between transcriptome status and plant cytosine methylation.
+readouts:
+- dna-methylation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1093/bib/bbaf579
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Gupta S
+  last_author: Shankar R
+  pmid: '41206115'
+  pmcid: PMC12596724
+  title: 'DMRU: generative deep learning to unravel condition-specific cytosine methylation in plants'
+links: {}
+added: '2026-12-11'
+evidence: Here, we report a first of its kind an explainable Deep Encoders-Decoders generative system, DNA Methylation Recognition
+  Unit (DMRU), which learns the relationship between transcriptome status and DNA methylation states at any given time.

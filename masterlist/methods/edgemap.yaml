@@ -1,0 +1,22 @@
+name: EdgeMap
+category: dry
+summary: Scores genes by spatial ligand-receptor context activity and tests against GWAS summary statistics.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.03.29.715138
+  year: 2026
+  journal: bioRxiv
+  first_author: Yang C
+  last_author: Chen J
+  title: Spatial ligand–receptor gene annotations carry conditional heritability association across human tissues
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce EdgeMap, which scores each gene by the spatial activity of its LR contexts in spatial transcriptomics
+  data, maps these scores alongside cell-intrinsic annotations to SNP-level LD scores, and tests both jointly against GWAS
+  summary statistics.

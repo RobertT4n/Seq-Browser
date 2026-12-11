@@ -1,0 +1,23 @@
+name: EMA (cirDNA end motif analysis)
+full_name: end motif analysis
+category: dry
+summary: Machine learning on cirDNA fragment end motifs from shallow whole genome sequencing for cancer detection.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.09.17.676909
+  year: 2025
+  journal: bioRxiv
+  first_author: Pisareva E
+  last_author: Thierry AR
+  title: Single-and double-strand circulating DNA fragmentomics for enhanced cancer detection performance
+links: {}
+added: '2026-12-11'
+evidence: We have developed an algorithm designed to discriminate cancer patients and healthy individuals based on cirDNA
+  fragment end motif analysis assisted by machine learning, using data obtained from shallow whole genome sequencing (a method
+  we call EMA).

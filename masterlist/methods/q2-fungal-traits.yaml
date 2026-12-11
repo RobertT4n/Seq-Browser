@@ -1,0 +1,22 @@
+name: q2-fungal-traits
+category: dry
+summary: QIIME2 plugin integrating fungal taxonomy with ecological trait data and contaminant detection.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.06.17.732913
+  year: 2026
+  journal: bioRxiv
+  first_author: Lavrinienko A
+  last_author: Bokulich NA
+  title: Ecological inference and contaminant detection from fungal microbiome data with q2-fungal-traits
+links: {}
+added: '2026-12-11'
+evidence: To facilitate broader adoption of fungal phenotyping in microbiome studies, we introduce q2-fungal-traits, a QIIME2
+  plugin for automated integration of fungal taxonomy derived from marker-gene or shotgun metagenome sequencing surveys with
+  ecological and functional trait data.

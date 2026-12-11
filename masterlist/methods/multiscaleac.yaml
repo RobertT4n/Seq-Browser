@@ -1,0 +1,19 @@
+name: multiScaleAC
+category: dry
+summary: Moran I as a function of kernel bandwidth for multiscale cell-cell interaction comparison.
+readouts:
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.14.738306
+  year: 2026
+  journal: bioRxiv
+  first_author: Soupir AC
+  last_author: Fridley BL
+  title: 'multiScaleAC: Cell-Cell interaction with Moran''s I as a function of kernel bandwidth'
+links: {}
+added: '2026-12-11'
+evidence: To fill this gap we developed multiScaleAC to extended Morans I, a correlation measure that accounts for locations
+  of values, by employing a Gaussian kernel applied to locations and varying the bandwidth parameter h.

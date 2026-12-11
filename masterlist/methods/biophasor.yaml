@@ -1,0 +1,21 @@
+name: BioPhasor
+category: dry
+summary: Phasor encoding of multi-omics measurements modelling cells as phase-coupled oscillatory programs.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.17.739210
+  year: 2026
+  journal: bioRxiv
+  first_author: Sigdel D
+  last_author: Panday N
+  title: 'BioPhasor: Decoding Cellular State Tensors from Multi-Omics Phasor Dynamics for Quantum Ready Systems Biology'
+links: {}
+added: '2026-12-11'
+evidence: We present BioPhasor, a framework that encodes each measurement as a complex phasor z = ei{phi} on the compact N
+  -torus TN, modelling the cell as phase-coupled oscillatory programs whose dissipative dynamics generate limit cycles and
+  an attractor landscape.

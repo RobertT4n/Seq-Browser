@@ -1,0 +1,21 @@
+name: Mobius
+category: dry
+summary: Mixture-of-experts transformer on blood DNA methylation distinguishing ME/CFS Long COVID and controls.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.05.25.656018
+  year: 2025
+  journal: bioRxiv
+  first_author: Acharya P
+  last_author: Jacoby D
+  title: 'Mobius: Mixture-Of-Experts Transformer Model in Epigenetics of ME/CFS and Long COVID'
+links: {}
+added: '2026-12-11'
+evidence: We present Mobius, a transformer-based model that uses autoencoder-derived features from blood DNA methylation to
+  distinguish ME/CFS, Long COVID, and healthy controls.

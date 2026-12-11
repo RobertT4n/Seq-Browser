@@ -1,0 +1,23 @@
+name: GONAD-ResNet
+category: dry
+summary: Residual CNN predicting sex-development genes from time-dependent single-cell expression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.csbj.2025.12.019
+  year: 2026
+  journal: Comput Struct Biotechnol J
+  first_author: von der Decken I
+  last_author: Lauber-Biason A
+  pmid: '41550136'
+  pmcid: PMC12809751
+  title: The potential of deep learning on the discovery of new genes implicated in differences of sex development
+links: {}
+added: '2026-12-11'
+evidence: To overcome this, we introduce "GONAD-ResNet," a residual convolutional neural network designed to predict novel
+  DSD-associated genes by learning complex patterns in time-dependent single-cell gene expression data.

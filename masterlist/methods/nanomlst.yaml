@@ -1,0 +1,31 @@
+name: NanoMLST
+category: wet
+summary: Multiplex PCR and nanopore workflow for multi-locus sequence typing of ESKAPE plus E pathogens.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1002/mbo3.70204
+  year: 2025
+  journal: Microbiologyopen
+  first_author: García-Pérez I
+  last_author: Dahdouh E
+  pmid: '41413952'
+  pmcid: PMC12714812
+  title: 'NanoMLST: A High-Throughput Bacterial Multi-Locus Sequence Typing Workflow Using Oxford Nanopore Next-Generation
+    Sequencing for ESKAPE + E Pathogens'
+links: {}
+added: '2026-12-11'
+evidence: In this study, we present NanoMLST, a high-throughput MLST workflow using multiplex PCR, Oxford Nanopore Technologies
+  Next-Generation Sequencing, and the Krocus program for typing ESKAPE + E pathogens (Enterococcus faecium [E. faecium], Staphylococcus
+  aureus, Klebsiella pneumoniae [K. pneumoniae], Acinetobacter baumannii, Pseudomonas aeruginosa, Enterobacter spp., and Escherichia
+  coli).

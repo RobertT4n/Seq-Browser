@@ -1,0 +1,24 @@
+name: XACT
+category: dry
+summary: Hierarchical deep learning reconstructing dose-dependent drug combination responses from transcriptomic profiles.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.64898/2026.04.16.718332
+  year: 2026
+  journal: bioRxiv
+  first_author: Ota K
+  last_author: Shimizu H
+  title: Dose-dependent modeling of combinatorial drug responses stratifies patient survival and reveals therapeutic vulnerabilities
+    in precision oncology
+links: {}
+added: '2026-12-11'
+evidence: Here, we present XACT, a hierarchical deep learning framework that reconstructs full dose-dependent drug responses
+  for both monotherapy and drug combinations using only clinically accessible transcriptomic profiles.
