@@ -1,0 +1,19 @@
+name: nf-rare-var-assoc
+category: dry
+summary: Nextflow workflow for rare variant genetic association testing with extensive QC.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.09.19.750380
+  year: 2026
+  journal: bioRxiv
+  first_author: Suszyński P
+  last_author: Gambin T
+  title: 'nf-rare-var-assoc: a comprehensive genetic association pipeline with rich QC'
+links: {}
+added: '2026-12-11'
+evidence: Data filtering prior to association testing requires particular care, especially when analyzing datasets generated
+  under different study designs.

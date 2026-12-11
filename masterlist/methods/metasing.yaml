@@ -1,0 +1,25 @@
+name: MetaSing
+category: dry
+summary: Singularity pipeline for metagenome assembly MAG recovery and biosynthetic gene cluster analysis.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1128/aem.00726-24
+  year: 2024
+  journal: Appl Environ Microbiol
+  first_author: Nowak VV
+  last_author: Owen JG
+  pmid: '39565113'
+  pmcid: PMC11653728
+  title: Microbial communities associated with marine sponges from diverse geographic locations harbor biosynthetic novelty
+links: {}
+added: '2026-12-11'
+evidence: To facilitate the required computational analyses, we developed MetaSing, a reproducible singularity-based pipeline
+  for assembly, identification of high-quality metagenome-assembled genomes (MAGs), and analysis of biosynthetic gene clusters
+  (BGCs) from metagenomic short-read data.

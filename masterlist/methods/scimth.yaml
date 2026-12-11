@@ -1,0 +1,27 @@
+name: ScImTH
+full_name: Scoring Immunological Intratumor Heterogeneity
+category: dry
+summary: Quantifies intratumor immune heterogeneity as Shannon entropy of immune cell type proportions.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41698-025-01223-x
+  year: 2025
+  journal: NPJ Precis Oncol
+  first_author: Lu Q
+  last_author: Zhao Z
+  pmid: '41402579'
+  pmcid: PMC12820210
+  title: Quantitative profiling of intratumor immune heterogeneity identifies loss of immune diversity as a hallmark of cancer
+    progression
+links: {}
+added: '2026-12-11'
+evidence: Here, we present Scoring Immunological Intratumor Heterogeneity (ScImTH), a novel algorithm that quantifies ImTH
+  by calculating the Shannon entropy of immune cell type proportions within the tumor microenvironment.

@@ -1,0 +1,22 @@
+name: CART-GPT
+category: dry
+summary: Transformer fine-tuned on 1.12 million CAR-T single-cell profiles predicting response and neurotoxicity risk.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.08.08.669387
+  year: 2025
+  journal: bioRxiv
+  first_author: Mao T
+  last_author: Jin G
+  title: 'CART-GPT: A T Cell-Informed AI Linguistic Framework for Interpreting Neurotoxicity and Therapeutic Outcomes in CAR-T
+    Therapy'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CART-GPT, a transformer-based model fine-tuned on a curated atlas of 1.12 million CAR-T single-cell
+  RNA-seq profiles annotated with clinical outcomes.

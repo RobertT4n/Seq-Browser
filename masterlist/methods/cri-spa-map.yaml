@@ -1,0 +1,30 @@
+name: CRI-SPA-Map
+category: wet
+summary: CRISPR-Cas9 and selective ploidy ablation genetic mapping in yeast with or without genotyping.
+readouts:
+- functional-screen
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+species:
+- microbe
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1101/gr.281514.125
+  year: 2026
+  journal: Genome Res
+  first_author: Lutz S
+  last_author: Albert FW
+  pmid: '41871879'
+  pmcid: PMC13445715
+  title: High-resolution genotype-free mapping of genetic variation with CRI-SPA-Map
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CRI-SPA-Map, a genetic mapping strategy combining CRISPR-Cas9 genome engineering, selective ploidy
+  ablation (SPA), and high-throughput phenotyping for precise genetic mapping with or without genotyping in the yeast Saccharomyces
+  cerevisiae In CRI-SPA-Map, a donor strain carrying SPA machinery is mated to a genetically different recipient strain harboring
+  a genome-integrated sele

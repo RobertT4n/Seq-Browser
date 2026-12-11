@@ -1,0 +1,24 @@
+name: RhoMitoAnnotator
+category: dry
+summary: Annotates trans-splicing RNA editing and non-canonical codons in Rhodiola mitochondrial genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.3390/ijms27104440
+  year: 2026
+  journal: Int J Mol Sci
+  first_author: Zang E
+  last_author: Liu J
+  pmid: '42196420'
+  pmcid: PMC13207870
+  title: RhoMitoAnnotator and Polypods, Bioinformatics Tools for the &lt;i&gt;Rhodiola&lt;/i&gt; Mitochondrial Gene Assembly,
+    Annotation and Phylogenetic Analysis
+links: {}
+added: '2026-12-11'
+evidence: Leveraging this curated dataset, we developed the RhoMitoAnnotator, which integrates three novel algorithms, EBAnno,
+  REAnno, and NCAnno, to accurately annotate trans-splicing, RNA editing, and non-canonical start/stop codons.

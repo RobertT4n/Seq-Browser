@@ -1,0 +1,22 @@
+name: SEQUOIA (histology transcriptome prediction)
+category: dry
+summary: Linearised transformer predicting tumour transcriptomes from whole-slide images.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-024-54182-5
+  year: 2024
+  journal: Nat Commun
+  first_author: Pizurica M
+  last_author: Gevaert O
+  pmid: '39543087'
+  pmcid: PMC11564640
+  title: Digital profiling of gene expression from histology images with linearized attention
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce SEQUOIA, a linearized transformer model that predicts cancer transcriptomic profiles from WSIs.

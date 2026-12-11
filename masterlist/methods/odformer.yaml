@@ -1,0 +1,25 @@
+name: ODFormer
+category: dry
+summary: Virtual organoid framework predicting patient-specific drug responses in pancreatic cancer.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.1101/2025.07.08.663664
+  year: 2025
+  journal: bioRxiv
+  first_author: Xu J
+  last_author: Jin G
+  title: 'ODFormer: a Virtual Organoid for Predicting Personalized Therapeutic Responses in Pancreatic Cancer'
+links: {}
+added: '2026-12-11'
+evidence: To address these problems and the lack of frameworks for PDO-based drug-response assays, we developed ODFormer,
+  a computational framework that simulates PC PDOs to predict clinically actionable, patient-specific drug responses by integrating
+  transcriptomic and mutational profiles.

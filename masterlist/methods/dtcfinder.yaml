@@ -1,0 +1,28 @@
+name: DTCFinder
+category: wet
+summary: Label-free single-cell RNA-seq plus machine learning workflow detecting disseminated and circulating tumour cells
+  in liquid biopsies.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- reverse-transcription
+partition_unknown: not stated in the abstract
+species:
+- human
+reference:
+  doi: 10.1101/2025.11.27.690914
+  year: 2025
+  journal: bioRxiv
+  first_author: Yan X
+  last_author: Wei W
+  title: 'DTCFinder: a bench-to-bits toolkit for label-free, whole-spectrum analysis of disseminated and circulating tumor
+    cells in liquid biopsies'
+links: {}
+added: '2026-12-11'
+evidence: We describe DTCFinder, a bench-to-bits, label-free method integrating high-throughput single-cell RNA sequencing
+  and machine learning, enabling unbiased detection, in-depth molecular characterization, and precise tissue-of-origin tracing
+  of DTCs/CTCs across various types of liquid biopsies, even with ultra-scarce DTC/CTC presence in peripheral blood and low
+  sequencing depth.

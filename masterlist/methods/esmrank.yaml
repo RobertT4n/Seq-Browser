@@ -1,0 +1,20 @@
+name: ESMRank
+category: dry
+summary: Overlap-aware aggregation of variant effect assays into an assay-agnostic measure of mutational tolerance.
+readouts:
+- genome-sequence
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.26.708185
+  year: 2026
+  journal: bioRxiv
+  first_author: Arnese R
+  last_author: Gambardella G
+  title: ESMRank reveals a transferable axis of protein mutational constraint from overlapping variant effect assays
+links: {}
+added: '2026-12-11'
+evidence: We introduce variant soundness, an overlap-aware framework that aligns within-assay rankings and aggregates them
+  across experiments to derive an assay-agnostic, within-protein measure of mutational tolerance.

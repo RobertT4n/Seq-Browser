@@ -1,0 +1,22 @@
+name: STCAT
+category: dry
+summary: Hierarchical automatic annotation of T cell subtypes and states with a reference database.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.scib.2025.02.043
+  year: 2025
+  journal: Sci Bull (Beijing)
+  first_author: Shen WK
+  last_author: Guo AY
+  pmid: '40157887'
+  title: An automatic annotation tool and reference database for T cell subtypes and states at single-cell resolution
+links: {}
+added: '2026-12-11'
+evidence: Based on this reference, we developed a tool named STCAT to automatically annotate T cells from scRNA-seq data by
+  hierarchical models and marker correction.

@@ -1,0 +1,20 @@
+name: Star-Motifs
+category: dry
+summary: Star-convex neighbourhood encoding of single-cell spatiotypes from routine histology.
+readouts:
+- rna
+resolution:
+- spatial-imaging
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.07.687248
+  year: 2025
+  journal: bioRxiv
+  first_author: Gunesli GN
+  last_author: Rajpoot NM
+  title: 'Star-Motifs: Revealing Single-Cell Spatiotypes from Routine Histology Using Star-Convex Neighborhoods'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present a method that explicitly models each cells local neighborhood to identify recurrent spatial patterns,
+  which we call "Star-Motifs." We first encode the local microenvironment of each cell using a "Star-Environment" representation
+  that captures distances and angles to multiple surrounding cell types.

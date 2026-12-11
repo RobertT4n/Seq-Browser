@@ -1,0 +1,22 @@
+name: SpliceImpactR
+category: dry
+summary: Identifies RNA isoform switches and predicts their impact on encoded protein function.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.06.20.660706
+  year: 2025
+  journal: bioRxiv
+  first_author: Wakefield ZP
+  last_author: Fiszbein A
+  title: <i>SpliceImpactR</i>  maps alternative RNA processing events driving protein functional diversity
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce SpliceImpactR, an open-source tool that systematically identifies RNA isoform switches--including
+  alternative first and last exons, exon skipping, intron retention, hybrid exons, and splice site variation--across the human
+  transcriptome, and predicts their impact on encoded proteins.

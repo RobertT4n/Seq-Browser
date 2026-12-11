@@ -1,0 +1,23 @@
+name: parseMetab
+category: dry
+summary: R package mapping pan-cancer metabolic dysregulation from proteomic and transcriptomic data.
+readouts:
+- rna
+- protein
+resolution:
+- bulk
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.08.14.670283
+  year: 2025
+  journal: bioRxiv
+  first_author: Bai Y
+  last_author: Li Y
+  title: 'Pan-cancer metabolic landscapes: A multi-omics view'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed parseMetab, an R package that integrates large-scale proteomic, transcriptomic, and
+  spatial transcriptomic datasets from 24 human cancers and 3,226 samples to map pan-cancer metabolic dysregulation.

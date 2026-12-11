@@ -1,0 +1,30 @@
+name: RSVTyper
+category: wet
+summary: Whole-genome RSV amplification nanopore sequencing and automated analysis for patient and wastewater samples.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41598-025-20371-5
+  year: 2025
+  journal: Sci Rep
+  first_author: Le DB
+  last_author: Walker A
+  pmid: '41173975'
+  pmcid: PMC12578865
+  title: Whole-genome nanopore sequencing and automatic downstream analysis of respiratory syncytial virus using RSVTyper
+links: {}
+added: '2026-12-11'
+evidence: We therefore develop an integrated whole genome RSV amplification, sequencing and bioinformatics analysis method
+  ("RSVTyper"; https://anaconda.org/bioconda/rsv-typer ) that is suitable for patient samples as well as wastewater. 243 RSV
+  isolates from 2008 to 2025 and wastewater samples from 2023/2024 were amplified in a multiplex tiling PCR with specific
+  primers, generating 39 amplicons ~ 550 bp in

@@ -1,0 +1,24 @@
+name: lncScape
+category: dry
+summary: Shiny application for lncRNA detection clustering pseudotime and GSVA analysis in single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.ijbiomac.2026.151932
+  year: 2026
+  journal: Int J Biol Macromol
+  first_author: Haider A
+  last_author: Li C
+  pmid: '41997320'
+  title: Single-cell transcriptomic analysis reveals novel lncRNA macromolecules associated with PARP11, LMF1, and RRM2 regulatory
+    axes in non-small cell lung cancer
+links: {}
+added: '2026-12-11'
+evidence: To ensure reproducibility and accessibility, we developed lncScape, a modular, open-source Shiny application for
+  integrative lncRNA analysis in single-cell datasets. lncScape implements a pipeline for clustering, lncRNA detection, pseudotime
+  modeling, and GSVA-based pathway enrichment.

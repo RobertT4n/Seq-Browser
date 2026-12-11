@@ -1,0 +1,22 @@
+name: BEEP
+full_name: Base Editing Efficiency Predictor
+category: dry
+summary: Deep learning prediction of editing efficiency and outcome for multiple base editors.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+perturbation:
+- base-editing
+reference:
+  doi: 10.1101/2024.12.17.628899
+  year: 2024
+  journal: bioRxiv
+  first_author: Wang X
+  last_author: Fei T
+  title: A comprehensive benchmark for multiple highly efficient base editors with broad targeting scope
+links: {}
+added: '2026-12-11'
+evidence: Using this large-scale benchmark data, we build a deep learning model, named BEEP (Base Editing Efficiency Predictor),
+  for predicting the editing efficiency and outcome of these BEs.

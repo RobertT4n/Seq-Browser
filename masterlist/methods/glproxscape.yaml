@@ -1,0 +1,19 @@
+name: GLproxScape
+category: dry
+summary: R package reconstructing chromatin occupancy landscapes from tiled locus proteomics enrichments.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.29.735243
+  year: 2026
+  journal: bioRxiv
+  first_author: Ozcan SC
+  last_author: Acilan C
+  title: GLproxScape reconstructs spatial chromatin occupancy landscapes from tiled genomic locus proteomics
+links: {}
+added: '2026-12-11'
+evidence: Here, we describe GLproxScape, an R package that treats per-region enrichments as indirect spatial measurements
+  and reconstructs latent chromatin occupancy landscapes through a Gaussian labeling-kernel forward model.

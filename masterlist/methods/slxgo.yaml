@@ -1,0 +1,19 @@
+name: SLxGO
+category: dry
+summary: Predicts synthetic lethality from Gene Ontology BioBERT embeddings without interaction networks.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.31.742101
+  year: 2026
+  journal: bioRxiv
+  first_author: Baskar P
+  last_author: Vijayan K
+  title: Genome-scale prediction of context-specific synthetic lethality beyond protein interaction networks
+links: {}
+added: '2026-12-11'
+evidence: To circumvent these limitations, we developed SLxGO, a network-independent machine learning framework that predicts
+  SL interactions directly from semantic representations of Gene Ontology annotations encoded via BioBERT-derived embeddings.

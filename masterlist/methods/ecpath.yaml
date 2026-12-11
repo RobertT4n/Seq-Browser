@@ -1,0 +1,24 @@
+name: ecPath
+category: dry
+summary: Predicts ecDNA status of tumours from H&E images using transcriptomics-guided learning.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2024.11.13.623494
+  year: 2024
+  journal: bioRxiv
+  first_author: Choudhury M
+  last_author: Sinha S
+  title: ecPath detects ecDNA in tumors from histopathology images
+links: {}
+added: '2026-12-11'
+evidence: To overcome this, we developed ecPath (ecDNA from histopathology), a computational method for predicting ecDNA status
+  from routinely available hematoxylin and eosin (H&E) images. ecPath implements a deep-learning method we call transcriptomics-guided
+  learning, which utilizes both transcriptomics and H&E images during the training phase to enable successful ecDNA prediction
+  from H&E images alone, a

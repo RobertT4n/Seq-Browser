@@ -1,0 +1,23 @@
+name: VeloCD
+category: dry
+summary: Predicts transitions in clinical state from a single whole blood RNA-seq sample using RNA velocity.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-026-71685-5
+  year: 2026
+  journal: Nat Commun
+  first_author: Dunican C
+  last_author: Cunnington AJ
+  pmid: '42091589'
+  pmcid: PMC13149583
+  title: Predicting trajectories of illness using RNA velocity of whole blood
+links: {}
+added: '2026-12-11'
+evidence: We developed VeloCD, a method for quantitative prediction of transitions in clinical state from a single time-point
+  RNA sample.

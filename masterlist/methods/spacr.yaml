@@ -1,0 +1,27 @@
+name: spaCR
+full_name: spatial phenotype analysis of CRISPR-Cas9 screens
+category: wet
+summary: Pooled image-based CRISPR screen combining deep-learning single-cell spatial phenotypes with well-level barcode genotyping.
+readouts:
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- imaging-guided-selection
+species:
+- human
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.64898/2026.07.08.737057
+  year: 2026
+  journal: bioRxiv
+  first_author: Olafsson EB
+  last_author: O’Meara MJ
+  title: A pooled image-based CRISPR screen identifies EAF1 as a  <i>T. gondii</i>  modulator of ESCRT subversion
+links: {}
+added: '2026-12-11'
+evidence: Here we developed spaCR (spatial phenotype analysis of CRISPR-Cas9 screens), a pooled image-based screening framework
+  that combines deep-learning classification of single-cell spatial phenotypes with well-level barcode genotyping and regression-based
+  deconvolution of gene effects.

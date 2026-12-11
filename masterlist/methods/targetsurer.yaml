@@ -1,0 +1,22 @@
+name: TargetSureR
+category: dry
+summary: R package assessing siRNA off-target risk with tissue expression and cross-species data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+perturbation:
+- rna-targeting
+reference:
+  doi: 10.64898/2026.05.28.728477
+  year: 2026
+  journal: bioRxiv
+  first_author: Ni S
+  last_author: Wu N
+  title: 'Systematic In Silico Off-Target Assessment of siRNAs: Integrated Tissue-Specific Scoring and Cross-Species Preclinical
+    Model Selection with TargetSureR'
+links: {}
+added: '2026-12-11'
+evidence: To fill this gap, we developed TargetSureR, a lightweight, modular and CRAN-compatible open-source R package dedicated
+  to full-process siRNA off-target risk profiling.

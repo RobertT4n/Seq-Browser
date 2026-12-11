@@ -1,0 +1,23 @@
+name: MonArch
+category: dry
+summary: Prokaryote-specific pipeline detecting circular RNA signatures in RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.3389/fmicb.2025.1641342
+  year: 2025
+  journal: Front Microbiol
+  first_author: Picinato BA
+  last_author: Koide T
+  pmid: '41164003'
+  pmcid: PMC12558985
+  title: Archaea express circular isoforms of IS200/IS605-associated ωRNAs
+links: {}
+added: '2026-12-11'
+evidence: We have developed a prokaryotic-specific computational pipeline, MonArch, that explores RNA-Seq reads for circRNA
+  signatures.
