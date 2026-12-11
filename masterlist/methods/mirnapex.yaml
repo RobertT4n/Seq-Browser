@@ -1,0 +1,22 @@
+name: MIRNAPEX
+category: dry
+summary: Estimates miRNA effect sizes using target expression and 3 prime isoform usage.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.09.29.679194
+  year: 2025
+  journal: bioRxiv
+  first_author: Cihan M
+  last_author: Andrade-Navarro MA
+  title: Target-site Dynamics Explain a Large Share of Apparent MicroRNA Differential Expression
+links: {}
+added: '2026-12-11'
+evidence: We introduce MIRNAPEX, an expression-stratification-based machine learning framework that quantifies miRNA regulatory
+  effect sizes from RNA-seq data by integrating target-gene expression with 3'UTR isoform usage to infer effective binding-site
+  dosage.

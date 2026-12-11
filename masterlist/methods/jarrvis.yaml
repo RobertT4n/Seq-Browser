@@ -1,0 +1,21 @@
+name: JarrVis
+category: dry
+summary: Shiny viewer of taxon-function relationships in meta-omic data.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2025.04.13.648596
+  year: 2025
+  journal: bioRxiv
+  first_author: Desai DK
+  last_author: Langille MG
+  title: 'JarrVis: Visualising Taxa-function relationships from meta-omic data'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce an R Shiny application called JarrVis (Just Another stRatified Rpkm VISualizer) which can visualize
+  the taxa-function relationships resulting from different types of microbiome data.

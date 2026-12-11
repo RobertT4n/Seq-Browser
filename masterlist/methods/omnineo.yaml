@@ -1,0 +1,27 @@
+name: OmniNeo
+category: dry
+summary: Multi-omic pipeline for neoantigen discovery and selection.
+readouts:
+- genome-sequence
+- rna
+- protein
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.3389/fimmu.2025.1727642
+  year: 2025
+  journal: Front Immunol
+  first_author: Lu M
+  last_author: Xie L
+  pmid: '41479904'
+  pmcid: PMC12753916
+  title: 'OmniNeo: a multi-omics pipeline incorporating proteomics and AI selection for neoantigen optimization in tumor immunotherapy'
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we developed OmniNeo, an automated multi-omics-based neoantigen discovery framework.
+  1) OmniNeo integrates whole-genome/exome sequencing (WGS/WES), transcriptomic, and proteomics data to simultaneously identify
+  neoantigenic epitopes derived from SNVs/Indels, frameshift mutations, gene fusions, and non-coding region variations; 2)
+  The pipeline incorporates a convolutio

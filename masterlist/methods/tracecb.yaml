@@ -1,0 +1,23 @@
+name: traceCB
+category: dry
+summary: Trans-ancestry cell-type eQTL mapping combining single-cell and bulk summary data.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.06.20.733502
+  year: 2026
+  journal: bioRxiv
+  first_author: Jiang W
+  last_author: Cai M
+  title: 'traceCB: Trans-ancestry cell-type-specific eQTLs mapping by integrating scRNA-seq and bulk data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present traceCB, a statistical framework that enhances ct-eQTL mapping in target ancestries by integrating
+  summary statistics from single-cell and bulk-tissue eQTL studies across diverse populations.

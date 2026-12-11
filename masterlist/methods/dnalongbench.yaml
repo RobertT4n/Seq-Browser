@@ -1,0 +1,21 @@
+name: DNALongBench
+category: dry
+summary: Benchmark suite for long-range DNA prediction tasks up to one megabase.
+readouts:
+- genome-sequence
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.01.06.631595
+  year: 2025
+  journal: bioRxiv
+  first_author: Cheng W
+  last_author: Ma J
+  title: 'DNALongBench: A Benchmark Suite for Long-Range DNA Prediction Tasks'
+links: {}
+added: '2026-12-11'
+evidence: 'To address this gap, we introduce DNALO_SCPLOWONGC_SCPLOWBO_SCPLOWENCHC_SCPLOW, a benchmark dataset encompassing
+  five important genomics tasks that consider long-range dependencies up to 1 million base pairs: enhancer-target gene interaction,
+  expression quantitative trait loci, 3D genome organization, regulatory sequence activity, and transcription initiation signals.'

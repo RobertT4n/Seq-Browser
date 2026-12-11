@@ -1,0 +1,23 @@
+name: Platform Biological Divergence (PBD) score
+category: dry
+summary: Gene-level score of disagreement between bulk and pseudobulk transcriptomes.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.01.22.700982
+  year: 2026
+  journal: bioRxiv
+  first_author: Rashid MM
+  last_author: Selvarajoo K
+  title: 'Platform Biological Divergence: quantifying gene-level differences between bulk and single-cell transcriptomics
+    in breast cancer'
+links: {}
+added: '2026-12-11'
+evidence: To investigate the PB-bulk disagreement, here we introduce, based on linear mixture models, a gene-centric platform
+  biological divergence (PBD) score.

@@ -1,0 +1,22 @@
+name: ConvergeCELL
+category: dry
+summary: Platform from patient transcriptomes to therapeutic hypotheses using a patient representation model.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.07.723555
+  year: 2026
+  journal: bioRxiv
+  first_author: Shahar N
+  last_author: Weiner I
+  title: 'ConvergeCELL: An end-to-end platform from patient transcriptomics to therapeutic hypotheses'
+links: {}
+added: '2026-12-11'
+evidence: Here we present ConvergeCELL, a platform combining a patient representation model trained on over 20 million cells
+  across 4,479 patients, an interpretability framework for gene discovery, and a large language model-driven workflow that
+  classifies candidates along an evidence hierarchy and constructs mechanism-of-action hypotheses.

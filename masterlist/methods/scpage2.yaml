@@ -1,0 +1,24 @@
+name: scPAGE2
+category: dry
+summary: Transfer learning of gene pair features from single cells to bulk data for sepsis diagnosis.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbae661
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Jin N
+  last_author: Cheng L
+  pmid: '39710434'
+  pmcid: PMC11962595
+  title: PAGE-based transfer learning from single-cell to bulk sequencing enhances model generalization for sepsis diagnosis
+links: {}
+added: '2026-12-11'
+evidence: To facilitate sepsis diagnosis, we present an updated version of single-cell Pair-wise Analysis of Gene Expression
+  (scPAGE) using transfer learning method, scPAGE2, dedicated to data fusion between single-cell and bulk transcriptome.

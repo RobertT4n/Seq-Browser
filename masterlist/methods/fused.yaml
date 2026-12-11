@@ -1,0 +1,23 @@
+name: FUSED
+full_name: Fusion of Foundation Model Embeddings for Drug Response Prediction
+category: dry
+summary: Fuses molecular and single-cell foundation model embeddings for drug response prediction.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.1101/2025.09.30.679434
+  year: 2025
+  journal: bioRxiv
+  first_author: Rössner T
+  last_author: Tang M
+  title: 'FUSED: Cross-Domain Integration of Foundation Models for Cancer Drug Response Prediction'
+links: {}
+added: '2026-12-11'
+evidence: Here we explore the transfer learning capability and introduce FUSED (Fusion of Foundation Model Embeddings for
+  Drug Response Prediction), a novel architecture for cross-domain foundation model (FM) integration.

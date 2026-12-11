@@ -1,0 +1,20 @@
+name: BioBatchNet
+category: dry
+summary: Dual-encoder batch correction for imaging mass cytometry and single-cell data.
+readouts:
+- protein
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.03.15.643447
+  year: 2025
+  journal: bioRxiv
+  first_author: Liu H
+  last_author: Zhou H
+  title: 'BioBatchNet: A Dual-Encoder Framework for Robust Batch Effect Correction in Imaging Mass Cytometry'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe present BioBatchNet, a dual-encoder framework utilising adversarial training to explicitly disentangle
+  batch-specific and biological signals.

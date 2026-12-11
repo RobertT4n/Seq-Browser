@@ -1,0 +1,21 @@
+name: Image2Gene
+category: dry
+summary: Weakly supervised contrastive prediction of expression from histology.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1109/jbhi.2026.3691387
+  year: 2026
+  journal: IEEE J Biomed Health Inform
+  first_author: Fu W
+  last_author: Zhang H
+  pmid: '42102080'
+  title: 'Image2Gene: A Minimalist and Weakly-Supervised Framework for Morphology-Aligned Gene Expression Prediction From
+    Histology Images'
+links: {}
+added: '2026-12-11'
+evidence: We present Image2Gene, a simple yet effective weakly supervised contrastive learning framework that predicts gene
+  expression profiles directly from tissue morphology using only an image encoder and multiple fully connected layers.

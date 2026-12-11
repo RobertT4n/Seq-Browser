@@ -1,0 +1,19 @@
+name: LoopBin
+category: dry
+summary: Variational deep embedding that classifies chromatin loops from Micro-C signal.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.13.699359
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhu Y
+  last_author: Barbieri M
+  title: LoopBin – a VaDE-based neural network for chromatin loop classification
+links: {}
+added: '2026-12-11'
+evidence: To automate this, remove peak-calling biases and include information inherent to 3D genomics signal structure, we
+  developed LoopBin, a framework based on a variational deep embedding (VaDE) neural network.

@@ -1,0 +1,24 @@
+name: stAge
+category: dry
+summary: Estimates local transcriptomic age from spatial data.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+- mouse
+reference:
+  doi: 10.1101/2025.11.23.689860
+  year: 2025
+  journal: bioRxiv
+  first_author: Vicente-Alvarez V
+  last_author: Gladyshev VN
+  title: Multi-tissue spatial transcriptomics reveals biological age hotspots in mouse and human aging
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce stAge, a framework that quantifies localized transcriptomic age (tAge) from spatial transcriptomics
+  data in mouse and human samples during natural aging and in response to injury, infection, neurodegeneration, and cancer.
+  stAge captures age differences among samples and provides a single multi-tissue model for assessing aging within and across
+  organs.

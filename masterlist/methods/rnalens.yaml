@@ -1,0 +1,21 @@
+name: RNALens
+category: dry
+summary: Foundation model of 5 prime untranslated regions and cell specificity.
+readouts:
+- genome-sequence
+- translation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.07.20.665722
+  year: 2025
+  journal: bioRxiv
+  first_author: Mao L
+  last_author: Song Y
+  title: 'RNALens: Study on 5’ UTR Modeling and Cell-Specificity'
+links: {}
+added: '2026-12-11'
+evidence: In this paper, we propose RNALens, a foundation model pre-trained in two stages on multispecies genomic sequences
+  and curated 5 UTR data using masked language modeling augmented with secondary structure prediction and minimum free energy
+  regression.

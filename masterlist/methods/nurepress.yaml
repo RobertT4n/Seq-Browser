@@ -1,0 +1,22 @@
+name: NuRepress
+category: dry
+summary: Predicts transcriptional repressors from phased nucleosome arrays in repressive chromatin.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3390/genes17040480
+  year: 2026
+  journal: Genes (Basel)
+  first_author: Xiang Q
+  last_author: Lai B
+  pmid: '42074600'
+  pmcid: PMC13115820
+  title: 'NuRepress: Inferring Transcriptional Repressors from Phased Nucleosome Architecture'
+links: {}
+added: '2026-12-11'
+evidence: Methods Here, we present NuRepress, a computational framework that predicts candidate transcriptional repressors
+  by integrating repressive chromatin architecture, functional signatures, and transcriptional outcomes.

@@ -1,0 +1,26 @@
+name: iCommitted
+category: dry
+summary: Pipeline identifying lineage-committed precursors in organogenesis.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- mouse
+reference:
+  doi: 10.1093/bib/bbag114
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Jin L
+  last_author: Yu Y
+  pmid: '41838874'
+  pmcid: PMC12991046
+  title: Computational identification of lineage-committed precursors in mammalian organogenesis reveals a novel hematopoietic
+    enhancer regulating Bhlhe41 expression
+links: {}
+added: '2026-12-11'
+evidence: Herein, we developed iCommitted, an integrated multi-omics computational pipeline for precise identification of
+  these precursors. iCommitted first reconstructs in vivo organogenesis by modeling the in vitro differentiation trajectory
+  spanning naïve to terminally differentiated cells.

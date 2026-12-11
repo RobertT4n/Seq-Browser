@@ -1,0 +1,25 @@
+name: RetroInspector
+category: dry
+summary: Detects and analyses retrotransposon insertions from Nanopore genomes.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- human
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41598-025-98847-7
+  year: 2025
+  journal: Sci Rep
+  first_author: Cuenca-Guardiola J
+  last_author: Fernández-Breis JT
+  pmid: '40281075'
+  pmcid: PMC12032414
+  title: Advanced analysis of retrotransposon variation in the human genome with nanopore sequencing using RetroInspector
+links: {}
+added: '2026-12-11'
+evidence: RetroInspector is an easy to use, configurable Snakemake pipeline that performs detection, annotation, enrichment,
+  and genotyping of TEs.

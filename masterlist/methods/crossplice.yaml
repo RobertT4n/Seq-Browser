@@ -1,0 +1,22 @@
+name: CrosSplice
+category: dry
+summary: Detects rare splice-site creating variants from cross-tissue transcriptomes.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2025.12.21.25342246
+  year: 2025
+  journal: medRxiv
+  first_author: Yano Y
+  last_author: Shiraishi Y
+  title: 'CrosSplice: A Pipeline for Identifying Rare Splice-Site Creating Variants from Cross-Tissue Transcriptome Data'
+links: {}
+added: '2026-12-11'
+evidence: MethodsWe developed CrosSplice, a novel pipeline that integrates machine learning-based predictions with statistical
+  association testing to robustly identify SSCVs.

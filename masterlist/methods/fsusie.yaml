@@ -1,0 +1,26 @@
+name: fSuSiE
+full_name: functional Sum of Single Effects
+category: dry
+summary: Fine-maps molecular QTLs by modelling spatial structure of effects.
+readouts:
+- genome-sequence
+- dna-methylation
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.08.17.670732
+  year: 2025
+  journal: bioRxiv
+  first_author: R. P. Denault W
+  last_author: Stephens M
+  title: fSuSiE enables fine-mapping of QTLs from genome-scale molecular profiles
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce fSuSiE ("functional Sum of Single Effects"), a fine-mapping method that addresses these challenges
+  by explicitly modeling the spatial structure of genetic effects on molecular traits. fSuSiE integrates wavelet-based functional
+  regression with the computationally efficient "Sum of Single Effects" framework to simultaneously finemap causal variants
+  and identify the molecular trait

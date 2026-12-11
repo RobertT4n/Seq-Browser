@@ -1,0 +1,21 @@
+name: SpotDMix
+category: dry
+summary: Mixture model assigning transcript spots to cells using segmented shapes.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-imaging
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.15.693918
+  year: 2025
+  journal: bioRxiv
+  first_author: Smeets K
+  last_author: Englitz B
+  title: 'SpotDMix: informed mRNA transcript assignment using mixture models'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce SpotDMix, a statistical model for assigning spots to cells by modeling spots as coming from a
+  mixture model of distributions matching segmented cell shapes, with assignment probabilities and shape parameters optimized
+  using the Expectation Maximization algorithm.

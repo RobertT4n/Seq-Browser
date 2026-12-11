@@ -1,0 +1,24 @@
+name: T2Pdecoder
+category: dry
+summary: Predicts protein abundance profiles from transcriptomes.
+readouts:
+- rna
+- protein
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-026-74209-3
+  year: 2026
+  journal: Nat Commun
+  first_author: Wang H
+  last_author: Wang J
+  pmid: '42277023'
+  pmcid: PMC13408446
+  title: T2Pdecoder enables protein-centric analyses from transcriptomic data
+links: {}
+added: '2026-12-11'
+evidence: Here, we present T2Pdecoder, an integrative multi-omics deep learning model designed to predict broad protein abundance
+  profiles by learning the shared embedding space of protein and RNA.

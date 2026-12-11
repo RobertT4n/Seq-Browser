@@ -1,0 +1,24 @@
+name: VirMask
+category: dry
+summary: Masks recurrent contaminant regions in viral references to improve clinical metagenomics.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1128/jcm.00397-26
+  year: 2026
+  journal: J Clin Microbiol
+  first_author: Bergada-Pijuan J
+  last_author: Huber M
+  pmid: '42474352'
+  pmcid: PMC13463744
+  title: Masking recurrent contaminants in reference sequences improves specificity of clinical metagenomic sequencing
+links: {}
+added: '2026-12-11'
+evidence: To address this, we present VirMask, a novel computational strategy to systematically identify and mask recurrent
+  contaminant regions within the viral reference sequences.

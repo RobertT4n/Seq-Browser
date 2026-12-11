@@ -1,0 +1,23 @@
+name: SGenerator
+category: dry
+summary: Generates synthetic full-length 16S sequences to fill taxonomic gaps in training data.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/ismeco/ycag112
+  year: 2026
+  journal: ISME Commun
+  first_author: Geijo-Fernández J
+  last_author: Garcia-Perez CA
+  pmid: '42182528'
+  pmcid: PMC13196590
+  title: Bridging taxonomic gaps in microbial community profiling with LSTM-generated synthetic full-length 16S rRNA sequences
+links: {}
+added: '2026-12-11'
+evidence: We present SGenerator, a neural network-based data augmentation method that generates biologically informative,
+  full-length (1500 bp) 16S rRNA sequences for underrepresented genera.

@@ -1,0 +1,24 @@
+name: X-Cell
+category: dry
+summary: Diffusion language model of perturbation responses trained on a large CRISPRi compendium.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+perturbation:
+- crispr-interference
+reference:
+  doi: 10.64898/2026.03.18.712807
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang C
+  last_author: Wang B
+  title: 'X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models'
+links: {}
+added: '2026-12-11'
+evidence: We present X-Atlas/Pisces, the largest genome-wide CRISPRi Perturb-seq compendium to date, comprising 25.6 million
+  perturbed single-cell transcriptomes across 16 biologically diverse contexts, including widely used cell lines, induced
+  pluripotent stem cells (iPSCs), resting and CD3/CD28 activated Jurkat T lymphoma cells, and multi-lineage differentiating
+  iPSCs.

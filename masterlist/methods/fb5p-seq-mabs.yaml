@@ -1,0 +1,29 @@
+name: FB5P-seq-mAbs
+category: wet
+summary: Plate-based 5 prime single-cell RNA-seq of B cells with antibody cloning from the same libraries.
+readouts:
+- rna
+- immune-repertoire
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- facs-sorting
+- plate-based
+- reverse-transcription
+variant_of:
+- fb5p-seq
+reference:
+  doi: 10.3389/fimmu.2024.1505971
+  year: 2024
+  journal: Front Immunol
+  first_author: Ado S
+  last_author: Navarro JM
+  pmid: '39742275'
+  pmcid: PMC11685048
+  title: 'FB5P-seq-mAbs: monoclonal antibody production from FB5P-seq libraries for integrative single-cell analysis of B
+    cells'
+links: {}
+added: '2026-12-11'
+evidence: Here we propose a method that integrates FACS-based 5'-end single-cell RNA sequencing (FB5P-seq) and monoclonal
+  antibody cloning for integrative analysis of single B cells.

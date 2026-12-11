@@ -1,0 +1,21 @@
+name: DAMUTA
+category: dry
+summary: Bayesian model separating DNA damage and misrepair mutational signatures.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.05.29.656360
+  year: 2025
+  journal: bioRxiv
+  first_author: Harrigan CF
+  last_author: Funnell T
+  title: 'Damage and Misrepair Signatures: Compact Representations of Pan-cancer Mutational Processes'
+links: {}
+added: '2026-12-11'
+evidence: To address this modelling gap we developed DAMUTA, a hierarchical Bayesian probabilistic model that infers separate
+  signatures for each process, and captures their sample-specific interaction.

@@ -1,0 +1,24 @@
+name: OrbiSeq
+category: dry
+summary: Nextflow consensus genome workflow for orbiviruses from Illumina and Nanopore data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1186/s12864-025-12422-y
+  year: 2026
+  journal: BMC Genomics
+  first_author: Dunham TJ
+  last_author: Mayo CE
+  pmid: '41527034'
+  pmcid: PMC12809950
+  title: Optimized library preparation, sequencing, and data analysis protocols for the generation of orbivirus consensus
+    sequences
+links: {}
+added: '2026-12-11'
+evidence: To streamline the data analysis, we developed OrbiSeq, a reproducible Nextflow workflow for analysis and consensus
+  sequence generation of orbivirus genomes from Illumina and Nanopore sequence data.

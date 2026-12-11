@@ -1,0 +1,29 @@
+name: Mutation-protective strand synthesis co-detection of mutation and methylation
+category: wet
+summary: Protects sequence information with modified cytidine strand synthesis so mutations and methylation are read from
+  one library.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+- adapter-ligation
+species:
+- human
+reference:
+  doi: 10.1038/s44321-025-00259-7
+  year: 2025
+  journal: EMBO Mol Med
+  first_author: Yu J
+  last_author: Yang S
+  pmid: '40468033'
+  pmcid: PMC12254327
+  title: A DNA alteration and methylation co-detection method for clinical purpose
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we introduce a streamlined approach combining mutation and methylation profiling via
+  mutation-protective strand synthesis with modified deoxycytidine triphosphates, demonstrating high concordance with standard
+  enzymatic methyl-seq and DNA-seq in both whole-genome sequencing of cell lines and targeted sequencing of clinical samples.

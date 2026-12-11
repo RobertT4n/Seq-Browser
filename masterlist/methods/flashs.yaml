@@ -1,0 +1,19 @@
+name: FlashS
+category: dry
+summary: Frequency-domain kernel test detecting spatially variable genes at atlas scale.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.12.711372
+  year: 2026
+  journal: bioRxiv
+  first_author: Yang C
+  last_author: Chen J
+  title: FlashS reveals multiscale spatial gene programs at atlas scale
+links: {}
+added: '2026-12-11'
+evidence: Here we show that FlashS, a frequency-domain kernel test using random Fourier features, sparse sketching, and a
+  kurtosis-corrected null, retains Gaussian-kernel flexibility at near-linear per-gene cost without permutation.

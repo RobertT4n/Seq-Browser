@@ -1,0 +1,29 @@
+name: GenomePAM
+category: wet
+summary: Uses genomic repeats as built-in target libraries to characterise CRISPR nuclease PAM preferences in mammalian cells.
+readouts:
+- functional-screen
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- amplicon-pcr
+species:
+- human
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1038/s41551-025-01464-y
+  year: 2026
+  journal: Nat Biomed Eng
+  first_author: Yu M
+  last_author: Zheng Z
+  pmid: '40804123'
+  pmcid: PMC12812445
+  title: GenomePAM directs PAM characterization and engineering of CRISPR-Cas nucleases using mammalian genome repeats
+links: {}
+added: '2026-12-11'
+evidence: Here, to overcome this challenge and to enable more scalable characterization of PAM preferences, we develop a method
+  named GenomePAM that allows for direct PAM characterization in mammalian cells.

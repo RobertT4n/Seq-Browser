@@ -1,0 +1,28 @@
+name: scrHLA-typing
+category: wet
+summary: Long-read single-cell identification and quantification of HLA transcripts by genotype in chimeric samples.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- long-read-sequencing
+- reverse-transcription
+partition_unknown: not stated in the abstract
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.1101/2025.09.12.675951
+  year: 2025
+  journal: bioRxiv
+  first_author: Kanaan SB
+  last_author: Furlan SN
+  title: Quantifying HLA transcripts by genotype in chimeric mixtures at single-cell resolution
+links: {}
+added: '2026-12-11'
+evidence: We introduce scrHLA-typing, a novel technique that accurately identifies and quantifies HLA transcripts in single
+  cells using long-read sequencing.
