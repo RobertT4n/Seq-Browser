@@ -1,0 +1,21 @@
+name: PosMix
+category: dry
+summary: Simulates position-specific allele fractions on real backgrounds to benchmark low-frequency mutation calling.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.28.728367
+  year: 2026
+  journal: bioRxiv
+  first_author: Feng B
+  last_author: Li Q
+  title: 'Assessing and Optimizing Low-Frequency Somatic Mutation Detection: A Multi-Platform High-Throughput Sequencing Perspective'
+links: {}
+added: '2026-12-11'
+evidence: To build a realistic benchmark while keeping authentic sequencing backgrounds, we developed PosMix, a simulating
+  tool that generates position-specific VAFs.

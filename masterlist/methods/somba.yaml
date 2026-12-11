@@ -1,0 +1,23 @@
+name: SOMBA
+category: dry
+summary: Graphical workflow for dual-marker 16S and 23S metabarcoding.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.3390/biotech15020042
+  year: 2026
+  journal: BioTech (Basel)
+  first_author: Domingues R
+  last_author: Pires JCM
+  pmid: '42346014'
+  pmcid: PMC13296876
+  title: Bioinformatics Strategy for 16s and 23s rRNA Metabarcoding Data
+links: {}
+added: '2026-12-11'
+evidence: In its current implementation, SOMBA supports the analysis of each marker through separate but harmonised workflows,
+  ensuring consistency in parameterisation, processing steps, and output structure.

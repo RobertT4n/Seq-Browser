@@ -1,0 +1,21 @@
+name: MutFormer (mutation risk)
+category: dry
+summary: Predicts base-resolution somatic mutation risk per signature to find non-coding hotspots.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.07.07.736824
+  year: 2026
+  journal: bioRxiv
+  first_author: Galván-Femenía I
+  last_author: Supek F
+  title: Transformer models of mutation risk at base-pair resolution identify non-coding hotspot cancer driver mutations
+links: {}
+added: '2026-12-11'
+evidence: We developed MutFormer, a transformer/convolutional neural net model that predicts base-pair-resolution somatic
+  mutation risk from DNA sequence alone, separately for COSMIC signatures.

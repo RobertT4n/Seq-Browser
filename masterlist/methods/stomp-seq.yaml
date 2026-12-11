@@ -1,0 +1,25 @@
+name: STOMP-seq
+category: wet
+summary: Adds sample barcodes at the 5 prime end in Smart-seq protocols so samples can be pooled right after reverse transcription.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- plate-based
+variant_of:
+- smart-seq2
+reference:
+  doi: 10.1101/2025.03.28.645277
+  year: 2025
+  journal: bioRxiv
+  first_author: Eder M
+  last_author: Stroustrup N
+  title: 'STOMP-seq: early multiplexing for high-throughput SMART RNA-sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present STOMP-seq, a method that extends SMART RNA-seq protocols, like Smart-seq2 and Smart-seq3, to include
+  sample-identifying barcodes on the 5 end of each amplified transcript.

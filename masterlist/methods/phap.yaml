@@ -1,0 +1,24 @@
+name: PHap
+category: dry
+summary: Haplotype assembly pipeline for autopolyploids using long reads and Hi-C.
+readouts:
+- genome-sequence
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1186/s13059-026-03980-9
+  year: 2026
+  journal: Genome Biol
+  first_author: Xiao PX
+  last_author: Jiao WB
+  pmid: '41634861'
+  pmcid: PMC12955163
+  title: Haplotype-resolved and near telomere-to-telomere assembly of the autotetraploid potato genome
+links: {}
+added: '2026-12-11'
+evidence: Results To address these challenges, we develop PHap, a haplotype assembly pipeline tailored for autopolyploids,
+  using only standard sequencing data, including long-reads and Hi-C.

@@ -1,0 +1,23 @@
+name: EMITS
+category: dry
+summary: Expectation-maximization estimation of fungal species abundance from long ITS reads.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.03.31.715662
+  year: 2026
+  journal: bioRxiv
+  first_author: O’Brien A
+  last_author: Parada P
+  title: 'EMITS: expectation-maximization abundance estimation for fungal ITS communities from long-read sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Here we present EMITS, a Rust-based tool that applies EM to iteratively resolve ambiguous read-to-reference mappings
+  from minimap2 alignments against the UNITE database, producing probabilistic species-level abundance estimates.

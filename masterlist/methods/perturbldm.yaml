@@ -1,0 +1,21 @@
+name: PerturbLDM
+category: dry
+summary: Conditional latent diffusion model of single-cell drug and dose responses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.64898/2026.08.07.743610
+  year: 2026
+  journal: bioRxiv
+  first_author: Yu L
+  last_author: Dai Y
+  title: 'PerturbLDM: conditional latent diffusion for modelling single-cell perturbation responses'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce PerturbLDM, a latent-diffusion framework for conditional generation of single-cell transcriptional
+  responses.

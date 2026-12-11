@@ -1,0 +1,20 @@
+name: CHARMER
+category: dry
+summary: Pipeline calling harmonised significant interactions across Hi-C and capture Hi-C.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.11.25.625258
+  year: 2024
+  journal: bioRxiv
+  first_author: Cole S
+  last_author: Wang L
+  title: 'CHARMER: detecting and harmonizing high-confidence chromatin interactions across tissues and Hi-C protocols'
+links: {}
+added: '2026-12-11'
+evidence: ResultsHere, we present CHARMER, an end-to-end pipeline integrated across multiple CCC assay types (HiC, CHiC) which
+  generates statistically significant, harmonized, queryable, chromatin interactions in a consistent BED-like format across
+  cell/tissue types and CCC assays.

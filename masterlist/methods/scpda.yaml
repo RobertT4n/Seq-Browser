@@ -1,0 +1,21 @@
+name: scPDA
+category: dry
+summary: Variational model denoising protein counts in droplet data without empty droplets.
+readouts:
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03686-4
+  year: 2025
+  journal: Genome Biol
+  first_author: Zhu O
+  last_author: Li J
+  pmid: '40676645'
+  pmcid: PMC12273267
+  title: 'scPDA: denoising protein expression in droplet-based single-cell data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scPDA, a probabilistic model that employs a variational autoencoder to achieve high computational
+  efficiency. scPDA eliminates the use of empty droplets and shares information across proteins to increase denoising efficiency.

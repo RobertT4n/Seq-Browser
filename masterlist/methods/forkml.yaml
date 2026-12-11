@@ -1,0 +1,25 @@
+name: ForkML
+category: dry
+summary: Measures replication fork velocities from BrdU incorporation in Nanopore reads.
+readouts:
+- replication-dynamics
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- human
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-026-68750-4
+  year: 2026
+  journal: Nat Commun
+  first_author: Rojat V
+  last_author: Le Tallec B
+  pmid: '41577668'
+  pmcid: PMC12932727
+  title: Automated mapping of DNA replication fork progression in human cells with ForkML
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce ForkML, a nanopore sequencing-based method automatically positioning thousands of individual
+  fork velocities by tracking BrdU incorporation into replicating DNA after double pulse-labelling of asynchronous cells.

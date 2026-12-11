@@ -1,0 +1,19 @@
+name: ChIP-FRiP
+category: dry
+summary: Pipeline quantifying co-binding with a model correcting antibody background in ChIP-seq.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.26.708306
+  year: 2026
+  journal: bioRxiv
+  first_author: Xiao Y
+  last_author: Fudenberg G
+  title: Antibody background in ChIP-seq skews estimates of cohesin positioning by CTCF barriers
+links: {}
+added: '2026-12-11'
+evidence: Here we confronted expectations from loop extrusion simulations with experimental data by developing a pipeline,
+  ChIP-FRiP, and analysis framework to reliably quantify cohesin positioning.

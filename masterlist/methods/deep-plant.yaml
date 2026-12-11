@@ -1,0 +1,23 @@
+name: Deep-Plant
+category: dry
+summary: Supervised foundation model predicting plant chromatin state from sequence.
+readouts:
+- genome-sequence
+- chromatin-accessibility
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.64898/2026.04.06.716755
+  year: 2026
+  journal: bioRxiv
+  first_author: Daoud A
+  last_author: Ben-Hur A
+  title: 'Deep-Plant: a supervised foundation model for plant regulatory genomics'
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we introduce DO_SCPLOWEEPC_SCPLOW-PO_SCPLOWLANTC_SCPLOW, a supervised foundation model trained
+  to predict chromatin state directly from genomic sequence.

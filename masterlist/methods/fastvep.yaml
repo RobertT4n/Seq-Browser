@@ -1,0 +1,21 @@
+name: fastVEP
+category: dry
+summary: Rust reimplementation of variant effect annotation.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.14.718452
+  year: 2026
+  journal: bioRxiv
+  first_author: Huang K
+  last_author: Huang K
+  title: 'fastVEP: A High-Performance Variant Effect Predictor Implemented in Rust'
+links: {}
+added: '2026-12-11'
+evidence: Here we present fastVEP, a complete reimplementation of the VEP variant annotation engine in Rust, a systems programming
+  language that combines memory safety with C-level performance. fastVEP annotates the complete GIAB HG002 clinical whole-genome
+  sequencing benchmark (4.05 million high-confidence variants) against the full Ensembl GRCh38 gene model (508,530 transcripts)
+  in 86 seconds.

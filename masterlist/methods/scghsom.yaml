@@ -1,0 +1,23 @@
+name: scGHSOM
+category: dry
+summary: Growing hierarchical self-organising map clustering for single-cell data.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbbio.2025.3593632
+  year: 2026
+  journal: IEEE Trans Comput Biol Bioinform
+  first_author: Wen SJ
+  last_author: Yu F
+  pmid: '40811172'
+  title: 'scGHSOM: A Hierarchical Framework for Single-Cell Data Clustering and Visualization'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed scGHSOM, an enhanced framework based on the Growing Hierarchical Self-Organizing Map
+  (GHSOM), for hierarchical clustering and visualization of high-dimensional datasets such as Mass Cytometry by Time-Of-Flight
+  (CyTOF) and single-cell RNA sequencing. scGHSOM organizes data hierarchically, expanding clusters to satisfy within- and
+  between-cluster variation thresholds.

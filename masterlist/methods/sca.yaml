@@ -1,0 +1,24 @@
+name: SCA
+full_name: Single cell Correlation Analysis
+category: dry
+summary: Permutation-based similarity thresholds against background datasets to identify cell subpopulations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.27.708585
+  year: 2026
+  journal: bioRxiv
+  first_author: Lee Y
+  last_author: Sachs Z
+  title: 'Single cell Correlation Analysis (SCA): Identifying self-renewing subpopulation of human acute myeloid leukemia
+    stem cells using single cell RNA sequencing analysis'
+links: {}
+added: '2026-12-11'
+evidence: To overcome these limitations, we developed Single cell Correlation Analysis (SCA), a novel computational method
+  that utilizes a permutation-based false discovery rate (FDR) framework and common background datasets to establish standardized,
+  statistically rigorous thresholds of similarity.

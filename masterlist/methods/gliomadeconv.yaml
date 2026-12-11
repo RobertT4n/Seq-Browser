@@ -1,0 +1,24 @@
+name: GliomaDeconv
+category: dry
+summary: Glioma-specific reference framework for bulk deconvolution.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.canlet.2026.218716
+  year: 2026
+  journal: Cancer Lett
+  first_author: Sun M
+  last_author: Shi Z
+  pmid: '42413813'
+  title: GliomaDeconv maps glioma-specific cellular programs from bulk transcriptomic profiles and reveals spatiotemporal
+    associations with progression and treatment response
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we established GliomaDeconv, a glioma-specific reference and interpretation framework
+  for bulk RNA-seq deconvolution, derived from multi-subtype scRNA-seq datasets and implemented using established probabilistic
+  deconvolution architecture.

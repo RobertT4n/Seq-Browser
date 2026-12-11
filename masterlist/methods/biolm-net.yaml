@@ -1,0 +1,27 @@
+name: BioLM-NET
+category: dry
+summary: Interpretable network combining prior knowledge and gene embeddings to predict disease.
+readouts:
+- rna
+- dna-methylation
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1142/9789819824755_0047
+  year: 2026
+  journal: Pac Symp Biocomput
+  first_author: Rifat JM
+  last_author: Bozdag S
+  pmid: '41758175'
+  pmcid: PMC12952666
+  title: 'BioLM-NET: an interpretable deep learning model combining prior biological knowledge and contextual LLM gene embeddings
+    on multi-omics data to predict disease'
+links: {}
+added: '2026-12-11'
+evidence: In this study, we introduce BioLM-NET, a deep learning-based framework that fuses single cell or bulk gene expression
+  data and DNA methylation data with prior biological knowledge including Protein- Protein Interactions (PPI), Protein-DNA
+  Interactions (PDI).

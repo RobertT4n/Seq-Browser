@@ -1,0 +1,27 @@
+name: H-eQTL
+full_name: hierarchical eQTL
+category: dry
+summary: Annotates bulk eQTLs to levels of a cell-type hierarchy using single-cell accessibility.
+readouts:
+- genome-sequence
+- chromatin-accessibility
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-024-03440-2
+  year: 2024
+  journal: Genome Biol
+  first_author: Przytycki PF
+  last_author: Pollard KS
+  pmid: '39587678'
+  pmcid: PMC11587609
+  title: Hierarchical annotation of eQTLs by H-eQTL enables identification of genes with cell type-divergent regulation
+links: {}
+added: '2026-12-11'
+evidence: We present hierarchical eQTL (H-eQTL), a network-based model for hierarchical annotation of bulk-derived eQTLs to
+  levels of a cell type tree using single-cell chromatin accessibility data and no clustering of cells into discrete cell
+  types.

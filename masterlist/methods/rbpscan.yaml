@@ -1,0 +1,25 @@
+name: RBPscan
+category: wet
+summary: Fuses ADAR to an RNA-binding protein and reads editing on recorder reporters to quantify binding in vivo.
+readouts:
+- rna-protein-interaction
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+perturbation:
+- reporter-assay
+reference:
+  doi: 10.1101/2025.01.03.631239
+  year: 2025
+  journal: bioRxiv
+  first_author: Kretov DA
+  last_author: Cifuentes D
+  title: 'RBPscan: A Quantitative, In Vivo Tool for Profiling RNA-Binding Protein Interactions'
+links: {}
+added: '2026-12-11'
+evidence: Here we developed RBPscan, a method that integrates RNA editing with massively parallel reporter assays (MPRAs)
+  to profile RBP binding in vivo.

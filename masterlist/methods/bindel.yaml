@@ -1,0 +1,25 @@
+name: BinDel
+category: dry
+summary: Estimates risk of fetal microdeletions from low-coverage prenatal sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1002/pd.6758
+  year: 2025
+  journal: Prenat Diagn
+  first_author: Paluoja P
+  last_author: Palta P
+  pmid: '39921343'
+  pmcid: PMC11893519
+  title: 'BinDel: Detecting Clinically Relevant Fetal Genomic Microdeletions Using Low-Coverage Whole-Genome Sequencing-Based
+    NIPT'
+links: {}
+added: '2026-12-11'
+evidence: Motivated by the absence of reliable screening of microdeletions during the first-trimester screening, we developed
+  BinDel, a software tool to determine the risk of clinically relevant pathogenic fetal microdeletions from low-coverage whole-genome-sequencing
+  (WGS) based NIPT data.

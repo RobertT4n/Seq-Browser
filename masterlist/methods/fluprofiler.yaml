@@ -1,0 +1,23 @@
+name: fluProfiler
+category: dry
+summary: Maps influenza sequences to antigenic space for strain selection.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.04.18.719333
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen Y
+  last_author: Shu Y
+  title: A sequence-based proactive intelligence for influenza antigenic profiling improves vaccine strain selection
+links: {}
+added: '2026-12-11'
+evidence: Here, we present fluProfiler, a foundation-model-based framework that learns a stable mapping from viral sequences
+  to antigenic space and uses this representation to support influenza antigenic prediction, vaccine strain evaluation, and
+  diversity-driven sampling. fluAgPredictor aligns hemagglutinin (HA) and neuraminidase (NA) sequence representations with
+  HI-derived antigenicity, enabling accurate

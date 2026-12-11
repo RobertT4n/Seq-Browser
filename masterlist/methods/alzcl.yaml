@@ -1,0 +1,24 @@
+name: alzCL
+category: dry
+summary: Contrastive learning of cell-type gene representations to find Alzheimer disease targets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1002/dad2.70406
+  year: 2026
+  journal: Alzheimers Dement (Amst)
+  first_author: Yang Y
+  last_author: Cheng F
+  pmid: '42382038'
+  pmcid: PMC13314553
+  title: Deep contrastive learning framework identifies cell-type-specific drug targets in Alzheimer's disease
+links: {}
+added: '2026-12-11'
+evidence: Methods We present a deep contrastive learning framework for cell type-specific AD-associated genes identification
+  (alzCL). alzCL creates cell-type-specific representations of genes by integrating human brain single-nucleus RNA-sequencing
+  data with the human protein-protein interactome, thereby capturing both genetic signatures and functional features.

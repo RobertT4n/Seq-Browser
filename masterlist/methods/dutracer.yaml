@@ -1,0 +1,26 @@
+name: DuTracer
+category: wet
+summary: Inducible lineage recording using orthogonal Cas9 and Cas12a editing with single-cell transcriptome readout.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- reverse-transcription
+partition_unknown: not stated in the abstract
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1016/j.celrep.2024.115105
+  year: 2025
+  journal: Cell Rep
+  first_author: Chen C
+  last_author: Peng G
+  pmid: '39721023'
+  title: Dual-nuclease single-cell lineage tracing by Cas9 and Cas12a
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce DuTracer, a versatile tool that utilizes two orthogonal gene editing systems to record cell lineage
+  history at single-cell resolution in an inducible manner.

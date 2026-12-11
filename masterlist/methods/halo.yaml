@@ -1,0 +1,21 @@
+name: HALO
+category: dry
+summary: Hierarchical causal model separating coupled and decoupled dynamics between modalities.
+readouts:
+- chromatin-accessibility
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-025-63921-1
+  year: 2025
+  journal: Nat Commun
+  first_author: Mao H
+  last_author: Benos PV
+  pmid: '41057364'
+  pmcid: PMC12504611
+  title: 'HALO: hierarchical causal modeling for single cell multi-omics data'
+links: {}
+added: '2026-12-11'
+evidence: We propose the framework HALO, adopting a causal approach to model these temporal causal relations on two levels.

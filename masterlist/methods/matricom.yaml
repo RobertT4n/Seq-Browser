@@ -1,0 +1,22 @@
+name: MatriCom
+category: dry
+summary: Infers interactions between cells and extracellular matrix from single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1242/jcs.263927
+  year: 2025
+  journal: J Cell Sci
+  first_author: Lamba R
+  last_author: Izzi V
+  pmid: '40501363'
+  pmcid: PMC12276803
+  title: MatriCom, a single-cell RNA-sequencing data mining tool to infer cell-extracellular matrix interactions
+links: {}
+added: '2026-12-11'
+evidence: Here, we present MatriCom, a web application (https://matrinet.shinyapps.io/matricom) and a companion R package,
+  devised to infer communications between ECM components and between different cell populations and the ECM from single-cell
+  RNA-sequencing (scRNA-Seq) datasets.

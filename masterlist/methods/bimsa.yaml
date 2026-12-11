@@ -1,0 +1,23 @@
+name: BIMSA
+full_name: Bidirectional In-Memory Sequence Alignment
+category: dry
+summary: Processing-in-memory implementation of bidirectional wavefront alignment.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae631
+  year: 2024
+  journal: Bioinformatics
+  first_author: Alonso-Marín A
+  last_author: Moreto M
+  pmid: '39432682'
+  pmcid: PMC11576351
+  title: 'BIMSA: accelerating long sequence alignment using processing-in-memory'
+links: {}
+added: '2026-12-11'
+evidence: This work presents BIMSA (Bidirectional In-Memory Sequence Alignment), a PIM design and implementation for the state-of-the-art
+  sequence alignment algorithm BiWFA (Bidirectional Wavefront Alignment), incorporating new hardware-aware optimizations for
+  a production-ready PIM architecture (UPMEM).

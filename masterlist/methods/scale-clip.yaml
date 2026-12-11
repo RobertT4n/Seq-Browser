@@ -1,0 +1,26 @@
+name: SCALE-CLIP
+category: wet
+summary: Endogenously tagged CLIP across splicing factors with long-read-guided assignment to give comparable binding maps.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- long-read-sequencing
+species:
+- human
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.64898/2026.06.10.729476
+  year: 2026
+  journal: bioRxiv
+  first_author: Yoshida M
+  last_author: Yoshimi A
+  title: A positional and combinatorial regulatory code for alternative splicing
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce SCALE-CLIP, an endogenous CLIP framework that integrates CRISPR-Cas9-mediated epitope tagging
+  with long-read-guided read attribution to generate directly comparable RBP binding maps across splicing-regulatory factors.

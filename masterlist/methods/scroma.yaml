@@ -1,0 +1,20 @@
+name: scROMA
+category: dry
+summary: Batch-aware pathway activity inference with a ground-truth simulator.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.07.743516
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhubanchaliyev A
+  last_author: Martignetti L
+  title: 'scROMA: batch-aware pathway-activity inference and a ground-truth simulation framework for single-cell transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe present scROMA, a singular-value-decomposition-based method that quantifies pathway activity as coordinated
+  variation, with per-cell scores, per-gene contributions, and permutation-based significance, natively integrated with the
+  Scanpy/AnnData ecosystem.

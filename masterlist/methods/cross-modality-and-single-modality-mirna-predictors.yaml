@@ -1,0 +1,19 @@
+name: Cross-Modality and Single-Modality miRNA predictors
+category: dry
+summary: Encoder-decoder models predicting microRNA expression from mRNA profiles.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.05.03.652014
+  year: 2025
+  journal: bioRxiv
+  first_author: Ripan RC
+  last_author: Hu H
+  title: Deep learning inference of miRNA expression from bulk and single-cell mRNA expression
+links: {}
+added: '2026-12-11'
+evidence: 'To tackle this obstacle, we introduce two deep learning models: Cross-Modality (CM) and Single-Modality (SM).'

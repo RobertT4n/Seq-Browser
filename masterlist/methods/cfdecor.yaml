@@ -1,0 +1,24 @@
+name: cfDECOR
+category: dry
+summary: Estimates cell-type contributions to cell-free DNA from accessibility profiles.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41598-026-50180-3
+  year: 2026
+  journal: Sci Rep
+  first_author: Mottaghi SS
+  last_author: Mehrmohamadi M
+  pmid: '42036438'
+  pmcid: PMC13376758
+  title: 'cfDECOR: a novel approach for estimating cell type contributions to cfDNA based on chromatin accessibility patterns'
+links: {}
+added: '2026-12-11'
+evidence: This study introduces a novel deconvolution model, cfDECOR, for predicting the contribution of different cell types
+  in cfDNA on the basis of chromatin accessibility profiles obtained from tissue/cell type-specific ATAC-seq (assay for transposase-accessible
+  chromatin using sequencing) data.

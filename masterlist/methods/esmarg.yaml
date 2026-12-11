@@ -1,0 +1,22 @@
+name: ESMARG
+category: dry
+summary: Protein language model identifying and classifying antibiotic resistance genes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2025.09.03.674132
+  year: 2025
+  journal: bioRxiv
+  first_author: Li H
+  last_author: Zhu C
+  title: Large-language-model-based antibiotic resistance gene prediction and resistomes mining in cyanobacterial blooms
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we developed ESMARG, a novel protein language model framework based on ESM1v, for
+  accurate ARG identification, classification, and annotation.

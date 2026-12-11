@@ -1,0 +1,23 @@
+name: RankVar
+category: dry
+summary: Ranks causal variants for rare disease using clinical notes and sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13073-026-01701-2
+  year: 2026
+  journal: Genome Med
+  first_author: Zhang Y
+  last_author: Wang K
+  pmid: '42401968'
+  pmcid: PMC13617915
+  title: 'RankVar: machine learning-based variant ranking and reinterpretation for rare genetic diseases'
+links: {}
+added: '2026-12-11'
+evidence: We developed a machine learning algorithm called RankVar to prioritize causative variants for rare diseases, based
+  on clinical notes and genome/exome sequencing profiles.

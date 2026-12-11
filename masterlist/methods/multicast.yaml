@@ -1,0 +1,25 @@
+name: MultiCAST
+category: wet
+summary: Pooled bacterial screening with CRISPR-associated transposons whose inserted guide serves as the barcode.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+species:
+- microbe
+perturbation:
+- transposon-insertion
+reference:
+  doi: 10.1101/2025.10.31.685825
+  year: 2025
+  journal: bioRxiv
+  first_author: Basta DW
+  last_author: Waldor MK
+  title: Adapting CRISPR-associated transposons for rapid and high-throughput reverse genetics
+links: {}
+added: '2026-12-11'
+evidence: Here, we present MultiCAST, a streamlined platform for rapid and scalable guide RNA-directed transposon insertion
+  in bacteria.

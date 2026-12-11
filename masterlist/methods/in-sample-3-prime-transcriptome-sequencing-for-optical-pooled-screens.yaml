@@ -1,0 +1,29 @@
+name: In-sample 3-prime transcriptome sequencing for optical pooled screens
+category: wet
+summary: Sequences guide RNAs and endogenous 3-prime ends inside fixed cells alongside protein and morphology imaging.
+readouts:
+- rna
+- functional-screen
+- protein
+resolution:
+- single-cell
+- spatial-imaging
+scope: genome-wide
+chemistry:
+- reverse-transcription
+partition_unknown: not stated in the abstract
+species:
+- human
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1101/2025.10.11.681797
+  year: 2025
+  journal: bioRxiv
+  first_author: Honigfort D
+  last_author: Previte M
+  title: Direct In-Sample Sequencing of the 3′ Transcriptome Expands the Capabilities of Optical Pooled Screens
+links: {}
+added: '2026-12-11'
+evidence: We present a platform that directly sequences single guide RNAs and endogenous 3'UTRs in fixed cells while simultaneously
+  measuring protein abundance and cellular morphology.

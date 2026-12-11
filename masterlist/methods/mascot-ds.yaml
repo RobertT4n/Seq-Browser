@@ -1,0 +1,24 @@
+name: MASCOT-DS
+full_name: MASCOT-DataStreams
+category: dry
+summary: BEAST2 package jointly inferring pathogen prevalence and transmission from sequences and surveillance data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.08.21.26361056
+  year: 2026
+  journal: medRxiv
+  first_author: Weidemueller PH
+  last_author: Mueller NF
+  title: MASCOT-DS improves transmission dynamics inference by integrating multiple epidemiological data streams with phylodynamic
+    inference
+links: {}
+added: '2026-12-11'
+evidence: Here we present MASCOT-DataStreams (MASCOT-DS), a BEAST2 software package that extends the structured coalescent
+  model MASCOT to jointly infer prevalence over time and transmission rates between locations from any combination of case
+  counts, wastewater concentrations, seroprevalence surveys, and pathogen phylogenies.

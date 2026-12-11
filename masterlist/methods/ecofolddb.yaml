@@ -1,0 +1,26 @@
+name: EcoFoldDB
+category: dry
+summary: Structure database and pipeline for functional profiling of metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1111/1462-2920.70178
+  year: 2025
+  journal: Environ Microbiol
+  first_author: Ghaly TM
+  last_author: Tetu SG
+  pmid: '40958166'
+  pmcid: PMC12441223
+  title: 'EcoFoldDB: Protein Structure-Guided Functional Profiling of Ecologically Relevant Microbial Traits at the Metagenome
+    Scale'
+links: {}
+added: '2026-12-11'
+evidence: Capitalising on recent breakthroughs in structural bioinformatics, we present EcoFoldDB, a database of protein structures
+  curated for ecologically relevant microbial traits, and its companion pipeline, EcoFoldDB-annotate, which leverages Foldseek
+  with the ProstT5 protein language model for rapid structural homology searching directly from sequence data.
