@@ -1,0 +1,23 @@
+name: oncoanalyser
+category: dry
+summary: Nextflow pipeline wrapping open-source tools for somatic and germline analysis of tumour genomes and transcriptomes
+  across sequencing platforms.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.03.770509
+  year: 2026
+  journal: bioRxiv
+  first_author: Priestley P
+  last_author: Cuppen E
+  title: Integrated open-source tools for comprehensive, platform-agnostic cancer genome analysis with oncoanalyser
+links: {}
+added: '2026-12-11'
+evidence: We describe a suite of interoperating open-source tools, wrapped in the Nextflow oncoanalyser pipeline, for comprehensive
+  tumour DNA and RNA analysis.

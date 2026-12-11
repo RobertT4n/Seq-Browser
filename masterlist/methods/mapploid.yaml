@@ -1,0 +1,21 @@
+name: MapPloid
+category: dry
+summary: Infers ploidy from resequencing data using high-mappability regions and a truncated beta-binomial mixture model.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.64898/2026.12.04.771336
+  year: 2026
+  journal: bioRxiv
+  first_author: Jiao P
+  last_author: Hu Q
+  title: 'MapPloid: efficient ploidy inference from high-mappability genomic regions'
+links: {}
+added: '2026-12-11'
+evidence: We developed MapPloid to infer ploidy by combining high-mappability region se-lection with a truncated beta-binomial
+  mixture model.

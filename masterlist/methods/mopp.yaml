@@ -1,0 +1,27 @@
+name: MOPP
+full_name: Multi-Omics Processing Pipeline
+category: dry
+summary: Coverage-guided denoising of microbial metagenomic, metatranscriptomic and metaribosome profiling data.
+readouts:
+- microbial-composition
+- rna
+- translation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1128/msystems.00584-26
+  year: 2026
+  journal: mSystems
+  first_author: Weng Y
+  last_author: Zengler K
+  pmid: '43152651'
+  title: 'Multi-Omics Processing Pipeline (MOPP): coverage-guided denoising of microbial metagenomic, metatranscriptomic,
+    and metatranslatomic profiles'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present the Multi-Omics Processing Pipeline (MOPP), a modular reference-based workflow that uses matched
+  metagenomic coverage breadth to construct sample-specific reference databases before aligning metatranscriptomic and metatranslatomic
+  reads.

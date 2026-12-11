@@ -1,0 +1,22 @@
+name: EVChat
+category: dry
+summary: Scores ligand-receptor compatibility between extracellular vesicle proteomes and cell types from single-cell atlases.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.08.772438
+  year: 2026
+  journal: bioRxiv
+  first_author: Asiaee A
+  last_author: Pua HH
+  title: Mapping Extracellular Vesicle Communication Across Human Single-Cell Atlases with EVChat
+links: {}
+added: '2026-12-11'
+evidence: We developed EVChat to compute ligand-receptor compatibility scores (Z) between EV proteomes and 656 healthy human
+  and 47 lung-tumor cell types from CELLxGENE using CellChatDB.

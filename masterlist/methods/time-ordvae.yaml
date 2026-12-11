@@ -1,0 +1,20 @@
+name: time-ordVAE
+category: dry
+summary: Variational autoencoder that orders cells in time-course scRNA-seq data while treating sample time labels as ordered
+  but noisy.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.08.772290
+  year: 2026
+  journal: bioRxiv
+  first_author: morgans w
+  last_author: Rattray M
+  title: 'time-ordVAE: improved temporal ordering of cells from single-cell gene expression time course data'
+links: {}
+added: '2026-12-11'
+evidence: 'Results: We present time-ordVAE, which combines ordinal temporal supervision with variational representation learning
+  to bridge these classification and regression formulations and infer continuous cellular time.'

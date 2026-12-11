@@ -1,0 +1,25 @@
+name: GENPAT
+category: dry
+summary: Configurable One Health platform that links pathogen sequences to sample metadata and analysis settings for genomic
+  surveillance.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.12834/vetit.4098.42296.1
+  year: 2026
+  journal: Vet Ital
+  first_author: De Ruvo A
+  last_author: Di Pasquale A
+  pmid: '43156233'
+  title: 'GENPAT: Anatomy of a Cooperative One Health Genomic Surveillance Platform'
+links: {}
+added: '2026-12-11'
+evidence: 'We present this position as a technical manifesto of nine features: an extensible entity-relationship model of
+  samples and analyses; extensible rules; extensible pipelines; traceable and versioned results; role-based authorisation;
+  event-driven automation; harmonisation of sources through mapping; shared or self-hosted deployment; and explicit adapters
+  to other systems.'

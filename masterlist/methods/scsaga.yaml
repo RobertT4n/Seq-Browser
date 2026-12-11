@@ -1,0 +1,25 @@
+name: scSAGA
+full_name: Single-cell Sampled Gromov Wasserstein Alignment
+category: dry
+summary: Memory-efficient Gromov-Wasserstein alignment that integrates scRNA-seq and scATAC-seq at large scale.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag883
+  year: 2026
+  journal: Bioinformatics
+  first_author: Bhattaram S
+  last_author: Aluru S
+  pmid: '43146817'
+  title: 'scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal
+    Single Cell Data'
+links: {}
+added: '2026-12-11'
+evidence: 'Results We present scSAGA (Single-Cell Sampled Gromov-Wasserstein Alignment), a geometry-preserving, scalable and
+  memory-efficient method designed for integration of paired and unpaired scRNA-seq and scATAC-seq datasets. scSAGA combines
+  (i) sparse kNN graph geometry with on-demand geodesic distances, (ii) plan-guided sampled Gromov-Wasserstein optimization,
+  and (iii) a matrix-free joint embedding '

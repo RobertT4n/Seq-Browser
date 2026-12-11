@@ -1,0 +1,20 @@
+name: HERO-ST
+category: dry
+summary: Predicts spatial gene expression from H&E histology with structure-conditioned graph propagation.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.08.772224
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen X
+  last_author: Li M
+  title: 'HERO-ST: structure-conditioned spatial propagation for histology-based prediction of spatial gene expression'
+links: {}
+added: '2026-12-11'
+evidence: We present HERO-ST, an image-to-expression framework combining deep histopathology features, residual graph propagation,
+  a privileged expression teacher, and a local-difference objective.

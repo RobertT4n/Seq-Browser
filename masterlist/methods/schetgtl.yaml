@@ -1,0 +1,21 @@
+name: scHetGTL
+category: dry
+summary: Heterogeneous graph learning that transfers cell type labels from scRNA-seq to scATAC-seq.
+readouts:
+- chromatin-accessibility
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag911
+  year: 2026
+  journal: Bioinformatics
+  first_author: Guo Z
+  last_author: Yu Z
+  pmid: '43155423'
+  title: Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL
+links: {}
+added: '2026-12-11'
+evidence: Results We present scHetGTL, a relation-aware heterogeneous graph learning framework for cell-type label transfer
+  from scRNA-seq to scATAC-seq.

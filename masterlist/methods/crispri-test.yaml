@@ -1,0 +1,30 @@
+name: CRISPRi-TEST
+full_name: CRISPRi Target Efficacy and Specificity Testing
+category: wet
+summary: Pooled reporter assay with guide-specific RNA barcodes that measures on-target knockdown and seed-matched off-target
+  repression for many CRISPRi guides.
+readouts:
+- functional-screen
+- rna
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+species:
+- microbe
+perturbation:
+- crispr-interference
+- reporter-assay
+reference:
+  doi: 10.64898/2026.12.07.771941
+  year: 2026
+  journal: bioRxiv
+  first_author: Xue JR
+  last_author: LI GW
+  title: 'CRISPRi-TEST: A Platform for Systematic Evaluation of sgRNA Efficacy and Off-Target Repression for CRISPRi'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CRISPRi-TEST (CRISPRi Target Efficacy and Specificity Testing), a high-throughput pooled platform
+  for systematically quantifying both on-target RNA knockdown and off-target repression across ~10 sgRNAs.

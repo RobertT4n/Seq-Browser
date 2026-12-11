@@ -1,0 +1,22 @@
+name: Power-TRACE
+full_name: Transcriptomic Reconstruction of Ancestry from Covariance Eigenvectors
+category: dry
+summary: Infers coarse cell division lineages from a single scRNA-seq snapshot using the eigenspectrum of the cell covariance
+  matrix.
+readouts:
+- rna
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.05.771560
+  year: 2026
+  journal: bioRxiv
+  first_author: Ghosh S
+  last_author: Chakrabarti S
+  title: Heritable memory genes allow reconstructing cell-division lineages from a single snapshot scRNA-seq dataset
+links: {}
+added: '2026-12-11'
+evidence: Building on these results, we develop Power-TRACE (Transcriptomic Reconstruction of Ancestry from Covariance Eigenvectors),
+  an algorithm to infer lineage relationships directly from scRNA-seq data.

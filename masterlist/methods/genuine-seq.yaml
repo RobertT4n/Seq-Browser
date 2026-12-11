@@ -1,0 +1,29 @@
+name: Genuine-Seq
+full_name: Genome-wide unbiased identification of nuclease effects by sequencing
+category: wet
+summary: Bait-independent method that detects CRISPR-induced indels and maps spatial proximity between double-strand breaks
+  to find genome-wide rearrangements.
+readouts:
+- genome-sequence
+- 3d-genome
+- dna-damage
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- proximity-ligation
+species:
+- human
+- mouse
+reference:
+  doi: 10.1038/s41594-026-01928-y
+  year: 2026
+  journal: Nat Struct Mol Biol
+  first_author: Han W
+  last_author: Bao J
+  pmid: '43149751'
+  title: Genuine-Seq enables high-resolution mapping of CRISPR-Cas-induced chromosome-wide DNA rearrangements
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce genome-wide unbiased identification of nuclease effects by sequencing (Genuine-Seq), a method
+  for the detection of short-range indels and mapping concurrent double-strand break spatial proximity.

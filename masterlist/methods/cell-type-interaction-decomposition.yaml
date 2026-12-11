@@ -1,0 +1,21 @@
+name: Cell type Interaction Decomposition
+category: dry
+summary: Splits bulk gene co-expression into cell type abundance, co-regulation and recruitment-like components using single-cell
+  guided deconvolution.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.04.771454
+  year: 2026
+  journal: bioRxiv
+  first_author: Song W
+  last_author: Song W
+  title: Cell type Interaction Decomposition resolves bulk gene co-expression into cell type abundance and co-regulation
+links: {}
+added: '2026-12-11'
+evidence: Here we present Cell type Interaction Decomposition (CID), which takes the output of single-cell-guided deconvolution
+  and splits the bulk covariance of each gene pair exactly into a cell type by cell type matrix, and each entry into abundance,
+  co-regulation and recruitment-like components with studentized tests.

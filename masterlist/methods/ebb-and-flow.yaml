@@ -1,0 +1,21 @@
+name: EBB&Flow
+category: dry
+summary: Self-supervised flow-matching method that assigns transcripts to cells in imaging-based spatial transcriptomics.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial-imaging
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.04.771369
+  year: 2026
+  journal: bioRxiv
+  first_author: Tosh C
+  last_author: Tansey W
+  title: Flow matching-based transcript assignment with EBB&Flow
+links: {}
+added: '2026-12-11'
+evidence: We introduce EBB&Flow, a self-supervised approach that treats transcript assignment as a continuous transport problem
+  and learns a flow matching model to map transcripts to their correct cell of origin, even if that cell was not captured
+  in the original segmentation.

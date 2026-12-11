@@ -1,0 +1,22 @@
+name: PertOmni
+category: dry
+summary: Contrastive multimodal representation model that aligns transcriptomes with embeddings of genetic and chemical perturbations.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag915
+  year: 2026
+  journal: Bioinformatics
+  first_author: Long W
+  last_author: Zhao H
+  pmid: '43146796'
+  title: Learning Perturbation Effects Through Contrastive Alignment of Multimodal Biological Embeddings
+links: {}
+added: '2026-12-11'
+evidence: Results We introduce PertOmni, a CLIP-style multimodal representation-learning framework that aligns transcriptomic
+  perturbation signatures with text-derived embeddings of curated genes and compound descriptions, as well as image-derived
+  embeddings from Cell Painting images.

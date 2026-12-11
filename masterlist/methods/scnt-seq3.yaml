@@ -1,0 +1,34 @@
+name: scNT-seq3
+full_name: Single-cell new transcript sequencing 3 and scMultiome NT-seq
+category: wet
+summary: Recodes 4-thiouridine-labeled RNA inside intact cells or nuclei before droplet capture to profile new and old RNA,
+  with a multiome version that adds chromatin accessibility from the same nucleus.
+readouts:
+- nascent-rna
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- droplet-microfluidics
+- reverse-transcription
+species:
+- human
+- mouse
+variant_of:
+- scnt-seq
+reference:
+  doi: 10.64898/2026.12.07.771871
+  year: 2026
+  journal: bioRxiv
+  first_author: Gao W
+  last_author: Wu H
+  title: Scalable time-resolved single-cell multiomics simultaneously profiles chromatin state, newly synthesized and steady-state
+    transcriptomes
+links: {}
+added: '2026-12-11'
+evidence: Here we developed a mild, enrichment-free in situ reaction that chemically recodes 4-thiouridine (4sU)-labeled RNA
+  within intact cells or nuclei prior to single-cell capture, enabling seamless integration with widely adopted commercial
+  droplet platforms without altering downstream library construction.

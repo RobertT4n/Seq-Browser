@@ -1,0 +1,24 @@
+name: GeMSort
+full_name: Germline and somatic mutation sorting
+category: dry
+summary: Algorithm that separates presumed germline pathogenic variants from somatic ones in liquid biopsy genomic profiling.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1158/1078-0432.ccr-26-2417
+  year: 2026
+  journal: Clin Cancer Res
+  first_author: Oda S
+  last_author: Hirata M
+  pmid: '43147084'
+  title: 'GeMSort: Algorithm for Detecting Germline Pathogenic Variants in Liquid Genomic Profiling-Insights from C-CAT Database'
+links: {}
+added: '2026-12-11'
+evidence: This study aimed to establish and evaluate "germline and somatic mutation sorting (GeMSort)," a novel sorting algorithm
+  incorporating variant allele frequency (VAF), increased somatic fraction (ISF), and gene characteristics to extract presumed
+  GPVs (PGPV).

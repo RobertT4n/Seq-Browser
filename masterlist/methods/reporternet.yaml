@@ -1,0 +1,23 @@
+name: ReporterNet
+category: dry
+summary: Interpretable neural network that finds the sequence features behind differences between MPRA and STARR-seq reporter
+  assay designs.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.09.772770
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen Z
+  last_author: Kundaje A
+  title: ReporterNet reveals sequence features underlying reporter assay differences and regulatory variant effects
+links: {}
+added: '2026-12-11'
+evidence: 'We developed ReporterNet, an interpretable convolutional neural network, to identify the sequence features underlying
+  these differences across four K562 datasets: episomal massively parallel reporter assay (MPRA), lentiviral MPRA, whole-genome
+  self-transcribing active regulatory region sequencing (STARR-seq), and ATAC-STARR-seq.'

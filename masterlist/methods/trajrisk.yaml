@@ -1,0 +1,22 @@
+name: TrajRisk
+category: dry
+summary: Graph neural network over transition graphs between sampling times that scores where a cell sits along an injury
+  and recovery trajectory.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- mouse
+reference:
+  doi: 10.64898/2026.12.08.772281
+  year: 2026
+  journal: bioRxiv
+  first_author: Igwezeke FO
+  last_author: Onyeto CA
+  title: Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics
+links: {}
+added: '2026-12-11'
+evidence: We developed TrajRisk to learn directed transition graphs between successive sampling times and integrate gene expression
+  across these graphs with a multiscale graph neural network.

@@ -1,0 +1,24 @@
+name: scDeepVariant
+category: dry
+summary: Population-informed deep learning caller for germline variants from single-cell RNA-seq.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/nargab/lqag134
+  year: 2026
+  journal: NAR Genom Bioinform
+  first_author: Buralkin I
+  last_author: Park J
+  pmid: '43156938'
+  title: 'scDeepVariant: a population-informed deep learning framework for germline variant calling in single-cell RNA sequencing
+    data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scDeepVariant (scDV), a deep learning-based framework adapted from DeepVariant and trained on
+  paired whole-genome sequencing and single-nucleus RNA sequencing data.

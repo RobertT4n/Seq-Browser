@@ -1,0 +1,25 @@
+name: MuSpec
+category: dry
+summary: Unsupervised multi-scale encoder of spatial niches, benchmarked on tuberculosis granulomas.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s12967-026-09276-7
+  year: 2026
+  journal: J Transl Med
+  first_author: Gou Y
+  last_author: Li Q
+  pmid: '43167860'
+  title: 'MuSpec: an unsupervised multi-scale spatial-niche encoder recovers conserved granuloma niches and generates computational
+    host-directed repurposing hypotheses in human pulmonary tuberculosis. '
+links: {}
+added: '2026-12-11'
+evidence: 'We assembled MuSpec, an unsupervised multi-scale spatial-niche encoder, and applied it to two single-cell-resolution
+  Stereo-seq slides from human TB lung: B1 (pulmonary granuloma; Y40012NC13; 36,382 cells) and P1 (peri-lesional lung; Y40012LA11;
+  51,834 cells).'

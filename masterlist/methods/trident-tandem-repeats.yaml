@@ -1,0 +1,27 @@
+name: TRIDENT (tandem repeats)
+category: dry
+summary: Profile hidden Markov model tool that genotypes multi-motif tandem repeats on individual long reads without assuming
+  ploidy.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.64898/2026.12.07.772033
+  year: 2026
+  journal: bioRxiv
+  first_author: Ortigas-Vasquez AL
+  last_author: Szpara ML
+  title: Single-molecule tandem repeat profiling with TRIDENT reveals inverted-repeat asymmetry and within-sample diversity
+    in complete HSV-1 genomes
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we developed TRIDENT, a profile hidden Markov model-based tool that deconvolutes multi-motif
+  repeat architectures across thousands of individual reads and reconstructs within-sample repeat population structures without
+  assumptions of ploidy.

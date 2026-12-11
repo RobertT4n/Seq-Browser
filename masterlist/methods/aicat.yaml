@@ -1,0 +1,22 @@
+name: AICAT
+full_name: AI-based Cell-type Annotation Tool
+category: dry
+summary: Guides a large language model through staged expert decisions to annotate cell types from marker genes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.34133/csbj.0299
+  journal: Comput Struct Biotechnol J
+  first_author: Gan D
+  last_author: Li J
+  pmcid: PMC13845128
+  title: 'AICAT: An Artificial Intelligence Tool for Hierarchical Cell-Type Annotation'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present AICAT (AI-based Cell-type Annotation Tool), a multistep framework that guides ChatGPT through the
+  staged decisions of expert annotators-decomposing annotation into lineage, cell-type, and functional-state decisions; adding
+  marker evidence when the model is not confident; and refining related clusters-and returns each decision together with the
+  marker genes it relied on.
