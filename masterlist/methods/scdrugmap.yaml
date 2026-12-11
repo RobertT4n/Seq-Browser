@@ -1,0 +1,25 @@
+name: scDrugMap
+category: dry
+summary: Toolkit and web server benchmarking single-cell foundation models and language models for drug response prediction.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-025-67481-2
+  year: 2025
+  journal: Nat Commun
+  first_author: Wang Q
+  last_author: Song Q
+  pmid: '41381537'
+  pmcid: PMC12820318
+  title: 'scDrugMap: benchmarking large foundation models for drug response prediction'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scDrugMap, a unified framework featuring both Python toolkits and an interactive web server for
+  benchmarking and predicting drug responses with state-of-the-art foundation models. scDrugMap evaluates eight single-cell
+  foundation models and two large language models across 495,000 cells from 60 datasets, spanning diverse tissues, drugs,
+  cancer types, and treatment conditions.

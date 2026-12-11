@@ -1,0 +1,22 @@
+name: FuncPred-OG
+category: dry
+summary: Maps query enzymes to orthologous groups and characterised enzymes for functional prediction of plant BAHD acyltransferases.
+readouts:
+- protein
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.64898/2026.06.09.730906
+  year: 2026
+  journal: bioRxiv
+  first_author: Smith NSS
+  last_author: Moghe GD
+  title: Systematic functional annotation of thousands of BAHD acyltransferases in plant genomes using Protein Language Model
+    and phylogenomic tools
+links: {}
+added: '2026-12-11'
+evidence: We further developed FuncPred-OG, which maps queries to orthologous groups and previously characterized enzymes
+  in FuncZymeDB-BAHD, returning hits with high evidence provenance.

@@ -1,0 +1,23 @@
+name: TraMA
+full_name: Transcriptomic Mortality-risk Age
+category: dry
+summary: Transcriptomic aging measure from RNA-seq trained with elastic net Cox regression to predict mortality hazard.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2024.12.04.24318517
+  year: 2024
+  journal: medRxiv
+  first_author: Klopack ET
+  last_author: Crimmins EM
+  title: 'Development of a novel transcriptomic measure of aging: Transcriptomic Mortality-risk Age (TraMA)'
+links: {}
+added: '2026-12-11'
+evidence: We developed and validated a transcriptomic (RNA-based) aging measure we call Transcriptomic Mortality-risk Age
+  (TraMA) using RNA-seq data from the 2016 Health and Retirement Study using elastic net Cox regression analyses to predict
+  4-year mortality hazard.

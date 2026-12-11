@@ -1,0 +1,22 @@
+name: EpiClass (IHEC metadata)
+category: dry
+summary: Machine learning classifiers predicting metadata of public epigenomic datasets trained on the IHEC EpiATLAS collection.
+readouts:
+- histone-modification
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.09.04.670545
+  year: 2025
+  journal: bioRxiv
+  first_author: Raby J
+  last_author: Jacques P
+  title: Leveraging a large harmonized epigenomic data collection for metadata prediction to validate and augment over 350,000
+    public epigenomic datasets
+links: {}
+added: '2026-12-11'
+evidence: There are currently no automated approaches to validate or correct missing or inaccurate information listed in databases.

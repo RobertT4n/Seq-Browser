@@ -1,0 +1,21 @@
+name: OncoGenRAG
+category: dry
+summary: Fine-tuned BioBERT classifier with entity-aware retrieval over a curated knowledge base for oncology variant interpretation.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.08.20.746121
+  year: 2026
+  journal: bioRxiv
+  first_author: Arif A
+  last_author: Filho JVdS
+  title: 'OncoGenRAG: Evidence-Grounded Retrieval and BioBERT Classification for Precision Oncology Variant Interpretation'
+links: {}
+added: '2026-12-11'
+evidence: We developed OncoGenRAG, a research framework that combines a parameter-efficiently fine-tuned BioBERT classifier
+  with an entity-aware retrieval system over a curated, multi-source oncology knowledge base.
