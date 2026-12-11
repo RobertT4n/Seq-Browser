@@ -1,0 +1,23 @@
+name: GANBase
+category: dry
+summary: Adversarially trained model for Nanopore adaptive sampling using only reference genomes.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-026-73785-8
+  year: 2026
+  journal: Nat Commun
+  first_author: Zhang Y
+  last_author: Ren Z
+  pmid: '42230586'
+  pmcid: PMC13392250
+  title: Genome-guided generative adversarial learning enables nanopore adaptive sequencing
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed GANBase, a genome-guided generative adversarial learning framework, which is trained
+  exclusively on reference sequences and incorporates a Monte Carlo Tree Search-based Rollout strategy for model training.

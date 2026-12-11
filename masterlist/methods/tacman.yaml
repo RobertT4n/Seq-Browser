@@ -1,0 +1,24 @@
+name: TACMAN
+full_name: Transformer-based alignment of cross-species metapath aggregation network
+category: dry
+summary: Graph neural network and transformer that integrates single-cell RNA-seq across species.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2026.101469
+  year: 2026
+  journal: Cell Rep Methods
+  first_author: Li C
+  last_author: Ruan H
+  pmid: '42235513'
+  pmcid: PMC13390003
+  title: Cross-species integration of single-cell data reveals conserved pathology-associated cell populations across animal
+    models and human samples
+links: {}
+added: '2026-12-11'
+evidence: We present TACMAN (transformer-based alignment of cross-species metapath aggregation network), a computational framework
+  for cross-species scRNA-seq integration that combines a metapath-based heterogeneous graph neural network with an encoder-only
+  transformer.

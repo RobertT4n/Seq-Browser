@@ -1,0 +1,21 @@
+name: HELIX
+category: dry
+summary: Predicts context-specific splicing and isoform usage from pre-mRNA sequence and RNA-binding protein expression.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s43588-026-00988-w
+  year: 2026
+  journal: Nat Comput Sci
+  first_author: Zhou Z
+  last_author: Gao Y
+  pmid: '42156927'
+  title: 'HELIX: a scalable model for predicting context-dependent regulation of RNA splicing and isoform usage'
+links: {}
+added: '2026-12-11'
+evidence: Here, to address this, we developed HELIX, a hierarchical deep learning framework that integrates pre-mRNA sequence
+  and RNA-binding protein expression profiles to predict tissue- and condition-specific splicing patterns and transcript isoform
+  usage simultaneously.

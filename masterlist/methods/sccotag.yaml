@@ -1,0 +1,23 @@
+name: scCotag
+category: dry
+summary: Diagonal integration of unpaired single-cell omics using prior-informed co-optimal transport.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.11.693589
+  year: 2025
+  journal: bioRxiv
+  first_author: Li Y
+  last_author: Yin Z
+  title: 'scCotag: Diagonal integration of single-cell multi-omics data via prior-informed co-optimal transport and regularized
+    barycentric mapping'
+links: {}
+added: '2026-12-11'
+evidence: In this work, we introduce scCotag, a co-optimal transport (COOT)-based deep learning frame-work for diagonal integration
+  of single-cell multi-omics data, to address these limitations. scCotag first infers cell alignment and feature correspondence
+  with prior-informed COOT in an iterative manner, and then leverages the resulting transport plans to jointly learn cell
+  and feature embeddings via regul

@@ -1,0 +1,22 @@
+name: LongHap
+category: dry
+summary: Read-based phasing of long reads that combines sequence variants with 5-methylcytosine information.
+readouts:
+- genome-sequence
+- dna-5mc
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.03.11.710820
+  year: 2026
+  journal: bioRxiv
+  first_author: Pfennig A
+  last_author: Akey JM
+  title: Methylation-aware long-read phasing significantly improves genome-wide haplotype reconstruction
+links: {}
+added: '2026-12-11'
+evidence: Here, we present LongHap, a read-based phasing method that integrates sequence and 5-methylcytosine (5mC) information
+  in a unified probabilistic framework.

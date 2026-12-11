@@ -1,0 +1,23 @@
+name: LogicSR
+category: dry
+summary: Infers gene regulatory networks as Boolean logic equations found by prior-guided symbolic regression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf621
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Zhang D
+  last_author: Gao R
+  pmid: '41269283'
+  pmcid: PMC12636526
+  title: 'LogicSR: prior-guided symbolic regression for gene regulatory network inference from single-cell transcriptomics
+    data'
+links: {}
+added: '2026-12-11'
+evidence: In this work, we introduce LogicSR, a computational framework that reconstructs gene regulatory networks from single-cell
+  gene expression data with high accuracy by integrating the mechanistic interpretability of Boolean logical models with the
+  equation-discovery capabilities of symbolic regression.

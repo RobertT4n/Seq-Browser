@@ -1,0 +1,23 @@
+name: IsoDiffR
+category: dry
+summary: Finds isoforms whose cell-type expression differs from their gene or major isoform in long-read single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1093/bioinformatics/btaf664
+  year: 2026
+  journal: Bioinformatics
+  first_author: Chen H
+  last_author: Shi ZX
+  pmid: '41400872'
+  pmcid: PMC12822774
+  title: Analyzing cell-type-specific isoform expression using IsoDiffR and long-read single-cell RNA sequencing
+links: {}
+added: '2026-12-11'
+evidence: Results Here, we present IsoDiffR, a robust tool designed to identify RNA isoforms with expression patterns that
+  differ from their corresponding genes or major isoforms across cell types, enabling both pairwise and multicell-type comparisons.

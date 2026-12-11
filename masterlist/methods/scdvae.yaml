@@ -1,0 +1,21 @@
+name: scDVAE
+category: dry
+summary: Variational autoencoder with disentangled latent factors for single-cell clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbbio.2025.3599194
+  year: 2025
+  journal: IEEE Trans Comput Biol Bioinform
+  first_author: Zou X
+  last_author: Wang S
+  pmid: '40811173'
+  title: scDVAE:Single-Cell Data Clustering Based on Variational Autoencoder With Disentangled Latent Representations
+links: {}
+added: '2026-12-11'
+evidence: Building on the proven success of deep generative models in learning meaningful representations from low-dimensional
+  latent spaces, we introduce scDVAE, a novel deep generative approach that leverages a variational autoencoder with disentangled
+  latent representations for single-cell clustering.

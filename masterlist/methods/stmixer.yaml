@@ -1,0 +1,25 @@
+name: stMixer
+category: dry
+summary: Mosaic integration and label transfer across histology and spatial multi-omics.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1002/advs.75905
+  year: 2026
+  journal: Adv Sci (Weinh)
+  first_author: Yang Q
+  last_author: Zuo C
+  pmid: '42227963'
+  pmcid: PMC13336725
+  title: stMixer for Scalable Mosaic Integration and Label Transfer in Spatial Histology and Multi-Omics
+links: {}
+added: '2026-12-11'
+evidence: Here, we present stMixer, an unsupervised framework that (i) employs self-looped cross-attention to jointly encode
+  histological, molecular, and spatial features; (ii) implements a multi-modal metric learning module to achieve biologically
+  coherent integration across sections; and (iii) uses a graph-guided, cluster-level voting algorithm to enable anatomically
+  faithful label propagation.

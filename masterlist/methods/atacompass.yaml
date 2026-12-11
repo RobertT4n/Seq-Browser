@@ -1,0 +1,21 @@
+name: ATACompass
+category: dry
+summary: Annotates single-cell ATAC-seq across species from peak sequences using a DNA foundation model.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2026.101460
+  year: 2026
+  journal: Cell Rep Methods
+  first_author: Jiang J
+  last_author: Feng G
+  pmid: '42167226'
+  pmcid: PMC13390006
+  title: ATACompass enables cross-species cell identity mapping for scATAC-seq without gene annotations
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we present ATACompass, a sequence-based framework for cell annotation that directly
+  encodes chromatin accessibility peak sequences using the DNA foundation model HyenaDNA and large language models.

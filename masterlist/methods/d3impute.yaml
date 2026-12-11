@@ -1,0 +1,24 @@
+name: D3Impute
+category: dry
+summary: Dropout-aware imputation using bulk-guided discrimination and density-guided filling.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013744
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Huang S
+  last_author: Zhu Y
+  pmid: '41325426'
+  pmcid: PMC12668564
+  title: 'D3Impute: Dropout-aware discrimination, distribution-aware modeling, and density-guide imputation for scRNA-seq
+    data'
+links: {}
+added: '2026-12-11'
+evidence: 'To overcome this, we introduce D3Impute, a discriminative imputation framework built on three key innovations:
+  (1) a distribution-aware normalization step that adapts to dataset-specific characteristics while preserving meaningful
+  biological variation; (2) a dual-network discriminator that uses bulk RNA-seq data as a biological reference to accurately
+  identify non-biological zeros while retaining '

@@ -1,0 +1,19 @@
+name: SPARE
+category: dry
+summary: Auditable imputation that records which single-cell zeros are edited or protected.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.02.729664
+  year: 2026
+  journal: bioRxiv
+  first_author: Hernández-Galaz S
+  last_author: Martin AJ
+  title: Auditable recovery of single-cell RNA-seq zeros with SPARE
+links: {}
+added: '2026-12-11'
+evidence: We introduce SPARE, a partition-aware framework that audits the imputation process by cataloging observed zeros
+  as edited, unchanged, or marker-vetoed prior to sequence reconstruction.

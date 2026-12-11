@@ -1,0 +1,19 @@
+name: SoftHybrid
+category: dry
+summary: Imputation weighting random and not-random missingness in single-cell proteomics.
+readouts:
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.13.699212
+  year: 2026
+  journal: bioRxiv
+  first_author: Shi Y
+  last_author: Fischer R
+  title: 'SoftHybrid: A Hybrid Imputation Algorithm Optimised for Single-Cell Proteomics Data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce SoftHybrid, a data-driven imputation framework that jointly models missingness and protein abundance
+  to estimate the probability of MNAR, enabling continuous weighting between MAR- and MNAR-oriented strategies.

@@ -1,0 +1,22 @@
+name: scDIFF
+category: dry
+summary: Diffusive transformer annotating single-cell ATAC-seq using bulk genomic and epigenomic information.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf597
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Wang HY
+  last_author: Du PF
+  pmid: '41236480'
+  pmcid: PMC12616849
+  title: 'scDIFF: automatic cell type annotation using scATAC-seq data by incorporating bulk-level genomic and epigenomic
+    information in a deep diffusive transformer'
+links: {}
+added: '2026-12-11'
+evidence: We present scDIFF, a diffusive transformer-based method that integrates bulk-level genomic and epigenomic information
+  with scATAC-seq data to annotate cell types without creating artificial gene activity matrix.

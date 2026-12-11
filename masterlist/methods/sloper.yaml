@@ -1,0 +1,20 @@
+name: SLOPER
+full_name: Score-based learning of Poisson-modeled expression rates
+category: dry
+summary: Learns spatial expression gradients by modelling transcripts as a Poisson point process fitted with score matching.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.24.690257
+  year: 2025
+  journal: bioRxiv
+  first_author: Wang A
+  last_author: Younes L
+  title: Mapping spatial gradients in spatial transcriptomics data with score matching
+links: {}
+added: '2026-12-11'
+evidence: We introduce SLOPER (for Score-based Learning Of Poisson-modeled Expression Rates), a generative model for learning
+  spatial gradients (vector fields) from ST data.

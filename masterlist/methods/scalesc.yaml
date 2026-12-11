@@ -1,0 +1,19 @@
+name: ScaleSC
+category: dry
+summary: GPU-accelerated single-cell RNA-seq processing pipeline that scales beyond what standard tools handle.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.01.28.635256
+  year: 2025
+  journal: bioRxiv
+  first_author: Hu W
+  last_author: Zhang B
+  title: 'ScaleSC: A superfast and scalable single cell RNA-seq data analysis pipeline powered by GPU'
+links: {}
+added: '2026-12-11'
+evidence: Leveraging advancements in GPU computing ecosystems, such as CuPy, and building on Scanpy and rapids-singlecell
+  package, we developed ScaleSC, a GPU-accelerated solution for single-cell data processing.

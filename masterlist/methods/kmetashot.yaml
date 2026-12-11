@@ -1,0 +1,23 @@
+name: kMetaShot
+category: dry
+summary: Fast k-mer and minimizer classifier assigning taxonomy to metagenome-assembled genomes.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/bib/bbae680
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Defazio G
+  last_author: Fosso B
+  pmid: '39749666'
+  pmcid: PMC11695915
+  title: 'kMetaShot: a fast and reliable taxonomy classifier for metagenome-assembled genomes'
+links: {}
+added: '2026-12-11'
+evidence: With the aim of deploying an effective tool for fast and reliable MAG taxonomic classification, we present here
+  kMetaShot, a taxonomy classifier based on k-mer/minimizer counting.

@@ -1,0 +1,23 @@
+name: upsML
+category: dry
+summary: Classifier assigning upstream groups to Plasmodium falciparum var genes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1371/journal.pone.0344557
+  year: 2026
+  journal: PLoS One
+  first_author: Pangilinan EA
+  last_author: Otto TD
+  pmid: '41990100'
+  pmcid: PMC13086428
+  title: 'upsML: A high-accuracy machine learning classifier for predicting Plasmodium falciparum var gene upstream groups'
+links: {}
+added: '2026-12-11'
+evidence: We developed upsML, a machine-learning-based classifier trained on 2,530 curated var genes, to accurately assign
+  upstream groups based on sequence features from different partial gene regions.

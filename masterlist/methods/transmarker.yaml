@@ -1,0 +1,23 @@
+name: TransMarker
+category: dry
+summary: Finds genes that change regulatory role during disease progression by cross-state graph alignment.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013743
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Keikha F
+  last_author: Liu ZP
+  pmid: '41284725'
+  pmcid: PMC12668635
+  title: 'TransMarker: Unveiling dynamic network biomarkers in cancer progression through cross-state graph alignment and
+    optimal transport'
+links: {}
+added: '2026-12-11'
+evidence: In this study, we introduce TransMarker, a framework designed to detect genes with regulatory role transitions,
+  those with meaningful shifts in regulatory roles during disease progression, as dynamic biomarkers via cross-state alignment
+  of multi-state single-cell data.

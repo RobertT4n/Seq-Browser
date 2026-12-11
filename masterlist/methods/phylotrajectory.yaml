@@ -1,0 +1,20 @@
+name: PhyloTrajectory
+category: dry
+summary: Infers T cell differentiation trees by modelling clonotype frequency evolution alongside single-cell RNA-seq.
+readouts:
+- immune-repertoire
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.29.735205
+  year: 2026
+  journal: bioRxiv
+  first_author: Guryleva M
+  last_author: Murrell B
+  title: Inferring differentiation trajectories from T cell clonotype distributions
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce PhyloTrajectory, a framework that leverages TCR-based clonotype frequencies together with scRNA-seq
+  to infer T cell differentiation dynamics.

@@ -1,0 +1,23 @@
+name: GFvoter
+category: dry
+summary: Finds gene fusions in long-read transcriptomes by voting across aligners, fusion callers and a scoring function.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1186/s12864-025-11866-6
+  year: 2025
+  journal: BMC Genomics
+  first_author: Zhao X
+  last_author: Yu T
+  pmid: '40676509'
+  pmcid: PMC12269178
+  title: Gene fusion detection in long-read transcriptome sequencing data with GFvoter
+links: {}
+added: '2026-12-11'
+evidence: In this research, we have developed GFvoter, a novel method that employs a multivoting strategy to identify gene
+  fusions from long-read transcriptome sequencing data.

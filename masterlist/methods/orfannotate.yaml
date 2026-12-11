@@ -1,0 +1,21 @@
+name: ORFannotate
+category: dry
+summary: Command-line tool adding exon-aware coding sequence annotation to transcriptome assemblies.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag082
+  year: 2026
+  journal: Bioinformatics
+  first_author: García-Ruiz S
+  last_author: Gustavsson EK
+  pmid: '41702377'
+  pmcid: PMC12960903
+  title: 'ORFannotate: reproducible coding sequence annotation of transcriptome assemblies'
+links: {}
+added: '2026-12-11'
+evidence: We present ORFannotate, a lightweight, GTF-native Python command-line tool that predicts ORFs from transcript annotations
+  and reinserts precise, exon-aware CDS and UTR features into the original GTF/GFF file.

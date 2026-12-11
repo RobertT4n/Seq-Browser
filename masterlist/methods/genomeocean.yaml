@@ -1,0 +1,23 @@
+name: GenomeOcean
+category: dry
+summary: Generative genome model trained on large environmental metagenome assemblies.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2025.01.30.635558
+  year: 2025
+  journal: bioRxiv
+  first_author: Wu W
+  last_author: Wang Z
+  title: Uncovering the Genomic Manifold via Scalable Learning from the Global Microbiome
+links: {}
+added: '2026-12-11'
+evidence: To investigate this underexplored Genomic Manifold Hypothesis using scalable, data-driven evidence, we developed
+  GenomeOcean, a 4-billion-parameter generative model trained on 219 TB of diverse, co-assembled global environmental metagenomic
+  data using an optimized transformer.

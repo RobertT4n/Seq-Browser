@@ -1,0 +1,22 @@
+name: GeMoSeq
+category: dry
+summary: Reconstructs transcripts and coding sequences from RNA-seq by candidate enumeration and likelihood quantification.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkag091
+  year: 2026
+  journal: Nucleic Acids Res
+  first_author: Grau J
+  last_author: Keilwagen J
+  pmid: '41700087'
+  pmcid: PMC12910111
+  title: Improved reconstruction of transcripts and coding sequences from RNA-seq data
+links: {}
+added: '2026-12-11'
+evidence: We present GeMoSeq, a novel approach for transcript reconstruction from RNA-seq data that combines combinatorial
+  enumeration of candidate transcripts with heuristics for splitting candidate transcripts into regions of contiguous coverage
+  and subsequent likelihood-based quantification.

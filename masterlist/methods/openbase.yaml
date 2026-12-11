@@ -1,0 +1,23 @@
+name: OpenBase
+category: dry
+summary: Framework for training-data generation and models detecting non-canonical DNA bases with Nanopore sequencing.
+readouts:
+- dna-methylation
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.05.13.724850
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhong Z
+  last_author: Luo G
+  title: 'OpenBase: a universal framework for high-accuracy single-molecule detection of diverse non-canonical DNA bases using
+    nanopore sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Here we present OpenBase, an open and universal framework that standardizes training-data generation and deep learning
+  based-modeling for single-molecule identification of diverse non-canonical DNA bases.

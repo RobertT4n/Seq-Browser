@@ -1,0 +1,20 @@
+name: RefCM
+full_name: Reference Cluster Mapping
+category: dry
+summary: Annotates single-cell clusters against reference datasets using optimal transport and integer programming.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.11.30.626130
+  year: 2024
+  journal: bioRxiv
+  first_author: Galanti V
+  last_author: Blumberg AJ
+  title: Automated Cell Type Annotation with Reference Cluster Mapping
+links: {}
+added: '2026-12-11'
+evidence: We introduce RefCM, a novel computational method that combines optimal transport and integer programming to enhance
+  the annotation of scRNA clusters using established reference datasets.

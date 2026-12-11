@@ -1,0 +1,23 @@
+name: scMultiomeGRN
+category: dry
+summary: Deep learning inference of cell-specific transcription factor networks from single-cell multiome data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkaf138
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Xu J
+  last_author: Cheng F
+  pmid: '40037709'
+  pmcid: PMC11879466
+  title: Deep learning-based cell-specific gene regulatory networks inferred from single-cell multiome data
+links: {}
+added: '2026-12-11'
+evidence: In this study, we developed scMultiomeGRN, a deep learning framework to infer transcription factor (TF) regulatory
+  networks via unique integration of single-cell genomic (single-cell RNA sequencing) and epigenomic (single-cell ATAC sequencing)
+  data.

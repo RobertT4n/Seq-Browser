@@ -1,0 +1,25 @@
+name: iDeepB
+category: dry
+summary: Predicts base-resolution protein binding on RNA using sequence and cell-line expression.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/nar/gkaf748
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Liu X
+  last_author: Pan X
+  pmid: '40794872'
+  pmcid: PMC12341914
+  title: Base-resolution binding profile prediction of proteins on RNAs with deep learning
+links: {}
+added: '2026-12-11'
+evidence: Therefore, this study proposes a novel deep learning-based method, iDeepB, designed to predict the proteins binding
+  profile on RNAs at base resolution by integrating cell-line-specific gene expression profiles. iDeepB first constructs expression-aware
+  benchmark datasets based on cell-specific RNA-seq and eCLIP-seq data, which is used to train a hybrid deep network with
+  multi-head attention, enabli

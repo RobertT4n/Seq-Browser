@@ -1,0 +1,22 @@
+name: DenMark
+full_name: Density-dependent Marked point process framework
+category: dry
+summary: Bayesian marked point process model that finds genes correlated with local cell density.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.02.713482
+  year: 2026
+  journal: bioRxiv
+  first_author: Xu M
+  last_author: Zhang Q
+  title: 'DenMark: A Bayesian Hierarchical Model for Identifying Cell-Density Correlated Genes from Spatial Transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present DenMark (Density-dependent Marked point process framework), a unified statistical framework that
+  jointly models local cell locations and gene expression in single-cell-resolution ST data, enabling identification of density-correlated
+  genes while naturally providing uncertainty quantification.

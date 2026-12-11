@@ -1,0 +1,21 @@
+name: ELLIPSIS
+category: dry
+summary: Quantifies splicing, including novel events, in single-cell RNA-seq using flow conservation and cell similarity.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf028
+  year: 2025
+  journal: Bioinformatics
+  first_author: Van Hecke M
+  last_author: Marchal K
+  pmid: '39936571'
+  pmcid: PMC11878791
+  title: 'ELLIPSIS: robust quantification of splicing in scRNA-seq'
+links: {}
+added: '2026-12-11'
+evidence: Hereto, we developed ELLIPSIS, a tool for robust quantification of splicing in scRNA-seq that leverages locally
+  observed read coverage with conservation of flow and intra-cell type similarity properties.

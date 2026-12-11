@@ -1,0 +1,27 @@
+name: MPore
+category: dry
+summary: Database-driven identification of active methyltransferases and motifs in bacteria from Nanopore data.
+readouts:
+- dna-methylation
+- dna-6ma
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioadv/vbag077
+  year: 2026
+  journal: Bioinform Adv
+  first_author: Nisar A
+  last_author: Dilthey A
+  pmid: '42170027'
+  pmcid: PMC13189711
+  title: 'MPore: database-driven identification of active methyltransferases in prokaryotic genomes from nanopore sequencing'
+links: {}
+added: '2026-12-11'
+evidence: We present MPore, a novel method for the database-driven detection of active methyltransferases and their associated
+  target site recognition motifs from Nanopore R10 sequencing data of prokaryotic isolates.

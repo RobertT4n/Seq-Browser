@@ -1,0 +1,24 @@
+name: scAtlasVAE
+category: dry
+summary: Deep integration model used to build and compare human CD8 T cell atlases.
+readouts:
+- rna
+- immune-repertoire
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41592-024-02530-0
+  year: 2025
+  journal: Nat Methods
+  first_author: Xue Z
+  last_author: Lu L
+  pmid: '39614111'
+  title: Integrative mapping of human CD8&lt;sup&gt;+&lt;/sup&gt; T cells in inflammation and cancer
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce scAtlasVAE, a deep-learning-based model for the integration of large-scale single-cell RNA sequencing
+  data and cross-atlas comparisons. scAtlasVAE has enabled us to construct an extensive human CD8 + T cell atlas, comprising
+  1,151,678 cells from 961 samples across 68 studies and 42 disease conditions, with paired T cell receptor information.

@@ -1,0 +1,20 @@
+name: transCAE
+category: dry
+summary: Transfer-learning convolutional autoencoder that annotates single-cell RNA-seq cell types from a reference.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.jmb.2025.168936
+  year: 2025
+  journal: J Mol Biol
+  first_author: Liu Q
+  last_author: Xu Y
+  pmid: '39798891'
+  title: 'transCAE: Enhancing Cell Type Annotation in Single-cell RNA-seq Data with Transfer Learning and Convolutional Autoencoder'
+links: {}
+added: '2026-12-11'
+evidence: We developed transCAE, a robust transfer learning-based algorithm for single-cell annotation that integrates unsupervised
+  dimensionality reduction with supervised cell type classification.

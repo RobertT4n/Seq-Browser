@@ -1,0 +1,25 @@
+name: REDInet
+category: dry
+summary: Temporal convolutional network detecting A-to-I RNA editing in human RNA-seq.
+readouts:
+- rna-a-to-i
+- rna-modification
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbaf107
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Fonzino A
+  last_author: Picardi E
+  pmid: '40112338'
+  pmcid: PMC11924403
+  title: 'REDInet: a temporal convolutional network-based classifier for A-to-I RNA editing detection harnessing million known
+    events'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present REDInet, a temporal convolutional network-based deep learning algorithm, to profile RNA editing
+  in human RNA sequencing (RNAseq) data.

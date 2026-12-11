@@ -1,0 +1,22 @@
+name: scTEL
+category: dry
+summary: Transformer predicting surface protein expression from single-cell RNA.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41540-024-00484-9
+  year: 2025
+  journal: NPJ Syst Biol Appl
+  first_author: Chen Y
+  last_author: Wang C
+  pmid: '39743530'
+  pmcid: PMC11693752
+  title: A joint analysis of single cell transcriptomics and proteomics using transformer
+links: {}
+added: '2026-12-11'
+evidence: In this paper, we propose scTEL, a deep learning framework based on Transformer encoder layers, to establish a mapping
+  from sequenced RNA expression to unobserved protein expression in the same cells.

@@ -1,0 +1,20 @@
+name: OctopusV and TentacleSV
+category: dry
+summary: Toolkit standardizing and merging structural variant calls across samples and platforms.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.03.24.645012
+  year: 2025
+  journal: bioRxiv
+  first_author: Guo Q
+  last_author: Yang R
+  title: 'OctopusV and TentacleSV: a one-stop toolkit for multi-sample, cross-platform structural variant comparison and analysis'
+links: {}
+added: '2026-12-11'
+evidence: We developed OctopusV, a tool that standardizes ambiguous breakend (BND) annotations into canonical SV types (inversions,
+  duplications, translocations) and integrates variant calls using flexible set operations, such as union, intersection, difference,
+  and complement, enabling cohort-specific variant identification.

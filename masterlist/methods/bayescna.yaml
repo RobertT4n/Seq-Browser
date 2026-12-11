@@ -1,0 +1,21 @@
+name: BayesCNA
+category: dry
+summary: Bayesian changepoint calling of copy number from low-pass liquid biopsy sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.09.22.677749
+  year: 2025
+  journal: bioRxiv
+  first_author: Eriksson L
+  last_author: Lakatos E
+  title: Sensitive detection of copy number alterations in low-pass liquid biopsy sequencing data
+links: {}
+added: '2026-12-11'
+evidence: To address this challenge, we developed BayesCNA, a method designed to improve signal extraction from low-pass liquid
+  biopsy sequencing data, by utilizing a Bayesian changepoint detection algorithm.

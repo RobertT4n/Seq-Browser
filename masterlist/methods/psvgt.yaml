@@ -1,0 +1,22 @@
+name: PSVGT
+category: dry
+summary: Detects and genotypes structural variants at population scale from short reads, long reads and assemblies, including
+  in polyploids.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.10.698766
+  year: 2026
+  journal: bioRxiv
+  first_author: Luo G
+  last_author: Wang X
+  title: A sensitive and accurate framework for population-scale structural variant discovery and genotyping across sequence
+    types
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce PSVGT, a unified framework that integrates short-read and long-read data, de novo assembled contigs,
+  and chromosome-level assemblies to enable comprehensive SV detection and genotyping across diploid, polyploid, and allopolyploid
+  genomes.

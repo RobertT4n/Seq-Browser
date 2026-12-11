@@ -1,0 +1,24 @@
+name: SpateCV
+category: dry
+summary: Imputes unmeasured genes in spatial transcriptomics by co-embedding cells with single-cell RNA-seq using cell-type
+  alignment regularization.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12967-025-07245-0
+  year: 2025
+  journal: J Transl Med
+  first_author: Yuan J
+  last_author: Liu W
+  pmid: '41162996'
+  pmcid: PMC12574271
+  title: 'SpateCV: cross-modality alignment regularization of cell types improves spatial gene imputation for spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: 'METHODS: In this paper, we construct a conditional variational autoencoder (CVAE) architecture, named SpateCV,
+  to explicitly regularize the embedding alignment of similar cells from scRNA-seq and ST data in a shared latent through
+  a clustering loss.'

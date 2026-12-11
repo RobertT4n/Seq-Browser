@@ -1,0 +1,22 @@
+name: MOADE
+category: dry
+summary: Multimodal autoencoder jointly predicting cell composition and multi-omic profiles from bulk data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03805-1
+  year: 2025
+  journal: Genome Biol
+  first_author: Sun J
+  last_author: Li Q
+  pmid: '41029754'
+  pmcid: PMC12487338
+  title: 'MOADE: a multimodal autoencoder for dissociating bulk multi-omics data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present MOADE, a multimodal autoencoder pipeline linking multi-dimensional features to jointly predict
+  personalized multi-omic profiles and cellular compositions, using pseudo-bulk data constructed by internal non-transcriptomic
+  reference and external scRNA-seq data.

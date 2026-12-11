@@ -1,0 +1,23 @@
+name: scPair
+category: dry
+summary: Dual encoder-decoder aligning modalities and predicting one from another with implicit feature selection.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-53971-2
+  year: 2024
+  journal: Nat Commun
+  first_author: Hu H
+  last_author: Quon G
+  pmid: '39548084'
+  pmcid: PMC11568318
+  title: 'scPair: Boosting single cell multimodal analysis by leveraging implicit feature selection and single cell atlases'
+links: {}
+added: '2026-12-11'
+evidence: Here we present scPair, a multimodal single-cell data framework that overcomes these challenges by employing an
+  implicit feature selection approach. scPair uses dual encoder-decoder structures trained on paired data to align cell states
+  across modalities and predict features from one modality to another.

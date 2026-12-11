@@ -1,0 +1,21 @@
+name: HTSinfer
+category: dry
+summary: Infers library source, type and other metadata directly from bulk RNA-seq reads.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf076
+  year: 2025
+  journal: Bioinformatics
+  first_author: Balajti M
+  last_author: Kanitz A
+  pmid: '39969909'
+  pmcid: PMC11889452
+  title: 'HTSinfer: inferring metadata from bulk Illumina RNA-Seq libraries'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce HTSinfer, a Python-based tool to infer metadata directly and solely from bulk RNA-sequencing
+  data generated on Illumina platforms.

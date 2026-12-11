@@ -1,0 +1,31 @@
+name: GUIDE-seq-2
+category: wet
+summary: More scalable and sensitive cellular assay for genome-wide Cas9 off-target activity.
+readouts:
+- dna-damage
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- amplicon-pcr
+species:
+- human
+perturbation:
+- crispr-knockout
+variant_of:
+- guide-seq
+reference:
+  doi: 10.1101/2025.02.10.637517
+  year: 2025
+  journal: bioRxiv
+  first_author: Flory AR
+  last_author: Tsai SQ
+  title: Frequent, context-dependent effects of human genetic variation on Cas9 activity revealed by population-scale GUIDE-seq-2
+    and deep combinatorial CHANCE-seq profiling
+links: {}
+added: '2026-12-11'
+evidence: Here, we present the first systematic, population-scale study of how genetic variation affects the cellular genome-wide
+  activity of CRISPR-Cas9, enabled by a novel, sensitive, and unbiased cellular assay, GUIDE-seq-2, with improved scalability
+  and accuracy compared to the original broadly adopted method9.

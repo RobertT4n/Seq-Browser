@@ -1,0 +1,23 @@
+name: StarPhase
+category: dry
+summary: Phase-aware diplotyping of pharmacogenes, HLA and CYP2D6 from PacBio HiFi data.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- human
+platform:
+- pacbio
+reference:
+  doi: 10.1101/2024.12.10.627527
+  year: 2024
+  journal: bioRxiv
+  first_author: Holt JM
+  last_author: Eberle MA
+  title: 'StarPhase: Comprehensive Phase-Aware Pharmacogenomic Diplotyper for Long-Read Sequencing Data'
+links: {}
+added: '2026-12-11'
+evidence: We introduce StarPhase, a tool that leverages PacBio HiFi sequence data to diplotype 21 CPIC Level A pharmacogenes
+  and provides detailed haplotypes and supporting visualizations for HLA-A, HLA-B, and CYP2D6.

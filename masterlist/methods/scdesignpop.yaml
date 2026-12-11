@@ -1,0 +1,24 @@
+name: scDesignPop
+category: dry
+summary: Simulates population-scale single-cell RNA-seq with genetic effects.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.23.707578
+  year: 2026
+  journal: bioRxiv
+  first_author: Dong CY
+  last_author: Li JJ
+  title: scDesignPop generates realistic population-scale single-cell RNA-seq for power analysis, benchmarking, and privacy
+    protection
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we introduce scDesignPop, a flexible statistical simulator for generating realistic
+  population-scale scRNA-seq data with genetic effects. scDesignPop models cell- and individual-level covariates, putative
+  cell-type-specific eQTLs (cts-eQTLs), and either real or synthetic genotypes.

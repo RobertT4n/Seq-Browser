@@ -1,0 +1,22 @@
+name: scTail
+category: dry
+summary: Detects polyadenylation sites and their alternative usage from 3-prime single-cell RNA-seq that preserves read 1.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03710-7
+  year: 2025
+  journal: Genome Biol
+  first_author: Hou R
+  last_author: Huang Y
+  pmid: '40775355'
+  pmcid: PMC12329888
+  title: 'scTail: precise polyadenylation site detection and its alternative usage analysis from reads 1 preserved 3'' scRNA-seq
+    data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we describe a computational method, scTail, to identify PAS using first-strand reads and quantify its expression
+  leveraging second-strand reads, consequently enabling detection of alternative PAS usage.

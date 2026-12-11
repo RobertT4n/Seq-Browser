@@ -1,0 +1,21 @@
+name: SRARec
+category: dry
+summary: Detects recombination directly in sequencing reads with the four-gamete test.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.07.30.741747
+  year: 2026
+  journal: bioRxiv
+  first_author: González-Vázquez LD
+  last_author: Martin DP
+  title: 'SRARec: A program for detecting recombination in sequencing reads and its application to uncover recombination patterns
+    in SARS-CoV-2 and HIV-1'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SRARec, a recombination detection tool that operates directly on raw reads.

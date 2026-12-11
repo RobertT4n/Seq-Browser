@@ -1,0 +1,25 @@
+name: MSI Expresso
+category: dry
+summary: Determines microsatellite instability status and related events from RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.3389/fgene.2025.1523278
+  year: 2025
+  journal: Front Genet
+  first_author: Tubacher E
+  last_author: Deleuze JF
+  pmid: '40342963'
+  pmcid: PMC12058494
+  title: 'MSI expresso: a software for determining MSI status and detecting MSI-related transcription events from RNA sequencing
+    data'
+links: {}
+added: '2026-12-11'
+evidence: We present MSI Expresso, a software which assesses the MSI status by testing the instability of a panel of 3'UTR
+  microsatellites from RNA-seq data and also provides a detailed landscape of MSI-related events such as exon skipping, unstable
+  coding and intronic microsatellites with a graphical output of the recurrent events.

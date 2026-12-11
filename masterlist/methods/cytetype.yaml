@@ -1,0 +1,19 @@
+name: CyteType
+category: dry
+summary: Multi-agent system proposing and checking cell-type annotations against evidence.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.06.686964
+  year: 2025
+  journal: bioRxiv
+  first_author: Ahuja G
+  last_author: Dhapola P
+  title: Multi-agent AI enables evidence-based cell annotation in single-cell transcriptomics
+links: {}
+added: '2026-12-11'
+evidence: We developed CyteType, a multi-agent framework that generates competing hypotheses grounded in full expression data
+  and study context, validates against external databases, and iteratively self-evaluates.

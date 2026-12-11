@@ -1,0 +1,24 @@
+name: Consensus peak reference (scATAC-seq)
+category: dry
+summary: Generic feature reference of consensus peaks for quantifying and comparing ATAC-seq and single-cell ATAC-seq data.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-026-69461-6
+  year: 2026
+  journal: Nat Commun
+  first_author: Meng Q
+  last_author: Zhang X
+  pmid: '41663439'
+  pmcid: PMC12996591
+  title: A generic reference defined by consensus peaks for single-cell ATAC-seq data analysis
+links: {}
+added: '2026-12-11'
+evidence: However, the absence of a generic feature reference for ATAC-seq data limits single-cell analyses and hinders the
+  development of comprehensive cell atlases.

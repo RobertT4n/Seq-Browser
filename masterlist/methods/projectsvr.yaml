@@ -1,0 +1,21 @@
+name: ProjectSVR
+category: dry
+summary: Maps query single-cell data onto reference atlases by support vector regression on gene set activity scores.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf586
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Gao J
+  last_author: Wang H
+  pmid: '41212590'
+  pmcid: PMC12599310
+  title: 'ProjectSVR: mapping single-cell RNA-seq data to reference atlases by supported vector regression'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we introduce ProjectSVR, a machine learning-based framework that formulates reference mapping as
+  a multi-target regression task.

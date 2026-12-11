@@ -1,0 +1,21 @@
+name: scTFBridge
+category: dry
+summary: Disentangled generative model using motif knowledge to infer regulation from single-cell multi-omics.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.01.16.633293
+  year: 2025
+  journal: bioRxiv
+  first_author: Wang F
+  last_author: Li Y
+  title: 'scTFBridge: A Disentangled Deep Generative Model Informed by TF-Motif Binding for Gene Regulation Inference in Single-Cell
+    Multi-Omics'
+links: {}
+added: '2026-12-11'
+evidence: We present scTFBridge, a multi-omics deep generative model for GRN inference. scTFBridge disentangles latent spaces
+  into shared and specific components across omics layers.

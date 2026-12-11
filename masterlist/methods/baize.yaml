@@ -1,0 +1,22 @@
+name: BaiZe
+category: dry
+summary: Conditional state-transition model predicting perturbed transcriptomes from control state and perturbation information.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.64898/2026.07.15.738608
+  year: 2026
+  journal: bioRxiv
+  first_author: Zeng Q
+  last_author: Wang Z
+  title: 'BaiZe: A Multi-View Dynamic Framework for Simulating and Interpreting Cellular Responses Across Perturbation Contexts'
+links: {}
+added: '2026-12-11'
+evidence: Here we present BaiZe, a multi-view conditional state-transition framework that predicts the post-perturbation transcriptome
+  from a control-state transcriptome together with genetic, chemical, temporal and optional chromatin-accessibility information.

@@ -1,0 +1,20 @@
+name: SpaDecoder
+category: dry
+summary: Matrix factorization deconvolution of multiple 3D or time-series slices using tissue structure.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.10.705204
+  year: 2026
+  journal: bioRxiv
+  first_author: Lobo MM
+  last_author: Zhang X
+  title: Spatiotemporal cell type deconvolution leveraging tissue structure
+links: {}
+added: '2026-12-11'
+evidence: We present SpaDecoder, a parallelized matrix factorization-based per-spot deconvolution method for multiple 3D spatial
+  or temporal ST tissue slices effectively leveraging tissue structure with an adaptively inferred 3D neighborhood Gaussian
+  kernel.

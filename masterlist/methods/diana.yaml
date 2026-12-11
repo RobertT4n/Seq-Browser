@@ -1,0 +1,26 @@
+name: DIANA
+full_name: Diagnostic Integrated Analytics of Neoplastic Alterations
+category: dry
+summary: Automated pipeline turning tumour long-read whole genomes into a report with methylation classification and variant
+  findings.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.03.25.714119
+  year: 2026
+  journal: bioRxiv
+  first_author: Bope CD
+  last_author: Halldórsson S
+  title: 'DIANA: An integrated pipeline for analysis of long-read whole-genome sequencing data for molecular neuropathology'
+links: {}
+added: '2026-12-11'
+evidence: We present DIANA (Diagnostic Integrated Analytics of Neoplastic Alterations), a pipeline providing fully automated
+  end-to-end processing of long-read whole-genome sequencing data from aligned sequence reads.

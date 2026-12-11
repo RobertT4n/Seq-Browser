@@ -1,0 +1,21 @@
+name: GatorPrism
+category: dry
+summary: Graph mixture-of-experts separating consensus and modality-specific structure in spatial multi-omics.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.21.739865
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhang Z
+  last_author: Liu Y
+  title: 'GatorPrism: Prototype-Conditioned Routing across Coalition Graph Experts for Spatial Multi-Omics Integration'
+links: {}
+added: '2026-12-11'
+evidence: We present GatorPrism, a self-supervised coalition graph mixture-of-experts framework that explicitly separates
+  cross-omics consensus from modality-specific structure and adaptively integrates their contributions across tissue locations.

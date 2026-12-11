@@ -1,0 +1,21 @@
+name: iMOSCATO
+category: dry
+summary: Bayesian model that jointly deconvolves cell types in spatial spots and identifies spatial domains using a single-cell
+  reference.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.04.22.650087
+  year: 2025
+  journal: bioRxiv
+  first_author: Li H
+  last_author: Li Q
+  title: Robust Bayesian Integrative Modeling of Single Cell and Spatially Resolved Transcriptomics Data
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce iMOSCATO, a fully Bayesian model that integrates single-cell RNA sequencing (scRNA-seq) data
+  and SRT data to simultaneously decompose cell-type compositions of spots and identify the underlying spatial domains.

@@ -1,0 +1,22 @@
+name: scValue
+category: dry
+summary: Subsamples large single-cell datasets by ranking cells on their value to a random forest, keeping informative cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf279
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Huang L
+  last_author: Chen D
+  pmid: '40515392'
+  pmcid: PMC12165832
+  title: 'scValue: value-based subsampling of large-scale single-cell transcriptomic data for machine and deep learning tasks'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scValue, a novel approach that ranks individual cells by 'data value' using out-of-bag estimates
+  from a random forest model. scValue prioritizes high-value cells and allocates greater representation to cell types with
+  higher variability in data value, effectively preserving key biological signals within subsamples.

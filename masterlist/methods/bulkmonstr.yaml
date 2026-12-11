@@ -1,0 +1,19 @@
+name: BulkMonSTR
+category: dry
+summary: Detects mosaic mutations at short tandem repeats from bulk sequencing with repeat-specific error modelling.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.30.715227
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang W
+  last_author: Dou Y
+  title: Accurate detection of mosaic mutations at short tandem repeats from bulk sequencing data
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce BulkMonSTR, a computational framework that combines STR-specific error modelling with machine-learning
+  classification to enable accurate detection of mosaic STR mutations from bulk next-generation sequencing data.

@@ -1,0 +1,22 @@
+name: scRL
+full_name: Single-cell reinforcement learning
+category: dry
+summary: Actor-critic reinforcement learning that quantifies cell fate decisions on a latent manifold.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3390/biology14060679
+  year: 2025
+  journal: Biology (Basel)
+  first_author: Fu Z
+  last_author: Chen S
+  pmid: '40563931'
+  pmcid: PMC12189676
+  title: 'scRL: Utilizing Reinforcement Learning to Evaluate Fate Decisions in Single-Cell Data'
+links: {}
+added: '2026-12-11'
+evidence: We present single-cell reinforcement learning (scRL), an actor-critic framework that recasts differentiation as
+  a sequential decision process on an interpretable latent manifold derived with Latent Dirichlet Allocation.

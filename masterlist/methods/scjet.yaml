@@ -1,0 +1,19 @@
+name: scJET
+category: dry
+summary: Patch-based transformer generating and denoising expression over all genes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.06.736701
+  year: 2026
+  journal: bioRxiv
+  first_author: Liang Q
+  last_author: Lyu QR
+  title: 'scJET: Full-gene Space Single-cell Expression Generation with Patch-based Transformer Modeling'
+links: {}
+added: '2026-12-11'
+evidence: We present scJET, a patch-based Transformer denoising framework that operates in full-gene space. scJET preserves
+  global manifold structure, local neighborhood statistics, and gene-level expression programs.

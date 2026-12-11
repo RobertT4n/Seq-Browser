@@ -1,0 +1,22 @@
+name: cyberDMR
+category: dry
+summary: Identifies differentially methylated regions with coverage-adaptive smoothing and weighted beta regression.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12915-026-02634-3
+  year: 2026
+  journal: BMC Biol
+  first_author: Li Y
+  last_author: Jiang T
+  pmid: '42169128'
+  pmcid: PMC13371177
+  title: 'cyberDMR: accurate and robust identification of differentially methylated regions from WGS-derived methylomes'
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we developed cyberDMR, a robust and noise-resilient DMR detection framework that integrates
+  coverage-adaptive smoothing, seed-growing clustering, and weighted beta regression to achieve stable performance under whole-genome
+  sequencing (WGS) and varying sequencing conditions.

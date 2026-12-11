@@ -1,0 +1,28 @@
+name: Parallel-seq
+category: wet
+summary: Joint single-cell chromatin accessibility and gene expression profiling that combines combinatorial indexing with
+  droplet overloading for high throughput.
+readouts:
+- chromatin-accessibility
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- combinatorial-indexing
+- droplet-microfluidics
+- tn5
+- reverse-transcription
+reference:
+  doi: 10.1016/j.cels.2025.101266
+  year: 2025
+  journal: Cell Syst
+  first_author: Tang L
+  last_author: Zhang QC
+  pmid: '40262617'
+  title: Joint analysis of chromatin accessibility and gene expression in the same single cells reveals cancer-specific regulatory
+    programs
+links: {}
+added: '2026-12-11'
+evidence: Here, we developed Parallel-seq, a technology for simultaneously measuring chromatin accessibility and gene expression
+  in the same single cells.

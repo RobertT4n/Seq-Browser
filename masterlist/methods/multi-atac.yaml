@@ -1,0 +1,22 @@
+name: MULTI-ATAC
+category: wet
+summary: Sample multiplexing for single-cell ATAC-seq that pools samples before transposition to remove batch effects.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+reference:
+  doi: 10.1101/2025.02.14.638353
+  year: 2025
+  journal: bioRxiv
+  first_author: Conrad DN
+  last_author: Gartner ZJ
+  title: Reducing batch effects in single cell chromatin accessibility measurements by pooled transposition with MULTI-ATAC
+links: {}
+added: '2026-12-11'
+evidence: We demonstrate that sample-to-sample variability in nuclei-to-Tn5 ratios is a major cause of batch effects and develop
+  MULTI-ATAC, a multiplexing method that pools samples prior to transposition, as a solution.
+partition_unknown: not stated in the abstract

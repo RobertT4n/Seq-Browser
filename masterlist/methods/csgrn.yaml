@@ -1,0 +1,21 @@
+name: CSGRN
+category: dry
+summary: Infers cell-specific gene regulatory networks with graph embedding.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2026.101423
+  year: 2026
+  journal: Cell Rep Methods
+  first_author: Li G
+  last_author: Chen L
+  pmid: '42061403'
+  pmcid: PMC13282666
+  title: Inferring cell-specific gene regulatory networks based on causal graph embedding
+links: {}
+added: '2026-12-11'
+evidence: Here, we present CSGRN, a supervised computational framework that integrates graph embedding and conditional cell-specific
+  networks (CCSNs) to infer GRNs for individual cells from single-cell RNA sequencing (scRNA-seq) data.

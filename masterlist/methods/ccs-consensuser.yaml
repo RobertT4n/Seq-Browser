@@ -1,0 +1,23 @@
+name: CCS-consensuser
+category: dry
+summary: Haplotype-aware consensus generation from PacBio HiFi amplicons.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- pacbio
+reference:
+  doi: 10.1111/1755-0998.14113
+  year: 2025
+  journal: Mol Ecol Resour
+  first_author: Congrains C
+  last_author: Geib S
+  pmid: '40181733'
+  pmcid: PMC12415819
+  title: 'CCS-Consensuser: A Haplotype-Aware Consensus Generator for PacBio Amplicon Sequences'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present CCS-consensuser, an end-to-end pipeline that generates consensus sequences from amplicon sequencing
+  using high-fidelity reads produced by PacBio circular consensus sequencing (CCS).

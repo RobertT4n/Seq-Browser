@@ -1,0 +1,20 @@
+name: findGSEP
+category: dry
+summary: Estimates genome size of polyploids from k-mer frequency distributions.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae647
+  year: 2024
+  journal: Bioinformatics
+  first_author: Fu L
+  last_author: Sun H
+  pmid: '39475440'
+  pmcid: PMC11552620
+  title: 'findGSEP: estimating genome size of polyploid species using k-mer frequencies'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we introduce "findGSEP," which is designed based on iterative curve fitting of k-mer frequencies.

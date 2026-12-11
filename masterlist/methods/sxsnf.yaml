@@ -1,0 +1,21 @@
+name: sxSNF
+category: dry
+summary: Fuses modality-specific similarity networks before graph representation learning for single-cell multimodal data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbbio.2026.3697777
+  year: 2026
+  journal: IEEE Trans Comput Biol Bioinform
+  first_author: Duan H
+  last_author: Xia LC
+  pmid: '42224330'
+  title: 'sxSNF: Similarity Network Fusion-Guided Deep Graph Learning for Single-Cell Multimodal Integration'
+links: {}
+added: '2026-12-11'
+evidence: We present sxSNF, a single-cell multimodal integration framework that first constructs modality-specific cell-cell
+  similarity graphs, then performs iterative similarity network fusion (SNF) before self-supervised graph representation learning.

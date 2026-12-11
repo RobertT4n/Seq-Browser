@@ -1,0 +1,1036 @@
+16s-pipeline:
+- metagenomics-taxonomy
+- preprocessing-qc
+accusnv:
+- variants-clones
+adagenes:
+- variants-clones
+- preprocessing-qc
+adtnorm:
+- preprocessing-qc
+- integration
+agp-net:
+- spatial-analysis
+ai4loop:
+- sequence-to-function
+- 3d-genome-analysis
+alarmist:
+- cell-communication
+amici:
+- cell-communication
+amplifinder:
+- variants-clones
+ampwrap:
+- metagenomics-taxonomy
+- preprocessing-qc
+annatac:
+- clustering-annotation
+annexa:
+- genome-assembly
+- transcript-quantification
+annosnake:
+- metagenomics-taxonomy
+- genome-assembly
+annsql:
+- benchmark-infrastructure
+- preprocessing-qc
+apalord:
+- differential-analysis
+arclid:
+- variants-clones
+autornaseq:
+- preprocessing-qc
+- differential-analysis
+baize:
+- perturbation-modelling
+bayescna:
+- variants-clones
+bayescnv:
+- variants-clones
+bayseq-y:
+- variants-clones
+bbert:
+- metagenomics-taxonomy
+beanie:
+- differential-analysis
+bellavista:
+- genome-visualization
+biotoken-and-biofm:
+- foundation-model
+- sequence-to-function
+brainbridge:
+- disease-classification
+- foundation-model
+branchkgn:
+- trajectory-velocity
+bridge-histology-foundation-model:
+- foundation-model
+- disease-classification
+bulk2scdiff:
+- integration
+- benchmark-infrastructure
+cacpred:
+- sequence-to-function
+cahot-grn:
+- regulatory-networks
+cancertrace:
+- regulatory-networks
+- disease-classification
+cantao:
+- clustering-annotation
+captain:
+- foundation-model
+- multimodal-integration
+case:
+- population-genetics
+ccs-consensuser:
+- preprocessing-qc
+- variants-clones
+cell4rare:
+- disease-classification
+cellfuse:
+- multimodal-integration
+- clustering-annotation
+cellpace:
+- trajectory-velocity
+cellscope:
+- clustering-annotation
+- dimensionality-visualization
+celltempo:
+- trajectory-velocity
+- perturbation-modelling
+celltok:
+- foundation-model
+cellvq:
+- foundation-model
+ceseek-and-grace:
+- sequence-to-function
+- regulatory-networks
+chmmairra:
+- preprocessing-qc
+chord:
+- integration
+- clustering-annotation
+chromopattern:
+- variants-clones
+chronostrain:
+- metagenomics-taxonomy
+circtargetmap:
+- regulatory-networks
+ciri3:
+- transcript-quantification
+cleansequ:
+- preprocessing-qc
+clear-st:
+- preprocessing-qc
+clop-dit:
+- foundation-model
+- benchmark-infrastructure
+cnvisor:
+- variants-clones
+compotes:
+- cell-communication
+copro:
+- spatial-analysis
+- cell-communication
+corradjust:
+- preprocessing-qc
+- regulatory-networks
+cortado:
+- differential-analysis
+cotf-reg:
+- regulatory-networks
+crepas:
+- preprocessing-qc
+- peak-calling-signal
+crismer:
+- sequence-to-function
+ct-tadb:
+- sequence-to-function
+- 3d-genome-analysis
+ctotvelo:
+- regulatory-networks
+ctsvg:
+- differential-analysis
+- spatial-analysis
+cube:
+- multimodal-integration
+cus:
+- clustering-annotation
+- disease-classification
+cutesv-ol:
+- variants-clones
+cyberdmr:
+- differential-analysis
+cytetype:
+- clustering-annotation
+cytokernel:
+- differential-analysis
+d3impute:
+- preprocessing-qc
+damidbind:
+- differential-analysis
+- peak-calling-signal
+dammapper:
+- peak-calling-signal
+- preprocessing-qc
+ddhodge:
+- trajectory-velocity
+deepdeconuq:
+- clustering-annotation
+- disease-classification
+deepexdc:
+- 3d-genome-analysis
+- differential-analysis
+deepgep:
+- sequence-to-function
+deepprotectneo:
+- sequence-to-function
+- disease-classification
+deeptx:
+- regulatory-networks
+denovofusion:
+- variants-clones
+- genome-assembly
+diffhichip:
+- differential-analysis
+- 3d-genome-analysis
+digenome-detect:
+- variants-clones
+- peak-calling-signal
+dinocell:
+- perturbation-modelling
+dipscan:
+- variants-clones
+- genome-assembly
+doformer:
+- perturbation-modelling
+dolphin:
+- dimensionality-visualization
+- transcript-quantification
+domino-spatial-domains:
+- spatial-analysis
+- clustering-annotation
+dotools:
+- preprocessing-qc
+ecdnainspector:
+- variants-clones
+eclare:
+- multimodal-integration
+ees:
+- variants-clones
+- preprocessing-qc
+enformer-celltyping:
+- sequence-to-function
+ensagent:
+- spatial-analysis
+- clustering-annotation
+ensemble:
+- differential-analysis
+- regulatory-networks
+epimapper:
+- peak-calling-signal
+- preprocessing-qc
+espatial:
+- regulatory-networks
+espred:
+- foundation-model
+evocancergpt:
+- foundation-model
+- trajectory-velocity
+explainable-networks-for-single-cell-phenotype-prediction:
+- disease-classification
+fastccc:
+- cell-communication
+fastdedup:
+- preprocessing-qc
+findgsep:
+- genome-assembly
+flync:
+- sequence-to-function
+focst:
+- spatial-analysis
+footprintcharter:
+- peak-calling-signal
+fragment-dispersity-index-fdi:
+- disease-classification
+- peak-calling-signal
+funcode:
+- integration
+- sequence-to-function
+fusviz:
+- genome-visualization
+- variants-clones
+gairr-wgs:
+- variants-clones
+ganbase:
+- preprocessing-qc
+ganomics:
+- integration
+gatorprism:
+- multimodal-integration
+gcnvda:
+- regulatory-networks
+gemoseq:
+- transcript-quantification
+- genome-assembly
+genecad:
+- genome-assembly
+- sequence-to-function
+genomeocean:
+- foundation-model
+germvarx:
+- variants-clones
+gfcab:
+- foundation-model
+gmamlink:
+- regulatory-networks
+gof-feature-selection:
+- preprocessing-qc
+- benchmark-infrastructure
+gpn:
+- regulatory-networks
+- clustering-annotation
+gptanno:
+- clustering-annotation
+grail:
+- trajectory-velocity
+granger:
+- regulatory-networks
+graphtme:
+- disease-classification
+- cell-communication
+gres:
+- spatial-analysis
+- clustering-annotation
+grnite:
+- regulatory-networks
+grnvelo:
+- trajectory-velocity
+- regulatory-networks
+gsci:
+- preprocessing-qc
+h-and-enium:
+- multimodal-integration
+haetae:
+- sequence-to-function
+heimdall:
+- foundation-model
+- benchmark-infrastructure
+hemascope:
+- clustering-annotation
+- preprocessing-qc
+herro:
+- genome-assembly
+- preprocessing-qc
+hic4d-spot:
+- 3d-genome-analysis
+hicp2gan:
+- 3d-genome-analysis
+hiddenfoot:
+- peak-calling-signal
+- regulatory-networks
+hist:
+- spatial-analysis
+- disease-classification
+histo3d-mo:
+- multimodal-integration
+- spatial-analysis
+hitanno:
+- clustering-annotation
+hmmstr:
+- variants-clones
+holocell:
+- foundation-model
+- multimodal-integration
+hpc-t-assembly:
+- genome-assembly
+hptas:
+- variants-clones
+hpv-kite:
+- metagenomics-taxonomy
+hyperniche:
+- spatial-analysis
+- clustering-annotation
+imatac:
+- preprocessing-qc
+immuseeker:
+- variants-clones
+- transcript-quantification
+impprove:
+- disease-classification
+imputepgta:
+- variants-clones
+- phenotype-prediction
+insitupy:
+- spatial-analysis
+- preprocessing-qc
+inter-chrom:
+- sequence-to-function
+iobrpy:
+- disease-classification
+ipscan:
+- differential-analysis
+- transcript-quantification
+isoseql:
+- transcript-quantification
+- benchmark-infrastructure
+isost:
+- spatial-analysis
+itbins:
+- metagenomics-taxonomy
+- genome-assembly
+kf-nipt:
+- variants-clones
+- disease-classification
+kir-mapper:
+- variants-clones
+ksanity:
+- metagenomics-taxonomy
+lachesis:
+- variants-clones
+leaf-1:
+- foundation-model
+lionheart:
+- disease-classification
+locate:
+- variants-clones
+- genome-assembly
+luna:
+- integration
+- spatial-analysis
+maketube:
+- benchmark-infrastructure
+mat-classifier:
+- metagenomics-taxonomy
+mcdetect:
+- spatial-analysis
+mclumi:
+- preprocessing-qc
+metafx:
+- metagenomics-taxonomy
+- disease-classification
+metahit:
+- metagenomics-taxonomy
+- genome-assembly
+metasbt:
+- metagenomics-taxonomy
+metascope:
+- metagenomics-taxonomy
+metatp:
+- metagenomics-taxonomy
+- transcript-quantification
+metawepp:
+- metagenomics-taxonomy
+mia-jet:
+- 3d-genome-analysis
+mima:
+- multimodal-integration
+- integration
+mimicneoai:
+- disease-classification
+minie:
+- regulatory-networks
+- multimodal-integration
+minkipy:
+- differential-analysis
+- spatial-analysis
+mitag4taxa:
+- metagenomics-taxonomy
+mitochontrol:
+- preprocessing-qc
+mm2-plus:
+- read-alignment
+- genome-assembly
+mmihcl:
+- multimodal-integration
+mmonitor:
+- metagenomics-taxonomy
+- genome-visualization
+moade:
+- clustering-annotation
+- multimodal-integration
+modifi:
+- differential-analysis
+- regulatory-networks
+morphe:
+- spatial-analysis
+mosaic-spectral-multi-omics:
+- multimodal-integration
+- disease-classification
+mosaicfield:
+- integration
+- spatial-analysis
+mosaicsim:
+- benchmark-infrastructure
+- variants-clones
+mov-and-rsim:
+- benchmark-infrastructure
+- variants-clones
+mpore:
+- modification-calling
+multineuronchat:
+- cell-communication
+- differential-analysis
+multipert:
+- perturbation-modelling
+muset:
+- preprocessing-qc
+- metagenomics-taxonomy
+mutopia:
+- variants-clones
+mvgsc:
+- clustering-annotation
+mycocirc:
+- sequence-to-function
+- foundation-model
+mysterymaster:
+- preprocessing-qc
+nanoasv:
+- metagenomics-taxonomy
+nanoprepro:
+- preprocessing-qc
+nanotaxi:
+- metagenomics-taxonomy
+navis:
+- genome-visualization
+ncboost-v2:
+- disease-classification
+- sequence-to-function
+nephrobase-cell-plus:
+- foundation-model
+nested-wgcna:
+- regulatory-networks
+networkvi:
+- multimodal-integration
+neurocds:
+- genome-assembly
+- sequence-to-function
+ngsmhc:
+- variants-clones
+ninetails:
+- modification-calling
+novoloci:
+- genome-assembly
+nucleotide-gpt:
+- sequence-to-function
+- foundation-model
+nyxbind:
+- sequence-to-function
+octopusv-and-tentaclesv:
+- variants-clones
+oddsnp:
+- preprocessing-qc
+omni2tree:
+- metagenomics-taxonomy
+- population-genetics
+omnicell:
+- foundation-model
+omnicellx:
+- preprocessing-qc
+- clustering-annotation
+omnireg-gpt:
+- foundation-model
+- sequence-to-function
+oncobert:
+- foundation-model
+- disease-classification
+openbase:
+- modification-calling
+optic:
+- disease-classification
+oriongeno:
+- genome-assembly
+- sequence-to-function
+pc-index:
+- differential-analysis
+pdz:
+- preprocessing-qc
+peagent:
+- sequence-to-function
+peakqc:
+- preprocessing-qc
+pertspectra:
+- perturbation-modelling
+perturbgraph:
+- perturbation-modelling
+phasewy:
+- genome-assembly
+- variants-clones
+phenograph-spatial-multi-agent:
+- spatial-analysis
+- disease-classification
+philm:
+- metagenomics-taxonomy
+- phenotype-prediction
+pi-gmifs:
+- regulatory-networks
+pictographplus:
+- variants-clones
+pistachio:
+- clustering-annotation
+- multimodal-integration
+plantcellchat:
+- cell-communication
+plantgeneann:
+- genome-assembly
+- sequence-to-function
+polyadapt:
+- population-genetics
+ppgtk:
+- population-genetics
+protocloud:
+- clustering-annotation
+- dimensionality-visualization
+prts:
+- spatial-analysis
+psgrn:
+- regulatory-networks
+- perturbation-modelling
+pymira:
+- transcript-quantification
+- read-alignment
+quagga:
+- 3d-genome-analysis
+raavioli:
+- variants-clones
+ramex:
+- preprocessing-qc
+- phenotype-prediction
+rankor:
+- perturbation-modelling
+- disease-classification
+rastqc:
+- preprocessing-qc
+reactor:
+- differential-analysis
+- regulatory-networks
+read2graph:
+- preprocessing-qc
+refla:
+- genome-assembly
+reg2st:
+- spatial-analysis
+regfm:
+- foundation-model
+- regulatory-networks
+remme-and-rebean:
+- foundation-model
+- metagenomics-taxonomy
+replay:
+- preprocessing-qc
+- genome-visualization
+rico:
+- variants-clones
+- modification-calling
+saffron:
+- benchmark-infrastructure
+- spatial-analysis
+sagpek:
+- variants-clones
+sansara:
+- transcript-quantification
+- differential-analysis
+sapticon:
+- preprocessing-qc
+- clustering-annotation
+savor:
+- variants-clones
+- benchmark-infrastructure
+scalign-scrna-scdna:
+- integration
+- variants-clones
+scarafm:
+- foundation-model
+- perturbation-modelling
+scatlasvae:
+- integration
+- clustering-annotation
+scbiot:
+- integration
+sccigen:
+- benchmark-infrastructure
+- cell-communication
+scclassify2:
+- clustering-annotation
+scclip-rna-adt:
+- multimodal-integration
+scconcept:
+- dimensionality-visualization
+sccraft-plus:
+- integration
+scdecrypter:
+- differential-analysis
+scdifformer:
+- foundation-model
+scdig:
+- clustering-annotation
+scdiva:
+- clustering-annotation
+- integration
+scdpr:
+- perturbation-modelling
+scdrs-fm:
+- population-genetics
+- disease-classification
+sce2tm:
+- dimensionality-visualization
+- clustering-annotation
+scedit:
+- variants-clones
+- preprocessing-qc
+scevolver:
+- clustering-annotation
+scfocus:
+- trajectory-velocity
+scgbinner:
+- metagenomics-taxonomy
+- genome-assembly
+scgenobyte:
+- clustering-annotation
+scheagc:
+- clustering-annotation
+- multimodal-integration
+schg:
+- multimodal-integration
+- clustering-annotation
+schicsrs:
+- 3d-genome-analysis
+- preprocessing-qc
+scimf:
+- trajectory-velocity
+scist:
+- spatial-analysis
+scjet:
+- foundation-model
+- preprocessing-qc
+sckgbert:
+- foundation-model
+scmagnify:
+- regulatory-networks
+scmaskgan:
+- preprocessing-qc
+scmkl:
+- multimodal-integration
+- disease-classification
+scmoba:
+- foundation-model
+- clustering-annotation
+scmultinet:
+- multimodal-integration
+scpasi:
+- disease-classification
+- integration
+scpathot:
+- integration
+- clustering-annotation
+scphoenix:
+- multimodal-integration
+scplantannotate:
+- clustering-annotation
+scpubr:
+- genome-visualization
+screpresenter:
+- benchmark-infrastructure
+- dimensionality-visualization
+scrl:
+- trajectory-velocity
+scsamac:
+- clustering-annotation
+scscc:
+- clustering-annotation
+scsdne:
+- cell-communication
+scspatialsim:
+- benchmark-infrastructure
+scssgc:
+- clustering-annotation
+sctrend:
+- disease-classification
+sctwas:
+- population-genetics
+scudas:
+- clustering-annotation
+scunify:
+- foundation-model
+- benchmark-infrastructure
+scvip:
+- disease-classification
+- trajectory-velocity
+sdrecall:
+- variants-clones
+- read-alignment
+setbert:
+- foundation-model
+- metagenomics-taxonomy
+seu-tca:
+- integration
+- spatial-analysis
+shinycell2:
+- genome-visualization
+sicmir:
+- transcript-quantification
+- regulatory-networks
+sigxtalk:
+- cell-communication
+- regulatory-networks
+simgbs:
+- benchmark-infrastructure
+- population-genetics
+simmt:
+- spatial-analysis
+- multimodal-integration
+simspace:
+- benchmark-infrastructure
+singlerust:
+- preprocessing-qc
+sinter3d:
+- spatial-analysis
+skim:
+- metagenomics-taxonomy
+smopca:
+- dimensionality-visualization
+- multimodal-integration
+smoreg:
+- multimodal-integration
+- regulatory-networks
+smtrackr:
+- genome-visualization
+snakealtpromoter:
+- differential-analysis
+snakebite:
+- preprocessing-qc
+snpraefentia:
+- variants-clones
+softhybrid:
+- preprocessing-qc
+somacx:
+- benchmark-infrastructure
+- variants-clones
+sp-printer:
+- disease-classification
+- integration
+spacebf:
+- spatial-analysis
+spaceexpress:
+- differential-analysis
+- spatial-analysis
+spacesequest:
+- preprocessing-qc
+- spatial-analysis
+spacon:
+- integration
+- spatial-analysis
+spaddm:
+- multimodal-integration
+- cell-communication
+spadot:
+- spatial-analysis
+- trajectory-velocity
+spaflow:
+- preprocessing-qc
+- clustering-annotation
+spalinker:
+- disease-classification
+- spatial-analysis
+spamv:
+- multimodal-integration
+- dimensionality-visualization
+spanect:
+- spatial-analysis
+- multimodal-integration
+spare:
+- preprocessing-qc
+spasne:
+- dimensionality-visualization
+spatialdiva:
+- multimodal-integration
+- dimensionality-visualization
+spatialformer:
+- foundation-model
+- spatial-analysis
+spatialgeo:
+- spatial-analysis
+- clustering-annotation
+spatialjepa:
+- multimodal-integration
+spatialmeta:
+- multimodal-integration
+- metabolic-modelling
+spatiocad:
+- spatial-analysis
+- differential-analysis
+spatransfer:
+- clustering-annotation
+- integration
+sphot:
+- disease-classification
+- spatial-analysis
+splicedecoder:
+- differential-analysis
+split-orf-pipeline:
+- peak-calling-signal
+- transcript-quantification
+spotgraphs:
+- spatial-analysis
+squeezecall:
+- preprocessing-qc
+stacame:
+- integration
+- spatial-analysis
+stadia:
+- integration
+- spatial-analysis
+staple:
+- spatial-analysis
+- cell-communication
+stark:
+- preprocessing-qc
+- 3d-genome-analysis
+starphase:
+- variants-clones
+- phenotype-prediction
+stat:
+- spatial-analysis
+stesh:
+- spatial-analysis
+- clustering-annotation
+stmigcl:
+- spatial-analysis
+- clustering-annotation
+stmixer:
+- multimodal-integration
+- integration
+strainmake:
+- metagenomics-taxonomy
+- genome-assembly
+strphaser:
+- variants-clones
+stultra:
+- integration
+- spatial-analysis
+subcellspace:
+- spatial-analysis
+supermap:
+- multimodal-integration
+surev2:
+- benchmark-infrastructure
+- clustering-annotation
+svkhor:
+- variants-clones
+svlearn:
+- variants-clones
+svneopp:
+- variants-clones
+- disease-classification
+svpg:
+- variants-clones
+- genome-assembly
+syfi:
+- metagenomics-taxonomy
+tangram-2:
+- cell-communication
+- integration
+tatat:
+- genome-assembly
+taxsea:
+- differential-analysis
+- metagenomics-taxonomy
+tcr-deepinsight:
+- clustering-annotation
+- disease-classification
+tcrscape:
+- preprocessing-qc
+td2:
+- genome-assembly
+- sequence-to-function
+tdfps-designer:
+- preprocessing-qc
+tengu:
+- preprocessing-qc
+- cell-communication
+tessa:
+- differential-analysis
+- trajectory-velocity
+tf-loop:
+- 3d-genome-analysis
+- sequence-to-function
+tf-profiler:
+- regulatory-networks
+tfblearner:
+- sequence-to-function
+thlanet:
+- sequence-to-function
+thresholdr:
+- preprocessing-qc
+tifbert:
+- foundation-model
+tinydenser:
+- differential-analysis
+tirank:
+- disease-classification
+- integration
+tmeformer:
+- perturbation-modelling
+- spatial-analysis
+tmsnet:
+- disease-classification
+transg4:
+- sequence-to-function
+transmarker:
+- regulatory-networks
+- disease-classification
+trinus:
+- cell-communication
+- spatial-analysis
+tsrdetector:
+- differential-analysis
+- peak-calling-signal
+tumorlens:
+- variants-clones
+unicell:
+- clustering-annotation
+unist:
+- spatial-analysis
+upsml:
+- sequence-to-function
+uradime:
+- preprocessing-qc
+utopia:
+- spatial-analysis
+- benchmark-infrastructure
+variantformer:
+- sequence-to-function
+- foundation-model
+vdjdive-and-eclipse:
+- preprocessing-qc
+- clustering-annotation
+velot:
+- trajectory-velocity
+vid:
+- clustering-annotation
+- disease-classification
+viralcelldetector:
+- preprocessing-qc
+- metagenomics-taxonomy
+virdetector:
+- metagenomics-taxonomy
+viromexplore:
+- metagenomics-taxonomy
+warpdemux-trna:
+- preprocessing-qc
+wepp:
+- metagenomics-taxonomy
+- population-genetics
+xread:
+- genome-assembly
+- read-alignment
+xverse:
+- foundation-model
+yasim-sctcr:
+- benchmark-infrastructure
+z-calling:
+- modification-calling
+zenomix:
+- perturbation-modelling
+- spatial-analysis

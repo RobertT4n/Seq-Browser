@@ -1,0 +1,21 @@
+name: scVAEDer
+category: dry
+summary: Combines a variational autoencoder with diffusion models to represent single-cell transcriptomes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03519-4
+  year: 2025
+  journal: Genome Biol
+  first_author: Sadria M
+  last_author: Layton A
+  pmid: '40119479'
+  pmcid: PMC11927372
+  title: 'scVAEDer: integrating deep diffusion models and variational autoencoders for single-cell transcriptomics analysis'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scVAEDer, a scalable deep-learning model that combines the power of variational autoencoders
+  and deep diffusion models to learn a meaningful representation that retains both global structure and local variations.

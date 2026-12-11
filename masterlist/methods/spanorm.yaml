@@ -1,0 +1,22 @@
+name: SpaNorm
+category: dry
+summary: Spatially aware normalization that removes library size effects while keeping biological variation.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03565-y
+  year: 2025
+  journal: Genome Biol
+  first_author: Salim A
+  last_author: Yang JYH
+  pmid: '40301877'
+  pmcid: PMC12039303
+  title: 'SpaNorm: spatially-aware normalization for spatial transcriptomics data'
+links: {}
+added: '2026-12-11'
+evidence: We develop SpaNorm, the first spatially-aware normalization method that concurrently models library size effects
+  and the underlying biology, segregates these effects, and thereby removes library size effects without removing biological
+  information.

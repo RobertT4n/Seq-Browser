@@ -1,0 +1,24 @@
+name: RFhap
+category: dry
+summary: Trio-based random forest assignment of long reads to parental haplotypes before assembly.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.01.28.702238
+  year: 2026
+  journal: bioRxiv
+  first_author: Gonzalez D
+  last_author: Di Genova A
+  title: Accurate haplotype-resolved de novo assembly of human genomes with RFhap
+links: {}
+added: '2026-12-11'
+evidence: Here we present RFhap, a trio-based long-read phasing method that integrates multi-k-mer parent-specific markers
+  with an alignment-free k-mer lookup engine and a random forest classifier to assign long reads to maternal, paternal, or
+  unknown haplotypes prior to de novo assembly.

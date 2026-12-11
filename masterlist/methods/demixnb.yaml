@@ -1,0 +1,22 @@
+name: DeMixNB
+category: dry
+summary: Semi-reference deconvolution of sparse counts into tumour and non-tumour components with negative binomial sums.
+readouts:
+- rna
+resolution:
+- bulk
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.11.21.689822
+  year: 2025
+  journal: bioRxiv
+  first_author: Montierth MD
+  last_author: Wang W
+  title: Deconvolution of Sparse-count RNA Sequencing Data for Tumor Cells Using Embedded Negative Binomial Distributions
+links: {}
+added: '2026-12-11'
+evidence: To resolve them, we developed DeMixNB, a semi-reference-based deconvolution model assuming a sum of negative binomial
+  distributions.

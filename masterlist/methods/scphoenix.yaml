@@ -1,0 +1,22 @@
+name: scPhoenix
+category: dry
+summary: Contrastive two-stage model translating between sparse single-cell modalities.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.09.27.678942
+  year: 2025
+  journal: bioRxiv
+  first_author: Yan C
+  last_author: Li W
+  title: 'scPhoenix: A Contrastive Learning-based Framework with Aux–Core Feature Disentanglement Enhances Sparse Cellular
+    Multi-omics Translation'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present scPhoenix, a contrastive learning-based framework for single-cell cross-modality translation. scPhoenix
+  adopts a two-stage Aux-Core strategy to disentangle modality-specific feature extraction from cross-modality feature interaction.

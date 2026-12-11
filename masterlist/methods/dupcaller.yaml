@@ -1,0 +1,19 @@
+name: DupCaller
+category: dry
+summary: Probabilistic mutation caller for duplex sequencing using sample-specific error profiles.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.07.13.664565
+  year: 2025
+  journal: bioRxiv
+  first_author: Cheng Y
+  last_author: Alexandrov LB
+  title: Improved Mutation Detection in Duplex Sequencing Data with Sample-Specific Error Profiles
+links: {}
+added: '2026-12-11'
+evidence: We present DupCaller, a probabilistic variant caller that builds sample-specific error profiles and applies a strand-aware
+  statistical model for mutation detection.

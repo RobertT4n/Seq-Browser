@@ -1,0 +1,22 @@
+name: PseudoGRN
+category: dry
+summary: Infers directed gene regulatory networks from pseudotime-ordered data using time-lagged divergence measures.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1145/3774976.3774995
+  year: 2025
+  journal: Bioinform Res Appl
+  first_author: Zhang L
+  last_author: Gong H
+  pmid: '41488124'
+  pmcid: PMC12756061
+  title: Gene Regulatory Network Inference from Pseudotime-Ordered scRNA-seq Data via Time-Lagged Divergence Measures
+links: {}
+added: '2026-12-11'
+evidence: We present a novel integrative framework, called PseudoGRN, that unifies multiple pseudotime inference methods,
+  different time-lagged divergence measures, non-redundant penalized network inference, and partial correlation analysis to
+  reconstruct directed GRNs from time-series scRNA-seq data.

@@ -1,0 +1,23 @@
+name: DeepChopper
+category: dry
+summary: Genomic language model that removes adapter-induced chimera artifacts from Nanopore direct RNA reads.
+readouts:
+- rna
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-026-68571-5
+  year: 2026
+  journal: Nat Commun
+  first_author: Li Y
+  last_author: Yang R
+  pmid: '41554734'
+  pmcid: PMC12923543
+  title: Genomic language model mitigates chimera artifacts in nanopore direct RNA sequencing
+links: {}
+added: '2026-12-11'
+evidence: To address this challenge, we present DeepChopper, a genomic language model specifically designed to identify and
+  remove adapter sequences from base-called dRNA-seq long reads with single-base precision.

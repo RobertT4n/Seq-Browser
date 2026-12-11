@@ -1,0 +1,25 @@
+name: REMME and REBEAN
+category: dry
+summary: Read-level DNA language models that predict enzymatic potential of metagenomic reads.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/nar/gkaf836
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Prabakaran R
+  last_author: Bromberg Y
+  pmid: '40901999'
+  pmcid: PMC12407101
+  title: Deciphering enzymatic potential in metagenomic reads through DNA language models
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce two LMs, a pretrained foundation model REMME (Read EMbedder for Metagenomic Exploration), aimed
+  at understanding the DNA context of metagenomic reads, and the fine-tuned REBEAN (Read Embedding-Based Enzyme ANnotator)
+  for predicting the enzymatic potential encoded within the read-corresponding genes.

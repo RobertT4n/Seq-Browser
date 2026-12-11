@@ -1,0 +1,21 @@
+name: StrPhaser
+category: dry
+summary: Constructs short tandem repeat alleles from phased variant calls.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.01.22.634325
+  year: 2025
+  journal: bioRxiv
+  first_author: Wang X
+  last_author: Woerner AE
+  title: StrPhaser constructs tandem repeat alleles from VCF data
+links: {}
+added: '2026-12-11'
+evidence: Here, we present StrPhaser, a novel algorithm that leverages phased variant calling datasets in the VCF file format
+  to construct STR alleles.

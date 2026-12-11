@@ -1,0 +1,24 @@
+name: PATTY
+full_name: Propensity analyzer for Tn5 transposase yielded bias
+category: dry
+summary: Corrects open-chromatin bias in CUT&Tag data using matched ATAC-seq and machine learning.
+readouts:
+- histone-modification
+- protein-dna-binding
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-73599-8
+  year: 2026
+  journal: Nat Commun
+  first_author: Hu SS
+  last_author: Zang C
+  pmid: '42168187'
+  pmcid: PMC13385855
+  title: PATTY corrects open-chromatin bias for improved bulk and single-cell CUT&amp;Tag profiling
+links: {}
+added: '2026-12-11'
+evidence: To address this issue, we present PATTY (Propensity Analyzer for Tn5 Transposase Yielded bias), a computational
+  method that corrects open-chromatin bias in CUT&Tag by leveraging accompanying ATAC-seq using machine learning.

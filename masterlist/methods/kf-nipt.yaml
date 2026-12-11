@@ -1,0 +1,23 @@
+name: KF-NIPT
+category: dry
+summary: Non-invasive prenatal aneuploidy detection using k-mers and fetal fraction.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s12859-025-06127-y
+  year: 2025
+  journal: BMC Bioinformatics
+  first_author: Kim D
+  last_author: Woo HG
+  pmid: '40405131'
+  pmcid: PMC12100778
+  title: 'KF-NIPT: K-mer and fetal fraction-based estimation of chromosomal anomaly from NIPT data'
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we aimed to develop a novel NIPT algorithm named KF-NIPT, which is derived from the
+  initials of k-mer and fetal fraction used in its development with the goal of significantly improving accuracy.

@@ -1,0 +1,21 @@
+name: DeepCDS
+category: dry
+summary: Ab initio prediction of coding sequences in prokaryotic short reads using protein language model embeddings.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.06.17.732633
+  year: 2026
+  journal: bioRxiv
+  first_author: Nielsen LS
+  last_author: Winther O
+  title: 'DeepCDS:  <i>Ab initio</i>  coding sequence prediction in prokaryotic metagenomic short reads'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce DeepCDS, a deep learning-based ab initio coding sequence predictor trained on short prokaryotic
+  sequences with and without simulated Illumina-like sequencing errors.

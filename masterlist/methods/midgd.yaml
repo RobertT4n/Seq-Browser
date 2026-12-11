@@ -1,0 +1,22 @@
+name: miDGD
+category: dry
+summary: Deep generative decoder predicting miRNA expression from mRNA profiles.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.29.727918
+  year: 2026
+  journal: bioRxiv
+  first_author: Zamani F
+  last_author: Pedersen JS
+  title: A deep generative decoder predicts microRNA expression from bulk and single-cell mRNA profiles
+links: {}
+added: '2026-12-11'
+evidence: We present miDGD, a deep generative decoder that jointly models paired mRNA and miRNA profiles through a shared
+  latent representation, enabling miRNA expression to be predicted from mRNA alone.

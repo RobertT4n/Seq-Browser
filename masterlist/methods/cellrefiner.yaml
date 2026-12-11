@@ -1,0 +1,22 @@
+name: CellRefiner
+category: dry
+summary: Physical force-based model that places single cells in space to give spatial data single-cell resolution.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-70090-2
+  year: 2026
+  journal: Nat Commun
+  first_author: Bourgain-Chang E
+  last_author: Nie Q
+  pmid: '41760664'
+  pmcid: PMC13066420
+  title: Reconstructing single-cell resolution from spatial transcriptomics with CellRefiner
+links: {}
+added: '2026-12-11'
+evidence: Here we present CellRefiner, a physical model-based method that integrates a single-cell dataset with a paired spatial
+  dataset to generate single-cell resolution in the imputed spatial data.

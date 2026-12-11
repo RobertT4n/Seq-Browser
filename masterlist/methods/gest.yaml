@@ -1,0 +1,19 @@
+name: GeST
+category: dry
+summary: Transformer pretrained to generate a cell's expression from its spatial neighbours.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.04.09.648072
+  year: 2025
+  journal: bioRxiv
+  first_author: Hao M
+  last_author: Zhang X
+  title: 'GeST: Towards Building A Generative Pretrained Transformer for Learning Cellular Spatial Context'
+links: {}
+added: '2026-12-11'
+evidence: 'We develop GeST, a deep transformer model that is pretrained by a novel spatially informed generation task: Predict
+  cellular expression profile of a given location based on the information from its neighboring cells.'

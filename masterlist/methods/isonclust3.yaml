@@ -1,0 +1,23 @@
+name: isONclust3
+category: dry
+summary: Clusters very large long-read transcriptomes into gene families without a reference.
+readouts:
+- rna
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1093/bioinformatics/btaf207
+  year: 2025
+  journal: Bioinformatics
+  first_author: Petri AJ
+  last_author: Sahlin K
+  pmid: '40265453'
+  pmcid: PMC12057813
+  title: De novo clustering of large long-read transcriptome datasets with isONclust3
+links: {}
+added: '2026-12-11'
+evidence: Results We present isONclust3, an improved algorithm over isONclust and isONclust2, to cluster massive long-read
+  transcriptome datasets into gene families.

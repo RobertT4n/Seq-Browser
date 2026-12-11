@@ -1,0 +1,21 @@
+name: scE2EGAE
+category: dry
+summary: Graph autoencoder that learns the cell graph during training to denoise single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13062-025-00616-z
+  year: 2025
+  journal: Biol Direct
+  first_author: Wang S
+  last_author: Liu Z
+  pmid: '40426257'
+  pmcid: PMC12108024
+  title: 'scE2EGAE: enhancing single-cell RNA-Seq data analysis through an end-to-end cell-graph-learnable graph autoencoder
+    with differentiable edge sampling'
+links: {}
+added: '2026-12-11'
+evidence: Methods To address this problem, we propose scE2EGAE, which learns cell graphs during the training processes.

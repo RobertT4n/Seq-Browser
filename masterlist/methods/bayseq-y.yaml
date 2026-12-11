@@ -1,0 +1,21 @@
+name: BaySeq-Y
+category: dry
+summary: Bayesian estimate of mosaic loss of chromosome Y from sequencing depth and allele data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.06.26.734767
+  year: 2026
+  journal: bioRxiv
+  first_author: Lin J
+  last_author: Zhang ZD
+  title: Direct probabilistic quantification of mosaic loss of chromosome Y from sequencing data
+links: {}
+added: '2026-12-11'
+evidence: We developed BaySeq-Y, a Bayesian method that directly estimates LOY mosaicism from sequencing data using VCF files
+  with read depth (DP) and allelic depth (AD).

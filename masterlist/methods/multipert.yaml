@@ -1,0 +1,23 @@
+name: MultiPert
+category: dry
+summary: Adversarial dual-attention model predicting multi-omic perturbation responses.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014054
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Zhao M
+  last_author: Guo F
+  pmid: '41811907'
+  pmcid: PMC12998955
+  title: 'MultiPert: An adversarial alignment and dual attention framework for single-cell multi-omics perturbation prediction'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present MultiPert, a deep learning framework specifically designed for predicting perturbation responses
+  in single-cell multi-omics data.

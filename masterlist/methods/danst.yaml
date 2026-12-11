@@ -1,0 +1,22 @@
+name: DANST
+category: dry
+summary: Spatial deconvolution using domain adversarial networks trained on pseudo-spatial data from single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-026-09659-y
+  year: 2026
+  journal: Commun Biol
+  first_author: Zhang X
+  last_author: Zhang Q
+  pmid: '41663685'
+  pmcid: PMC12996496
+  title: DANST enables cell-type deconvolution in spatial transcriptomics using deep domain adversarial neural networks
+links: {}
+added: '2026-12-11'
+evidence: To restore cell type proportions from mixed gene expression data, here we present DANST, a deconvolution framework
+  based on deep domain adversarial neural networks.

@@ -1,0 +1,19 @@
+name: CellLoop
+category: dry
+summary: Detects chromatin loops in single cells by combining contacts within a cell and from neighbouring cells.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.04.08.647893
+  year: 2025
+  journal: bioRxiv
+  first_author: Ye Y
+  last_author: Gao L
+  title: 'CellLoop: Identifying single-cell 3D genome chromatin loops'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present CellLoop, a single-cell chromatin loop detection algorithm based on a density-based center detection
+  framework that integrates intra-cellular and neighboring inter-cellular contacts via a re-voting strategy.

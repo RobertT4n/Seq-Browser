@@ -1,0 +1,21 @@
+name: RareQ
+category: dry
+summary: Detects rare cell populations from the cliquishness of each cell neighbourhood.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-71180-x
+  year: 2026
+  journal: Nat Commun
+  first_author: Fa B
+  last_author: Xiao Z
+  pmid: '41912521'
+  pmcid: PMC13199379
+  title: Cell neighborhood topology directs rare cell population identification
+links: {}
+added: '2026-12-11'
+evidence: We introduce RareQ, a fast and scalable framework for rare cell detection by evaluating cliquishness of each cell's
+  k-nearest neighborhood using single-cell omics data.

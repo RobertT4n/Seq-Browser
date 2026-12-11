@@ -1,0 +1,24 @@
+name: DeepNanoHi-C
+category: dry
+summary: Deep learning framework that imputes sparse single-cell Nanopore Hi-C contact maps and captures cell-specific structure.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/nar/gkaf640
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Ma W
+  last_author: Li X
+  pmid: '40637236'
+  pmcid: PMC12242774
+  title: 'DeepNanoHi-C: deep learning enables accurate single-cell nanopore long-read data analysis and 3D genome interpretation'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce DeepNanoHi-C, a novel deep learning framework specifically designed for scNanoHi-C data, which
+  leverages a multistep autoencoder and a Sparse Gated Mixture of Experts (SGMoE) to accurately predict chromatin interactions
+  by imputing sparse contact maps, thereby capturing cell-specific structural features.

@@ -1,0 +1,22 @@
+name: EpiExpr
+category: dry
+summary: Predicts gene expression from epigenetic tracks and optionally 3D chromatin contacts with convolutional and graph
+  networks.
+readouts:
+- histone-modification
+- 3d-genome
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.06.704509
+  year: 2026
+  journal: bioRxiv
+  first_author: Bhattacharyya S
+  last_author: Ay F
+  title: 'EpiExpr: Predicting gene expression using epigenetic data and chromatin interactions'
+links: {}
+added: '2026-12-11'
+evidence: We introduce EpiExpr, a flexible deep learning framework that predicts gene expression from 1D epigenetic tracks
+  (EpiExpr-1D) and integrates 3D chromatin interactions (EpiExpr-3D) to capture distal regulatory effects.

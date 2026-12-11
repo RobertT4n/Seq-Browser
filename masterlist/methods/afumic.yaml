@@ -1,0 +1,23 @@
+name: AFUMIC
+category: dry
+summary: Alignment-free UMI clustering and consensus calling for detecting low-frequency DNA variants.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf483
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Yu F
+  last_author: Pu D
+  pmid: '40982469'
+  pmcid: PMC12452285
+  title: Alignment-free unique molecular identifier clustering suppresses sequencing errors for accurate detection of low-frequency
+    DNA variants
+links: {}
+added: '2026-12-11'
+evidence: Here, we present AFUMIC, an alignment-free UMI clustering framework that systematically addresses these limitations
+  through collision-resilient UMI grouping and a consensus quality score (CQS)-guided strategy for high-fidelity consensus
+  sequence generation.

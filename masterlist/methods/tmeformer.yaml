@@ -1,0 +1,23 @@
+name: TMEformer
+category: dry
+summary: Tumour-microenvironment-aware model supporting in silico perturbation on spatial transcriptomics.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.17.725770
+  year: 2026
+  journal: bioRxiv
+  first_author: Li S
+  last_author: Chen S
+  title: 'Mapping Tumor-Microenvironment dependencies with TMEformer: A spatial foundation framework enabling in silico perturbation'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce TMEformer, a tumor microenvironment-aware deep learning framework that leverages high-resolution
+  spatial transcriptomics to jointly model intrinsic tumor cell programs and local microenvironmental signals by explicitly
+  incorporating spatial architecture.

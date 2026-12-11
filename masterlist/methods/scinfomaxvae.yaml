@@ -1,0 +1,21 @@
+name: scInfoMaxVAE
+category: dry
+summary: Mutual-information-maximizing variational autoencoder for single-cell dimensionality reduction.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.compbiolchem.2025.108637
+  year: 2026
+  journal: Comput Biol Chem
+  first_author: Duy PN
+  last_author: Van Trinh L
+  pmid: '40882444'
+  title: 'Leveraging mutual information in Variational Autoencoders for improved dimensionality reduction of single-cell RNA
+    sequencing data: The scInfoMaxVAE approach'
+links: {}
+added: '2026-12-11'
+evidence: We present scInfoMaxVAE, a mutual-information-maximizing variational autoencoder with a zero-inflated count likelihood
+  tailored for scRNA-seq, designed for dimensionality reduction and cell-type classification.

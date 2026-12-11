@@ -1,0 +1,25 @@
+name: HERRO
+full_name: Haplotype-aware error correction
+category: dry
+summary: Deep learning correction of Nanopore simplex reads that preserves haplotype differences for telomere-to-telomere
+  assembly.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41586-026-10563-y
+  year: 2026
+  journal: Nature
+  first_author: Stanojević D
+  last_author: Šikić M
+  pmid: '42045451'
+  pmcid: PMC13323052
+  title: Telomere-to-telomere assembly using HERRO-corrected Nanopore Simplex reads
+links: {}
+added: '2026-12-11'
+evidence: To achieve this, we developed the deep learning-based HERRO (haplotype-aware error correction) framework, which
+  corrects Simplex reads while carefully preserving differences in related genomic sequences.

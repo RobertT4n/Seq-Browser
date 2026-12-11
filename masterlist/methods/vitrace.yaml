@@ -1,0 +1,25 @@
+name: ViTrace
+category: dry
+summary: Hybrid language model detecting viral sequences in tumour transcriptomes.
+readouts:
+- rna
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+- microbe
+reference:
+  doi: 10.1038/s42003-025-09211-4
+  year: 2025
+  journal: Commun Biol
+  first_author: Zhou F
+  last_author: Wang Y
+  pmid: '41390901'
+  pmcid: PMC12749210
+  title: ViTrace detects viral signatures in tumor transcriptomes using a hybrid language model
+links: {}
+added: '2026-12-11'
+evidence: In this study, we develop ViTrace to detect viral sequences in human transcriptomic data by a hybrid language representation
+  learning model, which integrates DNA contexts, position relationships and amino acid coding information.

@@ -1,0 +1,23 @@
+name: scDRS-FM
+category: dry
+summary: Fine-maps disease-relevant cell populations by conditional polygenic enrichment in single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.08.20.26360914
+  year: 2026
+  journal: medRxiv
+  first_author: Turcan A
+  last_author: Zhang MJ
+  title: Conditional polygenic enrichment distinguishes causal from tagging disease-critical cell populations in single-cell
+    RNA-seq
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scDRS-FM, a method that disentangles causal from tagging disease associations at single-cell
+  resolution by jointly modeling correlated cell populations to assess conditional polygenic enrichment relative to other
+  cell populations in the dataset; scDRS-FM further leverages single-cell denoising to improve statistical power.

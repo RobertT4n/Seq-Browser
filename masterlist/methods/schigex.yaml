@@ -1,0 +1,22 @@
+name: scHiGex
+category: dry
+summary: Predicts single-cell gene expression from single-cell Hi-C data.
+readouts:
+- 3d-genome
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqaf002
+  year: 2025
+  journal: NAR Genom Bioinform
+  first_author: Shrestha B
+  last_author: Wang Z
+  pmid: '39872035'
+  pmcid: PMC11770341
+  title: 'scHiGex: predicting single-cell gene expression based on single-cell Hi-C data'
+links: {}
+added: '2026-12-11'
+evidence: We trained a graph transformer called scHiGex that accurately and effectively predicts gene expression levels based
+  on single-cell Hi-C data.

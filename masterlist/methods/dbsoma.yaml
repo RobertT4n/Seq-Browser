@@ -1,0 +1,23 @@
+name: DBSOMA
+category: dry
+summary: Machine learning method that matches transcriptional states across systems to find chemical modulators.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.64898/2026.01.30.701818
+  year: 2026
+  journal: bioRxiv
+  first_author: Kunz TR
+  last_author: Rivera-Feliciano J
+  title: 'DBSOMA: A Machine Learning Method that Identifies Chemical Modulators of Transcriptional States Uncovers Effectors
+    of Beta-Cell Maturation'
+links: {}
+added: '2026-12-11'
+evidence: The approach, Density Based Self-Organizing Map Analysis (DBSOMA), first learns patterns of gene expression represented
+  in scRNA-seq sets by clustering genes with the Self-Organizing-Map (SOM) algorithm.

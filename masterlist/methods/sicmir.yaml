@@ -1,0 +1,24 @@
+name: SiCmiR
+category: dry
+summary: Neural network predicting miRNA expression from landmark genes.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1002/advs.202514446
+  year: 2026
+  journal: Adv Sci (Weinh)
+  first_author: Cai XX
+  last_author: Huang HD
+  pmid: '41691474'
+  pmcid: PMC13042402
+  title: 'SiCmiR Atlas: Single-Cell miRNA Landscape Reveals Hub-miRNA and Network Signatures in Human Cancers'
+links: {}
+added: '2026-12-11'
+evidence: We present SiCmiR, a two‑layer neural network that predicts miRNA expression profiles from only 977 LINCS L1000
+  landmark genes, thereby reducing sensitivity to dropout in single-cell RNA-seq (scRNA-seq) data.

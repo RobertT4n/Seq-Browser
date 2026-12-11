@@ -1,0 +1,19 @@
+name: CellTok
+category: dry
+summary: Tokenizes single cells into the vocabulary of a pretrained language model.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.10.22.684047
+  year: 2025
+  journal: bioRxiv
+  first_author: Xiao C
+  last_author: Zhang X
+  title: Tokenizing single-cell transcriptomes as a native language for large language models
+links: {}
+added: '2026-12-11'
+evidence: Here, we propose CellTok, a tokenized single-cell language modeling approach that converts transcriptomic profiles
+  into compact cellular token sequences and incorporates them into the vocabulary of a pretrained LLM.

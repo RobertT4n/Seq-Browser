@@ -1,0 +1,22 @@
+name: SigRM
+category: dry
+summary: Statistical analysis of single-cell RNA methylation for trajectory and regulatory inference.
+readouts:
+- rna-m6a
+- rna-modification
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.xgen.2024.100702
+  year: 2025
+  journal: Cell Genom
+  first_author: Wang H
+  last_author: Meng J
+  pmid: '39642887'
+  pmcid: PMC11770222
+  title: Statistical modeling of single-cell epitranscriptomics enabled trajectory and regulatory inference of RNA methylation
+links: {}
+added: '2026-12-11'
+evidence: In this study, we developed SigRM, a computational framework for effectively mining single-cell epitranscriptomics
+  datasets with a large cell number, such as those produced by the scDART-seq technique from the SMART-seq2 platform.

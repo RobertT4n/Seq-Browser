@@ -1,0 +1,23 @@
+name: gwSPADE
+category: dry
+summary: Reference-free spatial deconvolution using a gene-frequency-weighted topic model.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkaf966
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Xie A
+  last_author: Cui Y
+  pmid: '41002029'
+  pmcid: PMC12464827
+  title: 'gwSPADE: gene frequency-weighted reference-free deconvolution in spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present gwSPADE, a gene frequency-weighted reference-free SPAtial DEconvolution method for ST data. gwSPADE
+  requires only the gene count matrix and utilizes appropriate weighting schemes within a topic model to accurately recover
+  cell type transcriptional profiles and their proportions at each spatial location, without relying on external single-cell
+  reference information.

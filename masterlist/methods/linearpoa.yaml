@@ -1,0 +1,19 @@
+name: linearPOA
+category: dry
+summary: Parallel partial order alignment with linear memory.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.27.720899
+  year: 2026
+  journal: bioRxiv
+  first_author: Wei Y
+  last_author: Yu L
+  title: 'linearPOA: A parallel, memory-efficient framework for Partial Order Alignment with linear space complexity'
+links: {}
+added: '2026-12-11'
+evidence: This paper introduces the linearPOA, which based on divide-and-conquer strategy to solve the POA, aimed at saving
+  memory compared to quadratic space complexity algorithms like SPOA, abPOA and TSTA.

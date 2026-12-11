@@ -1,0 +1,21 @@
+name: scMultiPreDICT
+category: dry
+summary: Framework comparing RNA, ATAC and combined features for predicting gene expression from single-cell multiome data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.08.717080
+  year: 2026
+  journal: bioRxiv
+  first_author: Manful E
+  last_author: Uzun Y
+  title: 'scMultiPreDICT: A single-cell predictive framework with transcriptomic and epigenetic signatures'
+links: {}
+added: '2026-12-11'
+evidence: We present scMultiPreDICT, a computational framework for comparative predictive modeling of gene expression using
+  single-cell multiomics data. scMultiPreDICT benchmarks RNA-only, ATAC-only and multimodal feature sets across six machine
+  learning models including regression, tree-based learning and deep learning using multiple biological datasets.

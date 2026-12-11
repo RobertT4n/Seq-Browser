@@ -1,0 +1,23 @@
+name: UniChrom
+category: dry
+summary: Predicts chromatin interactions across scales from DNA sequence and epigenomic features.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s12864-026-12625-x
+  year: 2026
+  journal: BMC Genomics
+  first_author: Wang S
+  last_author: Shen Y
+  pmid: '41663926'
+  pmcid: PMC12990449
+  title: 'UniChrom: a universal deep learning architecture for cross-scale chromatin interaction prediction'
+links: {}
+added: '2026-12-11'
+evidence: We developed UniChrom, a deep learning framework integrating DNA sequences and epigenomic features through attention-based
+  neural networks to predict chromatin interactions.

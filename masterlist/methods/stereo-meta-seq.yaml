@@ -1,0 +1,26 @@
+name: Stereo-meta-seq
+category: wet
+summary: Same-section workflow combining MALDI mass spectrometry metabolite imaging with Stereo-seq transcriptomics using
+  a conductive adapter.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-barcoded
+scope: genome-wide
+chemistry:
+- spatial-barcode-array
+- reverse-transcription
+species:
+- mouse
+reference:
+  doi: 10.64898/2026.06.16.732541
+  year: 2026
+  journal: bioRxiv
+  first_author: van Scheppingen RH
+  last_author: Wang G
+  title: Same-section spatial metabolo-transcriptomics using Stereo-meta-seq reveals DHA-driven kidney maturation
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce Stereo-meta-seq, a workflow that integrates quantitative MALDI-MSI with Stereo-seq spatial transcriptomics
+  within a single tissue section.

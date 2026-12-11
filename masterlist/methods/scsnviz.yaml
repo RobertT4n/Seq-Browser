@@ -1,0 +1,22 @@
+name: scSNViz
+category: dry
+summary: Visualizes and quantifies expressed single-nucleotide variants per cell.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag023
+  year: 2026
+  journal: Bioinformatics
+  first_author: Martinez S
+  last_author: Horvath A
+  pmid: '41533688'
+  pmcid: PMC12866635
+  title: 'scSNViz: visualization and analysis of cell-specific expressed SNVs'
+links: {}
+added: '2026-12-11'
+evidence: Results scSNViz is an R package for the exploration, quantification, and visualization of expressed single-nucleotide
+  variants (SNVs) from cell-barcoded single-cell RNA sequencing (scRNA-seq) data.

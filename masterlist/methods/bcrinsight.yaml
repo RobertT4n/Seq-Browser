@@ -1,0 +1,24 @@
+name: BCRInsight
+category: dry
+summary: Antibody-specific language model pretrained on human B cell receptor sequences with phenotype-aware contrastive learning.
+readouts:
+- immune-repertoire
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbag154
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Zhao H
+  last_author: Zhang F
+  pmid: '41978383'
+  pmcid: PMC13076941
+  title: 'BCRInsight: an antibody language model to decode biological signals from BCR sequences'
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we present BCRInsight, an antibody-specific pretrained language model that integrates
+  a Transformer architecture with phenotype-aware contrastive learning.

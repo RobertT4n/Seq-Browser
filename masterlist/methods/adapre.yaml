@@ -1,0 +1,21 @@
+name: ADAPRE
+category: dry
+summary: Infers causal gene networks from Perturb-seq by treating CRISPR perturbations as instrumental variables of varying
+  strength.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.18.706642
+  year: 2026
+  journal: bioRxiv
+  first_author: Sun Z
+  last_author: Keleş S
+  title: Causal gene regulatory network inference from Perturb-seq via adaptive instrumental variable modeling
+links: {}
+added: '2026-12-11'
+evidence: We present ADAPRE, a framework that treats CRISPR interventions as instrumental variables within a Poisson-lognormal
+  model.

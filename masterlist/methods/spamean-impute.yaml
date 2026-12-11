@@ -1,0 +1,21 @@
+name: SpaMean-Impute
+category: dry
+summary: Spatially informed imputation of dropouts in spatial transcriptomics.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag027
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Hafiz F
+  last_author: Shatabda S
+  pmid: '41627342'
+  pmcid: PMC12862982
+  title: 'Spatial information matters: are traditional imputation methods effective for spatial transcriptomics data?'
+links: {}
+added: '2026-12-11'
+evidence: Motivated by these limitations, we introduce `SpaMean-Impute', a novel imputation method tailored for SRT datasets
+  that incorporates spatial information to mitigate dropout effects and detect valid dropouts.

@@ -1,0 +1,25 @@
+name: TumorLens
+category: dry
+summary: Unified long-read calling of small, structural and copy number variants, loss of heterozygosity and methylation in
+  cancer.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.03.18.26348569
+  year: 2026
+  journal: medRxiv
+  first_author: Paulin LF
+  last_author: Sedlazeck FJ
+  title: Comprehensive detection of genetic and epigenetic alterations in cancer using long reads with TumorLens
+links: {}
+added: '2026-12-11'
+evidence: To bridge this gap, we present TumorLens, the first unified long-read framework that jointly detects SNVs, indels,
+  SVs, large CNVs, loss-of-heterozygosity, and CpG methylation in a single assay.

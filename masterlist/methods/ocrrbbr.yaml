@@ -1,0 +1,23 @@
+name: ocrRBBR
+category: dry
+summary: Infers Boolean rules over open chromatin regions that explain gene expression across cell types.
+readouts:
+- chromatin-accessibility
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkag230
+  year: 2026
+  journal: Nucleic Acids Res
+  first_author: Malekpour SA
+  last_author: Sadeghi M
+  pmid: '41909952'
+  pmcid: PMC13148175
+  title: Boolean logic links chromatin accessibility states to gene expression variability across cell types
+links: {}
+added: '2026-12-11'
+evidence: We present ocrRBBR, a computational framework that infers interpretable Boolean rules from combinations of accessible
+  open chromatin regions (OCRs) to explain gene expression variability across diverse cell types.

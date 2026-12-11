@@ -1,0 +1,20 @@
+name: spCorr
+category: dry
+summary: Regression framework estimating spatially varying gene-gene correlation.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.09.30.679684
+  year: 2025
+  journal: bioRxiv
+  first_author: Jiang C
+  last_author: Song D
+  title: 'spCorr: flexible and scalable inference of spatially varying correlation in spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we present spCorr, a flexible and scalable regression framework for studying SVCs. spCorr provides
+  interpretable, spot-level estimates of gene correlation and detects gene pairs whose correlations vary across locations
+  or between tissue domains.

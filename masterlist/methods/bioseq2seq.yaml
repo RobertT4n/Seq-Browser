@@ -1,0 +1,23 @@
+name: BioSeq2Seq
+category: dry
+summary: Predicts cell-line-specific genome annotation assays from DNA sequence, conservation and nascent transcription.
+readouts:
+- nascent-rna
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-70070-6
+  year: 2026
+  journal: Nat Commun
+  first_author: Zhang Z
+  last_author: Wang Z
+  pmid: '41922356'
+  pmcid: PMC13212934
+  title: An end-to-end generalizable deep learning framework to comprehensively analyze transcriptional regulation
+links: {}
+added: '2026-12-11'
+evidence: 'Here, we introduce BioSeq2Seq, a deep learning framework that infers cell-line-specific molecular assays widely
+  used for genome annotation by leveraging a tri-modal input: evolutionarily conserved DNA sequence features, together with
+  cell-line-specific transcriptional activity and directionality captured by a single run-on sequencing assay.'

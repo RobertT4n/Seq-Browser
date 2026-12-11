@@ -1,0 +1,23 @@
+name: SpliceUp
+category: dry
+summary: Identifies SF3B1-mutant single cells from their aberrant splice site usage.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.09.22.677806
+  year: 2025
+  journal: bioRxiv
+  first_author: Kholmatov M
+  last_author: Zaugg JB
+  title: 'SpliceUp: Predicting  <i>SF3B1</i>  mutations in individual cells via aberrant splice site activation from scRNA-seq
+    data'
+links: {}
+added: '2026-12-11'
+evidence: To overcome this limitation, we developed SpliceUp, a computational tool that identifies splice factor-mutant cells
+  through their aberrant RNA splicing signatures.

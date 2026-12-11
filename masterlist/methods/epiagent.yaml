@@ -1,0 +1,21 @@
+name: EpiAgent
+category: dry
+summary: Foundation model for single-cell ATAC-seq that encodes cells as sentences of accessible elements.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41592-025-02822-z
+  year: 2025
+  journal: Nat Methods
+  first_author: Chen X
+  last_author: Jiang R
+  pmid: '40999099'
+  title: 'EpiAgent: foundation model for single-cell epigenomics'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce EpiAgent, a foundation model pretrained on our manually curated large-scale Human-scATAC-Corpus.

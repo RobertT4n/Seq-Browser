@@ -1,0 +1,19 @@
+name: DiVerG
+category: dry
+summary: Scalable distance index for validating paired-end alignments on sequence graphs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.02.12.637964
+  year: 2025
+  journal: bioRxiv
+  first_author: Ghaffaari A
+  last_author: Marschall T
+  title: 'DiVerG: Scalable Distance Index for Validation of Paired-End Alignments in Sequence Graphs'
+links: {}
+added: '2026-12-11'
+evidence: In this paper, we introduce DiVerG, a compact data structure as well as a fast and scalable algorithm, for constructing
+  distance indexes for general sequence graphs on multi-core CPU and many-core GPU architectures.

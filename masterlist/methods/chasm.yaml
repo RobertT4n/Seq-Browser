@@ -1,0 +1,21 @@
+name: CHASM
+category: dry
+summary: Detects chromosomal copy number mosaicism from single-cell ATAC-seq with high specificity.
+readouts:
+- chromatin-accessibility
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.02.741928
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen XE
+  last_author: Zhang NR
+  title: High-Specificity Detection of Chromosomal Mosaicism Reveals Cell-Type-Specific Genomic Alteration Patterns in Aging
+    Tissues
+links: {}
+added: '2026-12-11'
+evidence: We develop CHASM, a method for detecting chromosomal copy number alterations (CNA) from single-cell chromatin accessibility
+  (scATAC-seq) data, a scalable modality that captures both cell state and chromosomal alterations.

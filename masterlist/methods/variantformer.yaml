@@ -1,0 +1,23 @@
+name: VariantFormer
+category: dry
+summary: Large transformer predicting gene expression from personal diploid genomes.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.10.31.685862
+  year: 2025
+  journal: bioRxiv
+  first_author: Ghosal S
+  last_author: Karaletsos T
+  title: 'VariantFormer: A hierarchical transformer integrating DNA sequences with genetic variations and regulatory landscapes
+    for personalized gene expression prediction'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present VariantFormer, a 1.2-billion-parameter transformer that predicts gene-level RNA abundance directly
+  from personalized diploid genomes.

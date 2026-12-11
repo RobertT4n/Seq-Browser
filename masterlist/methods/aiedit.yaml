@@ -1,0 +1,21 @@
+name: AIEdit
+category: dry
+summary: Alignment-free assembly polisher using a neural network trained on spaced-seed match patterns.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014245
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Kazemi P
+  last_author: Birol I
+  pmid: '42090425'
+  pmcid: PMC13229362
+  title: 'AIEdit: Alignment-free genome assembly polisher trained on spaced seed match patterns'
+links: {}
+added: '2026-12-11'
+evidence: We present AIEdit, a machine learning-based polisher designed to operate alignment-free, generalizing across sequencing
+  platforms while remaining computationally efficient.

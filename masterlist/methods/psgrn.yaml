@@ -1,0 +1,23 @@
+name: PSGRN
+category: dry
+summary: Gene network inference from perturbation data by self-training with synthetic gold standards.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1126/sciadv.aeb3376
+  year: 2026
+  journal: Sci Adv
+  first_author: Song X
+  last_author: Guan Y
+  pmid: '42054465'
+  pmcid: PMC13127566
+  title: 'PSGRN: Gene regulatory network inference from single-cell perturbational data through self-training with synthetic
+    gold standards'
+links: {}
+added: '2026-12-11'
+evidence: We present PSGRN, a top-performing method in the CausalBench Challenge, which integrates interventional and observational
+  single-cell RNA sequencing data using a self-training framework with synthetic gold standards.

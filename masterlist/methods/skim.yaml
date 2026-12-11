@@ -1,0 +1,26 @@
+name: SKiM
+full_name: Short K-mers in Metagenomics
+category: dry
+summary: Low-memory classifier for Nanopore metagenomic reads using short k-mers.
+readouts:
+- microbial-composition
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btaf537
+  year: 2025
+  journal: Bioinformatics
+  first_author: Schneggenburger T
+  last_author: Zola J
+  pmid: '40990684'
+  pmcid: PMC12502918
+  title: 'SKiM: accurately classifying metagenomic ONT reads in limited memory'
+links: {}
+added: '2026-12-11'
+evidence: 'Results We present SKiM: Short K-mers in Metagenomics, a new lightweight metagenomic classifier designed for ONT
+  reads.'

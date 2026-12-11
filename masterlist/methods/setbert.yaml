@@ -1,0 +1,25 @@
+name: SetBERT
+category: dry
+summary: Pretrained set-based model giving contextual, explainable embeddings of sequencing samples.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/bioinformatics/btaf370
+  year: 2025
+  journal: Bioinformatics
+  first_author: Ludwig DW
+  last_author: Phillips JL
+  pmid: '40563247'
+  pmcid: PMC12245400
+  title: 'SetBERT: the deep learning platform for contextualized embeddings and explainable predictions from high-throughput
+    sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Results Addressing these concerns, we present SetBERT, a robust pre-training methodology for creating generalized
+  deep learning models for processing HTS data to produce contextualized embeddings and be fine-tuned for downstream tasks
+  with explainable predictions.

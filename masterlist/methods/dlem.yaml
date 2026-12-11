@@ -1,0 +1,21 @@
+name: dLEM
+full_name: Differentiable loop extrusion model
+category: dry
+summary: Trainable model of loop extrusion that represents cohesin movement as position-specific velocities.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.10.17.682904
+  year: 2025
+  journal: bioRxiv
+  first_author: Subic T
+  last_author: Chikina M
+  title: Mechanistic Genome Folding at Scale through the Differentiable Loop Extrusion Model
+links: {}
+added: '2026-12-11'
+evidence: We present the differentiable loop extrusion model (dLEM), a scalable framework that reformulates extrusion as a
+  smooth, trainable process. dLEM represents extrusion through position-specific velocity profiles for leftward and rightward
+  cohesin movement.

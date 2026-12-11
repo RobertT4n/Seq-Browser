@@ -1,0 +1,22 @@
+name: GapSense
+category: dry
+summary: Fills genome assembly gaps from long reads by estimating similarity among candidate gap sequences.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1007/s12539-025-00770-y
+  year: 2026
+  journal: Interdiscip Sci
+  first_author: Kan Y
+  last_author: Yi G
+  pmid: '41196503'
+  title: 'GapSense: Similarity Estimation-Based Gap Filler with TGS-Reads for Genome Assemblies'
+links: {}
+added: '2026-12-11'
+evidence: To address this challenge, we present GapSense, a robust gap-filling method that leverages similarity estimation
+  using third-generation sequencing (TGS) reads.

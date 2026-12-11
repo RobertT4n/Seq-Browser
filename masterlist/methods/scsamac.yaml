@@ -1,0 +1,21 @@
+name: scSAMAC
+category: dry
+summary: Saliency-adjusted masking and contrastive attention for single-cell clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf128
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Li B
+  last_author: Zhang X
+  pmid: '40131310'
+  pmcid: PMC11934584
+  title: 'scSAMAC: saliency-adjusted masking induced attention contrastive learning for single-cell clustering'
+links: {}
+added: '2026-12-11'
+evidence: The proposed scSAMAC method integrates contrastive learning and negative binomial losses into a variational autoencoder,
+  extracting features via contrastive unit similarity while preserving the intrinsic characteristics.

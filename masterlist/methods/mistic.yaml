@@ -1,0 +1,21 @@
+name: MisTIC
+full_name: Missegmented Transcript Inference Correction
+category: dry
+summary: Variational Bayesian correction of transcripts assigned to the wrong cell without re-segmentation.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-imaging
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.11.693759
+  year: 2025
+  journal: bioRxiv
+  first_author: Yang Y
+  last_author: Wang Y
+  title: 'MisTIC: Missegmented Transcript Inference Correction for Improved Spatial Transcriptomics Analysis'
+links: {}
+added: '2026-12-11'
+evidence: We present MisTIC (Missegmented Transcript Inference Correction), a variational Bayesian model designed to correct
+  transcript misassignment errors without requiring resegmentation.

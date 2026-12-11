@@ -1,0 +1,25 @@
+name: DeepGEP
+category: dry
+summary: Attention LSTM predicting gene expression from chromatin accessibility and histone marks in mammals.
+readouts:
+- rna
+- chromatin-accessibility
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+- other-vertebrate
+reference:
+  doi: 10.1016/j.ygeno.2026.111285
+  year: 2026
+  journal: Genomics
+  first_author: Cai J
+  last_author: Yuan X
+  pmid: '42331263'
+  title: 'DeepGEP: Deep learning for gene expression prediction from multi-omics in mammals'
+links: {}
+added: '2026-12-11'
+evidence: Here, we developed DeepGEP, an attention-based Long Short-Term Memory model trained on 228 datasets, including RNA-seq,
+  ATAC-seq, and ChIP-seq of four histone modifications (H3K4me3, H3K4me1, H3K27ac, H3K27me3) from humans, pigs, and cattle.

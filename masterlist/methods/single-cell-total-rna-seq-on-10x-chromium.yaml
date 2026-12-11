@@ -1,0 +1,25 @@
+name: Single-cell total RNA-seq on 10x Chromium
+category: wet
+summary: Adaptation of droplet single-cell RNA-seq that captures non-polyadenylated and short RNAs, including miRNAs, tRNAs
+  and viral transcripts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1101/2025.08.08.669394
+  year: 2025
+  journal: bioRxiv
+  first_author: Isakova A
+  last_author: Quake SR
+  title: 'Beyond polyA: scalable single-cell total RNA-seq unifies coding and non-coding transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: This gap stems from the limitations of widely used single-cell RNA-sequencing protocols, which focus on polyadenylated
+  transcripts and miss many short or non-polyadenylated RNAs.

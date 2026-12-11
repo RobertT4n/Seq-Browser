@@ -1,0 +1,24 @@
+name: SMOPCA
+full_name: Spatial Multi-Omics Principal Component Analysis
+category: dry
+summary: Spatially aware joint dimension reduction for spatial multi-omics.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03576-9
+  year: 2025
+  journal: Genome Biol
+  first_author: Chen M
+  last_author: Zhang J
+  pmid: '40399936'
+  pmcid: PMC12096709
+  title: 'SMOPCA: spatially aware dimension reduction integrating multi-omics improves the efficiency of spatial domain detection'
+links: {}
+added: '2026-12-11'
+evidence: We introduce SMOPCA, a Spatial Multi-Omics Principal Component Analysis method designed to perform joint dimension
+  reduction on multimodal data while preserving spatial dependencies.

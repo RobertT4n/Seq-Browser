@@ -1,0 +1,21 @@
+name: SC-BIG
+category: dry
+summary: Hierarchical Bayesian model that uses bulk tumour sequencing to improve single-nucleotide variant calling in single
+  cells.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.12.705671
+  year: 2026
+  journal: bioRxiv
+  first_author: Schütte D
+  last_author: Schwarz RF
+  title: 'SC-BIG: A Hierarchical Bayesian Model for Bulk-Informed Single Nucleotide Variant Calling in Single Cells'
+links: {}
+added: '2026-12-11'
+evidence: We here present SC-BIG, a hierarchical Bayesian model that leverages bulk sequencing data from a representative
+  tumor sample to improve SNV detection.

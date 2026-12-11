@@ -1,0 +1,23 @@
+name: scMultiNet
+category: dry
+summary: Multi-task adversarial network for joint integration and cross-modal prediction in single-cell data.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag016
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Xu J
+  last_author: Zeng X
+  pmid: '41834398'
+  pmcid: PMC12989322
+  title: A deep adversarial network model for multi-task analysis of single-cell omics data
+links: {}
+added: '2026-12-11'
+evidence: Here, we propose scMultiNet, a multi-task deep adversarial neural network that can integrate different tasks to
+  analyze single-cell multi-modal data.

@@ -1,0 +1,26 @@
+name: LoReMINE
+full_name: Long Read-based Microbial genome mining pipeline
+category: dry
+summary: Automated pipeline from long reads to microbial assemblies, taxonomy and biosynthetic gene cluster prediction.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.02.02.703231
+  year: 2026
+  journal: bioRxiv
+  first_author: Agrawal AA
+  last_author: Kalinina OV
+  title: 'LoReMINE: Long Read-based Microbial genome mining pipeline'
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we introduce LoReMINE (Long Read-based Microbial genome mining pipeline), a fully
+  automated end-to-end pipeline that generates high-quality assemblies, performs taxonomic classification, predicts biosynthetic
+  gene clusters (BGCs) responsible for biosynthesis of natural products, and clusters them into gene cluster families (GCFs)
+  directly from long-read sequencing dat

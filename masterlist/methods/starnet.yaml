@@ -1,0 +1,20 @@
+name: STARNet
+category: dry
+summary: Hypergraph representation learning that infers domain-specific gene regulation from spatial multi-omics.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.08.21.671434
+  year: 2025
+  journal: bioRxiv
+  first_author: Hu L
+  last_author: Zeng J
+  title: STARNet enables spatially resolved inference of gene regulatory networks from spatial multi-omics data
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we introduce STARNet, a representation learning approach that leverages heterogeneous hypergraph
+  modeling of spatial transcriptomic and epigenomic data to resolve tissue-domain-specific regulatory interactions.

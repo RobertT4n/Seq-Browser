@@ -1,0 +1,25 @@
+name: SIDISH
+category: dry
+summary: Combines single-cell and bulk RNA-seq to find high-risk cells and test perturbations in silico.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-025-66162-4
+  year: 2025
+  journal: Nat Commun
+  first_author: Jolasun Y
+  last_author: Ding J
+  pmid: '41372157'
+  pmcid: PMC12717223
+  title: SIDISH integrates single-cell and bulk transcriptomics to identify high-risk cells and guide precision therapeutics
+    through in silico perturbation
+links: {}
+added: '2026-12-11'
+evidence: We introduce SIDISH, a neural network framework that integrates the granularity of scRNA-seq with the scalability
+  of bulk RNA-seq.

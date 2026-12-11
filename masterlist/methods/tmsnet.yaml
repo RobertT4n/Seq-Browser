@@ -1,0 +1,22 @@
+name: TmSNet
+category: dry
+summary: Neural network predicting tumour-cell total mRNA expression from multi-omics.
+readouts:
+- rna
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.01.722212
+  year: 2026
+  journal: bioRxiv
+  first_author: Paul A
+  last_author: Wang W
+  title: Tumor cell specific total mRNA expression informed neural networks predicts cancer progression
+links: {}
+added: '2026-12-11'
+evidence: We present TmSNet, a deep learning framework that predicts TmS using mRNA, DNA methylation, miRNA, and immune cell
+  proportions as input features.

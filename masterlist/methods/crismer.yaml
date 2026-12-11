@@ -1,0 +1,22 @@
+name: CRISMER
+category: dry
+summary: Transformer predicting and optimising Cas9 off-target activity.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1101/2025.05.03.652008
+  year: 2025
+  journal: bioRxiv
+  first_author: Emtiaj AH
+  last_author: Rahman MS
+  title: 'CRISMER: A Transformer-based Interpretable Deep Learning Approach for Genome-wide CRISPR-Cas9 Off-Target Prediction
+    and Optimization'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed CRISMER, a hybrid deep-learning architecture that uses multi-branch convolutional
+  neural networks to extract k-mer features and transformer blocks to capture long-range dependencies.

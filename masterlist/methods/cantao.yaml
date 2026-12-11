@@ -1,0 +1,21 @@
+name: CANTAO
+category: dry
+summary: Uses average overlap of ranked marker lists to merge and annotate clusters.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s44320-025-00176-4
+  year: 2026
+  journal: Mol Syst Biol
+  first_author: Thai C
+  last_author: Khiabanian H
+  pmid: '41361656'
+  pmcid: PMC12954110
+  title: 'CANTAO: guiding clustering and annotation in single-cell RNA sequencing using average overlap'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CANTAO, in which we propose the average overlap metric to define the distance between single-cell
+  clusters by comparing ranked lists of differentially expressed genes in a top-weighted manner.

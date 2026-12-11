@@ -1,0 +1,24 @@
+name: TeaCNV
+category: dry
+summary: Reconstructs clonal absolute copy number profiles of tumours from single-cell ATAC-seq without matched DNA.
+readouts:
+- chromatin-accessibility
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbag265
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Wang Y
+  last_author: Zhang S
+  pmid: '42202285'
+  pmcid: PMC13215597
+  title: Inferring tumor absolute copy number and clonal substructure from single-cell chromatin accessibility
+links: {}
+added: '2026-12-11'
+evidence: Here, we present TeaCNV, a computational framework that reconstructs clonal absolute copy number profiles and tumor
+  clonal architectures from scATAC-seq data without matched DNA baselines.

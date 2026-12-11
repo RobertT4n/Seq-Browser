@@ -1,0 +1,22 @@
+name: ReDeconv
+category: dry
+summary: Accounts for transcriptome size in single-cell normalization and bulk deconvolution.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-025-56623-1
+  year: 2025
+  journal: Nat Commun
+  first_author: Lu S
+  last_author: Yu J
+  pmid: '39893178'
+  pmcid: PMC11787294
+  title: Transcriptome size matters for single-cell RNA-seq normalization and bulk deconvolution
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce ReDeconv, a computational algorithm that incorporates transcriptome size into scRNA-seq normalization
+  and bulk deconvolution.

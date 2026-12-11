@@ -1,0 +1,19 @@
+name: SpatialArtifacts
+category: dry
+summary: Detects and classifies spatially contiguous tissue artifacts in spatial transcriptomics.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.15.725260
+  year: 2026
+  journal: bioRxiv
+  first_author: He JH
+  last_author: Hicks SC
+  title: 'SpatialArtifacts: a computational framework for tissue artifact detection in spatial transcriptomics data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SpatialArtifacts, a framework that combines median absolute deviation (MAD)-based outlier detection
+  with mathematical morphology operations to identify and classify spatially contiguous tissue artifacts.

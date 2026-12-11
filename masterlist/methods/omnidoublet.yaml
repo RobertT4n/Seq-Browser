@@ -1,0 +1,22 @@
+name: OmniDoublet
+category: dry
+summary: Detects doublets in multimodal single-cell data by weighting transcriptome and epigenome similarity.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf538
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Liu L
+  last_author: Liu P
+  pmid: '41081728'
+  pmcid: PMC12516964
+  title: 'OmniDoublet: a method for doublet detection in multimodal single-cell sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: To overcome these limitations, we developed OmniDoublet, a multimodal doublet detection method that integrates transcriptomic
+  and epigenomic data.

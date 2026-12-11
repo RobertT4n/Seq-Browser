@@ -1,0 +1,23 @@
+name: Turep
+category: dry
+summary: Deep learning predictor of tumour-reactive T cells across cancers from single-cell or spatial transcriptomes.
+readouts:
+- rna
+- immune-repertoire
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.04.21.719961
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu W
+  last_author: Zhao Z
+  title: 'Turep: Detecting cross-cancer tumor-reactive T cells in single-cell and spatial transcriptomics data'
+links: {}
+added: '2026-12-11'
+evidence: We present Turep, a deep learning method designed for robust, cross-cancer prediction of tumor-reactive T cells
+  using single-cell or spatial transcriptomics data.

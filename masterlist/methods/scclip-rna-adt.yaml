@@ -1,0 +1,21 @@
+name: scCLIP (RNA-ADT)
+category: dry
+summary: Contrastive masked reconstruction for paired RNA and surface protein integration.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.jbi.2026.105078
+  year: 2026
+  journal: J Biomed Inform
+  first_author: Xu X
+  last_author: Du L
+  pmid: '42419494'
+  title: 'scCLIP: A contrastive masked-reconstruction framework for paired single-cell multi-omics integration'
+links: {}
+added: '2026-12-11'
+evidence: We present scCLIP, a contrastive masked-reconstruction framework for paired single-cell multi-omics integration.
+  scCLIP trains RNA and ADT branches jointly with a bidirectional cross-modal contrastive loss and masked reconstruction losses.

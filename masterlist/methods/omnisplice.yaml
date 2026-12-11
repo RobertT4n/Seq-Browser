@@ -1,0 +1,19 @@
+name: OmniSplice
+category: dry
+summary: Reports splicing events from reads overlapping exon ends without predefined event types.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.04.06.647416
+  year: 2025
+  journal: bioRxiv
+  first_author: Lannes R
+  last_author: Yamashita YM
+  title: 'OmniSplice: detection of non-canonical splicing events from RNA-seq'
+links: {}
+added: '2026-12-11'
+evidence: In this study, we developed OmniSplice, a computational framework that captures and analyzes RNA-seq reads that
+  overlap annotated exon ends without assuming predefined splicing architectures.

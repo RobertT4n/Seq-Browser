@@ -1,0 +1,25 @@
+name: TCR-DeepInsight
+category: dry
+summary: Finds disease-associated, HLA-shared TCR clusters with similar expression using a single-cell reference.
+readouts:
+- immune-repertoire
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41421-025-00836-7
+  year: 2025
+  journal: Cell Discov
+  first_author: Xue Z
+  last_author: Liu W
+  pmid: '41087327'
+  pmcid: PMC12521495
+  title: A pan-disease and population-level single-cell TCRαβ repertoire reference
+links: {}
+added: '2026-12-11'
+evidence: Furthermore, we introduced TCR-DeepInsight, a computational framework to identify HLA-shared and disease-associated
+  TCRαβ clusters that exhibit similar TCR sequence and GEX profiles, extensible for researchers to incorporate their data
+  with our reference and characterize potentially functional TCRs.

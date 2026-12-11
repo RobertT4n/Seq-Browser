@@ -1,0 +1,21 @@
+name: scTrans
+category: dry
+summary: Sparse-attention transformer that annotates cell types using all non-zero genes in single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1012904
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Zou Z
+  last_author: Zhang Z
+  pmid: '40184563'
+  pmcid: PMC11970913
+  title: 'scTrans: Sparse attention powers fast and accurate cell type annotation in single-cell RNA-seq data'
+links: {}
+added: '2026-12-11'
+evidence: To mitigate this issue, we developed scTrans, a single cell Transformer-based model, which employs sparse attention
+  to utilize all non-zero genes, thereby effectively reducing the input data dimensionality while minimizing information loss.

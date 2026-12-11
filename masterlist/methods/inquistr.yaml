@@ -1,0 +1,22 @@
+name: inquiSTR
+category: dry
+summary: Fast toolkit for genome-wide tandem repeat length genotyping at population scale from long reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.06.09.731080
+  year: 2026
+  journal: bioRxiv
+  first_author: De Coster W
+  last_author: Rademakers R
+  title: 'inquiSTR: a toolkit for accurate and efficient population-scale tandem repeat genotyping and analysis'
+links: {}
+added: '2026-12-11'
+evidence: We introduce inquiSTR, a command-line toolkit for fast genome-wide tandem repeat length genotyping. inquiSTR, with
+  efficient parallel processing and low-memory streaming algorithms, genotypes a genome-wide repeat catalog of 1.78 million
+  loci in less than two minutes.

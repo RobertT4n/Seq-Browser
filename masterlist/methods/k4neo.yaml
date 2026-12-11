@@ -1,0 +1,21 @@
+name: k4neo
+category: dry
+summary: Scores tumour specificity of antigen candidates by k-mer search of healthy tissue RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.06.29.734488
+  year: 2026
+  journal: bioRxiv
+  first_author: Hausmann J
+  last_author: Ibn-Salem J
+  title: Computing tumor specificity of cancer antigen targets by k-mer indexing of healthy tissue transcriptomes
+links: {}
+added: '2026-12-11'
+evidence: To address this, we benchmarked nine k-mer indexing algorithms and developed k4neo, which leverages k-mer indexing
+  of raw RNA-seq reads to compute the tumor specificity of any transcript variant.

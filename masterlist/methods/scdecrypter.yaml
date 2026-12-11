@@ -1,0 +1,20 @@
+name: scDEcrypter
+category: dry
+summary: Mixture model for differential expression under uncertain viral infection status.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.09.710583
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhong L
+  last_author: Bacher R
+  title: 'scDEcrypter: Uncertainty-aware differential expression analysis for viral infection in scRNA-seq'
+links: {}
+added: '2026-12-11'
+evidence: We introduce scDEcrypter, a penalized two-way mixture model that leverages partial infection and cell type labels
+  to estimate latent cell-state probabilities. scDEcrypter provides fast permutation-based approximate p-values for prioritizing
+  infection-associated genes while accounting for the uncertainty in cell-state.

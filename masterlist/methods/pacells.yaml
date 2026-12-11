@@ -1,0 +1,22 @@
+name: PACells
+category: dry
+summary: Links bulk ATAC-seq phenotypes to individual cells in single-cell ATAC-seq to find disease-associated cell states.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ajhg.2026.03.012
+  year: 2026
+  journal: Am J Hum Genet
+  first_author: Hua J
+  last_author: Jin S
+  pmid: '41966687'
+  pmcid: PMC13277693
+  title: PACells identifies phenotype-associated cell states from single-cell chromatin accessibility profiles
+links: {}
+added: '2026-12-11'
+evidence: Here, we present PACells, a framework that links clinical phenotypes from bulk ATAC-seq data with individual cells
+  from scATAC-seq data to identify critical cell states at single-cell resolution.

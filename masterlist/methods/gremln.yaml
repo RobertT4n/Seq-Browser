@@ -1,0 +1,21 @@
+name: GREmLN
+full_name: Gene Regulatory Embedding-based Large Neural model
+category: dry
+summary: Foundation model that builds regulatory network structure into its attention mechanism.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.07.03.663009
+  year: 2025
+  journal: bioRxiv
+  first_author: Zhang M
+  last_author: Califano A
+  title: 'GREmLN: A Cellular Graph Structure Aware Transcriptomics Foundation Model'
+links: {}
+added: '2026-12-11'
+evidence: We introduce GREmLN (Gene Regulatory Embedding-based Large Neural model), a foundation model that leverages graph
+  signal processing to embed gene token graph structure directly within its attention mechanism, producing biologically informed
+  single cell specific gene embeddings.

@@ -1,0 +1,20 @@
+name: SparseAEH
+category: dry
+summary: Scalable Gaussian process mixture model for discovering spatial expression patterns with sparse covariance.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.22.701193
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang T
+  last_author: Huang Y
+  title: 'SparseAEH: Scalable autoregressive expression histology discovery in spatial transcriptomics via sparse Gaussian
+    kernels'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SparseAEH, a highly scalable algorithm and implementation of the Gaussian process mixture model,
+  by leveraging block-wise sparse covariance for approximating the likelihood.

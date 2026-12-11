@@ -1,0 +1,19 @@
+name: DoFormer
+category: dry
+summary: Causal transformer predicting unseen gene perturbations through a do-operator in attention.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.02.722054
+  year: 2026
+  journal: bioRxiv
+  first_author: Karbalayghareh A
+  last_author: Califano A
+  title: 'DoFormer: Causal Transformer for Gene Perturbation'
+links: {}
+added: '2026-12-11'
+evidence: We present DoFormer, a causal multimodal Transformer that makes no DAG assumptions and leverages rich perturbational
+  data to accurately predict previously unseen perturbations.

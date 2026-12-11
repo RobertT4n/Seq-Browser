@@ -1,0 +1,24 @@
+name: Enformer Celltyping
+category: dry
+summary: Predicts epigenomic signals in unseen cell types from DNA and accessibility with long-range context.
+readouts:
+- histone-modification
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-024-54441-5
+  year: 2024
+  journal: Nat Commun
+  first_author: Murphy AE
+  last_author: Skene NG
+  pmid: '39550354'
+  pmcid: PMC11569248
+  title: Predicting cell type-specific epigenomic profiles accounting for distal genetic effects
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce Enformer Celltyping, a deep learning model which incorporates distal effects of DNA interactions,
+  up to 100,000 base-pairs away, to predict epigenetic signals in previously unseen cell types.

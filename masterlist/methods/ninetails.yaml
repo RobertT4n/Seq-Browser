@@ -1,0 +1,24 @@
+name: Ninetails
+category: dry
+summary: Neural network detecting non-adenosine residues in poly(A) tails from Nanopore signals.
+readouts:
+- rna-modification
+- rna
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-025-57787-6
+  year: 2025
+  journal: Nat Commun
+  first_author: Gumińska N
+  last_author: Dziembowski A
+  pmid: '40102414'
+  pmcid: PMC11920217
+  title: Direct profiling of non-adenosines in poly(A) tails of endogenous and therapeutic mRNAs with Ninetails
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we introduce the Ninetails, a neural network-based tool that accurately identifies and quantifies
+  non-adenosines in poly(A) tails.

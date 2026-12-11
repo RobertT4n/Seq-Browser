@@ -1,0 +1,24 @@
+name: Digenome-Detect
+category: dry
+summary: Statistical calling of genome editing off-target sites from Digenome-seq.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1016/j.omta.2026.201837
+  year: 2026
+  journal: Mol Ther Adv
+  first_author: Yamashita T
+  last_author: Inoue T
+  pmid: '42775062'
+  pmcid: PMC13595080
+  title: 'Digenome-Detect: Accurate, statistics-based analysis software for identifying off-target cleavage sites in genome
+    editing'
+links: {}
+added: '2026-12-11'
+evidence: To address this issue, we developed "Digenome-Detect," a highly accurate and sensitive data analysis software tool
+  for Digenome-seq, which is the simplest cell-free assay.

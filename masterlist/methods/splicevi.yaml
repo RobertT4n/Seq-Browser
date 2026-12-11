@@ -1,0 +1,19 @@
+name: SpliceVI
+category: dry
+summary: Variational autoencoder jointly modelling sparse alternative splicing and gene expression in single cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.26.690853
+  year: 2025
+  journal: bioRxiv
+  first_author: Vaidyanathan S
+  last_author: Knowles DA
+  title: Robust Integration of Sparse Single-Cell Alternative Splicing and Gene Expression Data with SpliceVI
+links: {}
+added: '2026-12-11'
+evidence: We address this by introducing SpliceVI, adapted from MultiVI (Multi-modal Variational Inference) to specifically
+  handle AS.

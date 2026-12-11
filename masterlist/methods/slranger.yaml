@@ -1,0 +1,26 @@
+name: SLRanger
+category: dry
+summary: Detects spliced leader sequences and predicts operons from long RNA reads.
+readouts:
+- rna
+resolution:
+- single-molecule
+- bulk
+scope: genome-wide
+species:
+- invertebrate
+platform:
+- long-read
+reference:
+  doi: 10.1093/bib/bbaf437
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Shao Y
+  last_author: Li R
+  pmid: '40905790'
+  pmcid: PMC12410068
+  title: 'SLRanger: an integrated approach for spliced leader detection and operon prediction using long RNA reads'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SLRanger, an integrated tool to detect SL sequences and predict operon structures in eukaryotic
+  transcriptomes.

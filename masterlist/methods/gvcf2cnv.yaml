@@ -1,0 +1,21 @@
+name: gVCF2CNV
+category: dry
+summary: Nextflow pipeline converting gVCF files into signals that standard copy number callers accept, at biobank scale.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.09.02.748565
+  year: 2026
+  journal: bioRxiv
+  first_author: Diop MS
+  last_author: Jacquemont S
+  title: 'gVCF2CNV: a scalable pipeline for CNV detection from whole-genome sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: 'Results: We present gVCF2CNV, a Nextflow pipeline that converts gVCF files into Log R Ratio and B Allele Frequency
+  signals compatible with established CNV callers.'

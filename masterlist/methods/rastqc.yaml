@@ -1,0 +1,21 @@
+name: RastQC
+category: dry
+summary: FastQC-compatible sequencing quality control in Rust with long-read metrics and multi-sample summaries.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.31.715630
+  year: 2026
+  journal: bioRxiv
+  first_author: Huang K
+  last_author: Huang K
+  title: 'RastQC: High-Performance Sequencing Quality Control Written in Rust'
+links: {}
+added: '2026-12-11'
+evidence: Here we present RastQC, a unified sequencing QC tool written in Rust that combines FastQC-compatible short-read
+  QC, long-read-specific metrics, built-in multi-sample summary, native MultiQC JSON export, and a web-based report viewer
+  in a single 2.1 MB static binary.

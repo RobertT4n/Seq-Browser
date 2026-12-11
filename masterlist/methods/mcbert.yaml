@@ -1,0 +1,22 @@
+name: mcBERT
+category: dry
+summary: Transformer building patient-level representations from single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2024.11.04.621897
+  year: 2024
+  journal: bioRxiv
+  first_author: Querfurth Bv
+  last_author: Hayat S
+  title: 'mcBERT: Patient-Level Single-cell Transcriptomics Data Representation'
+links: {}
+added: '2026-12-11'
+evidence: Addressing the need to translate single-cell insights into a patient-level disease understanding, we introduce mcBERT,
+  a new method that leverages scRNA-seq data and a transformer-based model to generate integrative patient representations
+  using a self-supervised learning phase followed by contrastive learning to refine these representations.

@@ -1,0 +1,23 @@
+name: MiXCR allele inference
+category: dry
+summary: Algorithm in MiXCR inferring individual V and J gene alleles from immune repertoire sequencing.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/gr.278775.123
+  year: 2024
+  journal: Genome Res
+  first_author: Mikelov A
+  last_author: Bolotin D
+  pmid: '39433438'
+  pmcid: PMC11694755
+  title: Ultrasensitive allele inference from immune repertoire sequencing data with MiXCR
+links: {}
+added: '2026-12-11'
+evidence: Here, we present a novel algorithm for extrasensitive and specific variable (V) and joining (J) gene allele inference,
+  allowing the reconstruction of individual high-quality gene segment libraries.

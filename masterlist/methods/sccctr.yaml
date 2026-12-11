@@ -1,0 +1,21 @@
+name: scCCTR
+category: dry
+summary: Semi-supervised single-cell clustering guided by iterative selection of high-confidence cells and labels.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.csbj.2025.03.018
+  year: 2025
+  journal: Comput Struct Biotechnol J
+  first_author: Chen J
+  last_author: Gao C
+  pmid: '40165824'
+  pmcid: PMC11957811
+  title: 'scCCTR: An iterative selection-based semi-supervised clustering model for single-cell RNA-seq data'
+links: {}
+added: '2026-12-11'
+evidence: In this study, we propose a novel clustering algorithm, scCCTR, which performs semi-supervised classification by
+  guiding a deep learning model through iterative selection of high-confidence cells and labels.

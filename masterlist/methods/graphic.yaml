@@ -1,0 +1,22 @@
+name: GrapHiC
+category: dry
+summary: Graph-based method that imputes missing Hi-C contacts by integrating Hi-C with ChIP-seq signals.
+readouts:
+- 3d-genome
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbb.2024.3477909
+  year: 2025
+  journal: IEEE Trans Comput Biol Bioinform
+  first_author: Murtaza G
+  last_author: Singh R
+  pmid: '39392732'
+  pmcid: PMC12034241
+  title: 'GrapHiC: An Integrative Graph Based Approach for Imputing Missing Hi-C Reads'
+links: {}
+added: '2026-12-11'
+evidence: We propose GrapHiC, which combines Hi-C and ChIP-seq in a graph representation, allowing more accurate embedding
+  of structural and epigenomic features.

@@ -1,0 +1,23 @@
+name: itBins
+category: dry
+summary: Rule-based automatic refinement of metagenomic bins.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.03.30.715291
+  year: 2026
+  journal: bioRxiv
+  first_author: Künkel JM
+  last_author: Probst AJ
+  title: Automated refinement of metagenomic bins and estimation of binning success using  <i>itBins</i>
+links: {}
+added: '2026-12-11'
+evidence: Here we present itBins, a fully automated python-based software that enables ultra-fast refinement of metagenomic
+  bins using a rule-based approach harnessing information from %GC content (%GC for brevity), coverage, and taxonomy of individual
+  contigs.

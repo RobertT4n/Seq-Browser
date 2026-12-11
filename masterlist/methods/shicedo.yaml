@@ -1,0 +1,21 @@
+name: SHICEDO
+category: dry
+summary: Generative adversarial model that enhances sparse single-cell Hi-C matrices while limiting over-smoothing.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf575
+  year: 2025
+  journal: Bioinformatics
+  first_author: Huang J
+  last_author: Ma W
+  pmid: '41129292'
+  pmcid: PMC12668774
+  title: 'SHICEDO: single-cell Hi-C data enhancement with reduced over-smoothing'
+links: {}
+added: '2026-12-11'
+evidence: Results In this study, we introduce SHICEDO, a novel deep-learning model specifically designed to enhance scHi-C
+  contact matrices by imputing missing or sparsely captured chromatin contacts through a generative adversarial framework.

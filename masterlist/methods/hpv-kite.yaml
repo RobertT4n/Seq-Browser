@@ -1,0 +1,26 @@
+name: HPV-KITE
+full_name: HPV K-mer Index Tversky Estimator
+category: dry
+summary: Rapid k-mer detection of HPV genotypes from DNA or RNA sequencing.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+- human
+reference:
+  doi: 10.1093/bib/bbaf155
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Nowicki M
+  last_author: Arroyo Mühr LS
+  pmid: '40205852'
+  pmcid: PMC11982018
+  title: 'HPV-KITE: sequence analysis software for rapid HPV genotype detection'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce a novel HPV detection algorithm, HPV-KITE (HPV K-mer Index Tversky Estimator), which leverages
+  k-mer data analysis and utilizes Tversky indexing for DNA and RNA sequence data.

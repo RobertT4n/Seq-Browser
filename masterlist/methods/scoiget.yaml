@@ -1,0 +1,22 @@
+name: SCOIGET
+full_name: Spatial COpy number Inference by Graph on Evolution of Tumor
+category: dry
+summary: Graph attention network that infers copy number variation from spatial transcriptomics to study tumour evolution.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.02.22.639602
+  year: 2025
+  journal: bioRxiv
+  first_author: Zhang Y
+  last_author: Lu H
+  title: 'SCOIGET: Predicting Spatial Tumor Evolution Pattern by Inferring Spatial Copy Number Variation Distributions'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce SCOIGET (Spatial COpy number Inference by Graph on Evolution of Tumor), a novel framework using
+  graph neural networks with graph attention layers to learn spatial neighborhood features of gene expression and infer copy
+  number variations.

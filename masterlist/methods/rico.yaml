@@ -1,0 +1,23 @@
+name: RICO
+full_name: Ribosomal DNA Integrated Copy Number and Methylation Analysis
+category: dry
+summary: Estimates ribosomal DNA copy number and methylation from Nanopore reads.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.07.05.736662
+  year: 2026
+  journal: bioRxiv
+  first_author: Yuen ZW
+  last_author: Hein N
+  title: RICO enables integrated analysis of ribosomal DNA copy number and methylation from nanopore long-read sequencing
+links: {}
+added: '2026-12-11'
+evidence: Here, we present RICO (Ribosomal DNA Integrated Copy Number and Methylation Analysis), a novel computational pipeline
+  for integrated estimation of rDNA CN and methylation using nanopore long-read sequencing.

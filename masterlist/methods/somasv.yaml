@@ -1,0 +1,22 @@
+name: SomaSV
+category: dry
+summary: Detects somatic structural variants from tumour long reads with low-coverage long and short reads of the matched
+  normal.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.02.16.706063
+  year: 2026
+  journal: bioRxiv
+  first_author: Gao R
+  last_author: Wang G
+  title: Cost-effective hybrid long- and short-read sequencing enables accurate somatic structural variant detection
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SomaSV, a hybrid sequencing framework that integrates 30x tumor long-read data with matched normal
+  data comprising 10x long-read and 30x short-read sequencing.

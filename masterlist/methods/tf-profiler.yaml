@@ -1,0 +1,23 @@
+name: TF Profiler
+category: dry
+summary: Infers transcription factor regulatory activity directly from nascent transcription assays such as PRO-seq.
+readouts:
+- nascent-rna
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03545-2
+  year: 2025
+  journal: Genome Biol
+  first_author: Jones T
+  last_author: Dowell RD
+  pmid: '40205447'
+  pmcid: PMC11983743
+  title: 'TF Profiler: a transcription factor inference method that broadly measures transcription factor activity and identifies
+    mechanistically distinct networks'
+links: {}
+added: '2026-12-11'
+evidence: TF Profiler is a method of inferring transcription factor (TF) regulatory activity, i.e., when a TF is present and
+  actively participating in the regulation of transcription, directly from nascent sequencing assays such as PRO-seq and GRO-seq.

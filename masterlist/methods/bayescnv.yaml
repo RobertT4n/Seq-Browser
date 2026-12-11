@@ -1,0 +1,23 @@
+name: BayesCNV
+category: dry
+summary: Bayesian gene-level copy ratio estimation from targeted amplicon cell-free DNA data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.3390/diagnostics16020280
+  year: 2026
+  journal: Diagnostics (Basel)
+  first_author: Talbot A
+  last_author: Ke Y
+  pmid: '41594256'
+  pmcid: PMC12840096
+  title: 'BayesCNV: A Bayesian Hierarchical Model for Sensitive and Specific Copy Number Estimation in Cell Free DNA'
+links: {}
+added: '2026-12-11'
+evidence: 'Methods : We present BayesCNV, a Bayesian hierarchical model for gene-level copy ratio estimation from targeted
+  amplicon read depths compared to a CNV-neutral reference sample.'

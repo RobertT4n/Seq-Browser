@@ -1,0 +1,21 @@
+name: DiffRepairer
+category: dry
+summary: Diffusion transformer that reconstructs transcriptomes of degraded RNA-seq samples.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3390/biology14121652
+  year: 2025
+  journal: Biology (Basel)
+  first_author: Xiao K
+  last_author: Liu Z
+  pmid: '41463426'
+  pmcid: PMC12729766
+  title: High-Fidelity Transcriptome Reconstruction of Degraded RNA-Seq Samples Using Denoising Diffusion Models
+links: {}
+added: '2026-12-11'
+evidence: Methods We introduce DiffRepairer, a deep learning model that combines a Transformer architecture with a conditional
+  diffusion model framework to reverse the effects of RNA degradation.

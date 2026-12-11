@@ -1,0 +1,24 @@
+name: IDclust
+category: dry
+summary: Iterative clustering that accepts subclusters only with significant biological features, for transcriptomic and epigenomic
+  data.
+readouts:
+- rna
+- histone-modification
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqae174
+  year: 2024
+  journal: NAR Genom Bioinform
+  first_author: Prompsy P
+  last_author: Vallot C
+  pmid: '39703425'
+  pmcid: PMC11655290
+  title: 'IDclust: Iterative clustering for unsupervised identification of cell types with single cell transcriptomics and
+    epigenomics'
+links: {}
+added: '2026-12-11'
+evidence: We developed IDclust, a framework that identifies clusters with significant biological features at multiple resolutions
+  using biologically meaningful thresholds like fold change, adjusted P -value and fraction of expressing cells.

@@ -1,0 +1,25 @@
+name: 16S-Pipeline
+category: dry
+summary: Web platform for end-to-end 16S amplicon analysis with automatic platform detection.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.71150/jm.2603014
+  year: 2026
+  journal: J Microbiol
+  first_author: Unno T
+  last_author: Unno T
+  pmid: '42252976'
+  pmcid: PMC13577063
+  title: '16S-Pipeline: A comprehensive web-based platform for end-to-end 16S rRNA amplicon sequencing analysis'
+links: {}
+added: '2026-12-11'
+evidence: Here we present 16S-Pipeline, an open-source, web-based platform that provides a complete workflow from raw FASTQ
+  files to publication-ready statistical analyses. 16S-Pipeline automatically detects sequencing type (paired-end, single-end,
+  long-read), variable region, and sequencing platform (Illumina, PacBio HiFi, Nanopore), then performs quality filtering,
+  primer trimming, amplicon sequence varia

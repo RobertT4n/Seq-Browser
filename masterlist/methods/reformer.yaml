@@ -1,0 +1,22 @@
+name: Reformer
+category: dry
+summary: Predicts protein-RNA binding at single-base resolution from sequence after training on eCLIP data.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.patter.2024.101150
+  year: 2025
+  journal: Patterns (N Y)
+  first_author: Shen X
+  last_author: Li X
+  pmid: '39896261'
+  pmcid: PMC11783876
+  title: A deep learning model for characterizing protein-RNA interactions from sequences at single-base resolution
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce Reformer, a deep learning model that predicts protein-RNA binding affinity from sequence data.

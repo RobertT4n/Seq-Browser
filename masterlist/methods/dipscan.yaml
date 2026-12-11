@@ -1,0 +1,23 @@
+name: DIPScan
+category: dry
+summary: Detects defective viral genomes and corrects their effect on consensus sequences.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1371/journal.pcbi.1014115
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Da Silva K
+  last_author: Lemoine F
+  pmid: '42461955'
+  pmcid: PMC13395379
+  title: Accounting for Defective Viral Genomes in viral consensus genome reconstruction, application to influenza virus
+links: {}
+added: '2026-12-11'
+evidence: Here, we present DIPScan, a new method able to (i) accurately and efficiently detect DelVGs in short read datasets,
+  and (ii) mask or correct positions in the consensus genome that may be affected by DelVG-specific mutations.

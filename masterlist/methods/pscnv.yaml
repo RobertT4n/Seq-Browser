@@ -1,0 +1,23 @@
+name: PScnv
+category: dry
+summary: Self-normalizing copy number detection from panel sequencing using a panel of normals and stable chromosomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bioinformatics/btag099
+  year: 2026
+  journal: Bioinformatics
+  first_author: Wang X
+  last_author: Wang J
+  pmid: '41746294'
+  pmcid: PMC13005925
+  title: 'PScnv: personalized self-normalizing CNV detection with a hierarchical multi-phase framework'
+links: {}
+added: '2026-12-11'
+evidence: Results We present PScnv, a personalized self-normalizing framework for robust CNV detection from panel sequencing
+  data.

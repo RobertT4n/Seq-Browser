@@ -1,0 +1,24 @@
+name: Cell2Spatial
+category: dry
+summary: Segments spatial spots to single-cell resolution by mapping single cells onto them, including when cell types only
+  partly match.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pbio.3003477
+  year: 2025
+  journal: PLoS Biol
+  first_author: Li H
+  last_author: Xiong Q
+  pmid: '41248160'
+  pmcid: PMC12638031
+  title: Cell2Spatial is a computational framework that maps single cells to spatial transcriptomic spots to reconstruct tissue
+    architecture
+links: {}
+added: '2026-12-11'
+evidence: To bridge these gaps, we developed Cell2Spatial, a computational framework that segments spatial spots at single-cell
+  resolution, even when SC and ST datasets are not fully matched in cell types.

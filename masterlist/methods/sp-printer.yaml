@@ -1,0 +1,25 @@
+name: SP-printer
+full_name: Spatial-Phenotype printer
+category: dry
+summary: Quantifies stage-specific malignancy per spot by combining bulk phenotype signatures with spatial data.
+readouts:
+- rna
+resolution:
+- spatial
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s12967-026-08425-2
+  year: 2026
+  journal: J Transl Med
+  first_author: Deng W
+  last_author: Tang H
+  pmid: '42310765'
+  pmcid: PMC13523258
+  title: 'SP-printer: reconstruction of tumor stage-specific microenvironments via phenotype-integrated spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: Methods This work proposes SP-printer (Spatial-Phenotype printer), a flexible integrating approach that integrates
+  phenotypic and spatial data to quantify stage-specific malignancy levels at each spot.

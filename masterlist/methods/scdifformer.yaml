@@ -1,0 +1,21 @@
+name: scDifformer
+category: dry
+summary: Transformer with diffusion-based post-training for virtual cell modelling.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkag706
+  year: 2026
+  journal: Nucleic Acids Res
+  first_author: Xiao Z
+  last_author: Guo L
+  pmid: '42444608'
+  pmcid: PMC13366050
+  title: 'scDifformer: diffusion-based post-training for virtual cell modeling across large-scale single-cell data'
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we present scDifformer, a context-aware transformer model augmented with a denoising diffusion
+  module and a dedicated post-training phase.

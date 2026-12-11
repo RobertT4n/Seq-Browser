@@ -1,0 +1,22 @@
+name: tissueResolver
+category: dry
+summary: Reconstructs bulk samples from single cells to attribute expression changes to cell types.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae709
+  year: 2024
+  journal: Bioinformatics
+  first_author: Simeth J
+  last_author: Spang R
+  pmid: '39589902'
+  pmcid: PMC11631471
+  title: Virtual tissue expression analysis
+links: {}
+added: '2026-12-11'
+evidence: Results Here, we present tissueResolver, an algorithm designed to extract single-cell information from bulk data,
+  enabling us to attribute expression changes to individual cell types.

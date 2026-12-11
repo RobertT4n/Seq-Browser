@@ -1,0 +1,23 @@
+name: scLinguist
+category: dry
+summary: Hyena-based foundation model pretrained per modality and then on paired data to translate between single-cell omics
+  layers.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.09.30.679123
+  year: 2025
+  journal: bioRxiv
+  first_author: Fang Z
+  last_author: Li M
+  title: 'scLinguist: A pre-trained hyena-based foundation model for cross-modality translation in single-cell multi-omics'
+links: {}
+added: '2026-12-11'
+evidence: 'Here we present scLinguist, a foundation model for cross-modality translation introduces a three-stage framework:
+  self-supervised pretraining on large-scale unimodal datasets to learn modality-specific representations, post-pretraining
+  on limited paired data to capture cross-modality relationships, and inference to predict missing modalities (e.g., protein
+  from RNA) in fine-tuning or zero-shot set'

@@ -1,0 +1,22 @@
+name: CacPred
+category: dry
+summary: Cascaded convolutional network predicting transcription factor binding.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-025-11399-y
+  year: 2025
+  journal: BMC Genomics
+  first_author: Zhang S
+  last_author: Wang Y
+  pmid: '40102719'
+  pmcid: PMC11916463
+  title: 'CacPred: a cascaded convolutional neural network for TF-DNA binding prediction'
+links: {}
+added: '2026-12-11'
+evidence: Results We develop a cascaded convolutional neural network model named CacPred to predict TF-DNA binding on 790
+  Chromatin immunoprecipitation-sequencing (ChIP-seq) datasets and seven ChIP-nexus (chromatin immunoprecipitation experiments
+  with nucleotide resolution through exonuclease, unique barcode, and single ligation) datasets.

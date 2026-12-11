@@ -1,0 +1,20 @@
+name: ddHodge
+category: dry
+summary: Hodge decomposition reconstructing cell-state vector fields from single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.04.16.649050
+  year: 2025
+  journal: bioRxiv
+  first_author: Maehara K
+  last_author: Ohkawa Y
+  title: Geometry-preserving vector field reconstruction of high-dimensional cell-state dynamics using ddHodge
+links: {}
+added: '2026-12-11'
+evidence: Here, we developed ddHodge, a framework based on Hodge decomposition for precise vector field reconstruction. ddHodge
+  accurately recovers all basic components of the vector field, namely, the gradient, curl, and divergence, including the
+  acceleration of the cell state, as second-order derivatives, even from biased and sparse samples.

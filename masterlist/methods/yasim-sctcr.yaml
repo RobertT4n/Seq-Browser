@@ -1,0 +1,22 @@
+name: YASIM-scTCR
+full_name: Yet Another SIMulator for single-cell TCR
+category: dry
+summary: Simulator of single-cell TCR sequencing reads used to evaluate receptor reconstruction methods.
+readouts:
+- immune-repertoire
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/gpbjnl/qzae086
+  year: 2025
+  journal: Genomics Proteomics Bioinformatics
+  first_author: Tian R
+  last_author: Liu W
+  pmid: '39666949'
+  pmcid: PMC11846667
+  title: Evaluation of T Cell Receptor Construction Methods from scRNA-Seq Data
+links: {}
+added: '2026-12-11'
+evidence: Additionally, we introduced a novel simulator, YASIM-scTCR (Yet Another SIMulator for single-cell TCR), capable
+  of generating scTCR-seq reads containing diverse TCR-derived sequences with different sequencing depths and read lengths.

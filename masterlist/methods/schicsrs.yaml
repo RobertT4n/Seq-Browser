@@ -1,0 +1,22 @@
+name: scHiCSRS
+category: dry
+summary: Imputes single-cell Hi-C with self-representation smoothing and identifies structural zeros.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-025-06147-8
+  year: 2025
+  journal: BMC Bioinformatics
+  first_author: Xie Q
+  last_author: Lin S
+  pmid: '40399810'
+  pmcid: PMC12093726
+  title: 'scHiCSRS: a self-representation smoothing method with Gaussian mixture model for imputing single cell Hi-C data'
+links: {}
+added: '2026-12-11'
+evidence: Results We propose scHiCSRS, a self-representation smoothing method that improves data quality, and a Gaussian mixture
+  model that identifies structural zeros among observed zeros. scHiCSRS not only takes spatial dependencies of a scHi-C data
+  matrix into account but also borrows information from similar single cells.

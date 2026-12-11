@@ -1,0 +1,24 @@
+name: StrainMake
+category: dry
+summary: Snakemake workflow for assembly, binning and strain-level analysis of short, long or hybrid metagenomes.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/bioinformatics/btag212
+  year: 2026
+  journal: Bioinformatics
+  first_author: Hennecart B
+  last_author: Prifti E
+  pmid: '42097292'
+  pmcid: PMC13188985
+  title: 'StrainMake: reproducible hybrid metagenomics with MAG recovery and strain-level resolution'
+links: {}
+added: '2026-12-11'
+evidence: We present StrainMake, a Snakemake-based workflow for de novo metagenomic analysis from short, long, or hybrid sequencing
+  data.

@@ -1,0 +1,22 @@
+name: scVAEAT
+category: dry
+summary: Attention-augmented variational autoencoder with optimal transport predicting single-cell perturbation responses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbbio.2026.3710792
+  year: 2026
+  journal: IEEE Trans Comput Biol Bioinform
+  first_author: Tang B
+  last_author: Mao M
+  pmid: '42412677'
+  title: 'scVAEAT: An Integrative Attention-Augmented Variational Autoencoder for Predicting Single-Cell Perturbation Responses'
+links: {}
+added: '2026-12-11'
+evidence: 'Here, we present scVAEAT, a novel deep learning framework that integrates variational autoencoders with attention-enhanced
+  optimal transport to accurately predict gene expression variations following perturbations, such as interferon-β stimulation
+  or parasitic infection. scVAEAT introduces two key innovations: (1) an attention-augmented encoding module that captures
+  multiscale feature representati'

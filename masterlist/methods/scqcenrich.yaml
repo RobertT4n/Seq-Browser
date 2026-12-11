@@ -1,0 +1,22 @@
+name: scQCenrich
+category: dry
+summary: Interpretable multi-metric quality control adding intronic fraction, MALAT1 and stress signals.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-026-10382-x
+  year: 2026
+  journal: Commun Biol
+  first_author: Liu Y
+  last_author: Xie X
+  pmid: '42342867'
+  pmcid: PMC13315592
+  title: ScQCenrich enables multi-metric quality control for single-cell RNA sequencing
+links: {}
+added: '2026-12-11'
+evidence: Here we present scQCenrich, an interpretable multi-metric QC framework for post-cell-calling whole-cell scRNA-seq
+  that integrates canonical metrics with intronic fraction, MALAT1 enrichment, dissociation-stress features, and optional
+  splice-aware information.

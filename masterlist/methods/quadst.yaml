@@ -1,0 +1,22 @@
+name: QuadST
+category: dry
+summary: Finds genes altered by cell-cell interaction by contrasting signals across cell distance quantiles.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.279859.124
+  year: 2025
+  journal: Genome Res
+  first_author: Song X
+  last_author: Wang P
+  pmid: '40550690'
+  pmcid: PMC12315707
+  title: QuadST identifies cell-cell interaction-changed genes in spatially resolved transcriptomics data
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce QuadST, a novel statistical method for the robust and powerful identification of cell-cell interactions
+  and their impacted genes in single-cell SRT.

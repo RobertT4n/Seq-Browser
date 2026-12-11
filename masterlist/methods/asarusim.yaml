@@ -1,0 +1,24 @@
+name: AsaruSim
+category: dry
+summary: Workflow that simulates single-cell and spatial Nanopore RNA-seq reads for benchmarking.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btaf087
+  year: 2025
+  journal: Bioinformatics
+  first_author: Hamraoui A
+  last_author: Thomas-Chollier M
+  pmid: '39985444'
+  pmcid: PMC11897429
+  title: 'AsaruSim: a single-cell and spatial RNA-Seq Nanopore long-reads simulation workflow'
+links: {}
+added: '2026-12-11'
+evidence: Results We developed AsaruSim, a workflow that simulates synthetic single-cell long-read Nanopore datasets, closely
+  mimicking real experimental data.

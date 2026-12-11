@@ -1,0 +1,21 @@
+name: TM-Loop
+category: dry
+summary: Transformer-based chromatin loop caller that integrates Hi-C with ATAC-seq and CTCF signals.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-026-56418-4
+  year: 2026
+  journal: Sci Rep
+  first_author: Zhai H
+  last_author: Wang J
+  pmid: '42277293'
+  pmcid: PMC13503805
+  title: 'TM-Loop: Transformer multi-omics hierarchical detection of chromatin loop'
+links: {}
+added: '2026-12-11'
+evidence: We propose TM-Loop, a framework for accurate chromatin loop detection that integrates multi-omics data, Transformer
+  deep learning, and hierarchical multi-scale clustering.

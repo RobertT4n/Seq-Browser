@@ -1,0 +1,22 @@
+name: sc-SPLASH
+category: dry
+summary: Reference-free k-mer discovery of sequence variation in barcoded single-cell and spatial sequencing.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.12.24.630263
+  year: 2024
+  journal: bioRxiv
+  first_author: Dehghannasiri R
+  last_author: Salzman J
+  title: sc-SPLASH provides ultra-efficient reference-free discovery in barcoded single-cell sequencing
+links: {}
+added: '2026-12-11'
+evidence: Here, we present sc-SPLASH, a highly efficient pipeline that extends our SPLASH framework for statistics-first,
+  reference-free discovery to barcoded scRNA-seq (10x Chromium) and spatial transcriptomics (10x Visium); we also provide
+  its optimized module for preprocessing and k-mer counting in barcoded data, BKC, as a standalone tool. sc-SPLASH rediscovers
+  known biology including V(D)J recombination

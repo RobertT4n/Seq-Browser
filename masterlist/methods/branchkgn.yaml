@@ -1,0 +1,22 @@
+name: BranchKGN
+category: dry
+summary: Graph transformer identifying branch-specific key genes along differentiation trajectories.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013664
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Yin Y
+  last_author: Zhang B
+  pmid: '41183107'
+  pmcid: PMC12594343
+  title: Branch-specific gene discovery in cell differentiation using multi-omics graph attention
+links: {}
+added: '2026-12-11'
+evidence: In this study, we propose BranchKGN, a heterogeneous graph transformer-based framework for identifying branch-specific
+  key genes along cell differentiation trajectories.

@@ -1,0 +1,24 @@
+name: CoMo
+category: dry
+summary: Cross-modal graph contrastive learning for spatial multi-omics integration.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag192
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Gui Y
+  last_author: Li C
+  pmid: '42001472'
+  pmcid: PMC13092272
+  title: Spatial multi-omics integration by cross-modal graph contrastive learning
+links: {}
+added: '2026-12-11'
+evidence: To address this, we present CoMo, a graph-based framework that synergizes multi-modal feature learning through cross
+  attention mechanisms, coupled with dual optimization via neighbor-aware contrastive loss for cross-omics feature fusion
+  and cluster-aware contrastive loss for spatially coherent domain identification.

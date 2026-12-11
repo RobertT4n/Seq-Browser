@@ -1,0 +1,21 @@
+name: PhyloSOLID
+category: dry
+summary: Builds single-cell phylogenies from sparse and error-prone data by progressively scaffolding from a high-confidence
+  backbone tree.
+readouts:
+- genome-sequence
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.04.703905
+  year: 2026
+  journal: bioRxiv
+  first_author: Yang Q
+  last_author: Dou Y
+  title: 'PhyloSOLID: Robust phylogeny reconstruction from single-cell data despite inherent error and sparsity'
+links: {}
+added: '2026-12-11'
+evidence: To overcome these limitations, we present PhyloSOLID, a phylogenetic algorithm designed to be inherently robust
+  to these data imperfections.

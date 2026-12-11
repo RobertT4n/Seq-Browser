@@ -1,0 +1,25 @@
+name: T-DNA Analyzer
+category: dry
+summary: Long-read pipeline reporting T-DNA insertion sites in transgenic crops.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+platform:
+- long-read
+reference:
+  doi: 10.3390/ijms27146201
+  year: 2026
+  journal: Int J Mol Sci
+  first_author: Wan Y
+  last_author: Ye YX
+  pmid: '42511545'
+  pmcid: PMC13411805
+  title: 'T-DNA Analyzer: A Long-Read Sequencing Pipeline for Characterizing T-DNA Insertion Sites in Transgenic Crops'
+links: {}
+added: '2026-12-11'
+evidence: We present T-DNA Analyzer, an integrated bioinformatics pipeline that transforms long-read sequencing data (PacBio
+  HiFi or Oxford Nanopore) into a comprehensive insertion site report.

@@ -1,0 +1,21 @@
+name: HRCHY-CytoCommunity
+category: dry
+summary: Graph neural network identifying hierarchical multicellular structures in annotated single-cell spatial maps.
+readouts:
+- spatial-position
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.03.27.645631
+  year: 2025
+  journal: bioRxiv
+  first_author: Wang Z
+  last_author: Gao L
+  title: HRCHY-CytoCommunity identifies hierarchical tissue organization in cell-type spatial maps
+links: {}
+added: '2026-12-11'
+evidence: We present HRCHY-CytoCommunity, a graph neural network-based framework that leverages differentiable graph pooling
+  and graph pruning to identify hierarchical multicellular structures in cell phenotype-annotated single-cell spatial maps.

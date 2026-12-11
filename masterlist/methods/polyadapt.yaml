@@ -1,0 +1,21 @@
+name: polyAdapt
+category: dry
+summary: Identifies selected haplotype blocks and selection coefficients from Pool-Seq experiments.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/gbe/evag132
+  year: 2026
+  journal: Genome Biol Evol
+  first_author: Mazzucco R
+  last_author: Schlötterer C
+  pmid: '42262278'
+  pmcid: PMC13281831
+  title: 'PolyAdapt: Characterizing Polygenic Adaptive Architectures in the Presence of Strong Linkage Disequilibrium'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce polyAdapt, a novel iterative algorithm that identifies selected haplotype blocks and estimates
+  the associated selection coefficients from Pool-Seq data in two-genotype experiments.

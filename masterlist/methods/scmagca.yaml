@@ -1,0 +1,24 @@
+name: scMAGCA
+full_name: Single-cell multi-omics adversarial graph convolutional autoencoder
+category: dry
+summary: Adversarial graph autoencoder that learns interpretable shared embeddings of single-cell multi-omics data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-73055-7
+  year: 2026
+  journal: Nat Commun
+  first_author: Wang Y
+  last_author: Li X
+  pmid: '42140898'
+  pmcid: PMC13376942
+  title: Interpretable modality-aware mapping of gene regulation in single-cell multiomics with scMAGCA
+links: {}
+added: '2026-12-11'
+evidence: Here, we present the single-cell multi-omics adversarial graph convolutional autoencoder (scMAGCA), which constructs
+  cell graphs and uses adversarial alignment to learn interpretable shared embeddings that capture cellular heterogeneity
+  and regulatory complexity.

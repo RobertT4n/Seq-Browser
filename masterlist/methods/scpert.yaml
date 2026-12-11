@@ -1,0 +1,19 @@
+name: scPert
+category: dry
+summary: Transformer combining language model embeddings and biological knowledge to predict genetic perturbation responses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.24.720560
+  year: 2026
+  journal: bioRxiv
+  first_author: Lu M
+  last_author: Zhou Y
+  title: A Multi-modal LLM-Knowledge Fusion Framework for Predicting Single-cell Genetic Perturbation Effects
+links: {}
+added: '2026-12-11'
+evidence: We present scPert, a multi-modal framework based on Transformer architecture that integrates large language model
+  embeddings with structured biological knowledge to predict single-cell transcriptomic responses to genetic perturbations.

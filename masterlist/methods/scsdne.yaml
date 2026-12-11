@@ -1,0 +1,23 @@
+name: scSDNE
+category: dry
+summary: Semi-supervised graph embedding that infers ligand-receptor interactions between cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013027
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Jia C
+  last_author: Zheng C
+  pmid: '40333631'
+  pmcid: PMC12072665
+  title: 'scSDNE: A semi-supervised method for inferring cell-cell interactions based on graph embedding'
+links: {}
+added: '2026-12-11'
+evidence: To gain a comprehensive understanding of these complex interaction mechanisms, we constructed a manually curated
+  L-R interaction database and developed a semi-supervised graph embedding model called scSDNE for inferring cell-cell interactions
+  mediated by L-R interactions. scSDNE model utilizes the power of deep learning to map genes from interacting cells into
+  a shared latent space, allowing for a

@@ -1,0 +1,25 @@
+name: IMPPROVE
+category: dry
+summary: Phenotype-specific ensemble models adding expression data to variant interpretation.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s12864-025-11711-w
+  year: 2025
+  journal: BMC Genomics
+  first_author: Chapman T
+  last_author: Lassmann T
+  pmid: '40437370'
+  pmcid: PMC12117811
+  title: Single-cell data combined with phenotypes improves variant interpretation
+links: {}
+added: '2026-12-11'
+evidence: Methods To test this hypothesis, we developed IMPPROVE, a new tool that constructs phenotype-specific ensemble models
+  integrating CADD scores with bulk and single-cell gene expression data.

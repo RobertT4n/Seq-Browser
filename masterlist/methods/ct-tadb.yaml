@@ -1,0 +1,24 @@
+name: CT-TADB
+category: dry
+summary: Predicts TAD boundaries without Hi-C from DNA sequence, histone marks and CTCF binding.
+readouts:
+- 3d-genome
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41540-026-00734-y
+  year: 2026
+  journal: NPJ Syst Biol Appl
+  first_author: Chen T
+  last_author: Shen Y
+  pmid: '42106409'
+  pmcid: PMC13376763
+  title: CT-TADB predicts TAD boundaries without Hi-C by integrating DNA sequences and epigenomic features
+links: {}
+added: '2026-12-11'
+evidence: Here we present CT-TADB, a hybrid CNN-Transformer framework that integrates DNA sequence with histone modification
+  and CTCF binding signals to predict TAD boundaries without requiring Hi-C data.

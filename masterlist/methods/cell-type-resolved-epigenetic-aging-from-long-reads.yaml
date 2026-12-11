@@ -1,0 +1,26 @@
+name: Cell-type-resolved epigenetic aging from long reads
+category: dry
+summary: Assigns long reads to cell types by methylation pattern to measure cell-type-specific epigenetic age without sorting.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.1111/acel.70084
+  year: 2025
+  journal: Aging Cell
+  first_author: Eames A
+  last_author: Gladyshev VN
+  pmid: '40599132'
+  pmcid: PMC12341782
+  title: Profiling Epigenetic Aging at Cell-Type Resolution Through Long-Read Sequencing
+links: {}
+added: '2026-12-11'
+evidence: In this study, we introduce a framework for evaluating cell type-specific aging using long-read sequencing data,
+  without the need for cell sorting.

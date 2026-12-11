@@ -1,0 +1,24 @@
+name: ImmuSeeker
+category: dry
+summary: Extracts HLA genotypes, expression and diversity from sequencing data.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-026-04039-5
+  year: 2026
+  journal: Genome Biol
+  first_author: Jiang L
+  last_author: Guo Y
+  pmid: '41888873'
+  pmcid: PMC13154904
+  title: 'ImmuSeeker: deep mining of immune-related gene family signatures through lineage reconstruction'
+links: {}
+added: '2026-12-11'
+evidence: We present ImmuSeeker, comprehensive software for extracting HLA genotypes, expression, and diversity at gene, one-field,
+  and two-field allele levels, with improved Bayesian zygosity inference and graphical phylogenetic visualization.

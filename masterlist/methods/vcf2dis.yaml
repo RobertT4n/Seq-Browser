@@ -1,0 +1,22 @@
+name: VCF2Dis
+category: dry
+summary: Fast pairwise genetic distance and phylogeny construction from VCF files.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giaf032
+  year: 2025
+  journal: Gigascience
+  first_author: Xu L
+  last_author: Jin N
+  pmid: '40184433'
+  pmcid: PMC11970368
+  title: 'VCF2Dis: an ultra-fast and efficient tool to calculate pairwise genetic distance and construct population phylogeny
+    from VCF files'
+links: {}
+added: '2026-12-11'
+evidence: Findings To address these challenges, we introduce VCF2Dis, an ultra-fast and efficient tool that calculates pairwise
+  genetic distance directly from large VCF files and then constructs distance-based population phylogeny using the ape package.

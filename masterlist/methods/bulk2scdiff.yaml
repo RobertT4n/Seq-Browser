@@ -1,0 +1,20 @@
+name: bulk2scDiff
+category: dry
+summary: Diffusion model generating single-cell profiles conditioned on pseudobulk.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.20.745960
+  year: 2026
+  journal: bioRxiv
+  first_author: Xiao J
+  last_author: Raue A
+  title: 'bulk2scDiff: A Pseudobulk-Conditioned Diffusion Model for Bulk-to-Single-Cell RNA-Seq Generation'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present bulk2scDiff, a proof-of-concept conditional diffusion framework that reformulates bulk-to-single-cell
+  inference as conditional generation of single-cell expression profiles from pseudobulk transcriptomic input.

@@ -1,0 +1,19 @@
+name: PhaseWY
+category: dry
+summary: Snakemake pipeline identifying sex chromosomes and extracting sex-limited sequences.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.17.732863
+  year: 2026
+  journal: bioRxiv
+  first_author: Ellerstrand SJ
+  last_author: Hansson B
+  title: 'PhaseWY: A pipeline for haplotype phasing, sex chromosome identification and extraction of sex-limited sequences'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present PhaseWY, an automated Snakemake pipeline that uses whole-genome sequencing data from multiple female
+  and male individuals to identify sex-chromosomal regions and extract the corresponding Y/W sequences.

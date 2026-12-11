@@ -1,0 +1,24 @@
+name: Malaria-MOI
+category: dry
+summary: Infers multiplicity of malaria infection directly from whole-genome sequencing files.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1186/s13073-026-01600-6
+  year: 2026
+  journal: Genome Med
+  first_author: Billows N
+  last_author: Clark TG
+  pmid: '41572389'
+  pmcid: PMC12910736
+  title: 'Malaria-MOI: A flexible and scalable tool for predicting multiplicity of infection in malaria parasites'
+links: {}
+added: '2026-12-11'
+evidence: We developed Malaria-MOI, a fast, flexible, and species-agnostic Python tool that infers MOI directly from standard
+  genomics files (e.g., BAM, VCF format) derived from whole genome sequencing (WGS), without requiring prior training data,
+  curated panels or complex parameter tuning.

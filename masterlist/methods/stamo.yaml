@@ -1,0 +1,20 @@
+name: STAMO
+category: dry
+summary: Graph attention integration of unpaired spatial slices from different omics.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.09.730286
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhou X
+  last_author: Zhang S
+  title: Deciphering cross-omics complexity of tissues via diagonal integration of unpaired spatial multi-omics data
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce STAMO, a graph attention neural network model for spatially aware integration of unpaired spatial
+  slices from different omics.

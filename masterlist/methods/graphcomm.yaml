@@ -1,0 +1,23 @@
+name: GraphComm
+category: dry
+summary: Graph deep learning method that predicts cell-cell communication from single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-025-20812-1
+  year: 2025
+  journal: Sci Rep
+  first_author: So E
+  last_author: Haibe-Kains B
+  pmid: '41125721'
+  pmcid: PMC12546711
+  title: GraphComm predicts cell cell communication using a graph based deep learning method in single cell RNA sequencing
+    data
+links: {}
+added: '2026-12-11'
+evidence: Therefore, to represent transcriptomic data as intricate networks, complementing gene expression with information
+  from cells to ligands and receptors for relevant CCC inference, we present GraphComm-a new graph-based deep learning method
+  for predicting CCC in single-cell RNAseq datasets.

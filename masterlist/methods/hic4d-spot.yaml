@@ -1,0 +1,21 @@
+name: HiC4D-SPOT
+category: dry
+summary: Detects spatiotemporal outliers in time-series Hi-C with a ConvLSTM autoencoder.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf341
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Shrestha B
+  last_author: Wang Z
+  pmid: '40668555'
+  pmcid: PMC12265893
+  title: 'HiC4D-SPOT: a spatiotemporal outlier detection tool for Hi-C data'
+links: {}
+added: '2026-12-11'
+evidence: We present HiC4D-SPOT, an unsupervised deep-learning framework that models chromatin dynamics using a ConvLSTM-based
+  autoencoder to identify structural anomalies.

@@ -1,0 +1,24 @@
+name: scHG
+category: dry
+summary: Supercell high-order graph learning for scalable multi-omics clustering.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013851
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Huang Y
+  last_author: Gong X
+  pmid: '42090418'
+  pmcid: PMC13167035
+  title: 'scHG: A supercell framework with high-order graph learning enables scalable multi-omics analysis'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce the supercell paradigm, in which expression-coherent cells are grouped into intermediate units
+  that preserve weak but biologically meaningful local structure across omics layers, thereby improving sensitivity to rare
+  populations that are often masked at the conventional cluster level.

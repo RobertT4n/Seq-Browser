@@ -1,0 +1,21 @@
+name: scDIG
+category: dry
+summary: Shiny app for density-based gating of cells on two-dimensional embeddings.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.20.726609
+  year: 2026
+  journal: bioRxiv
+  first_author: Bombina P
+  last_author: Ley K
+  title: 'scDIG: An R Shiny Application for Interactive Density-Based Gating of Single-Cell Proteomic and Transcriptomic Data'
+links: {}
+added: '2026-12-11'
+evidence: We present scDIG, a Shiny-based tool that integrates bimodal index-driven feature selection, feature-weighted kernel
+  density estimation, and interactive contour-based gating to define cell populations directly within two-dimensional projections
+  of scRNA-seq and CITE-seq data.

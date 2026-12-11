@@ -1,0 +1,19 @@
+name: ctOTVelo
+category: dry
+summary: Cell-type-specific gene network inference using optimal transport velocity.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.11.711174
+  year: 2026
+  journal: bioRxiv
+  first_author: Chang S
+  last_author: Singh R
+  title: Cell type-specific gene regulatory network inference from single cell transcriptomics with ctOTVelo
+links: {}
+added: '2026-12-11'
+evidence: We propose ctOTVelo, an extension to our previous work to account for cell type specificity during GRN inference.
+  ctOTVelo incorporates cell type labels or proportions when inferring the GRN from single cell transcriptomics data.

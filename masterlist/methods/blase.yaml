@@ -1,0 +1,24 @@
+name: BLASE
+full_name: Bulk linkage analysis for single cell experiments
+category: dry
+summary: Places bulk RNA-seq samples along a single-cell pseudotime trajectory with bootstrap confidence.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s44330-026-00082-7
+  year: 2026
+  journal: BMC Methods
+  first_author: McCluskey A
+  last_author: Otto TD
+  pmid: '42781706'
+  pmcid: PMC7619496
+  title: 'BLASE: bulk linkage analysis for single cell experiments - teasing out the secrets of bulk transcriptomics with
+    trajectory analysis'
+links: {}
+added: '2026-12-11'
+evidence: Methods We present a new method called BLASE, which discretises the pseudotime of a scRNA-seq trajectory, and then
+  uses Spearman correlation to infer the closest matching period of pseudotime to a bulk RNA-seq sample.

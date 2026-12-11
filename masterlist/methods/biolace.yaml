@@ -1,0 +1,20 @@
+name: BioLACE
+category: dry
+summary: Variational autoencoder combining spatial structure, expression and marker gene priors for cell-type clustering.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.01.691603
+  year: 2025
+  journal: bioRxiv
+  first_author: Qin H
+  last_author: Zhou XM
+  title: 'BioLACE: unifying spatial geometry and marker priors for cohesive cell-type clustering in spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: We introduce BioLACE, a scalable framework that unifies spatial structure, transcriptomic variation, and curated
+  marker gene profiles within a shared Variational Autoencoder (VAE) latent space.

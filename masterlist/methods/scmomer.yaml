@@ -1,0 +1,23 @@
+name: scMomer
+category: dry
+summary: Modality-aware pretraining for single-cell multi-omics when some modalities are missing.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.08.04.668374
+  year: 2025
+  journal: bioRxiv
+  first_author: Liu Y
+  last_author: Wei L
+  title: 'scMomer: A modality-aware pretraining framework for single-cell multi-omics modeling under missing modality conditions'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scMomer, a modality-aware pretraining framework designed for multi-modal representation learning
+  under missing modality conditions. scMomer adopts a three-stage pretraining strategy that learns unimodal cell representations,
+  models joint representations from multi-omics data, and distills multi-modal knowledge to enable multi-omics-like representations
+  from unimodal input.

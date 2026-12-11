@@ -1,0 +1,25 @@
+name: SWOT
+full_name: Spatially weighted optimal transport
+category: dry
+summary: Spatially weighted optimal transport that maps single cells to spots to infer cell-type composition and single-cell
+  spatial maps.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-025-09001-y
+  year: 2025
+  journal: Commun Biol
+  first_author: Wang L
+  last_author: Gao L
+  pmid: '41261170'
+  pmcid: PMC12630763
+  title: Inference of cell-type composition and single-cell spatial maps from spatial transcriptomics data with SWOT
+links: {}
+added: '2026-12-11'
+evidence: To overcome this limitation, we introduce a spatially weighted optimal transport method, named SWOT, for learning
+  a mapping from cells to spots to infer both cell-type composition and single-cell spatial maps from spot-based spatial transcriptomics
+  data.

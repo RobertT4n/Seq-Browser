@@ -1,0 +1,24 @@
+name: TraceBind
+category: dry
+summary: ATAC-seq footprinting with Tn5 bias correction fitted per sample from mitochondrial reads.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-73164-3
+  year: 2026
+  journal: Nat Commun
+  first_author: Lin Y
+  last_author: Zhang NR
+  pmid: '42265104'
+  pmcid: PMC13402823
+  title: Robust footprinting with sample-specific Tn5 bias correction for bulk and single cell ATAC-seq
+links: {}
+added: '2026-12-11'
+evidence: We show that this cleavage bias varies across samples and introduce TraceBind, an ATAC-seq footprinting framework
+  that performs sample-specific Tn5 bias correction by fine-tuning a pretrained cleavage model using mitochondrial DNA reads,
+  followed by multiscale detection with empirical false discovery rate control.

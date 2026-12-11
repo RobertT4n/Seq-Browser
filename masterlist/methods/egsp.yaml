@@ -1,0 +1,25 @@
+name: EGSP
+full_name: Embedding-Gene-Survival Prediction
+category: dry
+summary: Predicts cancer survival by combining single-cell foundation model embeddings with expression and clinical variables.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bioadv/vbag076
+  year: 2026
+  journal: Bioinform Adv
+  first_author: Liu W
+  last_author: Wang W
+  pmid: '41909608'
+  pmcid: PMC13032892
+  title: Leveraging single-cell foundation models for accurate survival outcome prediction
+links: {}
+added: '2026-12-11'
+evidence: To leverage complementary information, we developed an Embedding-Gene-Survival Prediction (EGSP) model that integrates
+  foundation model embeddings with gene expression and clinical variables.

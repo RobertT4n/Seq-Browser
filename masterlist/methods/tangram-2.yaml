@@ -1,0 +1,22 @@
+name: Tangram 2
+category: dry
+summary: Maps cells into space to infer cell communication.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+variant_of:
+- tangram
+reference:
+  doi: 10.1101/2025.09.28.679077
+  year: 2025
+  journal: bioRxiv
+  first_author: Huang H
+  last_author: Biancalani T
+  title: Inferring cellular communication through mapping cells in space using Tangram 2
+links: {}
+added: '2026-12-11'
+evidence: Tangram2 bridges this gap by integrating single-cell RNA sequencing (scRNA-seq) with SRT to identify genes whose
+  expression changes as a function of neighboring cell types.

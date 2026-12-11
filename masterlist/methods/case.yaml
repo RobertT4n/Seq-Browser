@@ -1,0 +1,24 @@
+name: CASE
+category: dry
+summary: Bayesian cell-type-specific and shared eQTL fine-mapping.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-026-72176-3
+  year: 2026
+  journal: Nat Commun
+  first_author: Lin C
+  last_author: Zhao H
+  pmid: '42020412'
+  pmcid: PMC13315960
+  title: Leveraging cell-type specificity and similarity improves single-cell eQTL fine-mapping
+links: {}
+added: '2026-12-11'
+evidence: To improve eQTL mapping, we present CASE, a Bayesian framework to perform cell-type-specific and shared eQTL fine-mapping
+  that simultaneously analyzes multiple cell types.

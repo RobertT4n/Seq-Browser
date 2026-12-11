@@ -1,0 +1,23 @@
+name: scAraFM
+category: dry
+summary: Arabidopsis single-cell foundation model for perturbation response prediction.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.64898/2026.08.21.746324
+  year: 2026
+  journal: bioRxiv
+  first_author: Burda MF
+  last_author: Milone D
+  title: On the robustness of scRNA-seq foundation models for plant perturbation response prediction under cross-experiment
+    shift
+links: {}
+added: '2026-12-11'
+evidence: 'To address this, we introduce an Arabidopsis thaliana foundation model, scAraFM, and benchmark it across several
+  perturbation conditions under three increasingly challenging protocols: random splits from a single experiment, replicate-based
+  splits, and cross-experiment transfer learning.'

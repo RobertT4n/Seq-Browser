@@ -1,0 +1,23 @@
+name: scNucMap
+category: dry
+summary: Maps candidate nucleosome-free regions from single-cell MNase-seq data and uses them to cluster cells.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf324
+  year: 2025
+  journal: Bioinformatics
+  first_author: Xiang Q
+  last_author: Lai B
+  pmid: '40424338'
+  pmcid: PMC12202765
+  title: 'scNucMap: mapping the nucleosome landscapes at single-cell resolution'
+links: {}
+added: '2026-12-11'
+evidence: Results Here, we present scNucMap, a tool designed to leverage the unique characteristics of scMNase-seq data to
+  map the landscapes of candidate nucleosome-free regions (NFRs). scNucMap demonstrated superior performance and robustness
+  in cell clustering on scMNase-seq data compared to Signac and chromVAR across diverse sample compositions and data complexities,
+  achieving higher overall accuracy an

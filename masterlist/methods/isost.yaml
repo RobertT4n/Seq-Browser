@@ -1,0 +1,21 @@
+name: isoST
+category: dry
+summary: Stochastic differential equation model inferring isotropic 3D expression from sparse sections.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.08.15.670472
+  year: 2025
+  journal: bioRxiv
+  first_author: Li B
+  last_author: Deng Y
+  title: Three-dimensional spatial transcriptomics at isotropic resolution enabled by generative deep learning
+links: {}
+added: '2026-12-11'
+evidence: Our framework, isoST, leverages stochastic differential equations (SDEs) to model the intrinsic biological continuity
+  of gene expression along tissue depth, enabling the integration of discrete 2D measurements into coherent 3D transcriptomic
+  maps. isoST is applied across diverse biological systems, including the brain, kidney, spinal cord, and gastrulating embryos,
+  accurately reconstructing anatom

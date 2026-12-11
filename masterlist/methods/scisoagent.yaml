@@ -1,0 +1,23 @@
+name: scIsoAgent
+category: dry
+summary: Language-model agent running traceable isoform-resolved analysis of long-read single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.06.11.731519
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhao C
+  last_author: Wang Z
+  title: scIsoAgent enables autonomous isoform-resolved characterization and sequence-informed interpretation of long-read
+    single-cell transcriptomes
+links: {}
+added: '2026-12-11'
+evidence: Here, we present scIsoAgent, an autonomous LLM-powered scientific agent for long-read single-cell RNA-seq analysis.
+  scIsoAgent turns heterogeneous long-read single-cell inputs into traceable isoform-resolved workflows, using stage-aware
+  planning and persistent computational context to support both execution and interpretation.

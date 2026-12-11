@@ -1,0 +1,21 @@
+name: CHALLENGER
+category: dry
+summary: Masked language model that calls clinical copy number variants in difficult coding regions from short-read depth.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.11.23.690083
+  year: 2025
+  journal: bioRxiv
+  first_author: Yilmaz MA
+  last_author: Cicek AE
+  title: 'CHALLENGER: Detecting Copy Number Variants in Challenging Regions Using Whole Genome Sequencing Data'
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we introduce CHALLENGER, a masked language modeling-based approach for clinical CNV
+  detection using short-read depth signals over coding regions.

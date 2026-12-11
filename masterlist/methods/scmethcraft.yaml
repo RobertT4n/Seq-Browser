@@ -1,0 +1,23 @@
+name: scMethCraft
+category: dry
+summary: Toolkit analysing single-cell methylomes with sequence and position aware neural networks.
+readouts:
+- dna-methylation
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-73171-4
+  year: 2026
+  journal: Nat Commun
+  first_author: Tang S
+  last_author: Chen S
+  pmid: '42140984'
+  pmcid: PMC13376737
+  title: Dissecting epigenetic heterogeneity in single-cell DNA methylomes with a unified framework
+links: {}
+added: '2026-12-11'
+evidence: To enable systematic exploration of DNA methylation-derived epigenetic variation at single-cell resolution, we propose
+  scMethCraft, a versatile analytical toolkit. scMethCraft integrates multi-perspective genomic sequence features and position
+  information of methylated regions via a hybrid neural network, and iteratively quantifies the cell-to-cell associations,
+  enabling accurate modeling of scDNA

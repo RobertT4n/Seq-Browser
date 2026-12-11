@@ -1,0 +1,23 @@
+name: PanExonNet
+category: dry
+summary: Predicts splicing in any cell type from sequence conditioned on splicing factor expression.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.18.706660
+  year: 2026
+  journal: bioRxiv
+  first_author: Vetsigian K
+  last_author: Young S
+  title: Pan-cell-type prediction of splicing patterns from sequence and splicing factor expression
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce PanExonNet, a deep learning framework that integrates cis- and trans-regulation by conditioning
+  sequence-based splicing predictions on an inferred "splicing state" derived from the expression of RNA-binding proteins
+  (RBPs) and spliceosome components.

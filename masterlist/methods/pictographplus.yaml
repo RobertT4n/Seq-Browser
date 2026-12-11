@@ -1,0 +1,22 @@
+name: PICTographPlus
+category: dry
+summary: Infers clone-resolved transcriptional programs from bulk tumour DNA and RNA.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.01.15.699695
+  year: 2026
+  journal: bioRxiv
+  first_author: Lai J
+  last_author: Karchin R
+  title: Reconstructing clone-resolved transcriptional programs from bulk tumor sequencing
+links: {}
+added: '2026-12-11'
+evidence: We present PICTographPlus, the first method to infer clone-resolved transcriptional programs by integrating bulk
+  DNA-derived clonal phylogenies and proportions with bulk RNA-seq alone, without single-cell data.

@@ -1,0 +1,22 @@
+name: EpiBinder
+category: dry
+summary: Predicts cell-type-specific transcription factor binding from DNA sequence, methylation and accessibility.
+readouts:
+- protein-dna-binding
+- dna-methylation
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.06.736502
+  year: 2026
+  journal: bioRxiv
+  first_author: Solozabal R
+  last_author: Afek A
+  title: 'EpiBinder: A Multimodal Framework for Cell-Type-Specific Prediction and Interpretation of Transcription Factor Binding'
+links: {}
+added: '2026-12-11'
+evidence: Here we present EpiBinder, a multimodal deep-learning framework for cell-type-specific prediction of TF binding
+  that jointly models DNA sequence with base-resolution epigenetic information, including cytosine methylation from whole-genome
+  bisulfite sequencing and chromatin accessibility from DNase I hypersensitivity data.

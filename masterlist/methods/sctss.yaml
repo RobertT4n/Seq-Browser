@@ -1,0 +1,23 @@
+name: scTSS
+category: dry
+summary: Pipeline that predicts transcription start site clusters from 5-prime single-cell RNA-seq and tests differential
+  usage.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1012878
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Fu S
+  last_author: Li WV
+  pmid: '40179341'
+  pmcid: PMC11968111
+  title: Predicting and comparing transcription start sites in single cell populations
+links: {}
+added: '2026-12-11'
+evidence: This study introduces scTSS, a computational pipeline developed to bridge this gap by accommodating both paired-end
+  and single-end 5' scRNA-seq data. scTSS enables joint analysis of multiple single-cell samples, starting with TSS cluster
+  prediction and quantification, followed by differential TSS usage analysis.

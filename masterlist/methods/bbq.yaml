@@ -1,0 +1,20 @@
+name: BBQ
+full_name: Better Base Quality
+category: dry
+summary: Estimates context-specific error rates from overlapping reads to call low-frequency somatic mutations.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.12.17.629019
+  year: 2024
+  journal: bioRxiv
+  first_author: Lin Y
+  last_author: Besenbacher S
+  title: Accurate calling of low-frequency somatic mutations by sample-specific modeling of error rates
+links: {}
+added: '2026-12-11'
+evidence: We have created a new tool named BBQ (an acronym for Better Base Quality) that uses overlapping reads to estimate
+  the error rate conditional on the mutation type, sequence context, and base quality.

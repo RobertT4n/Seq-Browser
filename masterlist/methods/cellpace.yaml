@@ -1,0 +1,19 @@
+name: CellPace
+category: dry
+summary: Temporal diffusion model that simulates, interpolates and forecasts developmental single-cell dynamics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.25.707938
+  year: 2026
+  journal: bioRxiv
+  first_author: Su C
+  last_author: Emad A
+  title: 'CellPace: A temporal diffusion-forcing framework for simulation, interpolation and forecasting of single-cell dynamics'
+links: {}
+added: '2026-12-11'
+evidence: We present CellPace, a generative model that learns and generates developmental dynamics by leveraging a transformer-based
+  temporal diffusion backbone conditioned on continuous, gap-aware temporal encodings.

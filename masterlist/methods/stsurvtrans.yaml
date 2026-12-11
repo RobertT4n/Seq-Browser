@@ -1,0 +1,25 @@
+name: stSurvTrans
+category: dry
+summary: Transfer learning linking bulk survival data to spatial transcriptomics to find prognostic spatial patterns.
+readouts:
+- rna
+resolution:
+- spatial
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1109/tcbbio.2026.3677899
+  year: 2026
+  journal: IEEE Trans Comput Biol Bioinform
+  first_author: Miao Y
+  last_author: Gu J
+  pmid: '41886327'
+  title: Identifying prognosis-associated spatial patterns by integrating bulk RNA-seq and spatial transcriptomic data
+links: {}
+added: '2026-12-11'
+evidence: To link spatial features with survival information, we present stSurvTrans, a deep transfer learning framework for
+  prognosis-associated spatial patterns identification. stSurvTrans harmonizes bulk RNA sequencing (RNA-seq) and ST data based
+  on conditional variational autoencoder (CVAE), and utilizes a Weibull module to transfer clinical survival information from
+  bulk samples to ST data.

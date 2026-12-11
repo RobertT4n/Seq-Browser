@@ -1,0 +1,22 @@
+name: SpatialJEPA
+category: dry
+summary: Transfers spatial context from spatial multiomics to dissociated multiome data by teacher-student distillation.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.21.739810
+  year: 2026
+  journal: bioRxiv
+  first_author: Mann-Krzisnik D
+  last_author: Li Y
+  title: 'SpatialJEPA: Graph-context distillation enables spatially grounded single-cell representations across molecular
+    assays'
+links: {}
+added: '2026-12-11'
+evidence: We introduce SpatialJEPA, a JEPA-inspired teacher-student framework for transferring spatial context from spatial
+  multiomics data to non-spatial multiome data.

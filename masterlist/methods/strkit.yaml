@@ -1,0 +1,23 @@
+name: STRkit
+category: dry
+summary: Read-level short tandem repeat genotyping from long reads using nearby single-nucleotide variants.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1101/gr.280766.125
+  year: 2026
+  journal: Genome Res
+  first_author: Lougheed DR
+  last_author: Bourque G
+  pmid: '41539721'
+  pmcid: PMC12951957
+  title: Read-level genotyping of short tandem repeats using long reads and single-nucleotide variation with STRkit
+links: {}
+added: '2026-12-11'
+evidence: We present STRkit, a software package for genotyping STRs using long-read sequencing (LRS) that uses proximate single-nucleotide
+  variants to improve genotyping accuracy without a priori haplotype information.

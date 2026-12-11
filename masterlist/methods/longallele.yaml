@@ -1,0 +1,24 @@
+name: LongAllele
+category: dry
+summary: Jointly infers heterozygous variants, haplotypes and read assignments for allele-specific analysis of long-read RNA-seq.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.05.05.722992
+  year: 2026
+  journal: bioRxiv
+  first_author: Xu Z
+  last_author: Wang K
+  title: 'LongAllele: a joint inference framework for allele-specific analysis on long-read bulk and single-cell RNA sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present LongAllele, a statistical framework that employs an expectation-maximization algorithm to jointly
+  infer heterozygous variants, haplotype structure, and read-haplotype assignments from long-read bulk and single-cell RNA
+  sequencing.

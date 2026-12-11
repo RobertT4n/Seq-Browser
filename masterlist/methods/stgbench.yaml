@@ -1,0 +1,23 @@
+name: STGBench
+category: dry
+summary: Simulator that generates paired spatial DNA reads and expression matrices with copy number landscapes for benchmarking.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag354
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Wang S
+  last_author: Wang J
+  pmid: '42418828'
+  pmcid: PMC13345378
+  title: 'STGBench: sequencing-level spatial DNA-RNA simulation for multimodal and virtual cell-oriented benchmarking of genomic
+    alterations'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present STGBench, a sequencing-level spatial DNA-RNA simulator that generates paired DNA-seq alignments
+  (BAM files) and matched gene expression matrices on a user-defined 2D tissue grid.

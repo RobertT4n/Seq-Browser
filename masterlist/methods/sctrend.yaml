@@ -1,0 +1,25 @@
+name: scTREND
+category: dry
+summary: Time-resolved, condition-dependent hazard model linking cell states to survival.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.01.26.701686
+  year: 2026
+  journal: bioRxiv
+  first_author: Yuki S
+  last_author: Shimamura T
+  title: 'scTREND: An annotation-free single-cell time-resolved and condition-dependent hazard model'
+links: {}
+added: '2026-12-11'
+evidence: We developed scTREND, an annotation-free, time-resolved, condition-dependent hazard model that learns variational
+  single-cell embeddings, deconvolves bulk or spatial samples without labels, and fits a conditional piecewise-constant hazard
+  model to estimate cell-level hazard coefficients across discrete time bins and conditions. scTREND enables cell-level risk
+  attribution without prior cell-type an

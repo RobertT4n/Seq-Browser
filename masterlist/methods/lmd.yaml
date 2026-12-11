@@ -1,0 +1,23 @@
+name: LMD
+full_name: Localized Marker Detector
+category: dry
+summary: Finds genes expressed only in groups of similar cells, without relying on predefined clusters.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-025-08485-y
+  year: 2025
+  journal: Commun Biol
+  first_author: Li R
+  last_author: Kluger Y
+  pmid: '40670619'
+  pmcid: PMC12267854
+  title: Cluster-independent multiscale marker identification in single-cell RNA-seq data using localized marker detector
+    (LMD)
+links: {}
+added: '2026-12-11'
+evidence: Localized Marker Detector (LMD) is a novel tool to identify "localized genes"-genes exclusively expressed in groups
+  of highly similar cells-thereby characterizing cellular diversity in a multi-resolution and fine-grained manner.

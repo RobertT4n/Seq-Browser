@@ -1,0 +1,20 @@
+name: Phyllochron
+category: dry
+summary: Builds longitudinal tumour phylogenies from multi-timepoint single-cell sequencing and tests sampling constraints.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.08.06.668977
+  year: 2025
+  journal: bioRxiv
+  first_author: Jakatdar A
+  last_author: Raphael BJ
+  title: Deriving longitudinal tumor phylogenies from single-cell sequencing data
+links: {}
+added: '2026-12-11'
+evidence: We introduce PO_SCPLOWHYLLOCHRONC_SCPLOW, an algorithm that builds a longitudinal phylogeny from cancer cells sequenced
+  from multiple timepoints and evaluates whether the constraints on clonal proportions imposed by longitudinal sampling are
+  well supported by the data.

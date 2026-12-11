@@ -1,0 +1,24 @@
+name: scSpatialSIM
+category: dry
+summary: R package simulating spatial single-cell molecular patterns.
+readouts:
+- spatial-position
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.softx.2025.102223
+  year: 2025
+  journal: SoftwareX
+  first_author: Soupir AC
+  last_author: Fridley BL
+  pmid: '41908069'
+  pmcid: PMC13021152
+  title: 'scSpatialSIM: a simulator of spatial single-cell molecular data'
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we developed "scSpatialSIM", an R package for simulating biologically realistic spatial single-cell
+  molecular data. "scSpatialSIM" enables users to efficiently simulate single-cell spatial patterns without requiring reference
+  datasets, incorporating features such as cell clustering, cell co-localization, tissue compartments, and tissue holes.

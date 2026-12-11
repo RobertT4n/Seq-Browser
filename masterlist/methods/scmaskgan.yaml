@@ -1,0 +1,21 @@
+name: scMASKGAN
+category: dry
+summary: Masked convolutional GAN treating dropout imputation as image restoration.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-025-06138-9
+  year: 2025
+  journal: BMC Bioinformatics
+  first_author: Wu Y
+  last_author: Li Y
+  pmid: '40394489'
+  pmcid: PMC12093817
+  title: 'Scmaskgan: masked multi-scale CNN and attention-enhanced GAN for scRNA-seq dropout imputation'
+links: {}
+added: '2026-12-11'
+evidence: We propose scMASKGAN, which transforms matrix imputation into a pixel restoration task to improve the recovery of
+  missing gene expression data.

@@ -1,0 +1,20 @@
+name: pyTrance
+category: dry
+summary: Quantifies subcellular RNA co-localization using graph neural network embeddings.
+readouts:
+- rna
+resolution:
+- spatial
+- subcellular
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.07.723470
+  year: 2026
+  journal: bioRxiv
+  first_author: Strenger L
+  last_author: Rajewsky N
+  title: pyTrance finds co-localizing RNAs in subcellular spatial transcriptomics data
+links: {}
+added: '2026-12-11'
+evidence: Here, we present pyTrance, a computational framework that predicts and quantifies subcellular RNA co-localization
+  from spatial transcriptomics data, leveraging latent embeddings learned by a graph neural network.

@@ -1,0 +1,24 @@
+name: SQANTI-reads
+category: dry
+summary: Quality assessment of reads, junctions and novel transcripts across multi-sample long-read RNA-seq experiments.
+readouts:
+- rna
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1101/gr.280021.124
+  year: 2025
+  journal: Genome Res
+  first_author: Keil N
+  last_author: Conesa A
+  pmid: '40032587'
+  pmcid: PMC12047275
+  title: Quality assessment of long read data in multisample lrRNA-seq experiments using SQANTI-reads
+links: {}
+added: '2026-12-11'
+evidence: SQANTI-reads leverages SQANTI3, a tool for the analysis of the quality of transcript models, to develop a read-level
+  quality control framework for replicated long-read RNA-seq experiments.

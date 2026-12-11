@@ -1,0 +1,20 @@
+name: HAETAE
+category: dry
+summary: Five-base transformer using methylation from long reads to predict tissue-specific histone marks.
+readouts:
+- dna-5mc
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.09.708388
+  year: 2026
+  journal: bioRxiv
+  first_author: Park S
+  last_author: Kim S
+  title: 'HAETAE: A highly accurate and efficient epigenome transformer for tissue-specific histone modification prediction'
+links: {}
+added: '2026-12-11'
+evidence: While genomic models trained on four bases often fail to capture cell-type specificity, we introduce HAETAE, which
+  integrates 5-methylcytosine from long-read sequencing into a 5-base framework.

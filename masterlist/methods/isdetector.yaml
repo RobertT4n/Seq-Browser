@@ -1,0 +1,22 @@
+name: ISdetector
+category: dry
+summary: Locates insertion sequences and associated structural variants in bacterial and archaeal short-read genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.03.18.712784
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhou Y
+  last_author: Zhao Y
+  title: 'ISdetector: precise mapping of insertion sequences and associated structural variations from short-read sequencing
+    data'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe present ISdetector, a bioinformatics pipeline that detects precise insertion sites of specific ISs using
+  an IS-clean reference strategy combined with clustering of IS-relevant signals from soft-clipped reads.

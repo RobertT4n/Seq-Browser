@@ -1,0 +1,23 @@
+name: VarNet-T
+category: dry
+summary: Weakly supervised deep learning somatic variant calling from tumour-only reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-026-71705-4
+  year: 2026
+  journal: Nat Commun
+  first_author: Krishnamachari K
+  last_author: Jacobsen Skanderup A
+  pmid: '41957035'
+  pmcid: PMC13243554
+  title: Improved tumor-only variant calling and mutation burden estimation with VarNet-T
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce VarNet-T, an end-to-end weakly supervised deep learning framework for accurately identifying
+  somatic variants from aligned tumor reads without a matched normal sample.

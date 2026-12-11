@@ -1,0 +1,20 @@
+name: ARCLID
+category: dry
+summary: Structural variant caller framing detection of long insertions and deletions as object detection.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1101/2025.10.10.681591
+  year: 2025
+  journal: bioRxiv
+  first_author: Tavakoli S
+  last_author: Mansourvar M
+  title: Accurate and Robust Characterization of Structural Variants at Low Coverages with ARCLID
+links: {}
+added: '2026-12-11'
+evidence: We present ARCLID, a deep learning-based SV caller that reframes SV detection as an object detection task.

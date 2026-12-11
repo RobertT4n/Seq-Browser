@@ -1,0 +1,21 @@
+name: scPlOver
+category: dry
+summary: Infers DNA content in amplification-free single-cell genomes from overlaps between sequenced fragments.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.06.722337
+  year: 2026
+  journal: bioRxiv
+  first_author: Myers MA
+  last_author: McPherson A
+  title: 'scPlOver: inferring DNA content from amplification-free single-cell WGS using fragment overlaps'
+links: {}
+added: '2026-12-11'
+evidence: We present a theoretical model of fragment overlaps as a function of copy number and coverage and introduce scPlOver,
+  a method that uses this model to infer DNA content. scPlOver outperforms existing approaches on simulated and experimental
+  datasets and identifies thousands of ovarian cancer cells with higher DNA content than previously estimated across a cohort
+  of 41 patients.

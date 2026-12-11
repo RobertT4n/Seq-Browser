@@ -1,0 +1,23 @@
+name: GeneLink-plus
+category: dry
+summary: Successor to GENELink that infers cell-type-specific gene regulatory networks by directed graph link prediction.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+variant_of:
+- genelink
+reference:
+  doi: 10.1093/bib/bbaf359
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Zhang W
+  last_author: Liu ZP
+  pmid: '40702704'
+  pmcid: PMC12286779
+  title: Inferring cell-type-specific gene regulatory network from cellular transcriptomics data with GeneLink
+links: {}
+added: '2026-12-11'
+evidence: To tackle these obstacles, we present GeneLink+, an innovative framework for ctGRN inference leveraging directed
+  graph link prediction (i.e. inferring causal regulator-target edges) tasks.

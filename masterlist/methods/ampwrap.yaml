@@ -1,0 +1,24 @@
+name: AmpWrap
+category: dry
+summary: One-command workflow for Illumina and Nanopore 16S and 18S amplicons.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/bioadv/vbaf312
+  year: 2025
+  journal: Bioinform Adv
+  first_author: Doni L
+  last_author: Bosi E
+  pmid: '41394075'
+  pmcid: PMC12701800
+  title: 'AmpWrap: a one-line fully automated amplicon metabarcoding 16S and 18S rRNA gene analysis'
+links: {}
+added: '2026-12-11'
+evidence: Results To address these limitations, we developed, AmpWrap, an automated, one line workflow designed to analyse
+  both Illumina and Nanopore amplicons, requiring minimal efforts by the user and automatically optimizing the trimming parameter
+  to retain the maximum number of reads and information while reducing noise.

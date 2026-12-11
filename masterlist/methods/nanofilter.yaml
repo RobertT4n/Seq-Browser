@@ -1,0 +1,23 @@
+name: NanoFilter
+category: dry
+summary: Filters inconsistent indels to improve haplotype phasing from Nanopore reads.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btaf453
+  year: 2025
+  journal: Bioinformatics
+  first_author: Chen S
+  last_author: Wang J
+  pmid: '40802540'
+  pmcid: PMC12448842
+  title: 'NanoFilter: enhancing phasing performance by utilizing highly consistent INDELs and SNVs in nanopore sequencing'
+links: {}
+added: '2026-12-11'
+evidence: To address these issues, we developed NanoFilter, a novel filtering strategy designed to filter out INDELs that
+  contain wrong phasing information based on their consistency.

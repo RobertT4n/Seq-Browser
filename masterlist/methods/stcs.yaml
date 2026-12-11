@@ -1,0 +1,22 @@
+name: STCS
+full_name: Spatial Transcriptomics Cell Segmentation
+category: dry
+summary: Reconstructs cell-level expression in sequencing-based spatial data from nuclear segmentation and a joint transcriptomic-spatial
+  distance.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-barcoded
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.26.708370
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen Wu L
+  last_author: Yang J
+  title: 'STCS: A Platform-Agnostic Framework for Cell-Level Reconstruction in Sequencing-Based Spatial Transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: Here we present STCS (Spatial Transcriptomics Cell Segmentation), a platform-agnostic framework that reconstructs
+  cell-level gene expression profiles by integrating nuclei segmentation with a joint transcriptomic-spatial distance model.

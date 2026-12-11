@@ -1,0 +1,22 @@
+name: SCADS
+full_name: Single-Cell ATAC-seq Disease Score
+category: dry
+summary: Scores single cells for disease relevance by integrating GWAS statistics with single-cell ATAC-seq.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.04.27.721080
+  year: 2026
+  journal: bioRxiv
+  first_author: Yu L
+  last_author: Zhao S
+  title: Connecting polygenic disease risk to cell states and regulatory programs through single-cell chromatin accessibility
+links: {}
+added: '2026-12-11'
+evidence: We present Single-Cell ATAC-seq Disease Score (SCADS), a computational framework that integrates GWAS summary statistics
+  with scATAC-seq data to prioritize disease-relevant cells.

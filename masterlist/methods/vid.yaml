@@ -1,0 +1,23 @@
+name: VID
+full_name: Viral Infection Detector
+category: dry
+summary: Stacked ensemble that predicts virus-infected cells in single-cell RNA-seq of virus-driven cancers.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.02.27.639934
+  year: 2025
+  journal: bioRxiv
+  first_author: Han W
+  last_author: Chen H
+  title: 'Viral Infection Detector: Ensemble Learning for Predicting Viral Infection in Single-cell Transcriptomics of Virus-Induced
+    Cancers'
+links: {}
+added: '2026-12-11'
+evidence: To recover these infected cells that have been missed, we developed VID, a stacked ensemble machine-learning model
+  that predicts virus-infected cells in scRNA-seq datasets.

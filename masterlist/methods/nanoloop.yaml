@@ -1,0 +1,23 @@
+name: NanoLoop
+category: dry
+summary: Deep learning prediction of chromatin loops from Nanopore sequencing data.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+platform:
+- nanopore
+reference:
+  doi: 10.1101/2025.05.03.651998
+  year: 2025
+  journal: bioRxiv
+  first_author: Huang W
+  last_author: Li M
+  title: 'NanoLoop: A deep learning framework leveraging Nanopore sequencing for chromatin loop prediction'
+links: {}
+added: '2026-12-11'
+evidence: We introduce NanoLoop, the first algorithmic framework attempting to predict genome-wide chromatin interactions
+  using Nanopore data.

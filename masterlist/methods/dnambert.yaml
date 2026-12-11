@@ -1,0 +1,24 @@
+name: DNAmBERT
+category: dry
+summary: Transformer over cfDNA sequence and read-level methylation haplotypes for non-invasive cancer diagnosis.
+readouts:
+- dna-methylation
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbag455
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Yassi M
+  last_author: Parry M
+  pmid: '42685313'
+  pmcid: PMC13537528
+  title: 'DNAmBERT: a transformer-based model for non-invasive cancer diagnosis using DNA sequence and methylation data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present DNAmBERT, a Transformer-based deep learning framework designed to jointly model DNA sequence context
+  and read-level methylation haplotype structure from cfDNA methylation sequencing data.

@@ -1,0 +1,23 @@
+name: cuteSV-OL
+category: dry
+summary: Real-time structural variant detection running alongside Nanopore sequencing.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btaf668
+  year: 2026
+  journal: Bioinformatics
+  first_author: Guo W
+  last_author: Jiang T
+  pmid: '41408086'
+  pmcid: PMC12777969
+  title: 'cuteSV-OL: a real-time structural variation detection framework for nanopore sequencing devices'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we introduce cuteSV-OL, a novel framework designed for real-time SV discovery, which can be embedded
+  within nanopore sequencing instruments to analyze data concurrently with its generation.

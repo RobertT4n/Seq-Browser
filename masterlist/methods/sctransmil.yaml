@@ -1,0 +1,24 @@
+name: scTransMIL
+category: dry
+summary: Transformer multi-instance learning predicting cancer phenotypes at patient, cell and gene level.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.04.22.649948
+  year: 2025
+  journal: bioRxiv
+  first_author: Tang Z
+  last_author: Yao J
+  title: scTransMIL Bridges Patient-Level Phenotypes and Single-Cell Transcriptomics for Cancer Screening and Heterogeneity
+    Inference
+links: {}
+added: '2026-12-11'
+evidence: 'To bridge this gap, we introduce scTransMIL, a scRNA-seq Transformer-based Multi-Instance Learning framework that
+  learns whole-genome context to deliver comprehensive cancer insights at the sample, cell, and gene levels across three biological
+  scales: (1) accurate patient-level cancer phenotype prediction, (2) precise single-cell disease scoring (validated on 4
+  million single cells), and (3) genom'

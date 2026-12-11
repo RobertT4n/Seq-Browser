@@ -1,0 +1,24 @@
+name: cuteFC
+category: dry
+summary: Force-calling method that regenotypes structural variants with allele-aware clustering.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1186/s13059-025-03642-2
+  year: 2025
+  journal: Genome Biol
+  first_author: Jiang T
+  last_author: Wang Y
+  pmid: '40514699'
+  pmcid: PMC12164092
+  title: 'cuteFC: regenotyping structural variants through an accurate and efficient force-calling method'
+links: {}
+added: '2026-12-11'
+evidence: Herein, we propose cuteFC, which employs self-adaptive clustering along with a multiallele-aware clustering to achieve
+  accurate SV regenotyping through a force-calling approach. cuteFC also applies a Genome Position Scanner algorithm to improve
+  its application efficiency.

@@ -1,0 +1,24 @@
+name: scAlign (scRNA-scDNA)
+category: dry
+summary: Integrates single-cell RNA and DNA sequencing from one specimen to define subclonal phenotypes by aneuploidy.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/nargab/lqaf138
+  year: 2025
+  journal: NAR Genom Bioinform
+  first_author: Bai X
+  last_author: Ji HP
+  pmid: '41179709'
+  pmcid: PMC12576799
+  title: Single-cell aneuploidy and chromosomal arm imbalances define subclones with divergent transcriptomic phenotypes
+links: {}
+added: '2026-12-11'
+evidence: We developed a computational framework, scAlign, for integrating scRNA-seq and scDNA-seq from the same specimen
+  and define subclonal cellular phenotypes at the resolution of individual cells.

@@ -1,0 +1,25 @@
+name: ATaRVa
+full_name: Analysis of Tandem Repeat Variation
+category: dry
+summary: Fast tandem repeat genotyper for PacBio and Nanopore reads with motif decomposition and methylation profiling.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+- pacbio
+- nanopore
+reference:
+  doi: 10.1101/2025.05.13.653434
+  year: 2025
+  journal: bioRxiv
+  first_author: Sivakumar AK
+  last_author: Sowpati DT
+  title: 'ATaRVa: Analysis of Tandem Repeat Variation from Long-Read Sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present ATaRVa, a genotyper that achieves superior accuracy across both PacBio and Oxford Nanopore platforms,
+  while running [~]15x faster than existing tools.

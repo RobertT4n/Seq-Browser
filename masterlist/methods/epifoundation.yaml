@@ -1,0 +1,19 @@
+name: EpiFoundation
+category: dry
+summary: Foundation model for single-cell ATAC-seq pretrained by aligning peaks to gene expression.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.02.05.636688
+  year: 2025
+  journal: bioRxiv
+  first_author: Wu J
+  last_author: Hou W
+  title: 'EpiFoundation: A Foundation Model for Single-Cell ATAC-seq via Peak-to-Gene Alignment'
+links: {}
+added: '2026-12-11'
+evidence: To address this challenge, we introduce EpiFoundation, a foundation model for learning cell representations from
+  the high-dimensional and sparse space of peaks.

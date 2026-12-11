@@ -1,0 +1,22 @@
+name: REPRESS
+category: dry
+summary: Predicts cell-type-specific microRNA binding and mRNA degradation from RNA sequence.
+readouts:
+- rna-protein-interaction
+- rna-degradation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.05.15.654105
+  year: 2025
+  journal: bioRxiv
+  first_author: Kanuparthi B
+  last_author: Frey BJ
+  title: Sequence based prediction of cell type specific microRNA binding and mRNA degradation for therapeutic discovery
+links: {}
+added: '2026-12-11'
+evidence: We describe REPRESS, a deep learning model that predicts cell-type-specific microRNA binding and mRNA degradation
+  directly from RNA sequence.

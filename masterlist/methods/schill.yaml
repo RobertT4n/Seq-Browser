@@ -1,0 +1,24 @@
+name: scHILL
+category: dry
+summary: Combines a masked autoencoder and classifier to link immune cell heterogeneity to individual disease phenotypes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbag286
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Wang Y
+  last_author: Song S
+  pmid: '42248580'
+  pmcid: PMC13273425
+  title: 'scHILL: deciphering individual-level immune cell heterogeneity with single-cell RNA sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we present scHILL, a framework that integrates a masked autoencoder (MAE) with a multilayer
+  perceptron (MLP) to decipher phenotypic heterogeneity arises from immune cell heterogeneity among individuals under specific
+  disease conditions.

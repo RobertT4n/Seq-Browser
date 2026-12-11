@@ -1,0 +1,23 @@
+name: stAI
+category: dry
+summary: Imputes missing genes and annotates cell types in spatial data through joint embedding with a single-cell reference.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkaf158
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Zou G
+  last_author: Zhang S
+  pmid: '40057378'
+  pmcid: PMC11890069
+  title: 'stAI: a deep learning-based model for missing gene imputation and cell-type annotation of spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: In this work, we introduce stAI, a deep learning-based model designed to address both missing gene imputation and
+  cell-type annotation for scST data. stAI leverages a joint embedding for the scST and the reference scRNA-seq data with
+  two separate encoder-decoder modules.

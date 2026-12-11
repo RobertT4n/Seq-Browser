@@ -1,0 +1,24 @@
+name: AmpliFinder
+category: dry
+summary: Finds IS-element-mediated gene amplifications in bacteria from short reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1038/s41564-026-02415-2
+  year: 2026
+  journal: Nat Microbiol
+  first_author: Yelin I
+  last_author: Kishony R
+  pmid: '42410210'
+  pmcid: PMC13423834
+  title: Non-canonical gene amplifications facilitate adaptive evolution in bacteria
+links: {}
+added: '2026-12-11'
+evidence: Here we developed AmpliFinder, a computational tool that uses short-read sequencing data to systematically identify
+  pairs of IS-chromosome junctions that correspond to the two ends of the same IS element yet map to distant genomic loci
+  flanking amplified regions.

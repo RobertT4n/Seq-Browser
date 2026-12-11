@@ -1,0 +1,22 @@
+name: ModelistsGCN
+category: dry
+summary: Semi-supervised graph convolutional network that types spatial cells from expression, position and cell morphology.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag340
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Konforti N
+  last_author: Alon S
+  pmid: '42328843'
+  pmcid: PMC13284712
+  title: 'ModelistsGCN: a multimodal graph convolutional network framework for single-cell spatial transcriptomic cell typing'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce ModelistsGCN, a semi-supervised multimodal graph convolutional framework that integrates gene
+  expression, spatial proximity, and quantitative cellular morphology for spatial single-cell cell typing.

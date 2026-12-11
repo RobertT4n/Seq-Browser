@@ -1,0 +1,20 @@
+name: mclUMI
+category: dry
+summary: Markov clustering of unique molecular identifiers to remove PCR duplicates.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.03.15.643033
+  year: 2025
+  journal: bioRxiv
+  first_author: Sun J
+  last_author: Cribbs AP
+  title: 'mclUMI: Markov clustering of unique molecular identifiers enables dynamic removal of PCR duplicates'
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we developed mclUMI, a tool employing the Markov clustering algorithm to accurately
+  identify original UMIs and eliminate PCR duplicates.

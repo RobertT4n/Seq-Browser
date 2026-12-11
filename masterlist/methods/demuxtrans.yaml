@@ -1,0 +1,23 @@
+name: DemuxTrans
+category: dry
+summary: Transformer and temporal convolution network for barcode demultiplexing of Nanopore reads.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btaf612
+  year: 2025
+  journal: Bioinformatics
+  first_author: Shu L
+  last_author: Zhang D
+  pmid: '41288610'
+  pmcid: PMC12645835
+  title: 'DemuxTrans: Transformer and temporal convolution network for accurate barcode demultiplexing in nanopore sequencing'
+links: {}
+added: '2026-12-11'
+evidence: We present DemuxTrans, a hybrid deep learning framework that integrates Multi-Layer Feature Fusion, Transformers,
+  and Temporal Convolutional Networks (TCN) for precise barcode demultiplexing.

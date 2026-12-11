@@ -1,0 +1,20 @@
+name: spaTransfer
+category: dry
+summary: Transfers cell or domain labels across platforms using non-negative matrix factorization.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.12.694021
+  year: 2025
+  journal: bioRxiv
+  first_author: Fang C
+  last_author: Hicks SC
+  title: 'spaTransfer: transfer learning for single-cell and spatial transcriptomics data using non-negative matrix factorization'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present a method to perform cross-platform transfer learning that takes as input single-cell or spatial
+  domain labels from a reference atlas or dataset and transfers the labels to a target dataset at a similar or different resolution.

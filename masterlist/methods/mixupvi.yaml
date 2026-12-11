@@ -1,0 +1,21 @@
+name: MixupVI
+category: dry
+summary: Deep generative model with an additive latent space that deconvolves bulk samples into cell types.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.05.28.656123
+  year: 2025
+  journal: bioRxiv
+  first_author: Grouard S
+  last_author: Espin-Perez A
+  title: Joint probabilistic modeling of pseudobulk and single-cell transcriptomics enables accurate estimation of cell type
+    composition
+links: {}
+added: '2026-12-11'
+evidence: We present MixupVI, a deep generative model that learns representations of single-cell transcriptomic data and introduces
+  a mixup-based regularization to enable reference-free deconvolution of bulk samples.

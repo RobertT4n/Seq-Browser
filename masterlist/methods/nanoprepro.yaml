@@ -1,0 +1,24 @@
+name: NanoPrePro
+category: dry
+summary: Self-optimizing read preprocessor for Nanopore transcriptome data.
+readouts:
+- rna
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bib/bbag063
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Chu CC
+  last_author: Lin YJ
+  pmid: '41686650'
+  pmcid: PMC12903951
+  title: 'NanoPrePro: a fully equipped, fast, and memory-efficient preprocessor for nanopore transcriptomic sequencing'
+links: {}
+added: '2026-12-11'
+evidence: NanoPrePro is a streamlined read preprocessor specifically designed for high precision in identifying full-length
+  reads from Oxford Nanopore Technology (ONT) transcriptomic sequencing results, achieved through the precise identification
+  of adapters/primers.

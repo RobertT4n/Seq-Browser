@@ -1,0 +1,19 @@
+name: CellTempo
+category: dry
+summary: Autoregressive model forecasting future cell states from static snapshots.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.08.704720
+  year: 2026
+  journal: bioRxiv
+  first_author: Luo E
+  last_author: Zhang X
+  title: Forecasting cell state futures from static snapshots
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CellTempo, an autoregressive generative framework that enables long-range forecasting of cell
+  state trajectories directly from static transcriptomic snapshots.

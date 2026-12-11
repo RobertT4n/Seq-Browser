@@ -1,0 +1,20 @@
+name: CNVPipe
+category: dry
+summary: Workflow that combines copy number callers with a machine learning filter for bulk and single-cell whole-genome sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.05.18.654763
+  year: 2025
+  journal: bioRxiv
+  first_author: Sun J
+  last_author: Huang C
+  title: 'CNVPipe: An enhanced pipeline for accurate analysis of copy number variation from whole-genome sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CNVPipe, an enhanced workflow that integrates widely used CNV-calling tools with a novel machine-learning
+  framework to achieve lower FDR and higher sensitivity.

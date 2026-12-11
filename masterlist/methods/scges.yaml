@@ -1,0 +1,22 @@
+name: scGES
+category: dry
+summary: Deep learning batch correction and query mapping across highly and lowly variable genes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag204
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Ding S
+  last_author: Ming J
+  pmid: '42059480'
+  pmcid: PMC13130072
+  title: Integrating and mapping single-cell transcriptomics across the entire gene expression space
+links: {}
+added: '2026-12-11'
+evidence: 'We introduce scGES, a novel deep learning framework designed to effectively correct batch effects across the entire
+  gene expression space, which leverages information from both highly and lowly variable genes. scGES consists of two main
+  models: scGESI for data integration and scGESM for query mapping.'

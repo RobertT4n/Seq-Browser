@@ -1,0 +1,19 @@
+name: scGPT-spatial
+category: dry
+summary: Foundation model for spatial transcriptomics obtained by continued pretraining of scGPT on 30 million spatial profiles.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.02.05.636714
+  year: 2025
+  journal: bioRxiv
+  first_author: Wang C
+  last_author: Wang B
+  title: 'scGPT-spatial: Continual Pretraining of Single-Cell Foundation Model for Spatial Transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: We introduce scGPT-spatial, a specialized foundation model for spatial transcriptomics continually pretrained on
+  our previously published scGPT scRNA-seq foundation model.

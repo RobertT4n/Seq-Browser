@@ -1,0 +1,20 @@
+name: gnSPADE
+category: dry
+summary: Reference-free spatial deconvolution that adds gene network structure to a topic model.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.08.26.672457
+  year: 2025
+  journal: bioRxiv
+  first_author: Xie A
+  last_author: Cui Y
+  title: 'gnSPADE: a reference-free deconvolution method incorporating gene network structures in spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: To overcome these limitations, we introduce gnSPADE, a reference-free spatial deconvolution method that incorporates
+  gene network structures via a Markov random field within a latent Dirichlet allocation (LDA) modeling framework. gnSPADE
+  jointly infers cell type-specific transcriptional profiles and spatial compositions without external references.

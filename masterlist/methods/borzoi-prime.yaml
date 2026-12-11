@@ -1,0 +1,23 @@
+name: Borzoi Prime
+category: dry
+summary: Extension of Borzoi that predicts cell-type-specific RNA coverage from DNA sequence, trained on single-cell atlases.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+species:
+- human
+- mouse
+reference:
+  doi: 10.1101/2025.06.10.658961
+  year: 2025
+  journal: bioRxiv
+  first_author: Linder J
+  last_author: Kelley DR
+  title: Predicting cell type-specific coverage profiles from DNA sequence
+links: {}
+added: '2026-12-11'
+evidence: This new model, Borzoi Prime, enables accurate variant interpretation across diverse cells, spanning erythrocytes
+  to microglia.

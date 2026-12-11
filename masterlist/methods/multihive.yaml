@@ -1,0 +1,22 @@
+name: multiHIVE
+category: dry
+summary: Hierarchical multimodal generative model that integrates CITE-seq modalities with shared and private latent variables.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.01.28.635222
+  year: 2025
+  journal: bioRxiv
+  first_author: Nanduri A
+  last_author: Zafar H
+  title: 'multiHIVE: Hierarchical Multimodal Deep Generative Model for Single-cell Multiomics Integration'
+links: {}
+added: '2026-12-11'
+evidence: ResultsHere we present multiHIVE, a hierarchical multimodal deep generative model for inferring cellular embeddings
+  by integrating CITE-seq data modalities. multiHIVE employs hierarchically stacked latent variables as well as modality-specific
+  latent variables to capture shared and private information from the modalities respectively, facilitating integration, denoising
+  and imputation tasks.

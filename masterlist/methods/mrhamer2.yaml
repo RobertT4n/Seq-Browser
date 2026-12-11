@@ -1,0 +1,29 @@
+name: MrHAMER2
+category: wet
+summary: High-accuracy long-read RNA sequencing that links isoforms and variants in viral transcripts.
+readouts:
+- rna
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+- reverse-transcription
+species:
+- human
+- microbe
+platform:
+- long-read
+reference:
+  doi: 10.1101/2024.12.19.629526
+  year: 2024
+  journal: bioRxiv
+  first_author: Gallardo CM
+  last_author: Torbett BE
+  title: 'MrHAMER2: high-accuracy long-read RNA sequencing to decode isoform-specific variation in viral transcripts during
+    latency'
+links: {}
+added: '2026-12-11'
+evidence: MrHAMER2 is a high-accuracy long-read RNA sequencing method that leverages dual Unique Molecular Identifier (UMI)
+  tagging of cDNA to accurately capture and quantify full-length isoforms with high dynamic range and 99.968% single-nucleotide
+  accuracy.

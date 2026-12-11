@@ -1,0 +1,21 @@
+name: PAIR
+category: dry
+summary: Restores sparse single-cell ATAC-seq profiles with a bipartite graph model of cells and peaks.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/advs.202524392
+  year: 2026
+  journal: Adv Sci (Weinh)
+  first_author: Su Y
+  last_author: Li X
+  pmid: '41831316'
+  pmcid: PMC13205863
+  title: 'PAIR: Reconstructing Single-Cell Open-Chromatin Landscapes for Transcription Factor Regulome Mapping'
+links: {}
+added: '2026-12-11'
+evidence: We present PAIR, a probabilistic framework that restores scATAC-seq accessibility profiles by directly modeling
+  the native cell-peak bipartite structure of chromatin accessibility.

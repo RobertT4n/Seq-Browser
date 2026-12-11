@@ -1,0 +1,22 @@
+name: LongPhase-S
+category: dry
+summary: Reconstructs somatic haplotypes, estimates tumour purity and recalibrates somatic variants from paired long-read
+  sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1101/2025.11.20.689492
+  year: 2025
+  journal: bioRxiv
+  first_author: Ho M
+  last_author: Huang Y
+  title: 'LongPhase-S: purity estimation and variant recalibration with somatic haplotying for long-read sequencing'
+links: {}
+added: '2026-12-11'
+evidence: We present LongPhase-S, a novel method that jointly reconstructs somatic haplotypes, infers tumor purity, and recalibrates
+  somatic variants in a purity-aware manner for paired tumor-normal long-read sequencing.

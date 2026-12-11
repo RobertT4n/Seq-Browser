@@ -1,0 +1,19 @@
+name: U-method
+category: dry
+summary: Probability-based detection of uniquely expressed marker genes per cluster.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.31.715470
+  year: 2026
+  journal: bioRxiv
+  first_author: Stein Y
+  last_author: Scherz-Shouval R
+  title: 'The U-method: Leveraging expression probability for robust biological marker detection'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce the U-method, a fast probability-based framework for identifying uniquely expressed genes (UEGs)
+  by contrasting a genes expression probability within a cluster with its highest expression probability in any other cluster.

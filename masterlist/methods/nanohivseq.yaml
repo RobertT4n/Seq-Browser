@@ -1,0 +1,25 @@
+name: NanoHIVSeq
+category: dry
+summary: UMI-free pipeline reconstructing HIV Env sequences from Nanopore amplicon reads.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.02.17.706429
+  year: 2026
+  journal: bioRxiv
+  first_author: Sheng Z
+  last_author: Wu X
+  title: 'NanoHIVSeq: A Long-Read Bioinformatics Pipeline for High-Throughput Processing of HIV Env Sequences'
+links: {}
+added: '2026-12-11'
+evidence: Without unique molecular identifiers (UMIs), which lose DNA template and add complexity in library preparation,
+  here we introduce NanoHIVSeq, a UMI-free and reference-free bioinformatics pipeline that processes ONT data from bulk Env
+  PCR amplicons through multistep clustering, consensus polishing, indel correction, denoising, and genotyping to recover
+  functional full-length Env variants.

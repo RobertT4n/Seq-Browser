@@ -1,0 +1,24 @@
+name: Inter-Chrom
+category: dry
+summary: Predicts chromatin interactions from sequence with dynamic tokenization and DNABERT embeddings.
+readouts:
+- 3d-genome
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf289
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Li L
+  last_author: Wu H
+  pmid: '40536817'
+  pmcid: PMC12204613
+  title: A novel deep learning framework with dynamic tokenization for identifying chromatin interactions along with motif
+    importance investigation
+links: {}
+added: '2026-12-11'
+evidence: In this study, we proposed Inter-Chrom, a novel deep learning model integrating dynamic tokenization, DNABERT's
+  word embedding, and the efficient channel attention mechanism to identify chromatin interactions using sequence and genomic
+  features, leveraging a newly curated dataset.

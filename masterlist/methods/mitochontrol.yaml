@@ -1,0 +1,19 @@
+name: MitoChontrol
+category: dry
+summary: Cell-type-aware mixture model for mitochondrial fraction filtering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.04.716517
+  year: 2026
+  journal: bioRxiv
+  first_author: Strassburg C
+  last_author: Uttam S
+  title: 'MitoChontrol: Adaptive mitochondrial filtering for robust single-cell RNA sequencing quality control'
+links: {}
+added: '2026-12-11'
+evidence: We present MitoChontrol, a cell-type-aware probabilistic framework for mitochondrial quality control that models
+  the mitochondrial transcript fraction within transcriptionally coherent clusters as a Gaussian mixture distribution.

@@ -1,0 +1,21 @@
+name: CHAMPOLLION
+category: dry
+summary: Learns a cross-modal metric from paired cells by inverse optimal transport to align unpaired ones.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.28.721317
+  year: 2026
+  journal: bioRxiv
+  first_author: Samaran J
+  last_author: Cantini L
+  title: 'CHAMPOLLION: Robust Multi-Omics Integration via Inverse Optimal Transport Using Paired Cells'
+links: {}
+added: '2026-12-11'
+evidence: We introduce CHAMPOLLION, which uses regularized optimal transport to learn an interpretable cross-modal metric
+  that drives the alignment of unpaired cells while capturing relationships between molecular features.

@@ -1,0 +1,23 @@
+name: CleanBar
+category: dry
+summary: Demultiplexes split-and-pool barcoded reads with variable barcode positions and linker lengths.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/ismeco/ycaf134
+  year: 2025
+  journal: ISME Commun
+  first_author: Arnau V
+  last_author: Džunková M
+  pmid: '40860566'
+  pmcid: PMC12376035
+  title: 'CleanBar: a versatile demultiplexing tool for split-and-pool barcoding in single-cell omics'
+links: {}
+added: '2026-12-11'
+evidence: We present CleanBar (https://github.com/tbcgit/cleanbar), a flexible tool for demultiplexing reads tagged with sequentially
+  ligated barcodes, accommodating variations in barcode positions and linker lengths while preventing misclassification of
+  natural barcode-like sequences and handling diverse ligation errors.

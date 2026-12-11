@@ -1,0 +1,23 @@
+name: scSurvival
+category: dry
+summary: Attention multiple-instance Cox model predicting survival at patient and cell level.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1158/2159-8290.cd-25-0965
+  year: 2026
+  journal: Cancer Discov
+  first_author: Ren T
+  last_author: Xia Z
+  pmid: '42013315'
+  pmcid: PMC13133615
+  title: 'scSurvival: Single-Cell Survival Analysis of Clinical Cancer Cohort Data at Cellular Resolution'
+links: {}
+added: '2026-12-11'
+evidence: To address this gap, we present scSurvival, an attention-based multiple-instance Cox regression framework that models
+  each tumor sample as an ensemble of cells to predict survival outcomes at both the patient and single-cell levels.

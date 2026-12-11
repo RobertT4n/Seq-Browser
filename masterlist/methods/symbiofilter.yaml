@@ -1,0 +1,25 @@
+name: SymbioFilter
+category: dry
+summary: Hybrid expert system for detecting rare microbial signals against host-dominated backgrounds.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.3389/fmicb.2026.1821073
+  year: 2026
+  journal: Front Microbiol
+  first_author: Wang S
+  last_author: Zhao R
+  pmid: '42022125'
+  pmcid: PMC13096029
+  title: 'Hybrid expert system for robust detection of rare sequence signals: a computational proof-of-concept in host-dominated
+    backgrounds'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SymbioFilter, a hybrid expert system designed to improve the specificity and stability of rare-signal
+  detection in host-associated microbiome sequencing data with substantial background noise. (i.e., overwhelming host-derived
+  DNA, recurrent alignment errors, and sequencing artifacts).

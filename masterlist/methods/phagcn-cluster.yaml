@@ -1,0 +1,24 @@
+name: PhaGCN_Cluster
+category: dry
+summary: Graph convolutional network classifying known and novel viruses from metagenomic contigs.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1007/s12539-026-00820-z
+  year: 2026
+  journal: Interdiscip Sci
+  first_author: Xia HL
+  last_author: Yuan LH
+  pmid: '41843252'
+  title: 'PhaGCN_Cluster: A Scalable and Robust Framework for Automated Classification and Discovery of Viral Dark Matter
+    from Metagenomes'
+links: {}
+added: '2026-12-11'
+evidence: Here, we develop PhaGCN_Cluster, a next-generation viral classification tool built upon a graph convolutional neural
+  network (GCN) framework.

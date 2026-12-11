@@ -1,0 +1,28 @@
+name: MAPseq2
+category: wet
+summary: Barcoded neuronal projection mapping protocol with higher sensitivity and lower cost than MAPseq.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+partition_unknown: not stated in the abstract
+species:
+- mouse
+variant_of:
+- mapseq
+reference:
+  doi: 10.1101/2025.06.23.661165
+  year: 2025
+  journal: bioRxiv
+  first_author: Kim H
+  last_author: Kebschull JM
+  title: 'MAPseq2: a sensitive barcoded connectomics method'
+links: {}
+added: '2026-12-11'
+evidence: Here we present MAPseq2, a user-friendly protocol with up to [~]10-fold increased sensitivity compared to the current
+  state of the art and [~]10-fold decreased cost.

@@ -1,0 +1,22 @@
+name: scGRN-Entropy
+category: dry
+summary: Infers differentiation trajectories using transfer entropy on dynamic gene regulatory networks.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1012638
+  year: 2024
+  journal: PLoS Comput Biol
+  first_author: Sun R
+  last_author: Zhang B
+  pmid: '39585902'
+  pmcid: PMC11627384
+  title: 'scGRN-Entropy: Inferring cell differentiation trajectories using single-cell data and gene regulation network-based
+    transfer entropy'
+links: {}
+added: '2026-12-11'
+evidence: In this work, we introduce a novel method, scGRN-Entropy, for inferring cell differentiation trajectories and pseudotime
+  from scRNA-seq data.

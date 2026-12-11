@@ -1,0 +1,22 @@
+name: SpaTranslator
+category: dry
+summary: Adversarial graph generative model translating between spatial omics modalities.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.15.688644
+  year: 2025
+  journal: bioRxiv
+  first_author: Dong H
+  last_author: Li H
+  title: 'SpaTranslator: A deep generative framework for universal spatial multi-omics cross-modality translation'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SpaTranslator, a deep generative framework that integrates graph neural networks with an adversarial
+  variational generative model to fully capture spatial characteristics and enable effective cross-modality translation of
+  spatial omics data, enabling simulation of paired spatial multi-omics data from single-omics measurements.

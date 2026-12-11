@@ -1,0 +1,21 @@
+name: ScNucAdapt
+category: dry
+summary: Transfers cell-type labels between single-cell and single-nucleus RNA-seq with partial domain adaptation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014223
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Chen X
+  last_author: Wang Y
+  pmid: '42090457'
+  pmcid: PMC13170964
+  title: Partial domain adaptation enables cross domain cell type annotation between scRNA-seq and snRNA-seq
+links: {}
+added: '2026-12-11'
+evidence: We introduce ScNucAdapt, a method designed for cross-annotation between paired and unpaired scRNA-seq and snRNA-seq
+  datasets.

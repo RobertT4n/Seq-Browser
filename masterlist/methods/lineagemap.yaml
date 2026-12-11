@@ -1,0 +1,21 @@
+name: LineageMap
+category: dry
+summary: Reconstructs spatially resolved cell lineage trees by combining distance-based and likelihood-based inference.
+readouts:
+- lineage
+- spatial-position
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.19.700383
+  year: 2026
+  journal: bioRxiv
+  first_author: Pan X
+  last_author: Zhang X
+  title: Integrative Inference of Spatially Resolved Cell Lineage Trees using LineageMap
+links: {}
+added: '2026-12-11'
+evidence: We introduce LineageMap, a hybrid lineage inference algorithm that integrates the scalability of distance-based
+  tree reconstruction methods with the flexibility of likelihood-based methods under a unified probabilistic framework.

@@ -1,0 +1,24 @@
+name: cuteHap
+category: dry
+summary: Haplotype-aware structural variant detection from phased long reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1002/advs.202519314
+  year: 2026
+  journal: Adv Sci (Weinh)
+  first_author: Cao S
+  last_author: Jiang T
+  pmid: '41677369'
+  pmcid: PMC13088286
+  title: 'cuteHap: Haplotype-Aware Structural Variant Detection in Phased Long-Read Sequencing Data'
+links: {}
+added: '2026-12-11'
+evidence: Herein, we present cuteHap, a haplotype-aware SV detection method designed for phased long-read sequencing data.
+  cuteHap fully leverages phased alignments and automatically selects a self-adaptive clustering strategy or a cluster credibility-prioritized
+  beam search algorithm to achieve accurate haplotype-resolved SV calls.

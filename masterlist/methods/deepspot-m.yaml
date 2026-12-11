@@ -1,0 +1,19 @@
+name: DeepSpot-M
+category: dry
+summary: Multimodal model predicting transcriptome-wide spatial expression from histology using gene embeddings.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.19.26356060
+  year: 2026
+  journal: medRxiv
+  first_author: Nonchev K
+  last_author: Rätsch G
+  title: 'DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology'
+links: {}
+added: '2026-12-11'
+evidence: We present DeepSpot-M, a multimodal foundation model that predicts spatial expression by representing genes with
+  embeddings from foundation models spanning DNA, RNA, proteins, single cells and biomedical text.

@@ -1,0 +1,23 @@
+name: TissueMosaic
+full_name: Tissue MOtif-based SpAtial Inference across Conditions
+category: dry
+summary: Self-supervised network discovering tissue motifs for comparing spatial samples across conditions.
+readouts:
+- spatial-position
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.11.07.622479
+  year: 2024
+  journal: bioRxiv
+  first_author: Kambhampati S
+  last_author: Babadi M
+  title: TissueMosaic enables cross-sample differential analysis of spatial transcriptomics datasets through self-supervised
+    representation learning
+links: {}
+added: '2026-12-11'
+evidence: To address this, we introduce TissueMosaic (Tissue MOtif-based SpAtial Inference across Conditions), a self-supervised
+  convolutional neural network designed to discover and represent tissue architectural motifs from multi-sample spatial transcriptomic
+  datasets (https://github.com/broadinstitute/TissueMosaic).

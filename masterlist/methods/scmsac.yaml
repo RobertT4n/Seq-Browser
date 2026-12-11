@@ -1,0 +1,22 @@
+name: scMSAC
+category: dry
+summary: Subgraph attention autoencoder for clustering single-cell multi-omics.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbbio.2026.3680088
+  year: 2026
+  journal: IEEE Trans Comput Biol Bioinform
+  first_author: Wang J
+  last_author: Zheng C
+  pmid: '41926416'
+  title: scMSAC Assigns Single-Cell Multi-Omics Data at the Multi-Modal Cluster via Subgraph Attention Autoencoder
+links: {}
+added: '2026-12-11'
+evidence: To tackle these challenges, we introduce a novel clustering method for single-cell multi-omics data, termed scMSAC,
+  which is grounded in a denoising subgraph attention autoencoder.

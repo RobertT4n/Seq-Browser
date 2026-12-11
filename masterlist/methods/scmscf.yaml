@@ -1,0 +1,24 @@
+name: scMSCF
+full_name: Single-cell multi-scale clustering framework
+category: dry
+summary: Clusters single-cell RNA-seq data with a multi-dimensional PCA and K-means ensemble refined by a transformer.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-025-03603-6
+  year: 2025
+  journal: Sci Rep
+  first_author: Jiang S
+  last_author: Zhang Z
+  pmid: '40425750'
+  pmcid: PMC12116994
+  title: A robust multi-scale clustering framework for single-cell RNA-seq data analysis
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we introduce a new method, single-cell Multi-Scale Clustering Framework (scMSCF), which
+  combines multi-dimensional PCA for dimensionality reduction, K-means clustering, and a weighted ensemble meta-clustering
+  approach, enhanced by a self-attention-driven Transformer model to optimize clustering performance. scMSCF constructs an
+  initial clustering framework using a mult

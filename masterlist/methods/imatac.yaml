@@ -1,0 +1,21 @@
+name: IMATAC
+category: dry
+summary: Hierarchical denoising autoencoder imputing single-cell ATAC-seq.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf515
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Li Y
+  last_author: Han P
+  pmid: '41021262'
+  pmcid: PMC12478030
+  title: IMATAC imputes single-cell ATAC-seq data by deep hierarchical network with denoising autoencoder
+links: {}
+added: '2026-12-11'
+evidence: Herein, we propose IMATAC, a deep hierarchical network with denoising autoencoder for imputing scATAC-seq data in
+  the form of peak by cell.

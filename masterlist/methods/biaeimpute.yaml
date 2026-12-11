@@ -1,0 +1,20 @@
+name: BiAEImpute
+category: dry
+summary: Bidirectional autoencoder that imputes dropouts from cell-wise and gene-wise features.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-025-11988-x
+  year: 2025
+  journal: BMC Genomics
+  first_author: Zhang Y
+  last_author: Wang Y
+  pmid: '41013245'
+  pmcid: PMC12465494
+  title: 'BiAEImpute: a robust bidirectional autoencoder framework for High-fidelity dropout imputation in single-cell transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: Methods We proposed a bidirectional autoencoder-based model (BiAEImpute) for dropout imputation in scRNA-seq dataset.

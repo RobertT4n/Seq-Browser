@@ -1,0 +1,21 @@
+name: CREPAS
+category: dry
+summary: Nextflow pipeline for nascent and parental chromatin sequencing after replication.
+readouts:
+- histone-modification
+- replication-dynamics
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.21.732899
+  year: 2026
+  journal: bioRxiv
+  first_author: Ruiz-Pérez S
+  last_author: Alcaraz N
+  title: 'CREPAS: a reproducible nascent chromatin sequencing analysis pipeline for epigenome replication studies'
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we developed CREPAS, a Nextflow pipeline for analyzing nascent and parental chromatin
+  sequencing data, including ChIP-seq, ChOR-seq, SCAR-seq, OK-seq, ATAC-seq, CUT&RUN, and CUT&Tag, and derivative protocols.

@@ -1,0 +1,24 @@
+name: OPTIC
+full_name: Oncogene Panel Tester for Identifying Cancers
+category: dry
+summary: Set cover pipeline choosing minimal ctDNA panel targets that cover the most tumours.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41598-025-24719-9
+  year: 2025
+  journal: Sci Rep
+  first_author: Moloney-Geany K
+  last_author: Dunnet MJ
+  pmid: '41266409'
+  pmcid: PMC12635070
+  title: A set cover algorithm identifies minimal circulating tumour DNA sequencing targets for colorectal cancer detection
+links: {}
+added: '2026-12-11'
+evidence: We developed OPTIC (Oncogene Panel Tester for Identifying Cancers), a pipeline employing a set cover algorithm,
+  to identify the minimal set of genomic targets capturing the maximal proportion of tumours.

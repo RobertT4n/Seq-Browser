@@ -1,0 +1,23 @@
+name: scCAPReSE
+category: dry
+summary: Few-shot learning framework that detects large genomic rearrangements in single-cell Hi-C contact maps.
+readouts:
+- 3d-genome
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s44342-026-00069-4
+  year: 2026
+  journal: Genomics Inform
+  first_author: Kim K
+  last_author: Jung I
+  pmid: '41840705'
+  pmcid: PMC13104498
+  title: 'scCAPReSE: detection of large-scale genomic rearrangements from single-cell Hi-C based on few-shot learning'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scCAPReSE, a few-shot learning-based framework that adopts representations from a pre-trained
+  image foundation model, CLIP, to enable robust classification of structural variation (SV) patterns in single-cell Hi-C
+  data.

@@ -1,0 +1,21 @@
+name: DeepTracing
+category: dry
+summary: Deep generative model that separates intrinsic cell state from lineage constraints in lineage tracing data.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.10.710716
+  year: 2026
+  journal: bioRxiv
+  first_author: Wen Y
+  last_author: Wan L
+  title: Decoupling Lineage and Intrinsic Information in Single-Cell Lineage Tracing Data with Deep Disentangled Representation
+    Learning
+links: {}
+added: '2026-12-11'
+evidence: We introduce DeepTracing, a deep generative framework that integrates disentangled representation learning with
+  lineage-aware Gaussian processes to explicitly separate intrinsic cellular variation from lineage constraints.

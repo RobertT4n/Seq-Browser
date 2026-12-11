@@ -1,0 +1,20 @@
+name: PalmaClust
+category: dry
+summary: Graph-fusion clustering using the Palma ratio to detect ultra-rare cell types.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.16.712161
+  year: 2026
+  journal: bioRxiv
+  first_author: Niu X
+  last_author: Wan S
+  title: 'PalmaClust: A graph-fusion framework leveraging the Palma ratio for robust ultra-rare cell type detection in scRNA-seq
+    data'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe present PalmaClust, a graph-fusion clustering framework that repurposes Palma ratio--a tail-sensitive
+  inequality metric in sociology--to identify marker genes driven by extreme sparsity.

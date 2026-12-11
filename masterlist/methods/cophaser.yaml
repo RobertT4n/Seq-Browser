@@ -1,0 +1,20 @@
+name: CoPhaser
+category: dry
+summary: Decomposes single-cell expression into periodic and non-periodic variation using context-dependent manifolds.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.24.696376
+  year: 2025
+  journal: bioRxiv
+  first_author: Paychère Y
+  last_author: Naef F
+  title: 'CoPhaser: generic modeling of biological cycles in scRNA-seq with context-dependent periodic manifolds'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CoPhaser, an algorithm that learns context-dependent periodic manifolds to decompose scRNA-seq
+  count data into independent periodic and non-periodic sources of variation, while preserving interpretability of manifold
+  coordinates across biological contexts.

@@ -1,0 +1,21 @@
+name: LEAF-1
+category: dry
+summary: Fragment-level foundation model pretrained on billions of ATAC-seq and cell-free DNA molecules.
+readouts:
+- chromatin-accessibility
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.09.737627
+  year: 2026
+  journal: bioRxiv
+  first_author: Heydari H
+  last_author: Najafabadi H
+  title: Semantic fragment representations for coordinate-free analysis of genomics data
+links: {}
+added: '2026-12-11'
+evidence: To address this, we present LEAF-1, a fragment-level foundation model pre-trained on approximately 58 billion fragments
+  spanning bulk ATAC-seq, single-cell ATAC-seq, and cell-free DNA profiles, representing each DNA molecule as a point in a
+  learned semantic space defined by sequence context, assay modality, and explicit cleavage-boundary tokens.

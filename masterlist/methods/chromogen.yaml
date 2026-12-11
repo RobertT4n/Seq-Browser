@@ -1,0 +1,23 @@
+name: ChromoGen
+category: dry
+summary: Diffusion model generating cell-type-specific single-cell 3D chromatin conformations from sequence and accessibility.
+readouts:
+- 3d-genome
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1126/sciadv.adr8265
+  year: 2025
+  journal: Sci Adv
+  first_author: Schuette G
+  last_author: Zhang B
+  pmid: '39888999'
+  pmcid: PMC11784829
+  title: 'ChromoGen: Diffusion model predicts single-cell chromatin conformations'
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we introduce ChromoGen, a generative model based on state-of-the-art artificial intelligence
+  techniques that efficiently predicts three-dimensional, single-cell chromatin conformations de novo with both region and
+  cell type specificity.

@@ -1,0 +1,23 @@
+name: MysteryMaster
+category: dry
+summary: Demultiplexer that recovers unclassified barcoded Nanopore reads.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1186/s12859-025-06266-2
+  year: 2025
+  journal: BMC Bioinformatics
+  first_author: Khezri A
+  last_author: Ahmad R
+  pmid: '41034732'
+  pmcid: PMC12487470
+  title: 'MysteryMaster: scraping the bottom of the barrel of barcoded Oxford nanopore reads'
+links: {}
+added: '2026-12-11'
+evidence: To improve demultiplexing and reduce unclassified reads from nanopore sequencing data, we developed MysteryMaster,
+  a demultiplexer that utilizes the optimal sequence aligner, Cola.

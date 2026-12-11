@@ -1,0 +1,23 @@
+name: DECA
+category: dry
+summary: Vision-transformer model that deconvolves cell types from bulk chromatin accessibility profiles using single-cell
+  ATAC-seq references.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf069
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Luo S
+  last_author: Huang J
+  pmid: '39987573'
+  pmcid: PMC11847511
+  title: 'DECA: harnessing interpretable transformer model for cellular deconvolution of chromatin accessibility profile'
+links: {}
+added: '2026-12-11'
+evidence: To this end, we introduce DECA, a sophisticated deep learning model based on vision transformer to deconvolve cell
+  type information from bulk chromatin accessibility profiles, utilizing single-cell ATAC-seq datasets as reference for enhanced
+  precision and resolution.

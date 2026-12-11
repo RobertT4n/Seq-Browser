@@ -1,0 +1,21 @@
+name: CAPTAIN
+category: dry
+summary: Foundation model pretrained on paired single-cell transcriptomes and surface proteins.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.07.07.663366
+  year: 2025
+  journal: bioRxiv
+  first_author: Ji B
+  last_author: Yu F
+  title: 'CAPTAIN: A multimodal foundation model pretrained on co-assayed single-cell RNA and protein'
+links: {}
+added: '2026-12-11'
+evidence: To address this limitation, we introduce CAPTAIN, a multimodal foundational model pretrained on over four million
+  single cells with concurrently measured transcriptomes and a curated repertoire of 382 surface proteins across diverse human
+  and mouse tissues.

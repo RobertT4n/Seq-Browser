@@ -1,0 +1,23 @@
+name: EES
+full_name: Enhanced error suppression strategy
+category: dry
+summary: Error suppression that rescues single reads to improve low-frequency variant detection.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+reference:
+  doi: 10.1002/elps.202400202
+  year: 2025
+  journal: Electrophoresis
+  first_author: Chen H
+  last_author: Pu D
+  pmid: '39679747'
+  title: Enhanced Error Suppression for Accurate Detection of Low-Frequency Variants
+links: {}
+added: '2026-12-11'
+evidence: Here, we describe a novel approach, enhanced error suppression strategy (EES), that addresses these challenges by
+  (1) optimizing data utilization and reducing read waste by utilizing single-read correction that reserves abundant single
+  reads that complement other single reads or single-strand consensus sequences (SSCSs), and (2) effectively enhancing the
+  accuracy of NGS by employing Bayes' theorem

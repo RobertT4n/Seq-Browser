@@ -1,0 +1,21 @@
+name: OncoBERT
+category: dry
+summary: Language model of somatic mutation profiles from clinical sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.18.706658
+  year: 2026
+  journal: bioRxiv
+  first_author: Patkar S
+  last_author: Turkbey B
+  title: 'OncoBERT: Context-Aware Modeling of Somatic Mutations for Precision Oncology'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce OncoBERT, a language model that learns contextual representations of somatic mutations from large-scale
+  clinical sequencing data spanning >210,000 patients, 113 cancer types and 20 institutions.

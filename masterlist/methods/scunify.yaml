@@ -1,0 +1,19 @@
+name: scUnify
+category: dry
+summary: Unified framework for running and adapting single-cell foundation models.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.01.708392
+  year: 2026
+  journal: bioRxiv
+  first_author: Kim D
+  last_author: Kim K
+  title: 'scUnify: a unified framework for training and inference across multiple single-cell foundation models'
+links: {}
+added: '2026-12-11'
+evidence: We present scUnify, a framework that preserves each backbone's required processing while separating model-specific
+  trainers, downstream tasks, and adaptation strategies as reusable components.

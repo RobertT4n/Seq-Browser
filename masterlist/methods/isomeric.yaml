@@ -1,0 +1,20 @@
+name: ISOMERIC
+category: dry
+summary: Deep generative model separating copy-number-dependent and independent variation in tumour cell transcriptomes.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.04.21.649842
+  year: 2025
+  journal: bioRxiv
+  first_author: Selega A
+  last_author: Campbell KR
+  title: Learning copy number dependent variation in single tumour cell transcriptomes with deep generative models
+links: {}
+added: '2026-12-11'
+evidence: We present ISOMERIC, an unsupervised deep learning framework to learn disentangled representations of single-cell
+  expression data that are dependent on or independent of copy number profiles.

@@ -1,0 +1,21 @@
+name: scMagnify
+category: dry
+summary: Nonlinear Granger causality framework decomposing multi-scale gene regulatory networks.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.03.703669
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen X
+  last_author: Li H
+  title: Decomposing multi-scale dynamic regulation from single-cell multiomics with scMagnify
+links: {}
+added: '2026-12-11'
+evidence: Here we present scMagnify, a deep-learning-based framework that leverages multiomic single-cell assays of chromatin
+  accessibility and gene expression via nonlinear Granger causality to reconstruct and decompose multi-scale gene regulatory
+  networks (GRNs).

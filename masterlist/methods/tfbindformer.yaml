@@ -1,0 +1,19 @@
+name: TFBindFormer
+category: dry
+summary: Cross-attention transformer predicting transcription factor binding from DNA and protein features.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.09.717563
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu P
+  last_author: Cheng J
+  title: 'TFBindFormer: A Cross-Attention Transformer for Transcription Factor–DNA Binding Prediction'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present TFBindFormer, a hybrid cross-attention transformer that explicitly integrates genomic DNA features
+  with TF-specific representations derived from protein sequences and structures.

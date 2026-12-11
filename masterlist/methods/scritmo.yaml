@@ -1,0 +1,19 @@
+name: scRitmo
+category: dry
+summary: Infers the circadian phase of individual cells with uncertainty from single-cell transcript counts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.30.715278
+  year: 2026
+  journal: bioRxiv
+  first_author: Salati A
+  last_author: Naef F
+  title: Inferring circadian phases and quantifying biological desynchrony across single-cell transcriptomes
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scRitmo, a probabilistic framework that infers single-cell circadian phases from mRNA count data,
+  providing both a point estimate and a posterior uncertainty for each cell.

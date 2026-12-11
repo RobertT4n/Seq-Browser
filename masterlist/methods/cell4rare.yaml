@@ -1,0 +1,21 @@
+name: Cell4Rare
+category: dry
+summary: Maps rare disease phenotypes to cell types using healthy single-cell data and phenotype genes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2025.12.09.693155
+  year: 2025
+  journal: bioRxiv
+  first_author: Novoa J
+  last_author: Chagoyen M
+  title: Discovering cell types underlying rare disease phenotypes using scRNA-seq data from non-diseased tissues
+links: {}
+added: '2026-12-11'
+evidence: We introduce Cell4Rare, a computational framework that integrates these healthy scRNA-seq datasets with known phenotype-associated
+  genes to map disease phenotypes to specific cell types.

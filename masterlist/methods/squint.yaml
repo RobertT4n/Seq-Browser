@@ -1,0 +1,22 @@
+name: SQUINT
+category: dry
+summary: Vector-quantized graph autoencoder learning separate discrete codes for cell identity and niche.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.07.743490
+  year: 2026
+  journal: bioRxiv
+  first_author: Birk S
+  last_author: Lotfollahi M
+  title: Learning Discrete Cell and Niche Codes from Spatial Transcriptomics Using Dual Residual Vector Quantization
+links: {}
+added: '2026-12-11'
+evidence: 'We present SQUINT, a graph vector-quantized variational autoencoder (VQ-VAE) that learns two disjoint codebooks
+  per cell from a shared architecture: a cell codebook quantising the per-cell embedding before neighbourhood aggregation,
+  biased toward cell-intrinsic identity, and a niche codebook quantising the embedding after graph neural network (GNN) aggregation,
+  biased toward spatial context.'

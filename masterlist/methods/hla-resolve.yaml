@@ -1,0 +1,27 @@
+name: HLA-Resolve
+category: wet
+summary: Hybrid capture and long-read sequencing workflow with automated library preparation for high-resolution HLA haplotyping.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- oligo-capture
+- long-read-sequencing
+- adapter-ligation
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.03.27.26349549
+  year: 2026
+  journal: medRxiv
+  first_author: Glasenapp MR
+  last_author: Cornejo OE
+  title: 'HLA-Resolve: Four-field HLA typing and MHC variant detection from long-read hybrid capture'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present an end-to-end workflow for MHC genotyping that pairs hybrid capture with long-read sequencing on
+  PacBio or Oxford Nanopore, using single-step enzymatic fragmentation and barcoding to enable automated library preparation.

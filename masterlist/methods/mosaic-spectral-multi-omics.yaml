@@ -1,0 +1,22 @@
+name: MOSAIC (spectral multi-omics)
+category: dry
+summary: Spectral joint embedding of features and samples from population-scale single-cell multi-omics.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.10.705077
+  year: 2026
+  journal: bioRxiv
+  first_author: Lu C
+  last_author: Ma R
+  title: 'MOSAIC: A Spectral Framework for Integrative Phenotypic Characterization Using Population-Level Single-Cell Multi-Omics'
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we present MOSAIC, a spectral framework that learns a high-resolution feature x sample
+  joint embedding from population-scale single-cell multi-omics data.

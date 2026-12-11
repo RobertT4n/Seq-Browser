@@ -1,0 +1,22 @@
+name: MycoCirc
+category: dry
+summary: Pretrained model predicting fungal circular RNAs from genome sequence.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.06.29.735431
+  year: 2026
+  journal: bioRxiv
+  first_author: Hu X
+  last_author: Yang E
+  title: 'MycoCirc: A Pan-Fungal Multi-Modal Pretrained Model for Fungal circRNA Prediction from Genome Sequence'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe present mycoCirc, the first end-to-end pan-fungal multi-modal pretrained model for fungal circRNA prediction,
+  integrating three mandatory modalities with bidirectional cross-attention for donor-acceptor site interaction.

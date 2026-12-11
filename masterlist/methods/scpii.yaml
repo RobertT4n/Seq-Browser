@@ -1,0 +1,20 @@
+name: scPII
+full_name: Single-cell Perturbation Impact Index
+category: dry
+summary: Ranks genes and modules by their network susceptibility to perturbation using perturbation response scanning.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.15.694358
+  year: 2025
+  journal: bioRxiv
+  first_author: Gupta S
+  last_author: Cai JJ
+  title: Mapping Gene Impact on Single-cell Transcriptomic Networks via Perturbation Response Scanning
+links: {}
+added: '2026-12-11'
+evidence: We introduce the single-cell Perturbation Impact Index (scPII), a data-driven metric derived from gene regulatory
+  networks that quantifies system-level responses to gene perturbations, without using any CRISPR screening information.

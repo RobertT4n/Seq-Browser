@@ -1,0 +1,19 @@
+name: scContrast
+category: dry
+summary: Contrastive embedding of plate and droplet single-cell RNA-seq into a shared representation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.04.07.647292
+  year: 2025
+  journal: bioRxiv
+  first_author: Li W
+  last_author: Singh R
+  title: 'scContrast: A contrastive learning based approach for encoding single-cell gene expression data'
+links: {}
+added: '2026-12-11'
+evidence: In this work, we present scContrast, a semi-supervised contrastive learning method tailored for embedding scRNA-seq
+  data from both plate- and droplet-based protocols into a universal representation space.

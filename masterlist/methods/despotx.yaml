@@ -1,0 +1,19 @@
+name: DeSpotX
+category: dry
+summary: Generative decontamination of spatial transcriptomics anchored on genes a cluster should not express.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.12.724704
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang RH
+  last_author: Gentles AJ
+  title: 'DeSpotX: Identifiability-Based Decontamination for Spatial Transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: To resolve this ambiguity, we introduce DeSpotX, a deep generative model that uses anchor genes, defined as genes
+  not natively expressed in a given cell cluster, to constrain the contamination decomposition and make it identifiable.

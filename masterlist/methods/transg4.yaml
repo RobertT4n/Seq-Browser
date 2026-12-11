@@ -1,0 +1,21 @@
+name: TransG4
+category: dry
+summary: Deep learning prediction of G-quadruplexes from sequence.
+readouts:
+- dna-secondary-structure
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1039/d6cp00173d
+  year: 2026
+  journal: Phys Chem Chem Phys
+  first_author: Yuan Y
+  last_author: Ma J
+  pmid: '41878917'
+  title: 'TransG4: an interpretable deep-learning approach for sequence-based G-quadruplex prediction'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce TransG4, a novel neural network architecture that integrates a CNN, a transformer, and bidirectional
+  gated recurrent units (BiGRUs) to identify potential G4 structures.

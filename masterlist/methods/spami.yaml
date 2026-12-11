@@ -1,0 +1,23 @@
+name: SpaMI
+category: dry
+summary: Contrastive graph neural network integrating spatial multi-omics to find domains.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013546
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Gao C
+  last_author: Zhang L
+  pmid: '41026788'
+  pmcid: PMC12503342
+  title: A graph neural network-based spatial multi-omics data integration method for deciphering spatial domains
+links: {}
+added: '2026-12-11'
+evidence: Here, we propose SpaMI, a graph neural network-based model which extract features by contrastive learning strategy
+  for each omics and integrate different omics by an attention mechanism to integrate spatial multi-omics data.

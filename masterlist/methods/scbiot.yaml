@@ -1,0 +1,22 @@
+name: scBIOT
+category: dry
+summary: Optimal transport atlas integration with an explicit cell coupling and biological priors.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.02.697395
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhang H
+  last_author: Qin P
+  title: Informed, scalable and unified transport couplings for single-cell alignment and downstream inference with scBIOT
+links: {}
+added: '2026-12-11'
+evidence: 'Here we introduce scBIOT, a biologically informed optimal-transport framework that formulates single-cell alignment
+  as an explicit and inspectable coupling between cells. scBIOT incorporates prior biological knowledge to preserve known
+  cell identities, compresses transport through prototypes for large datasets and quantifies gene-level changes induced by
+  alignment using coupling-derived transport '

@@ -1,0 +1,25 @@
+name: scWDAC
+full_name: Single-cell weighted distance adaptive clustering
+category: dry
+summary: Clusters single-cell multi-omics with a weighted distance penalty and adaptive graph regularization.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014110
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Zhang W
+  last_author: Li Y
+  pmid: '41931510'
+  pmcid: PMC13048436
+  title: Clustering single-cell multi-omics data via weighted distance penalty and adaptive consistent graph regularization
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we introduce scWDAC (single-cell weighted distance adaptive clustering), a novel clustering
+  method for single-cell multi-omics data. scWDAC utilizes a weighted distance penalty and adaptive graph regularization to
+  effectively integrate multiple omics layers.

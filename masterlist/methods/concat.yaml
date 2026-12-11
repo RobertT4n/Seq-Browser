@@ -1,0 +1,22 @@
+name: cONcat
+category: dry
+summary: Reconstructs which known fragments are concatenated within long Nanopore reads.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1101/2025.03.05.641699
+  year: 2025
+  journal: bioRxiv
+  first_author: Petri AJ
+  last_author: Sahlin K
+  title: 'cONcat: Computational reconstruction of concatenated fragments from long Oxford Nanopore reads'
+links: {}
+added: '2026-12-11'
+evidence: We introduce cONcat, an algorithm to identify the makeup of concatenated DNA fragments in a set of ONT sequencing
+  reads from a pool of known fragments. cONcat uses the edit distance-based recursive covering algorithm for finding the best
+  possible matchings between the fragments and the reads.

@@ -1,0 +1,22 @@
+name: DropDAE
+category: dry
+summary: Denoising autoencoder with contrastive learning that addresses dropout in single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3390/bioengineering12080829
+  year: 2025
+  journal: Bioengineering (Basel)
+  first_author: Juan W
+  last_author: Lin CW
+  pmid: '40868342'
+  pmcid: PMC12383624
+  title: 'DropDAE: Denosing Autoencoder with Contrastive Learning for Addressing Dropout Events in scRNA-seq Data'
+links: {}
+added: '2026-12-11'
+evidence: In this work, we introduce DropDAE, a denoising autoencoder (DAE) model enhanced with contrastive learning, to specifically
+  address the dropout events in scRNA-seq data, where certain genes show very low or even zero expression levels due to technical
+  limitations.

@@ -1,0 +1,21 @@
+name: GrassSV
+category: dry
+summary: Detects major structural variant classes from short reads by combining coverage analysis with contig pattern matching.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014406
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Witczak D
+  last_author: Swiercz A
+  pmid: '42330012'
+  pmcid: PMC13309023
+  title: GrassSV - hybrid method to detect structural variants in high throughput DNA-seq data
+links: {}
+added: '2026-12-11'
+evidence: In this manuscript, we introduce GrassSV, a novel and computationally efficient method that employs a hybrid pattern-matching
+  approach to detect all major classes of structural variants using short-read sequencing data.

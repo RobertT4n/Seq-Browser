@@ -1,0 +1,25 @@
+name: RTCA
+full_name: Real-time course analysis
+category: dry
+summary: Reconstructs cell lineages from somatic variants detected in single-cell RNA-seq.
+readouts:
+- rna
+- genome-sequence
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/dnares/dsag007
+  year: 2026
+  journal: DNA Res
+  first_author: Oota S
+  last_author: Ikeo K
+  pmid: '42565228'
+  pmcid: PMC13504284
+  title: Reconstruction of cell diversity and cell lineages from somatic mutations in single-cell transcriptomic data
+links: {}
+added: '2026-12-11'
+evidence: Here, we present real-time course analysis (RTCA), a simple direct phylogenetic signal framework that reconstructs
+  cell lineages from somatic variants detected across cells using variants derived from nuclear-encoded transcripts in scRNA-seq
+  data.

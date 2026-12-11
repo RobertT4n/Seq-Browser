@@ -1,0 +1,19 @@
+name: CellPatch
+category: dry
+summary: Lightweight single-cell transcriptome foundation model using patch tokenization and cross-attention.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.11.15.623701
+  year: 2024
+  journal: bioRxiv
+  first_author: Zhu H
+  last_author: Wu H
+  title: 'CellPatch: a Highly Efficient Foundation Model for Single-Cell Transcriptomics with Heuristic Patching'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present CellPatch, a lightweight foundation model that leverages the strengths of the cross-attention mechanism
+  and patch tokenization to reduce model complexity while extracting efficient biological representations.

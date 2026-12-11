@@ -1,0 +1,23 @@
+name: scZN
+category: dry
+summary: Imputation as nonnegative factorization based on two-state transcription and dropout.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014051
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Wu Y
+  last_author: Daoud AM
+  pmid: '41860953'
+  pmcid: PMC13004523
+  title: Prior-guided factorization for reliable imputation of scRNA-seq data
+links: {}
+added: '2026-12-11'
+evidence: 'To address this, we propose the imputation framework scZN. scZN assumes that the observed scRNA-seq data arise
+  from a combination of RNA''s two-state transcription process and dropout, and formulates imputation as nonnegative factorization:
+  decomposing the raw count matrix into two interpretable nonnegative factors, performing learning and optimization under
+  constraints from prior knowledge and mul'

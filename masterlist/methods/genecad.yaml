@@ -1,0 +1,21 @@
+name: GeneCAD
+category: dry
+summary: Plant gene annotation from sequence using a DNA foundation model.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1101/2025.10.31.685877
+  year: 2025
+  journal: bioRxiv
+  first_author: Liu Z
+  last_author: Zhai J
+  title: 'GeneCAD: Plant Genome Annotation with a DNA Foundation Model'
+links: {}
+added: '2026-12-11'
+evidence: We introduce GeneCAD, a sequence-only framework that predicts biologically coherent gene models without requiring
+  species-matched transcriptomic or proteomic evidence.

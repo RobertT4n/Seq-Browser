@@ -1,0 +1,22 @@
+name: TEffectBayes
+category: dry
+summary: Nextflow pipeline using Bayesian networks to infer regulatory effects of transposable elements.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1007/s00438-026-02365-8
+  year: 2026
+  journal: Mol Genet Genomics
+  first_author: Kutlu NK
+  last_author: Karakülah G
+  pmid: '41805929'
+  title: 'TEffectBayes: a nextflow pipeline for exploring the potential effect of transposable elements in gene regulatory
+    network with multi-omic Bayesian network model'
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we developed TEffectBayes, a Nextflow-based pipeline leveraging a multi-omic Bayesian
+  network (BN) framework designed to systematically infer directional, probabilistic regulatory dependencies involving TEs.

@@ -1,0 +1,22 @@
+name: PertSpectra
+category: dry
+summary: Graph-regularized matrix factorization giving interpretable factors from perturbation screens.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1142/9789819824755_0033
+  year: 2026
+  journal: Pac Symp Biocomput
+  first_author: Chang S
+  last_author: Ranu N
+  pmid: '41758161'
+  title: 'PertSpectra: Interpretable Matrix Factorization for Predicting Functional Impact of Genetic Perturbation Experiments'
+links: {}
+added: '2026-12-11'
+evidence: To address limitations in current methodology we introduce PertSpectra, a guided triple matrix factorization that
+  incorporates perturbation information and regularizes the model using a known gene-gene interaction graph prior to generate
+  sparse, biologically relevant latent factors that capture perturbational effects.

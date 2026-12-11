@@ -1,0 +1,22 @@
+name: TADGATE
+category: dry
+summary: Graph attention autoencoder that imputes sparse Hi-C maps and identifies TADs.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkae1267
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Dang D
+  last_author: Zhang S
+  pmid: '39727192'
+  pmcid: PMC11879124
+  title: Uncovering topologically associating domains from three-dimensional genome maps with TADGATE
+links: {}
+added: '2026-12-11'
+evidence: To this end, we develop TADGATE, a graph attention auto-encoder that can generate imputed maps from sparse Hi-C
+  contact maps while adaptively preserving or enhancing the underlying topological structures, thereby facilitating TAD identification.

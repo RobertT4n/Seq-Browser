@@ -1,0 +1,21 @@
+name: MetaQ
+category: dry
+summary: Metacell inference by single-cell quantization with linear runtime and constant memory.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-025-56424-6
+  year: 2025
+  journal: Nat Commun
+  first_author: Li Y
+  last_author: Peng X
+  pmid: '39885131'
+  pmcid: PMC11782697
+  title: 'MetaQ: fast, scalable and accurate metacell inference via single-cell quantization'
+links: {}
+added: '2026-12-11'
+evidence: To overcome the computational barriers of analyzing large-scale single-cell sequencing data, we introduce MetaQ,
+  a metacell algorithm that scales to arbitrarily large datasets with linear runtime and constant memory usage.

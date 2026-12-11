@@ -1,0 +1,22 @@
+name: scMultiMap
+category: dry
+summary: Statistical method mapping cell-type-specific enhancer-gene links from single-cell multiome counts.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-025-59306-z
+  year: 2025
+  journal: Nat Commun
+  first_author: Su C
+  last_author: Zhang J
+  pmid: '40287418'
+  pmcid: PMC12033308
+  title: 'scMultiMap: Cell-type-specific mapping of enhancers and target genes from single-cell multimodal data'
+links: {}
+added: '2026-12-11'
+evidence: We introduce scMultiMap, a statistical method that infers enhancer-gene association from sparse multimodal counts
+  using a joint latent-variable model.

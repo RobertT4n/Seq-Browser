@@ -1,0 +1,22 @@
+name: read2graph
+category: dry
+summary: Builds edit-distance graphs of short reads with minimizer bucketing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbaf081
+  year: 2025
+  journal: Bioinform Adv
+  first_author: Ping P
+  last_author: Li J
+  pmid: '40303904'
+  pmcid: PMC12040381
+  title: Construction of edit-distance graphs for large sets of short reads through minimizer-bucketing
+links: {}
+added: '2026-12-11'
+evidence: Extensive testing demonstrates that read2graph can achieve 97%-100% completeness in most cases, outperforming brute-force
+  identification in speed while providing a superior speed-completeness balance compared to using a single bucketing method
+  like Miniception or Order-Min-Hash.

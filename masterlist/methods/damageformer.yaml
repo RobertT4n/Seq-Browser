@@ -1,0 +1,22 @@
+name: DamageFormer
+category: dry
+summary: Multimodal deep learning that identifies DNA lesions from Nanopore sequencing.
+readouts:
+- dna-damage
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.05.14.725245
+  year: 2026
+  journal: bioRxiv
+  first_author: Yang Q
+  last_author: Yin R
+  title: 'DamageFormer: a damage-aware multimodal deep learning framework for DNA lesion identification from nanopore sequencing'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe presented DamageFormer, a multimodal deep learning framework for detection and localization of DNA lesions
+  using native nanopore sequencing data.

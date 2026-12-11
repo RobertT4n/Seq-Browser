@@ -1,0 +1,21 @@
+name: MultiNeuronChat
+category: dry
+summary: Compares synaptic communication between conditions from single-nucleus RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.11.687822
+  year: 2025
+  journal: bioRxiv
+  first_author: Volkmer G
+  last_author: Bast L
+  title: Cell Type Specific Inference of Perturbations in Synaptic Communication with MultiNeuronChat
+links: {}
+added: '2026-12-11'
+evidence: Here we present MultiNeuronChat, a highly resolved framework that utilizes gene expression measurements of single
+  cells from case-control single-cell/nucleus RNA-seq data sets together with an existing comprehensive database comprising
+  cell adhesion molecules, gap junctions and synaptic transmission for the differential analysis of neuron-neuron and neuronglia
+  communication.

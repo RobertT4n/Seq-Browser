@@ -1,0 +1,22 @@
+name: CeLLTra
+category: dry
+summary: Contrastive model aligning cell-type names with expression using a pathway-informed transformer.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf655
+  year: 2026
+  journal: Bioinformatics
+  first_author: Li Z
+  last_author: Zheng WJ
+  pmid: '41652996'
+  pmcid: PMC12881829
+  title: 'CeLLTra: aligning cell names with gene expression via a pathway-informed transformer'
+links: {}
+added: '2026-12-11'
+evidence: Results We developed CeLLTra, a novel contrastive learning framework that leverages a Transformer-based model integrating
+  biological pathway information to group genes into super tokens, effectively capturing comprehensive gene expression from
+  scRNA-Seq data.

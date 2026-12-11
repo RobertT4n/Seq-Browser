@@ -1,0 +1,20 @@
+name: NetworkVI
+category: dry
+summary: Interpretable variational integration whose architecture embeds gene networks and ontologies.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.06.10.657924
+  year: 2025
+  journal: bioRxiv
+  first_author: Arnoldt L
+  last_author: Eils R
+  title: Biologically Informed Variational Inference Enables Interpretable Cell Phenotyping and Discovery
+links: {}
+added: '2026-12-11'
+evidence: NetworkVI fundamentally flips this paradigm by incorporating biological knowledge directly into the model architecture.

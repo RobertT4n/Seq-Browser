@@ -1,0 +1,22 @@
+name: DeepMalignant
+category: dry
+summary: Graph attention autoencoder that identifies malignant cells from expression and inferred copy number.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.06.29.734828
+  year: 2026
+  journal: bioRxiv
+  first_author: Bhattarai P
+  last_author: Mallory X
+  title: Multi-modality Graph Representation Learning for Malignant Cell Identification from scRNA-seq using DeepMalignant
+links: {}
+added: '2026-12-11'
+evidence: We developed DeepMalignant, an unsupervised multimodal graph attention autoencoder for malignant cell identification
+  that jointly integrates gene expression and copy number alteration (CNA) information.

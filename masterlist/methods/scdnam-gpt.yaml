@@ -1,0 +1,23 @@
+name: scDNAm-GPT
+category: dry
+summary: Foundation model for single-cell whole-genome methylation that captures long-range CpG dependencies with a Mamba
+  backbone.
+readouts:
+- dna-methylation
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+- mouse
+reference:
+  doi: 10.1101/2025.02.19.638959
+  year: 2025
+  journal: bioRxiv
+  first_author: Liang C
+  last_author: Li J
+  title: scDNAm-GPT Captures Genome-wide CpG Dependencies in Single-cell DNA methylomes to Revolutionize Epigenetic Analysis
+links: {}
+added: '2026-12-11'
+evidence: We present scDNAm-GPT, a universal foundation model that uses context-aware CpG tokenization, a Mamba backbone,
+  and cross-attention to capture both local and global DNA methylation patterns.

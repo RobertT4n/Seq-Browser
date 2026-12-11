@@ -1,0 +1,21 @@
+name: SR2P
+category: dry
+summary: Stacked ensemble that predicts spatial protein abundance from gene expression.
+readouts:
+- rna
+- protein
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.04.709692
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang Q
+  last_author: Dinh HQ
+  title: 'SR2P: an efficient stacking method to predict protein abundance from gene expression in spatial transcriptomics
+    data'
+links: {}
+added: '2026-12-11'
+evidence: We introduce SR2P, a stacking-based machine-learning framework for predicting spatial protein abundance from RNA
+  expression.

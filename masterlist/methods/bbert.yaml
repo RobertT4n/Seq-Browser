@@ -1,0 +1,20 @@
+name: BBERT
+category: dry
+summary: Short-read language model assigning taxonomic domain and coding potential without reference databases.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2025.09.07.674730
+  year: 2025
+  journal: bioRxiv
+  first_author: Alekhin D
+  last_author: Erez A
+  title: Fast and accurate taxonomic domain assignment of short metagenomic reads using BBERT
+links: {}
+added: '2026-12-11'
+evidence: We introduce BBERT, a nucleotide large language model optimized for short reads.

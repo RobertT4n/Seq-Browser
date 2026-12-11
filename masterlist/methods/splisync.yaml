@@ -1,0 +1,21 @@
+name: SpliSync
+category: dry
+summary: Uses a genomic language model with alignment data to correct splice sites in long RNA sequencing reads.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.07.04.736518
+  year: 2026
+  journal: bioRxiv
+  first_author: Lui WW
+  last_author: Florea L
+  title: 'SpliSync: Genomic language model-driven splice site correction of long RNA sequencing reads'
+links: {}
+added: '2026-12-11'
+evidence: We developed SpliSync, a genomic language model-driven method for splice site correction that integrates a pre-trained
+  genomic sequence model (HyenaDNA), alignment data, and a U-net architecture to predict splice sites at nucleotide resolution.

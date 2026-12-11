@@ -1,0 +1,28 @@
+name: Duplex-Multiome
+category: wet
+summary: Adds strand tagging to single-nucleus multiome libraries so duplex consensus calls somatic variants alongside ATAC
+  and RNA from the same nucleus.
+readouts:
+- genome-sequence
+- chromatin-accessibility
+- rna
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+- droplet-microfluidics
+species:
+- human
+reference:
+  doi: 10.1101/2025.05.30.656844
+  year: 2025
+  journal: bioRxiv
+  first_author: Kriz AJ
+  last_author: Walsh CA
+  title: Cell-type-specific patterns and consequences of somatic mutation in development and aging brain
+links: {}
+added: '2026-12-11'
+evidence: We developed Duplex-Multiome, incorporating duplex consensus sequencing to accurately identify somatic single-nucleotide
+  variants (sSNV) from the same nucleus simultaneously analyzed for single-nucleus ATAC-seq (snATAC-seq) and RNA-seq (snRNA-seq).

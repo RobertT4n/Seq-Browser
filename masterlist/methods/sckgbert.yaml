@@ -1,0 +1,23 @@
+name: scKGBERT
+category: dry
+summary: Foundation model combining single-cell profiles with protein interaction knowledge.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03862-6
+  year: 2025
+  journal: Genome Biol
+  first_author: Li Y
+  last_author: Wang G
+  pmid: '41286991'
+  pmcid: PMC12642280
+  title: 'scKGBERT: a knowledge-enhanced foundation model for single-cell transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: We present scKGBERT, a knowledge-enhanced foundation model integrating 41 M single-cell RNA-seq profiles and 8.9
+  M protein-protein interactions to jointly learn gene and cell representations. scKGBERT employs Gaussian attention to emphasize
+  key genes and improve biomarker identification, achieving superior performance across gene annotation, drug response, and
+  disease prediction tasks. scKGBERT en

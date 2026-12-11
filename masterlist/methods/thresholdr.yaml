@@ -1,0 +1,21 @@
+name: ThresholdR
+category: dry
+summary: Automated per-antibody thresholding to denoise CITE-seq protein counts.
+readouts:
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2025.101088
+  year: 2025
+  journal: Cell Rep Methods
+  first_author: Oliaeimotlagh M
+  last_author: Ley K
+  pmid: '40633544'
+  pmcid: PMC12296422
+  title: Automated denoising of CITE-seq data with ThresholdR
+links: {}
+added: '2026-12-11'
+evidence: To denoise ADT data provided through CITE-seq experiments, we present ThresholdR, an R-based automated tool, to
+  reliably and systematically find the threshold that separates the signal from the noise for each antibody.

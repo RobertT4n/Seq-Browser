@@ -1,0 +1,21 @@
+name: RepliCNN
+category: dry
+summary: Predicts replication timing from Okazaki fragment distributions in strand-specific 3-prime end sequencing.
+readouts:
+- replication-timing
+- replication-dynamics
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.12.710907
+  year: 2026
+  journal: bioRxiv
+  first_author: Stroh D
+  last_author: Zarnack K
+  title: 'RepliCNN: High-resolution inference of the DNA replication program from strand-specific 3′ DNA end sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present RepliCNN, a deep learning framework based on one-dimensional convolutional neural networks to predict
+  RT from Okazaki fragment distributions obtained from strand-specific 3' DNA end sequencing methods such as GLOE-Seq, TrAEL-seq,
+  or OK-Seq.

@@ -1,0 +1,22 @@
+name: MitoTracer
+category: dry
+summary: Identifies informative mitochondrial mutations in single-cell RNA or ATAC data to reconstruct lineages.
+readouts:
+- genome-sequence
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013090
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Yu X
+  last_author: Li B
+  pmid: '40549685'
+  pmcid: PMC12184895
+  title: MitoTracer facilitates the identification of informative mitochondrial mutations for precise lineage reconstruction
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduced an open-source computational algorithm called "MitoTracer", which accurately identified clonally
+  informative MT mutations and inferred evolutionary lineage from scRNA-seq or scATAC-seq samples.

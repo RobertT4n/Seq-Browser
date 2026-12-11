@@ -1,0 +1,20 @@
+name: CycleVI
+category: dry
+summary: Deep generative model isolating cell cycle variation in a circular latent subspace.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag372
+  year: 2026
+  journal: Bioinformatics
+  first_author: Mozdzanowski P
+  last_author: S Jeuken G
+  pmid: '42334940'
+  title: 'CycleVI: isolating cell cycle variation with an interpretable deep generative model'
+links: {}
+added: '2026-12-11'
+evidence: Results We present CycleVI, a deep generative model that disentangles cell cycle-driven variation from other signals
+  in scRNA-seq data using a partitioned latent representation with a dedicated circular subspace.

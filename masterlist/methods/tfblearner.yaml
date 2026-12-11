@@ -1,0 +1,23 @@
+name: TFBlearner
+category: dry
+summary: Trains per-factor models predicting transcription factor binding from ATAC-seq.
+readouts:
+- protein-dna-binding
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.06.16.732527
+  year: 2026
+  journal: bioRxiv
+  first_author: Sonder E
+  last_author: Germain P
+  title: Large-scale prediction of transcription factor binding across human cell types informs regulatory genomics and reveals
+    promiscuous occupancy associated with chromatin contacts
+links: {}
+added: '2026-12-11'
+evidence: In this work, we developed a streamlined platform, TFBlearner, to train TF-specific models and predict bindings
+  based on ATAC-seq data.

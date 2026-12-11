@@ -1,0 +1,19 @@
+name: REnformer
+category: dry
+summary: Predicts cell-type open chromatin from DNA sequence using single-cell ATAC-seq.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.06.04.657786
+  year: 2025
+  journal: bioRxiv
+  first_author: Riva SG
+  last_author: Hughes JR
+  title: REnformer, a single-cell ATAC-seq predicting model to investigate open chromatin sites
+links: {}
+added: '2026-12-11'
+evidence: We used transfer learning with high quality single cell ATAC datasets to develop REnformer, a model to predict chromatin
+  accessibility.

@@ -1,0 +1,21 @@
+name: ADTGP
+category: dry
+summary: R package correcting droplet-specific noise in single-cell antibody tag counts with Gaussian process regression.
+readouts:
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae660
+  year: 2024
+  journal: Bioinformatics
+  first_author: Liu ACH
+  last_author: Chan SM
+  pmid: '39504441'
+  pmcid: PMC11568108
+  title: 'ADTGP: correcting single-cell antibody sequencing data using Gaussian process regression'
+links: {}
+added: '2026-12-11'
+evidence: Summary We present ADTGP, an R package that uses Gaussian process regression to correct droplet-specific technical
+  noise in single-cell protein sequencing data.

@@ -1,0 +1,21 @@
+name: TCR2HLA
+category: dry
+summary: Infers HLA genotypes from T cell receptor beta repertoires.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.07.18.665436
+  year: 2025
+  journal: bioRxiv
+  first_author: Mayer-Blackwell K
+  last_author: Fiore-Gartland A
+  title: 'TCR2HLA: calibrated inference of HLA genotypes from TCR repertoires enables identification of immunologically relevant
+    metaclonotypes'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed TCR2HLA, an open-source tool that infers HLA genotypes from TCR{beta} repertoires.

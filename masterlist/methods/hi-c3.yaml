@@ -1,0 +1,21 @@
+name: Hi-C3
+category: dry
+summary: Statistical model inferring pairwise and higher-order cell-cell communication.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf568
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Tong Y
+  last_author: Liu R
+  pmid: '41159728'
+  pmcid: PMC12570032
+  title: 'Hi-C3: a statistical inference-based model for reconstructing higher-order cell-cell communication networks'
+links: {}
+added: '2026-12-11'
+evidence: Then, we propose Hi-C3, a unified statistical inference-based framework for inferring both conventional pairwise
+  and new higher-order CCC patterns from scRNA-seq data, which is solved via an efficient likelihood-based (EM) algorithm.

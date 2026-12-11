@@ -1,0 +1,24 @@
+name: scPN
+full_name: Single-cell Piecewise Network
+category: dry
+summary: Infers pseudotime, velocity fields and gene interactions together from branching single-cell RNA-seq using piecewise
+  regulatory dynamics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqaf144
+  year: 2025
+  journal: NAR Genom Bioinform
+  first_author: Zhou Z
+  last_author: Shen HB
+  pmid: '41229398'
+  pmcid: PMC12604672
+  title: Simultaneously infer cell pseudotime, velocity field, and gene interaction from multi-branch scRNA-seq data with
+    scPN
+links: {}
+added: '2026-12-11'
+evidence: We present single-cell Piecewise Network (scPN), a novel high-dimensional dynamical modeling approach that iteratively
+  extracts temporal patterns and inter-gene relationships from scRNA-seq data.

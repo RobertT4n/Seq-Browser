@@ -1,0 +1,24 @@
+name: scPASI
+category: dry
+summary: Finds phenotype-associated cell subpopulations using a foundation model with ensemble statistics.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12915-026-02613-8
+  year: 2026
+  journal: BMC Biol
+  first_author: Zhao Y
+  last_author: Liu Q
+  pmid: '42050525'
+  pmcid: PMC13270573
+  title: Single-cell phenotype-associated subpopulation identification via transfer foundation model and statistical ensemble
+    learning
+links: {}
+added: '2026-12-11'
+evidence: Results Here, we introduce scPASI, which integrates single-cell and bulk-level information to uncover phenotype-associated
+  cell subpopulations. scPASI combines a pre-trained foundation model (PFM) with a residual variational autoencoder (Res-VAE)
+  to extract feature embeddings of cells and samples.

@@ -1,0 +1,19 @@
+name: resolveS
+category: dry
+summary: Detects RNA-seq library strandedness without a reference genome by aligning to a small universal rRNA database.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.08.698333
+  year: 2026
+  journal: bioRxiv
+  first_author: Long X
+  last_author: Yu D
+  title: 'resolveS: rapid inference of RNA-seq library strandedness using universal rRNA alignments'
+links: {}
+added: '2026-12-11'
+evidence: We present resolveS, a fast and lightweight method that infers strandedness from alignments to a compact universal
+  rRNA database, avoiding the need for organism-specific reference genomes and annotations.

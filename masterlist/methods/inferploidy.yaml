@@ -1,0 +1,21 @@
+name: InferPloidy
+category: dry
+summary: Fast classification of aneuploid cells in large single-cell RNA-seq datasets from inferred copy number.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.03.13.643178
+  year: 2025
+  journal: bioRxiv
+  first_author: Hong D
+  last_author: Yoon S
+  title: 'InferPloidy: Fast and accurate ploidy inference enables inter-tumoral biomarker discovery in single-cell RNA-seq
+    datasets'
+links: {}
+added: '2026-12-11'
+evidence: ResultsHere, we present InferPloidy, a high-speed and robust ploidy inference method built on InferCNV that combines
+  graph-based cell-grouping with iterative Gaussian mixture modeling.

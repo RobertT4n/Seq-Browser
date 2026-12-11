@@ -1,0 +1,26 @@
+name: kir-mapper
+category: dry
+summary: Toolkit genotyping KIR alleles, copy number and variants from short reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1111/tan.70092
+  year: 2025
+  journal: HLA
+  first_author: Castelli EC
+  last_author: Meyer D
+  pmid: '40095784'
+  pmcid: PMC11927768
+  title: 'kir-mapper: A Toolkit for Killer-Cell Immunoglobulin-Like Receptor (KIR) Genotyping From Short-Read Second-Generation
+    Sequencing Data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present kir-mapper, a toolkit to analyse KIR genes from short-read sequencing, focusing on detecting KIR
+  alleles, copy number variation, as well as SNPs and InDels in the context of the hg38 reference genome. kir-mapper can be
+  used with whole-genome sequencing (WGS), whole-exome sequencing (WES) and sequencing data generated after probe-based capture
+  methods.

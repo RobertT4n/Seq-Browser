@@ -1,0 +1,20 @@
+name: REFCON
+category: dry
+summary: Deep learning copy number inference from each tumour cell's own expression without a normal reference.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.03.742406
+  year: 2026
+  journal: bioRxiv
+  first_author: Gençtürk MM
+  last_author: Çiçek AE
+  title: Reference-free and robust copy number inference in single-cell tumor transcriptomes
+links: {}
+added: '2026-12-11'
+evidence: Here we present REFCON, a deep-learning model that infers copy number from each cell's own expression, without a
+  reference.

@@ -1,0 +1,25 @@
+name: umi-pipeline-nf
+category: dry
+summary: Nextflow workflow that builds single-molecule consensus sequences from UMI-tagged Nanopore amplicons, with real-time
+  support.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btag160
+  year: 2026
+  journal: Bioinformatics
+  first_author: Amstler S
+  last_author: Coassin S
+  pmid: '41923360'
+  pmcid: PMC13070649
+  title: 'Umi-pipeline-nf: a modular and scalable workflow for UMI-tagged nanopore amplicon analysis with real-time sequencing
+    integration and GPU-acceleration'
+links: {}
+added: '2026-12-11'
+evidence: Results We present umi-pipeline-nf, a portable, fully containerized, modular and scalable workflow to create single-molecule
+  consensus sequences from UMI-tagged long-read nanopore amplicon data.

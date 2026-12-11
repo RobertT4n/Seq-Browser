@@ -1,0 +1,22 @@
+name: evoCancerGPT
+category: dry
+summary: Decoder-only model forecasting expression profiles along cancer evolution.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.12.705621
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang X
+  last_author: Cristea S
+  title: 'evoCancerGPT: Generating Zero-Shot Single-Cell and Single-Sample Cancer Progression Through Transfer Learning'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce evoCancerGPT, a generative pre-trained transformer decoder-only single-cell foundation model
+  designed to forecast future gene expression profiles in cancer evolution by leveraging previous cell states at the level
+  of single patients.

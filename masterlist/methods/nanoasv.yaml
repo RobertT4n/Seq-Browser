@@ -1,0 +1,26 @@
+name: NanoASV
+category: dry
+summary: Offline-capable Snakemake workflow for full-length Nanopore 16S and 18S amplicons.
+readouts:
+- microbial-composition
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btaf089
+  year: 2025
+  journal: Bioinformatics
+  first_author: Cousson A
+  last_author: Bernard L
+  pmid: '40111866'
+  pmcid: PMC11937976
+  title: 'NanoASV: a snakemake workflow for reproducible field-based Nanopore full-length 16S metabarcoding amplicon data
+    analysis'
+links: {}
+added: '2026-12-11'
+evidence: Summary NanoASV is a conda environment and snakemake-based workflow using state-of-the-art bioinformatics software
+  to process full-length SSU rRNA (16S/18S) amplicons acquired with Oxford Nanopore Sequencing technology.

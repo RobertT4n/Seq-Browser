@@ -1,0 +1,22 @@
+name: reComBat-seq
+category: dry
+summary: Regularized negative binomial regression that corrects batch effects while keeping count data, including in underdetermined
+  designs.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.27.728166
+  year: 2026
+  journal: bioRxiv
+  first_author: Stoyanova Z
+  last_author: Malzl D
+  title: 'reComBat-seq: Regularized negative binomial regression for batch-effect correction in underdetermined transcriptomics
+    datasets'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe present reComBat-seq, a method that extends the Negative Binomial regression framework of ComBat-seq by
+  incorporating Elastic Net regularization.

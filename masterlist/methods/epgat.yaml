@@ -1,0 +1,23 @@
+name: EpGAT
+category: dry
+summary: Graph attention model predicting splicing and polyadenylation from epigenetic signal and chromatin contacts.
+readouts:
+- 3d-genome
+- histone-modification
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag091
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Baul S
+  last_author: Zhang W
+  pmid: '41766646'
+  pmcid: PMC12951080
+  title: 'EpGAT: integrating epigenetics and 3D genome structure to predict alternative splicing and polyadenylation'
+links: {}
+added: '2026-12-11'
+evidence: To bridge this gap, we present EpGAT, a graph attention network-based model that integrates epigenetic read coverage
+  and chromatin interaction data to predict and quantify AS and APA events.

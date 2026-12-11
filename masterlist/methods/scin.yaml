@@ -1,0 +1,24 @@
+name: sCIN
+category: dry
+summary: Contrastive learning framework that integrates single-cell modalities into a shared latent space.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf411
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Ebrahimi A
+  last_author: Montazeri H
+  pmid: '40856525'
+  pmcid: PMC12378934
+  title: 'sCIN: a contrastive learning framework for single-cell multi-omics data integration'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we present a novel single-cell Contrastive INtegration framework (sCIN) that integrates different
+  omics modalities into a shared low-dimensional latent space. sCIN uses modality-specific encoders and contrastive learning
+  to generate latent representations for each modality, aligning cells across modalities and removing technology-specific
+  biases.

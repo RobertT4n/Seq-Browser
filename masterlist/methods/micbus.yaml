@@ -1,0 +1,21 @@
+name: MiCBuS
+full_name: Marker gene mining for unknown cell types using bulk and single-cell RNA-seq
+category: dry
+summary: Finds marker genes of cell types missing from single-cell references by combining bulk and single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.20.711946
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhang S
+  last_author: An L
+  title: 'MiCBuS: Marker Gene Mining for Unknown Cell Types Using Bulk and Single Cell RNA-Seq Data'
+links: {}
+added: '2026-12-11'
+evidence: MiCBuS addresses this limitation by generating Dirichlet-pseudo-bulk RNA-seq based on bulk and incomplete single-cell
+  RNA-seq data.

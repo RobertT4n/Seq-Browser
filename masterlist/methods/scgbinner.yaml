@@ -1,0 +1,24 @@
+name: SCGBinner
+category: dry
+summary: Single-copy-gene-guided contrastive binning of long-read metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.09.07.749871
+  year: 2026
+  journal: bioRxiv
+  first_author: Han H
+  last_author: Zhu S
+  title: Advancing long-read metagenomic binning via single-copy-gene guided contrastive learning
+links: {}
+added: '2026-12-11'
+evidence: Therefore, we developed SCGBinner, which leverages SCG-guided contrastive learning to exploit the advantage of long-read
+  data for learning high-quality contig embeddings.

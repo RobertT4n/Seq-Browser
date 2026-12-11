@@ -1,0 +1,24 @@
+name: lrSAGA
+full_name: long-read Single Amplified Genome Assembly
+category: dry
+summary: Assembles long-read amplified single genomes while resolving multiple displacement amplification chimeras.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- microbe
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.06.11.730069
+  year: 2026
+  journal: bioRxiv
+  first_author: McGowan J
+  last_author: Swarbreck D
+  title: 'Long-read single-cell genomics: resolving chimeras in multiple displacement amplification'
+links: {}
+added: '2026-12-11'
+evidence: To overcome these challenges, we developed lrSAGA (long-read Single Amplified Genome Assembly), a novel tool to
+  assemble long-read MDA sequencing datasets.

@@ -1,0 +1,25 @@
+name: ALPACA (copy number evolution)
+full_name: Allele-specific phylogenetic analysis of copy number alterations
+category: dry
+summary: Infers joint SNV and copy number evolution from multi-sample bulk tumour sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41586-025-09398-w
+  year: 2025
+  journal: Nature
+  first_author: Pawlik P
+  last_author: McGranahan N
+  pmid: '40804524'
+  pmcid: PMC12488491
+  title: Clone copy number diversity is linked to survival in lung cancer
+links: {}
+added: '2026-12-11'
+evidence: Here we present allele-specific phylogenetic analysis of copy number alterations (ALPACA), a method to infer SNV
+  and SCNA coevolution by leveraging phylogenetic trees reconstructed from multi-sample bulk tumour sequencing data using
+  SNV frequencies.

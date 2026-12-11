@@ -1,0 +1,19 @@
+name: PEAKQC
+category: dry
+summary: Wavelet-based assessment of fragment length periodicity for single-cell ATAC-seq quality.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.02.20.639146
+  year: 2025
+  journal: bioRxiv
+  first_author: Detleffsen J
+  last_author: Looso M
+  title: 'PEAKQC: Periodicity Evaluation in scATAC-seq data for quality assessment'
+links: {}
+added: '2026-12-11'
+evidence: We present PEAKQC, a Python-based tool designed to assess single-cell ATAC-seq data quality using a wavelet-based
+  convolution of FLD patterns.

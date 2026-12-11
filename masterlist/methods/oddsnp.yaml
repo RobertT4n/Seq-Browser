@@ -1,0 +1,20 @@
+name: OddSNP
+category: dry
+summary: Predicts whether genotype-based demultiplexing will succeed from pilot data.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2025.12.08.692882
+  year: 2025
+  journal: bioRxiv
+  first_author: Allendes Osorio RS
+  last_author: Nemoto T
+  title: 'OddSNP: a predictive framework for optimizing multiplexed single-cell RNA-seq experiments'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we introduce SNP-Information Content (SNP-IC), a quantitative metric computable from simple unpooled
+  pilot data that accurately predicts the success of genotype-based demultiplexing.

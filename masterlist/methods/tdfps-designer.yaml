@@ -1,0 +1,23 @@
+name: TDFPS-Designer
+category: dry
+summary: Designs and selects Nanopore sequencing barcodes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1186/s13059-024-03423-3
+  year: 2024
+  journal: Genome Biol
+  first_author: Qi J
+  last_author: Han R
+  pmid: '39497190'
+  pmcid: PMC11533379
+  title: 'TDFPS-Designer: an efficient toolkit for barcode design and selection in nanopore sequencing'
+links: {}
+added: '2026-12-11'
+evidence: 'We present TDFPS-Designer, a new toolkit for nanopore sequencing barcode design, which creates significantly more
+  barcodes: 137 with a length of 20 base pairs, 410 at 24 bp, and 1779 at 30 bp, far surpassing ONT''s offerings.'

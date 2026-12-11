@@ -1,0 +1,21 @@
+name: SPOT-Mut
+category: dry
+summary: Graph network predicting TP53-mutant subclones from tumour spatial transcriptomics.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.07.08.737173
+  year: 2026
+  journal: bioRxiv
+  first_author: Luijts T
+  last_author: Van den Eynden J
+  title: Predicting clonal somatic mutations from tumour spatial transcriptomics data using a graph convolutional neural network
+links: {}
+added: '2026-12-11'
+evidence: We developed a spatially-aware graph convolutional neural network approach (SPOT-Mut) that infers mutated (sub)clones
+  directly from ST data.

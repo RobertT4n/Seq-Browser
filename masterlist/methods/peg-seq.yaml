@@ -1,0 +1,30 @@
+name: PEG-seq
+full_name: 3-prime end ligation sequencing
+category: wet
+summary: Sequences DNA 3-prime ends to detect nicks made by prime editors at off-target sites in genomic DNA.
+readouts:
+- dna-damage
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+species:
+- human
+perturbation:
+- prime-editing
+reference:
+  doi: 10.1101/gr.280164.124
+  year: 2025
+  journal: Genome Res
+  first_author: Stewart-Ornstein J
+  last_author: Duffield JS
+  pmid: '40764055'
+  pmcid: PMC12401060
+  title: 3'-end ligation sequencing is a sensitive method to detect DNA nicks at potential sites of off-target activity induced
+    by prime editors
+links: {}
+added: '2026-12-11'
+evidence: To fill this gap, we have developed 3'-end ligation sequencing (PEG-seq), which can identify prime editor-induced
+  nicks throughout the genome on in vitro digested human genomic DNA to identify potential off-target sites.

@@ -1,0 +1,24 @@
+name: MethyNano
+category: dry
+summary: Contrastive deep learning detection of 5-methylcytosine from Nanopore reads.
+readouts:
+- dna-5mc
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bioinformatics/btag348
+  year: 2026
+  journal: Bioinformatics
+  first_author: Yan J
+  last_author: Yang J
+  pmid: '42209437'
+  pmcid: PMC13296999
+  title: 'MethyNano: supervised contrastive pretraining enables robust and generalizable methylation detection from nanopore
+    sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Results Here, we present MethyNano, a deep learning framework incorporating a contrastive learning strategy to detect
+  5mC from nanopore reads.

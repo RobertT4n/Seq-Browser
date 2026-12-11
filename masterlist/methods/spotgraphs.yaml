@@ -1,0 +1,20 @@
+name: SpotGraphs
+category: dry
+summary: R package analysing spatial transcriptomics as graphs.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.12.711347
+  year: 2026
+  journal: bioRxiv
+  first_author: Lee AJ
+  last_author: Sanin DE
+  title: 'SpotGraphs: Graph-based analysis of spatially resolved transcriptional data in R'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SpotGraphs, a package that allows the user a more direct and flexible option to interact with the
+  x,y-coordinates of their ST data in R through the existing igraph infrastructure (Antonov et al., 2023; Csardi et al., 2025;
+  Csardi & Nepusz, 2006).

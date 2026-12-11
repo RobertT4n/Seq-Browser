@@ -1,0 +1,20 @@
+name: PAGNN
+full_name: Proximity-aware graph attention network
+category: dry
+summary: Graph attention network encoding cell adjacency and ligand-receptor co-expression to infer communication.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.20.719753
+  year: 2026
+  journal: bioRxiv
+  first_author: Dubois L
+  last_author: Jack J
+  title: Proximity-Aware Graph Attention Networks for Spatially Resolved Cell-Cell Inference
+links: {}
+added: '2026-12-11'
+evidence: We present SO_SCPLOWPAC_SCPLOWGNN, a proximity-aware graph attention network that jointly encodes physical cell
+  adjacency and ligand-receptor co-expression from spatial transcriptomics data to infer spatially resolved CCC interactions.

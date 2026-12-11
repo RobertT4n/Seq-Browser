@@ -1,0 +1,24 @@
+name: T-DNAreader
+category: dry
+summary: Identifies T-DNA insertion sites in plants from RNA-seq data.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1186/s13059-025-03655-x
+  year: 2025
+  journal: Genome Biol
+  first_author: Lee H
+  last_author: Seo PJ
+  pmid: '40640895'
+  pmcid: PMC12243177
+  title: 'T-DNAreader: fast and precise identification of T-DNA insertion sites in plant genomes using RNA sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present T-DNAreader, which identifies TISs from RNA sequencing data with high precision, sensitivity, and
+  speed, outperforming existing tools.

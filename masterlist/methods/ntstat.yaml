@@ -1,0 +1,23 @@
+name: ntStat
+category: dry
+summary: Toolkit tracking k-mer counts and depth with Bloom filters to characterise raw sequencing data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1014158
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Kazemi P
+  last_author: Birol I
+  pmid: '41920843'
+  pmcid: PMC13056179
+  title: 'ntStat: k-mer characterization using occurrence statistics in raw sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: We present ntStat, a toolkit that employs succinct Bloom filter data structures to track both k-mer count and depth
+  information and use in downstream applications. ntStat models the k-mer count histogram using evolutionary computation,
+  and infers valuable insights about the genome, sequencing data, and individual k-mers, de novo. ntStat consistently ran
+  faster than DSK, BFCounter, hackgap, and Squ

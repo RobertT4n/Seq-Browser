@@ -1,0 +1,21 @@
+name: DeepSpot2Cell
+category: dry
+summary: Predicts virtual single-cell expression from H&E images using only spot-level supervision.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.09.23.678121
+  year: 2025
+  journal: bioRxiv
+  first_author: Nonchev K
+  last_author: Rätsch G
+  title: 'DeepSpot2Cell: Predicting Virtual Single-Cell Spatial Transcriptomics from H&E images using Spot-Level Supervision'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present DeepSpot2Cell, a novel DeepSet neural network that leverages pretrained pathology foundation models
+  and spatial multi-level context to effectively predict virtual single-cell gene expression from histopathological images
+  using spot-level supervision.

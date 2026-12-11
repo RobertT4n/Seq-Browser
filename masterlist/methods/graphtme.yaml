@@ -1,0 +1,25 @@
+name: GraphTME
+category: dry
+summary: Predicts immunotherapy response from distance-weighted ligand-receptor graphs in spatial data.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41540-026-00735-x
+  year: 2026
+  journal: NPJ Syst Biol Appl
+  first_author: Jeong H
+  last_author: Choi YL
+  pmid: '42215484'
+  pmcid: PMC13503875
+  title: 'GraphTME: graph-based framework for predicting immunotherapy response by interpreting tumour microenvironment interactions
+    using spatial transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: We present GraphTME, a spatially informed and biologically interpretable framework that predicts anti-PD-1 response
+  by modelling pathway-specific ligand-receptor signalling as a multi-relational directed graph with edge weights inversely
+  scaled by spatial distance.

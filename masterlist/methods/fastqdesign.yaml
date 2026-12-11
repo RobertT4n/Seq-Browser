@@ -1,0 +1,21 @@
+name: FastQDesign
+category: dry
+summary: Suggests single-cell RNA-seq study designs within a budget by subsampling public FASTQ references.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-025-07938-8
+  year: 2025
+  journal: Commun Biol
+  first_author: Wang Y
+  last_author: Lin CW
+  pmid: '40175506'
+  pmcid: PMC11965523
+  title: A realistic FastQ-based framework FastQDesign for ScRNA-seq study design issues
+links: {}
+added: '2026-12-11'
+evidence: Here we propose the first FastQ-based study design framework, named "FastQDesign," which leverages raw FastQ files
+  from publicly available datasets as references and suggests an optimal design within a fixed budget.

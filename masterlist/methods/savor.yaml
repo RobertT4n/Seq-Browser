@@ -1,0 +1,20 @@
+name: SaVor
+category: dry
+summary: Reproducible workflow for consensus structural variant calling and benchmarking from short reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.26.690832
+  year: 2025
+  journal: bioRxiv
+  first_author: Mugoya T
+  last_author: Sethuraman A
+  title: <i>SaVor</i>  - A Reproducible Structural Variant Calling and Benchmarking Platform from Short-Read Data
+links: {}
+added: '2026-12-11'
+evidence: Here we present SaVor, a flexible, reproducible SV calling workflow that accepts single or multi-lane short-read
+  paired-end Illumina sequence data, or BAM files as input to generate a consensus SV call-set based on user-provided merge
+  parameters.

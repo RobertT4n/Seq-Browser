@@ -1,0 +1,21 @@
+name: scDIVA
+category: dry
+summary: Semi-supervised disentangling model for tumour-immune label transfer.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.08.07.743520
+  year: 2026
+  journal: bioRxiv
+  first_author: Rapolu V
+  last_author: Leslie CS
+  title: 'scDIVA: semi-supervised integration and fine-grained annotation of tumor-immune single-cell atlases'
+links: {}
+added: '2026-12-11'
+evidence: Here we present scDIVA, a semi-supervised deep generative model that adapts the Domain Invariant Variational Autoencoder
+  to scRNA-seq for fine-grained tumor-immune label transfer.

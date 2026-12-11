@@ -1,0 +1,19 @@
+name: SpaDiff
+category: dry
+summary: Removes spot swapping in sequencing-based spatial transcriptomics by modelling it as diffusion and reversing it.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-barcoded
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.10.07.681011
+  year: 2025
+  journal: bioRxiv
+  first_author: Cai J
+  last_author: Ma P
+  title: 'SpaDiff: Denoising for Sequence-based Spatial Transcriptomics via Diffusion Process'
+links: {}
+added: '2026-12-11'
+evidence: We introduce SpaDiff, a denoising method that treats spot-swapping as a diffusion process.

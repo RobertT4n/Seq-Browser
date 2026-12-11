@@ -1,0 +1,20 @@
+name: Split-ORF pipeline
+category: dry
+summary: Predicts split open reading frames and evaluates them with Ribo-seq.
+readouts:
+- translation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.22.727176
+  year: 2026
+  journal: bioRxiv
+  first_author: Kalk C
+  last_author: Schulz MH
+  title: 'The extended Split-ORF pipeline: Prediction and evaluation of Split-ORFs using Ribo-seq data'
+links: {}
+added: '2026-12-11'
+evidence: We previously published the Split-ORF pipeline, a computational tool that predicts candidate Split-ORFs from transcript
+  sequences.

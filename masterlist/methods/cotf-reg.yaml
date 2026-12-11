@@ -1,0 +1,22 @@
+name: coTF-reg
+category: dry
+summary: Identifies cooperating transcription factors from single-cell expression and accessibility.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-025-07570-6
+  year: 2025
+  journal: Commun Biol
+  first_author: Choi JJ
+  last_author: Wang D
+  pmid: '39910206'
+  pmcid: PMC11799153
+  title: CoTF-reg reveals cooperative transcription factors in oligodendrocyte gene regulation using single-cell multi-omics
+links: {}
+added: '2026-12-11'
+evidence: We introduce coTF-reg, an analytical framework that integrates scRNA-seq and scATAC-seq data to identify cooperative
+  TFs co-regulating the target gene (TG).

@@ -1,0 +1,20 @@
+name: Nucleotide GPT
+category: dry
+summary: Transformer predicting nuclear subcompartment association of genomic regions from sequence.
+readouts:
+- genome-sequence
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.11.27.625761
+  year: 2024
+  journal: bioRxiv
+  first_author: Mclaughlin SM
+  last_author: Lim DA
+  title: 'Nucleotide GPT: Sequence-Based Deep Learning Prediction of Nuclear Subcompartment-Associated Genome Architecture'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present Nucleotide GPT, a transformer-based model that predicts genomic associations with spatially distinct,
+  physical nuclear subcompartments from DNA sequence alone.

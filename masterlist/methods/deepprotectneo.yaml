@@ -1,0 +1,25 @@
+name: DeepPROTECTNeo
+category: dry
+summary: Deep learning pipeline from variant calling to TCR-neoepitope interaction prediction.
+readouts:
+- immune-repertoire
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.01.04.631301
+  year: 2025
+  journal: bioRxiv
+  first_author: Das D
+  last_author: Mitra P
+  title: 'DeepPROTECTNeo: A Context-aware Personalized and Reverse Vaccinology-guided Deep Learning Framework for Immunogenicity
+    Prediction'
+links: {}
+added: '2026-12-11'
+evidence: 'Results: We present DeepPROTECTNeo, a unified deep learning framework that integrates genomic variant detection,
+  HLA typing, high-affinity pMHC binding prediction, variant-driven TCR repertoire mining, followed by a hybrid transformer-Convolutional
+  Neural Network dual-branch feature extractor with an explicit cross-attention-based deep learning model for TCR-epitope
+  binding prediction.'

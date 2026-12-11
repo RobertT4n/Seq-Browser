@@ -1,0 +1,24 @@
+name: RVdriver
+category: dry
+summary: Identifies cancer genes from the RNA allele frequencies of nonsynonymous mutations.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-025-03557-y
+  year: 2025
+  journal: Genome Biol
+  first_author: Black JRM
+  last_author: McGranahan N
+  pmid: '40514689'
+  pmcid: PMC12164115
+  title: Cancer gene identification from RNA variant allelic frequencies using RVdriver
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce RVdriver, a computational tool that leverages paired bulk genomic and transcriptomic data to
+  classify RNA variant allele frequencies (VAFs) of non-synonymous mutations relative to a synonymous mutation background.

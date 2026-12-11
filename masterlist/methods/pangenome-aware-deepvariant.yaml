@@ -1,0 +1,19 @@
+name: Pangenome-aware DeepVariant
+category: dry
+summary: Variant caller that adds pangenome haplotypes to read pileup images for genotyping.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.06.05.657102
+  year: 2025
+  journal: bioRxiv
+  first_author: Asri M
+  last_author: Shafin K
+  title: Pangenome-aware DeepVariant
+links: {}
+added: '2026-12-11'
+evidence: In this work, we introduce pangenome-aware DeepVariant, a variant caller that uses a pangenome reference alongside
+  sample-specific read alignments.

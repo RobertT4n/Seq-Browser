@@ -1,0 +1,26 @@
+name: ACCESS-ATAC
+full_name: Accessible Chromatin by Cytosine Editing Site Sequencing with ATAC-seq
+category: wet
+summary: Uses a double-stranded DNA cytosine deaminase to footprint transcription factor binding within accessible chromatin
+  at single-allele resolution.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- tn5
+reference:
+  doi: 10.1101/2024.12.17.628768
+  year: 2024
+  journal: bioRxiv
+  first_author: Yu T
+  last_author: Sherwood RI
+  title: Deaminase-mediated chromatin accessibility profiling with single-allele resolution
+links: {}
+added: '2026-12-11'
+evidence: In this work, we introduce Accessible Chromatin by Cytosine Editing Site Sequencing with ATAC-seq (ACCESS-ATAC),
+  which harnesses a double-stranded DNA cytosine deaminase (Ddd) enzyme to stencil TF binding locations within accessible
+  chromatin regions.

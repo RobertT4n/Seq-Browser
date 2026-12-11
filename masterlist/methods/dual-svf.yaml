@@ -1,0 +1,23 @@
+name: Dual-SVF
+category: dry
+summary: Filters long-read structural variant calls by jointly modelling sequence content and alignment topology.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1093/bib/bbag448
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Lai C
+  last_author: Yuan X
+  pmid: '42636029'
+  pmcid: PMC13502093
+  title: 'Dual-SVF: a robust knowledge-guided multimodal method for structural variant filtering in long-read sequencing'
+links: {}
+added: '2026-12-11'
+evidence: To address these issues, we present Dual-SVF, a robust knowledge-guided multimodal method for SV filtering that
+  jointly models genomic semantics (from raw sequence content) and syntactics (from sequence alignment topology).

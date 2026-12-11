@@ -1,0 +1,23 @@
+name: AnnSQL
+category: dry
+summary: DuckDB-based package querying large single-cell datasets with SQL.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbaf105
+  year: 2025
+  journal: Bioinform Adv
+  first_author: Pavan K
+  last_author: Saunders A
+  pmid: '40417654'
+  pmcid: PMC12098940
+  title: 'AnnSQL: a Python SQL-based package for fast large-scale single-cell genomics analysis using minimal computational
+    resources'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce AnnSQL, a Python package that constructs an AnnData-inspired database using the in-process DuckDb
+  engine, enabling orders-of-magnitude performance enhancements for parsing single-cell genomics datasets with the ease of
+  SQL.

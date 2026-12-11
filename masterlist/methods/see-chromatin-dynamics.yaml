@@ -1,0 +1,22 @@
+name: SEE (chromatin dynamics)
+category: dry
+summary: Predicts chromatin conformation dynamics from single-cell RNA-seq and a few single-cell Hi-C maps.
+readouts:
+- 3d-genome
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/advs.202406413
+  year: 2025
+  journal: Adv Sci (Weinh)
+  first_author: Li M
+  last_author: Chen Y
+  pmid: '39778075'
+  pmcid: PMC11848634
+  title: 'SEE: A Method for Predicting the Dynamics of Chromatin Conformation Based on Single-Cell Gene Expression'
+links: {}
+added: '2026-12-11'
+evidence: Here, SEE is introduced, an artificial intelligence (AI) method that utilizes autoencoder and transformer techniques
+  to analyze chromatin dynamics using single-cell RNA sequencing data and a limited number of single-cell Hi-C maps.

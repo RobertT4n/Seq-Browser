@@ -1,0 +1,24 @@
+name: scPlantAnnotate
+category: dry
+summary: Transformer cell-type annotation for plant single-cell RNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1016/j.jare.2026.01.035
+  year: 2026
+  journal: J Adv Res
+  first_author: Lu C
+  last_author: Joshi T
+  pmid: '41554477'
+  pmcid: PMC13669912
+  title: 'scPlantAnnotate: an accurate and robust transformer-based model for plant cell type annotation'
+links: {}
+added: '2026-12-11'
+evidence: Objectives We develop and evaluate scPlantAnnotate, a Transformer-based reference annotation framework tailored
+  for plant scRNA-seq data, and benchmark it against state-of-the-art deep learning and conventional methods across multiple
+  plant species.

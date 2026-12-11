@@ -1,0 +1,21 @@
+name: LRSomatic
+category: dry
+summary: Workflow for somatic variant analysis of long-read whole-genome sequencing from tumours.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.64898/2026.02.26.707772
+  year: 2026
+  journal: bioRxiv
+  first_author: Forsyth RA
+  last_author: Demeulemeester J
+  title: 'LRSomatic: a highly scalable and robust pipeline for somatic variant calling in long-read sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: ResultsWe present LRSomatic, a Nextflow-based, nf-core-compliant pipeline supporting somatic SNV, indel, structural
+  variant, and copy number calling from PacBio HiFi and ONT data.

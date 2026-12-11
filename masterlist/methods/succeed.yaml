@@ -1,0 +1,23 @@
+name: SUCCEED
+category: dry
+summary: Supervised multi-task DNA foundation model pretrained on thousands of ENCODE functional genomics tracks.
+readouts:
+- chromatin-accessibility
+- histone-modification
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-026-73129-6
+  year: 2026
+  journal: Nat Commun
+  first_author: Sun C
+  last_author: Chen H
+  pmid: '42135287'
+  pmcid: PMC13377173
+  title: Large-scale data-driven pre-trained DNA models enhance performance across diverse genomics tasks
+links: {}
+added: '2026-12-11'
+evidence: Here we present SUCCEED, a supervised multi-task DNA foundation model pretrained on 6,389 ENCODE functional genomics
+  tracks to learn transferable regulatory representations.

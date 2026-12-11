@@ -1,0 +1,25 @@
+name: Z-Calling
+category: dry
+summary: Calls 2,6-diaminopurine bases and dZ-DNA from PacBio HiFi kinetics.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- pacbio
+reference:
+  doi: 10.1038/s42003-026-09849-8
+  year: 2026
+  journal: Commun Biol
+  first_author: Wu B
+  last_author: Xiao CL
+  pmid: '41826500'
+  pmcid: PMC13128860
+  title: 'Z-Calling: a tool for A/Z (2,6-diaminopurine) base calling and dZ-DNA detection using PacBio HiFi reads'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce Z-Calling, a machine learning-based tool designed to identify dZ-DNA and discriminate A/Z bases
+  directly from PacBio Circular Consensus Sequencing (CCS) reads without additional processing.

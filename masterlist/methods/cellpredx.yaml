@@ -1,0 +1,23 @@
+name: CellPredX
+category: dry
+summary: Semi-supervised label transfer across single-cell modalities, samples and protocols.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1013824
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Liu Y
+  last_author: Wei G
+  pmid: '41481570'
+  pmcid: PMC12758788
+  title: CellPredX, a computational framework for cross-data type, cross-sample, and cross-protocol cell type annotation through
+    domain adaptation and deep metric learning
+links: {}
+added: '2026-12-11'
+evidence: Here, we present CellPredX, a structurally unified but adaptively parameterized, semi-supervised cross-modality
+  framework for label transfer across scRNA-seq, scATAC-seq, and cross-protocol datasets.

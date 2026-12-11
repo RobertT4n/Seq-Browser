@@ -1,0 +1,22 @@
+name: HiCENT
+category: dry
+summary: Transformer that imputes and enhances bulk and single-cell Hi-C contact matrices.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3390/biology14030288
+  year: 2025
+  journal: Biology (Basel)
+  first_author: Gao R
+  last_author: Chen Y
+  pmid: '40136544'
+  pmcid: PMC11940666
+  title: Enhancing Single-Cell and Bulk Hi-C Data Using a Generative Transformer Model
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we developed a transformer-based deep learning model, HiCENT, to impute and enhance
+  both scHi-C and Hi-C contact matrices.

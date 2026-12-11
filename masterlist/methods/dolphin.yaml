@@ -1,0 +1,21 @@
+name: DOLPHIN
+category: dry
+summary: Graph autoencoder using exon and junction reads to refine single-cell embeddings.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-025-61580-w
+  year: 2025
+  journal: Nat Commun
+  first_author: Song K
+  last_author: Ding J
+  pmid: '40615408'
+  pmcid: PMC12227669
+  title: DOLPHIN advances single-cell transcriptomics beyond gene level by leveraging exon and junction reads
+links: {}
+added: '2026-12-11'
+evidence: We introduce DOLPHIN, a deep learning method that integrates exon-level and junction read data, representing genes
+  as graph structures.

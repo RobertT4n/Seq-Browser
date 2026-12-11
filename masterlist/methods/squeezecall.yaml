@@ -1,0 +1,21 @@
+name: SqueezeCall
+category: dry
+summary: Nanopore basecaller using a Squeezeformer network.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1101/2025.01.21.634194
+  year: 2025
+  journal: bioRxiv
+  first_author: Zhu Z
+  last_author: Zhu Z
+  title: 'SqueezeCall: Nanopore basecalling using a Squeezeformer network'
+links: {}
+added: '2026-12-11'
+evidence: In this paper, we introduce SqueezeCall, a novel approach that uses an end-to-end Squeezeformer-based model for
+  accurate nanopore basecalling.

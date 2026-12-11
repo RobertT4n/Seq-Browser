@@ -1,0 +1,23 @@
+name: scBOND
+category: dry
+summary: Translates between single-cell transcriptomes and DNA methylomes in both directions.
+readouts:
+- rna
+- dna-methylation
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.281350.125
+  year: 2026
+  journal: Genome Res
+  first_author: Lang K
+  last_author: Chen S
+  pmid: '41887797'
+  pmcid: PMC13138010
+  title: High-fidelity bidirectional translation between single-cell transcriptomes and DNA methylomes with scBOND
+links: {}
+added: '2026-12-11'
+evidence: To fill these gaps, we introduce scBOND, a bidirectional cross-modal translation framework tailored for scRNA-seq
+  and scDNAm profiles. scBOND leverages a mixture-of-experts block to capture context-dependent regulatory patterns, while
+  implementing self-attention mechanism and a feature recalibration module to enhance biological signal fidelity.

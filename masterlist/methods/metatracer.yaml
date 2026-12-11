@@ -1,0 +1,23 @@
+name: MetaTracer
+category: dry
+summary: Assigns metatranscriptomic reads to bacterial taxa and genes in one nucleotide alignment pass.
+readouts:
+- microbial-composition
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.02.20.707109
+  year: 2026
+  journal: bioRxiv
+  first_author: Furstenau TN
+  last_author: Fofanov VY
+  title: 'MetaTracer: A nucleotide alignment-based framework for high-resolution taxonomic and transcript assignment in metatranscriptomic
+    data'
+links: {}
+added: '2026-12-11'
+evidence: SummaryMetaTracer is a nucleotide alignment-based tool for metatranscriptomic analysis of complex bacterial communities
+  that assigns sequence reads to both taxonomic groups and expressed genes in a single pass.

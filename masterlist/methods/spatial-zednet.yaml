@@ -1,0 +1,20 @@
+name: Spatial-ZEDNet
+category: dry
+summary: Gaussian random field model detecting spatial differential expression and activation with zero inflation.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag166
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Egbon OA
+  last_author: Anchang B
+  pmid: '42001470'
+  title: 'Spatial-ZEDNet : a unified spatial transcriptomics framework for detecting differential gene activation and expression'
+links: {}
+added: '2026-12-11'
+evidence: We present Spatial-ZEDNet, a hierarchical Gaussian random field framework that jointly detects spatially differentially
+  expressed genes (DEGs) and differentially activated genes (DAGs) while explicitly modeling zero inflation.

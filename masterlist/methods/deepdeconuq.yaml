@@ -1,0 +1,23 @@
+name: DeepDeconUQ
+category: dry
+summary: Estimates prediction intervals for malignant cell fraction in bulk RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1371/journal.pcbi.1013133
+  year: 2025
+  journal: PLoS Comput Biol
+  first_author: Huang J
+  last_author: Sun F
+  pmid: '40465796'
+  pmcid: PMC12162100
+  title: DeepDeconUQ estimates malignant cell fraction prediction intervals in bulk RNA-seq tissue
+links: {}
+added: '2026-12-11'
+evidence: This study introduces DeepDeconUQ, a deep neural network model developed to estimate prediction intervals for malignant
+  cell fractions based on bulk RNA-seq data.

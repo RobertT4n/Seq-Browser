@@ -1,0 +1,21 @@
+name: purNPE
+category: dry
+summary: Simulation-trained Bayesian deep learning estimate of tumour fraction in cell-free DNA with uncertainty.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.06.15.732265
+  year: 2026
+  journal: bioRxiv
+  first_author: Volkov H
+  last_author: Shomron N
+  title: Simulation-based Bayesian deep learning enables uncertainty-aware tumor fraction estimation in cell-free DNA
+links: {}
+added: '2026-12-11'
+evidence: To address these gaps, we developed purNPE, a Bayesian deep-learning framework trained without labeled cancer cell-free
+  DNA samples.

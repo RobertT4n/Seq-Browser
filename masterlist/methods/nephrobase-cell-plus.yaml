@@ -1,0 +1,21 @@
+name: Nephrobase Cell+
+category: dry
+summary: Kidney-specific multimodal single-cell foundation model.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.09.30.679471
+  year: 2025
+  journal: bioRxiv
+  first_author: Li C
+  last_author: Susztak K
+  title: 'Nephrobase Cell+: Multimodal Single-Cell Foundation Model for Decoding Kidney Biology'
+links: {}
+added: '2026-12-11'
+evidence: MethodsWe developed Nephrobase Cell+, the first kidney-focused large foundation model, pretrained on ~100 billion
+  tokens from ~39.5 million single-cell and single-nucleus profiles across 4,319 samples, four mammalian species (human, mouse,
+  rat, pig), and multiple assay modalities (scRNA-seq, snRNA-seq, snATAC-seq, spatial transcriptomics).

@@ -1,0 +1,22 @@
+name: scPD
+category: dry
+summary: Python toolkit inferring continuous population dynamics from single-cell snapshots with pseudodynamics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbag188
+  year: 2026
+  journal: Bioinform Adv
+  first_author: Yin Y
+  last_author: Hu H
+  pmid: '42465132'
+  pmcid: PMC13372687
+  title: 'scPD: a Python package for inferring continuous population dynamics from single-cell snapshot data'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present scPD, a high-performance Python toolkit that implements and extends the pseudodynamics framework
+  within the Scanpy ecosystem. scPD implements an efficient and scalable inference strategy, enabling the analysis of large-scale
+  single-cell datasets with substantially reduced computational cost.

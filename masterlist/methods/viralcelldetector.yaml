@@ -1,0 +1,22 @@
+name: ViralCellDetector
+category: dry
+summary: Detects viral contamination of cell lines from RNA-seq.
+readouts:
+- rna
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3389/fmicb.2025.1595180
+  year: 2025
+  journal: Front Microbiol
+  first_author: Shankar R
+  last_author: Chen B
+  pmid: '40881283'
+  pmcid: PMC12380829
+  title: Detection of viral contamination in cell lines using ViralCellDetector
+links: {}
+added: '2026-12-11'
+evidence: To address this issue, we developed ViralCellDetector, a tool designed to detect viral contamination by mapping
+  RNA-seq data to a comprehensive viral genome library.

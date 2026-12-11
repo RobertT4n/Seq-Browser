@@ -1,0 +1,21 @@
+name: SpaceTracer
+category: dry
+summary: Calls somatic variants directly from spatial transcriptomics and uses them to build lineage trees in tissue.
+readouts:
+- genome-sequence
+- lineage
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.04.703493
+  year: 2026
+  journal: bioRxiv
+  first_author: Yang Z
+  last_author: Dou Y
+  title: Detection of Somatic Point Mutations Directly from Spatial Transcriptomics Enables in vivo Spatiotemporal Lineage
+    Tracing
+links: {}
+added: '2026-12-11'
+evidence: We introduce SpaceTracer, a computational framework that accurately detects somatic single-nucleotide variants (SNVs)
+  directly from spatial transcriptomics data.

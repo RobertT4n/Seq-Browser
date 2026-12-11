@@ -1,0 +1,20 @@
+name: H&Enium
+category: dry
+summary: Aligns histology and expression foundation model embeddings in a shared space.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.07.22.665986
+  year: 2025
+  journal: bioRxiv
+  first_author: Glettig M
+  last_author: Boeva V
+  title: H&Enium, Applying Foundation Models to Computational Pathology and Spatial Transcriptomics to Learn an Aligned Latent
+    Space
+links: {}
+added: '2026-12-11'
+evidence: We introduce H&Enium, a contrastive alignment framework that projects image and gene expression embeddings from
+  foundation models into an aligned latent space using projection heads and a novel soft alignment target.

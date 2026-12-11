@@ -1,0 +1,19 @@
+name: FastDedup
+category: dry
+summary: Memory-efficient read deduplication using hash fingerprints.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.29.721745
+  year: 2026
+  journal: bioRxiv
+  first_author: Ribes R
+  last_author: Baniel A
+  title: FastDedup A fast and memory-efficient tool for read deduplication
+links: {}
+added: '2026-12-11'
+evidence: We present FastDedup, a Rust-based FASTX deduplicator that transforms each read or read pair to a compact xxh3 hash
+  fingerprint, drastically reducing memory usage and binding most of the execution time to disk I/ O.

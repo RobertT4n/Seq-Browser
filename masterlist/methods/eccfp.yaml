@@ -1,0 +1,23 @@
+name: ECCFP
+category: dry
+summary: Workflow that identifies extrachromosomal circular DNA from Nanopore long reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.21769/bioprotoc.5636
+  year: 2026
+  journal: Bio Protoc
+  first_author: Li W
+  last_author: Wan S
+  pmid: '41924242'
+  pmcid: PMC13037781
+  title: A Bioinformatics Workflow to Identify eccDNA Using ECCFP From Long-Read Nanopore Sequencing Data
+links: {}
+added: '2026-12-11'
+evidence: This protocol describes the detailed workflow of a newly developed bioinformatics analysis pipeline, named EccDNA
+  Caller based on Consecutive Full Pass (ECCFP), to accurately identify eccDNA from long-read Nanopore sequencing data.
