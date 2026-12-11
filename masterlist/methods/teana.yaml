@@ -1,0 +1,27 @@
+name: TEANA
+full_name: Transposon Element Analysis in cfDNA
+category: dry
+summary: Model using transposable element fragmentomic features of cell-free DNA for pan-cancer detection and tissue-of-origin
+  prediction.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41467-026-75640-2
+  year: 2026
+  journal: Nat Commun
+  first_author: Gong F
+  last_author: Sun K
+  pmid: '42471313'
+  pmcid: PMC13493819
+  title: Epigenomic modifications define chromatin states to regulate cell-free DNA fragmentomics
+links: {}
+added: '2026-12-11'
+evidence: Leveraging these insights, we develop TEANA (Transposon Element Analysis in cfDNA), an AI-empowered model using
+  a small set of TE fragmentomic features for pan-cancer detection and tumor-origin prediction, achieving robust performance
+  across independent cohorts.

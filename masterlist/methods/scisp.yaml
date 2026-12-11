@@ -1,0 +1,21 @@
+name: scISP
+full_name: single cell in-silico perturbation framework
+category: dry
+summary: Framework benchmarking in-silico perturbation models against experimental data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.05.11.653338
+  year: 2025
+  journal: bioRxiv
+  first_author: Liu X
+  last_author: Devarakonda M
+  title: Evaluating Foundation Models for  <i>In-Silico</i>  Perturbation
+links: {}
+added: '2026-12-11'
+evidence: We introduce a novel evaluation framework, the single cell in-silico perturbation framework (scISP), to benchmark
+  ISP models against in-vitro experimental data using biologically meaningful metrics, including cell state separation accuracy,
+  ISP accuracy, and mean reciprocal rank (MRR) for predicting perturbed genes.

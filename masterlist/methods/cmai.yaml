@@ -1,0 +1,25 @@
+name: Cmai
+full_name: contrastive modeling for antigen-antibody interactions
+category: dry
+summary: Predicts antibody-antigen binding from repertoire sequencing to forecast checkpoint therapy outcome.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s43018-025-01001-5
+  year: 2025
+  journal: Nat Cancer
+  first_author: Song B
+  last_author: Wang T
+  pmid: '40579590'
+  pmcid: PMC13076093
+  title: Profiling antigen-binding affinity of B cell repertoires in tumors by deep learning predicts immune-checkpoint inhibitor
+    treatment outcomes
+links: {}
+added: '2026-12-11'
+evidence: In this work, we developed Cmai (contrastive modeling for antigen-antibody interactions) to address the prediction
+  of binding between antibodies and antigens that can be scaled to high-throughput sequencing data.

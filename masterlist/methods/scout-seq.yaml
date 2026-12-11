@@ -1,0 +1,28 @@
+name: scOUT-seq
+full_name: single-cell Outcomes Using Transcript sequencing
+category: wet
+summary: Jointly profiles transcriptomes and matched multi-allelic genome editing outcomes in single cells.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+- droplet-microfluidics
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1101/2025.10.23.684114
+  year: 2025
+  journal: bioRxiv
+  first_author: Schlapansky MF
+  last_author: Corn JE
+  title: Cell-stereotyped DNA repair outcomes are widespread during genome editing
+links: {}
+added: '2026-12-11'
+evidence: We developed scOUT-seq (single-cell Outcomes Using Transcript sequencing), a scalable approach that jointly profiles
+  transcriptomes and matched multi-allelic editing outcomes ranging from homology directed repair (HDR) to inter-chromosomal
+  translocations.

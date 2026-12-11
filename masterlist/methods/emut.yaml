@@ -1,0 +1,25 @@
+name: eMut
+category: dry
+summary: Detects and characterises non-coding somatic mutations in single-cell ATAC data.
+readouts:
+- chromatin-accessibility
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s42003-025-08257-8
+  year: 2025
+  journal: Commun Biol
+  first_author: Zhu M
+  last_author: Huang J
+  pmid: '40419644'
+  pmcid: PMC12106629
+  title: Discovery of candidate functional non-coding mutations in acute myeloid leukemia using single-cell chromatin accessibility
+    sequencing
+links: {}
+added: '2026-12-11'
+evidence: Additionally, we develop eMut, an integrated computational pipeline for detecting, imputing, and functionally characterizing
+  non-coding mutations in CREs at the single-cell level.

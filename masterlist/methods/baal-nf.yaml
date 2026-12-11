@@ -1,0 +1,22 @@
+name: baal-nf
+category: dry
+summary: Nextflow pipeline detecting allelic imbalance in ChIP-seq to find motif-disrupting variants.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-025-03916-9
+  year: 2026
+  journal: Genome Biol
+  first_author: Roskams-Hieter B
+  last_author: Ponting CP
+  pmid: '41526967'
+  pmcid: PMC12888418
+  title: baal-nf identifies motif-disrupting variants that decrease transcription factor binding affinity
+links: {}
+added: '2026-12-11'
+evidence: Here we propose 1,935 variants as strong candidates for causally altering human traits.

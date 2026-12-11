@@ -1,0 +1,25 @@
+name: scMMAE
+full_name: single-cell multimodal masked autoencoder
+category: dry
+summary: Masked cross-attention autoencoder fusing multimodal single-cell omics.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf010
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Meng D
+  last_author: Zheng X
+  pmid: '39851073'
+  pmcid: PMC11757910
+  title: 'scMMAE: masked cross-attention network for single-cell multimodal omics fusion to enhance unimodal omics'
+links: {}
+added: '2026-12-11'
+evidence: Therefore, we proposed a novel framework that leverages masked autoencoder with cross-attention mechanism, called
+  scMMAE (single-cell multimodal masked autoencoder), to fuse multimodal omics and enhance unimodal omics analysis. scMMAE
+  simultaneously captures both the shared features and the distinctive information of two single-cell omics modalities and
+  transfers the knowledge to enhance single-ce

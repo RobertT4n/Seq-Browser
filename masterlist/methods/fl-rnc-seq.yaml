@@ -1,0 +1,31 @@
+name: FL-RNC seq
+full_name: full-length ribosome-nascent chain bound mRNA sequencing
+category: wet
+summary: Full-length sequencing of ribosome-bound mRNA to find large transcript variants and neoepitopes.
+readouts:
+- translation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+- reverse-transcription
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.1126/sciadv.ado5600
+  year: 2025
+  journal: Sci Adv
+  first_author: Ji S
+  last_author: Zhang J
+  pmid: '39888994'
+  pmcid: PMC11784853
+  title: Large-scale transcript variants dictate neoepitopes for cancer immunotherapy
+links: {}
+added: '2026-12-11'
+evidence: We developed a workflow leveraging full-length ribosome-nascent chain complex-bound mRNA sequencing (FL-RNC seq)
+  and artificial intelligence-based predictive models to accurately identify the neoepitope landscape, especially large-scale
+  transcript variants (LSTVs) missed by short-read sequencing.

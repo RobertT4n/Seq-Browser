@@ -1,0 +1,23 @@
+name: JoGo-LILR caller
+category: dry
+summary: Jointly calls copy number of LILRB3 and LILRA6 from short-read genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.humimm.2025.111272
+  year: 2025
+  journal: Hum Immunol
+  first_author: Nagasaki M
+  last_author: Tokunaga K
+  pmid: '40054016'
+  title: 'JoGo-LILR caller: Unveiling and navigating the complex diversity of LILRB3-LILRA6 copy number haplotype structures
+    with whole-genome sequencing'
+links: {}
+added: '2026-12-11'
+evidence: To address this difficulty, we developed an algorithm and tool named JoGo-LILR Caller, which jointly calls CNs of
+  LILRB3 and LILRA6 from a population-scale whole-genome short-read sequencing dataset.

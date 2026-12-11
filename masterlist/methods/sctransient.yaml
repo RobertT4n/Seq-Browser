@@ -1,0 +1,20 @@
+name: scTransient
+category: dry
+summary: Wavelet analysis of pseudotime signals to find transient events.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.05.07.652753
+  year: 2025
+  journal: bioRxiv
+  first_author: Hutton A
+  last_author: Meyer JG
+  title: Single-Cell Trajectory Inference for Detecting Transient Events in Biological Processes
+links: {}
+added: '2026-12-11'
+evidence: We introduce scTransient, a trajectory-inference pipeline integrated into our cloud-based single-cell analysis platform
+  PSCS. scTransient transforms single-cell expression profiles into continuous pseudotime signals and couples them with wavelet-based
+  signal processing to isolate short-lived but biologically meaningful bursts of activity.

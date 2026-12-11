@@ -1,0 +1,25 @@
+name: VicMAG
+category: dry
+summary: Visualises circular metagenome-assembled genomes with virulence and resistance annotation.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+platform:
+- pacbio
+reference:
+  doi: 10.64898/2026.03.31.714378
+  year: 2026
+  journal: bioRxiv
+  first_author: Tsuda Y
+  last_author: Suzuki M
+  title: VicMAG, an open-source tool for visualizing circular metagenome-assembled genomes highlighting bacterial virulence
+    and antimicrobial resistance
+links: {}
+added: '2026-12-11'
+evidence: Here, we developed VicMAG, a visualization tool for highly complex cMAGs derived from long-read metagenome assemblies
+  annotated using updated databases of VFGs, ARGs, and MGEs.

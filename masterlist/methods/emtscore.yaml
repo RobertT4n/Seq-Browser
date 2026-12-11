@@ -1,0 +1,21 @@
+name: EMTscore
+category: dry
+summary: Scores multiple epithelial-mesenchymal transition pathways from omics data.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.01.27.702045
+  year: 2026
+  journal: bioRxiv
+  first_author: Wen H
+  last_author: Hong T
+  title: EMTscore infers divergent EMT pathways from omics data and enables rapid screening for correlated gene sets
+links: {}
+added: '2026-12-11'
+evidence: We developed EMTscore, a package that provides an efficient implementation of unbiased scoring methods for multiple
+  EMT pathways using individual single-cell or bulk omics data, and the package allows rapid screening for relationships between
+  EMT and other cellular processes.

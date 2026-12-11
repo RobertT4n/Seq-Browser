@@ -1,0 +1,24 @@
+name: HapASeg
+category: dry
+summary: Haplotype-aware segmentation for homolog-specific copy number detection in FFPE tumours.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-026-03971-w
+  year: 2026
+  journal: Genome Biol
+  first_author: Priebe O
+  last_author: Getz G
+  pmid: '41689134'
+  pmcid: PMC12983724
+  title: Haplotype-aware segmentation with HapASeg increases accuracy of detecting homolog-specific somatic copy number alterations
+links: {}
+added: '2026-12-11'
+evidence: Here, HapASeg overcomes this limitation by leveraging haplotype phasing and unique covariates to accurately estimate
+  sCNA segments across FFPE, fresh frozen, whole genome sequencing and whole exome sequencing sample types, outperforming
+  current methods without requiring panel-of-normal correction.

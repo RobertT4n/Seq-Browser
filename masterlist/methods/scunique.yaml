@@ -1,0 +1,21 @@
+name: scUnique
+category: dry
+summary: Measures ongoing chromosomal instability from single-cell whole genome data using phylogeny-aware segmentation.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.28.721240
+  year: 2026
+  journal: bioRxiv
+  first_author: Schneider MP
+  last_author: Markowetz F
+  title: 'scUnique: Measuring Ongoing Chromosomal Instability'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scUnique, a novel approach to measure ongoing chromosomal instability from single-cell whole
+  genome sequencing (scWGS) data. scUnique performs phylogeny-aware joint segmentation to refine single-cell copy number profiles
+  and identifies recent copy number aberrations as statistically supported changes on the leaves of the inferred phylogenetic
+  tree.

@@ -1,0 +1,24 @@
+name: CSI-TME
+category: dry
+summary: Infers prognostic cell state interactions from bulk transcriptomic cohorts.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s44320-026-00201-0
+  year: 2026
+  journal: Mol Syst Biol
+  first_author: Singh A
+  last_author: Hannenhalli S
+  pmid: '41807578'
+  pmcid: PMC13230996
+  title: Identifying clinically relevant cell state interactions in the tumor microenvironment of IDH-mutant gliomas using
+    CSI-TME
+links: {}
+added: '2026-12-11'
+evidence: We present CSI-TME, a computational pipeline that extends the concept of gene interactions, such as synthetic lethality,
+  to cell states, to infer prognostic CSIs by directly leveraging large cohorts of bulk transcriptomic datasets.

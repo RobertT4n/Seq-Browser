@@ -1,0 +1,22 @@
+name: DecoDen
+category: dry
+summary: Learns shared chromatin landscapes while denoising individual histone mark tracks.
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.03.04.641154
+  year: 2025
+  journal: bioRxiv
+  first_author: Narendra T
+  last_author: Schweikert G
+  title: 'Towards Personalized Epigenomics: Learning Shared Chromatin Landscapes and Joint De-Noising of Histone Modification
+    Assays'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce DecoDen, which uses measurements of several different histone modifications, to simultaneously
+  learn shared chromatin landscapes while de-biasing individual measurement tracks.

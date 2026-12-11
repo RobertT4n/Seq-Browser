@@ -1,0 +1,21 @@
+name: scSpecies
+category: dry
+summary: Aligns latent spaces to transfer single-cell information across species.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-025-03866-2
+  year: 2025
+  journal: Genome Biol
+  first_author: Schächter C
+  last_author: Binder H
+  pmid: '41267124'
+  pmcid: PMC12636211
+  title: 'scSpecies: enhancement of network architecture alignment in comparative single-cell studies'
+links: {}
+added: '2026-12-11'
+evidence: To transfer information between species, we propose a deep learning approach that pre-trains a conditional variational
+  autoencoder on animal data and transfers its final encoder layers to a human network architecture.

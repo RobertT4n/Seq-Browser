@@ -1,0 +1,23 @@
+name: neiss-flow
+category: dry
+summary: Nextflow pipeline for Neisseria gonorrhoeae genomic epidemiology.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.07.22.740120
+  year: 2026
+  journal: bioRxiv
+  first_author: Morin K
+  last_author: Joseph SJ
+  title: 'neissflow: Streamlining Genomic Epidemiology of  <i>Neisseria gonorrhoeae</i>  with Nextflow'
+links: {}
+added: '2026-12-11'
+evidence: 'We developed neiss-flow, a highly parallelized Nextflow pipeline for Ng genome analysis that integrates five subworkflows:
+  read preprocessing, species identification, de novo assembly, antimicrobial resistance (AMR) profiling, and recombination-aware
+  phylogenetic analysis with outbreak detection. neissflow performs extensive quality control on reads, assemblies, variant
+  calls, and phylogenetic res'

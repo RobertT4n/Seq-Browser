@@ -1,0 +1,23 @@
+name: GroupSig
+category: dry
+summary: Aggregates sparse panel mutation patterns by germline genotype to infer mutational signatures.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.03.29.714525
+  year: 2026
+  journal: bioRxiv
+  first_author: Ravid A
+  last_author: Maruvka YE
+  title: 'Breaking the sparsity barrier in clinical targeted-panel sequencing: Mapping the inherited determinants of mutational
+    signatures'
+links: {}
+added: '2026-12-11'
+evidence: To overcome this sparsity barrier, we introduce GroupSig, a framework that aggregates sparse mutational patterns
+  across samples sharing a germline genotype into information-rich meta-samples, enabling robust signature inference at the
+  population level.

@@ -1,0 +1,22 @@
+name: OpusTaxa
+category: dry
+summary: Snakemake workflow for taxonomic profiling assembly and functional analysis of shotgun metagenomes.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.04.15.718825
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen Y
+  last_author: Ryan FJ
+  title: 'OpusTaxa: A Unified Workflow for Taxonomic Profiling, Assembly, and Functional Analysis of Shotgun Metagenomes'
+links: {}
+added: '2026-12-11'
+evidence: We present OpusTaxa, an open-source Snakemake workflow that provides end-to-end processing of short paired-end shotgun
+  metagenomic data with minimal configuration.

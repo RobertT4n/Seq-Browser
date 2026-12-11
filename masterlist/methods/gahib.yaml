@@ -1,0 +1,21 @@
+name: GAHIB
+category: dry
+summary: Graph attention VAE with hyperbolic bottleneck for structured single-cell representations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3389/fgene.2026.1863100
+  year: 2026
+  journal: Front Genet
+  first_author: Fu Z
+  last_author: Ran T
+  pmid: '42434346'
+  pmcid: PMC13350447
+  title: 'GAHIB: graph attention VAE with a hyperbolic information bottleneck for biologically structured single-cell representations'
+links: {}
+added: '2026-12-11'
+evidence: We present GAHIB (graph attention VAE with a hyperbolic information bottleneck), which combines a graph-attention
+  encoder, a 2D information bottleneck, and a Lorentz-hyperbolic geometry loss.

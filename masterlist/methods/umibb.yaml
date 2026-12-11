@@ -1,0 +1,21 @@
+name: UMIBB
+category: dry
+summary: Bayesian framework quantifying gene-level dropout and enrichment from barcode-embedded CRISPR screen reads.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1101/2025.08.14.670372
+  year: 2025
+  journal: bioRxiv
+  first_author: Fenoglio S
+  last_author: Teng T
+  title: Temporal control of sgRNA library activation unlocks large-scale  <i>in vivo</i>  CRISPR screens
+links: {}
+added: '2026-12-11'
+evidence: To analyze the rich (barcode-embedded) sequencing output, we developed UMIBB, a superior Bayesian statistical framework
+  for quantifying gene-level dropout and enrichment compared to conventional software packages.

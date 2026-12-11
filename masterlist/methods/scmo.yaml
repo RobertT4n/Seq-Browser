@@ -1,0 +1,25 @@
+name: SCMO
+category: dry
+summary: Deep learning joining single-cell tumour microenvironment atlas and multi-omics for survival prediction.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s12967-025-07417-y
+  year: 2026
+  journal: J Transl Med
+  first_author: He Z
+  last_author: Zhao Y
+  pmid: '41715092'
+  pmcid: PMC12922336
+  title: 'SCMO: a deep learning model integrating the single-cell resolution TME ecosystem and multi-omics for survival prediction
+    in CRC patients'
+links: {}
+added: '2026-12-11'
+evidence: We integrated TME and multi-omics features through a self-normalizing neural network to construct a deep learning
+  model (single-cell resolution TME ecosystem with multi-omics data [SCMO]) for survival prediction.

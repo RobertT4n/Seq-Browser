@@ -1,0 +1,24 @@
+name: tcga-data-nf
+category: dry
+summary: Nextflow workflow inferring regulatory networks from TCGA expression and methylation data.
+readouts:
+- rna
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/gigascience/giaf126
+  year: 2025
+  journal: Gigascience
+  first_author: Fanfani V
+  last_author: Quackenbush J
+  pmid: '41114645'
+  pmcid: PMC12720619
+  title: Reproducible processing of TCGA regulatory networks
+links: {}
+added: '2026-12-11'
+evidence: Findings We developed tcga-data-nf, a Nextflow workflow that allows users to reproducibly infer regulatory networks
+  from the thousands of samples in TCGA using a single command.

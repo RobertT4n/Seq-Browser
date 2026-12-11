@@ -1,0 +1,21 @@
+name: PerturbMatch
+category: dry
+summary: Statistical framework for Perturb-seq cells carrying multiple guides.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+perturbation:
+- crispr-interference
+reference:
+  doi: 10.64898/2026.07.10.737863
+  year: 2026
+  journal: bioRxiv
+  first_author: Yeung J
+  last_author: Xie S
+  title: Joint analysis of multiply perturbed cells improves statistical power and cost efficiency in Perturb-seq
+links: {}
+added: '2026-12-11'
+evidence: We develop PerturbMatch, a scalable statistical framework to analyze guide multiplets.

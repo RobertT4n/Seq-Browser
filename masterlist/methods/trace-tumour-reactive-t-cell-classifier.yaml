@@ -1,0 +1,25 @@
+name: TRACE (tumour-reactive T cell classifier)
+category: dry
+summary: Clonotype-level classifier of tumour-reactive CD8 T cells from scRNA-seq.
+readouts:
+- rna
+- immune-repertoire
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.3389/fimmu.2026.1815974
+  year: 2026
+  journal: Front Immunol
+  first_author: Monteiro D
+  last_author: Sangurdekar D
+  pmid: '42079667'
+  pmcid: PMC13128579
+  title: Tumor reactivity assessment using clonal expression reveals tumor reactive CD8&lt;sup&gt;+&lt;/sup&gt; T cell heterogeneity
+    across solid tumors
+links: {}
+added: '2026-12-11'
+evidence: In situ TIL are composed of T cells that recognize tumor antigens (Tumor Reactive T cells, or TRTs) as well as bystander
+  T cells with specificity for other antigens.

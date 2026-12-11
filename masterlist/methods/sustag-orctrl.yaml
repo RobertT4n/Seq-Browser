@@ -1,0 +1,23 @@
+name: SUSTag-ORCtrL
+category: dry
+summary: Classifies raw nanopore current of 96 or 384 DNA tags for random access to stored data.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-025-64293-2
+  year: 2025
+  journal: Nat Commun
+  first_author: Li J
+  last_author: Li Y
+  pmid: '41107252'
+  pmcid: PMC12534545
+  title: Empowering low-crosstalk, dynamic-decision random access of DNA storage via 384-multiplexed nanopore signatures
+links: {}
+added: '2026-12-11'
+evidence: We introduce SUSTag-ORCtrL, a nanopore-based system enables real-time, PCR-free random access to DNA-stored data
+  by directly classifying raw ionic current signatures of 96 or 384-plex DNA molecular tags.

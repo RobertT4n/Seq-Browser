@@ -1,0 +1,22 @@
+name: ProteoDUDes
+category: dry
+summary: Taxonomic profiling for metaproteomics with false positive reduction.
+readouts:
+- protein
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.06.29.734936
+  year: 2026
+  journal: bioRxiv
+  first_author: Schiebenhoefer H
+  last_author: Renard BY
+  title: 'ProteoDUDes: Taxonomic profiling for metaproteomics with false positive reduction'
+links: {}
+added: '2026-12-11'
+evidence: ProteoDUDes processes the results from popular sequence annotation tools so that the proportion of true identifications
+  in the result is at as high as or higher than in the the compared tools.

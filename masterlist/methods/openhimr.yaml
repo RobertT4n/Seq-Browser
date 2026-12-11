@@ -1,0 +1,21 @@
+name: OpEnHiMR
+category: dry
+summary: Ensemble model predicting rice histone modifications from sequence.
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1101/2025.11.10.687509
+  year: 2025
+  journal: bioRxiv
+  first_author: Sinha D
+  last_author: Jha GK
+  title: 'OpEnHiMR: Optimization based Ensemble Model for Prediction of Histone Modification in Rice'
+links: {}
+added: '2026-12-11'
+evidence: We present OpEnHiMR, an optimization-based ensemble learning framework for multiclass prediction of three key histone
+  modifications, H3K4me3, H3K27me3, and H3K9ac, in rice.

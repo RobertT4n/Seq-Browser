@@ -1,0 +1,21 @@
+name: MucOneUp
+category: dry
+summary: Simulates MUC1 VNTR reference sequences and platform-specific reads for variant benchmarking.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.08.723876
+  year: 2026
+  journal: bioRxiv
+  first_author: Popp B
+  last_author: Saei H
+  title: 'MucOneUp: A Simulation Framework for  <i>MUC1</i>  -VNTR Variant Benchmarking'
+links: {}
+added: '2026-12-11'
+evidence: We present MucOneUp, a specialized simulation framework for generating MUC1-VNTR reference sequences with targeted
+  variants and platform-specific sequencing reads (Illumina, Oxford Nanopore, PacBio).

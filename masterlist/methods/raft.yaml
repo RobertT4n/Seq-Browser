@@ -1,0 +1,24 @@
+name: RAFT
+full_name: repeat-aware fragmenting tool
+category: dry
+summary: Telomere-to-telomere assembly that fragments contained reads to even out read length distribution.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1101/gr.279311.124
+  year: 2024
+  journal: Genome Res
+  first_author: Kamath SS
+  last_author: Jain C
+  pmid: '39406502'
+  pmcid: PMC11610600
+  title: Telomere-to-telomere assembly by preserving contained reads
+links: {}
+added: '2026-12-11'
+evidence: Drawing cues from these observations, we addressed the weakness of the string graph formulation by developing the
+  repeat-aware fragmenting tool (RAFT) assembly algorithm.

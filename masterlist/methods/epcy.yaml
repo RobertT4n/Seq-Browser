@@ -1,0 +1,21 @@
+name: EPCY
+category: dry
+summary: Ranks genes by predictive power using cross-validated classifiers and density estimation instead of null hypothesis
+  tests.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.08.07.668357
+  year: 2025
+  journal: bioRxiv
+  first_author: Audemard E
+  last_author: Lemieux S
+  title: 'Predictive Gene Discovery with EPCY: A Density-Based Alternative to DE analysis'
+links: {}
+added: '2026-12-11'
+evidence: We present EPCY, a method that ranks genes based on their predictive power using cross-validated classifiers and
+  density estimation, without relying on null hypothesis testing.

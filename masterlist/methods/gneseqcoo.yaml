@@ -1,0 +1,24 @@
+name: gneSeqCOO
+category: dry
+summary: Classifies diffuse large B-cell lymphoma cell of origin from bulk RNA-seq against a fixed reference.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1080/10428194.2024.2446613
+  year: 2025
+  journal: Leuk Lymphoma
+  first_author: Harris W
+  last_author: Bolen CR
+  pmid: '39792708'
+  pmcid: PMC13033110
+  title: 'gneSeqCOO: a novel method for classifying diffuse large B-cell lymphoma cell of origin based on bulk tumor RNA sequencing
+    profiles'
+links: {}
+added: '2026-12-11'
+evidence: This study introduces gneSeqCOO, an algorithm using bulk RNA Sequencing (RNASeq) profiles of individual tumor biopsies
+  for COO classification based on a fixed reference.

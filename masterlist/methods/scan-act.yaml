@@ -1,0 +1,22 @@
+name: SCAN-ACT
+category: dry
+summary: Pipeline nominating CAR-T and TCR-T targets from single-cell tumour and normal tissue data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.01.18.633736
+  year: 2025
+  journal: bioRxiv
+  first_author: Testa S
+  last_author: Moding EJ
+  title: 'SCAN-ACT: Adoptive T Cell Therapy Target Discovery Through Single-Cell Transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present a comprehensive computational pipeline called SCAN-ACT that leverages single cell RNA sequencing
+  and multi-omics data from tumor and normal tissues to nominate and prioritize targets for both chimeric antigen receptor
+  (CAR)- and TCR-T cells.

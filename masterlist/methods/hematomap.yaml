@@ -1,0 +1,24 @@
+name: HematoMap
+category: dry
+summary: Likelihood score mapping leukaemia cells to normal haematopoietic counterparts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/gpbjnl/qzaf005
+  year: 2025
+  journal: Genomics Proteomics Bioinformatics
+  first_author: Dai Y
+  last_author: Chen S
+  pmid: '39945785'
+  pmcid: PMC12343003
+  title: Resolving Leukemia Heterogeneity and Lineage Aberrations with HematoMap
+links: {}
+added: '2026-12-11'
+evidence: To facilitate interpretation and application, we established an R-based package (HematoMap) that offers a fast,
+  convenient, and user-friendly tool for identifying and visualizing lineage aberrations in leukemia from scRNA-seq and bulk
+  RNA-seq data.

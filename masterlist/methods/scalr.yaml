@@ -1,0 +1,24 @@
+name: scaLR
+full_name: Single-cell analysis using low resource
+category: dry
+summary: Low-memory deep neural network platform for single-cell analysis and biomarker discovery.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf243
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Jogani S
+  last_author: Gupta S
+  pmid: '40439670'
+  pmcid: PMC12121358
+  title: 'scaLR: a low-resource deep neural network-based platform for single cell analysis and biomarker discovery'
+links: {}
+added: '2026-12-11'
+evidence: We have developed a cutting-edge platform known as scaLR (Single-cell analysis using low resource) that efficiently
+  processes data into feature subsets, samples in batches to reduce the required memory for processing large datasets, and
+  running DNN models in multiple central processing units. scaLR is equipped with data processing, feature extraction, training,
+  evaluation, and downstream analysis.

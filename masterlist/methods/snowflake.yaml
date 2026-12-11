@@ -1,0 +1,23 @@
+name: SNOWFLAKE
+category: dry
+summary: Graph neural network integrating protein expression and morphology to predict disease state of lymphoid follicles.
+readouts:
+- protein
+resolution:
+- spatial-imaging
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.isci.2025.113204
+  year: 2025
+  journal: iScience
+  first_author: Hu T
+  last_author: Coskun AF
+  pmid: '40822345'
+  pmcid: PMC12356389
+  title: Spatial morphoproteomic features predict disease states from tissue architectures
+links: {}
+added: '2026-12-11'
+evidence: We introduce SNOWFLAKE, a graph neural network pipeline that integrates single-cell protein expression and morphological
+  features to predict disease status from lymphoid follicles.

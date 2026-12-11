@@ -1,0 +1,19 @@
+name: SLIM
+full_name: small linear model
+category: dry
+summary: Ridge-regression model using STRING embeddings to predict single-cell perturbation responses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.07.743481
+  year: 2026
+  journal: bioRxiv
+  first_author: Hu D
+  last_author: Rasmussen S
+  title: 'SLIM: A small linear model with STRING embeddings for single-cell genetic perturbation prediction'
+links: {}
+added: '2026-12-11'
+evidence: Here we present SLIM, a lightweight extension of the bilinear model of Ahlmann-Eltze et al.

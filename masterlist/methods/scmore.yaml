@@ -1,0 +1,27 @@
+name: scMORE
+category: dry
+summary: Integrates single-cell multiomics with GWAS statistics to find cell-type eRegulons.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s43587-025-01027-5
+  year: 2026
+  journal: Nat Aging
+  first_author: Ma Y
+  last_author: Su J
+  pmid: '41402528'
+  pmcid: PMC12823404
+  title: Integrating polygenic signals and single-cell multiomics identifies cell-type-specific regulomes critical for immune-
+    and aging-related diseases
+links: {}
+added: '2026-12-11'
+evidence: Here, we present scMORE, a method that integrates single-cell transcriptomes and chromatin accessibility with GWAS
+  summary statistics to identify cell-type-specific eRegulons associated with diseases. scMORE effectively captures trait-relevant
+  cellular features and demonstrates robust performance across simulated and real single-cell datasets, and GWASs for 31 immune-
+  and aging-related traits, inc

@@ -1,0 +1,24 @@
+name: HEiST
+full_name: H&E-Inferred Spatial Transcriptomics
+category: dry
+summary: Deep learning prediction of spatial gene expression from H&E slides in head and neck tumours.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.16.725687
+  year: 2026
+  journal: bioRxiv
+  first_author: Biswas S
+  last_author: Ruppin E
+  title: Histopathology-inferred spatial transcriptomics characterizes the tumor microenvironment in 1,500 head and neck tumors
+    and predicts clinical outcomes
+links: {}
+added: '2026-12-11'
+evidence: As spatial transcriptomics (ST) remains labor-intensive and costly, we developed HEiST (H&E-Inferred Spatial Transcriptomics),
+  a deep learning framework that predicts spatially resolved gene expression profiles directly from routine hematoxylin and
+  eosin (H&E)-stained histology slides.

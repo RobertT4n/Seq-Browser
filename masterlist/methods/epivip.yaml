@@ -1,0 +1,23 @@
+name: epiVIP
+category: dry
+summary: Predicts HLA-I peptide abundance from bulk and single-cell RNA-seq to link neoantigen presentation to immunogenicity.
+readouts:
+- protein
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.05.722287
+  year: 2026
+  journal: bioRxiv
+  first_author: Tan Y
+  last_author: Li B
+  title: AI-enabled virtual immunopeptidomics links quantitative neoantigen presentation to immunogenicity
+links: {}
+added: '2026-12-11'
+evidence: To bridge this gap, we developed epiVIP, a deep learning framework that predicts the abundance of individual HLA-I
+  peptides using widely available (sc)RNA-seq data.

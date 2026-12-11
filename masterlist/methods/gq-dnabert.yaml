@@ -1,0 +1,20 @@
+name: GQ-DNABERT
+category: dry
+summary: Language model of G-quadruplex proximal enhancer-promoter interactions.
+readouts:
+- dna-secondary-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkaf1007
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Konovalov D
+  last_author: Poptsova M
+  pmid: '41099696'
+  pmcid: PMC12526042
+  title: GQ-DNABERT reveals GQ proximal enhancer-promoter interactions associated with tissue-specific transcription
+links: {}
+added: '2026-12-11'
+evidence: With this aim we trained a large language model, GQ-DNABERT using EndoQuad, the most comprehensive human GQ dataset.

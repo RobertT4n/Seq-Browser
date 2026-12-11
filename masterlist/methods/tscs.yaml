@@ -1,0 +1,26 @@
+name: TSCS
+full_name: Transcript SNVs Classifier relying on complementary sequencings
+category: dry
+summary: Machine learning classifier combining short- and long-read RNA-seq to call true transcript SNVs.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- pacbio
+reference:
+  doi: 10.3390/biom16020211
+  year: 2026
+  journal: Biomolecules
+  first_author: Zhang X
+  last_author: Liu S
+  pmid: '41750281'
+  pmcid: PMC12937670
+  title: A Global Assessment of the Transcription-Dependent Single Nucleotide Variants Relies on the Characteristics of RNA-Sequencing
+    Technologies
+links: {}
+added: '2026-12-11'
+evidence: Herein, we developed TSCS (Transcript SNVs Classifier relying on complementary sequencings), a machine learning
+  classifier that integrates short-read (MGI) and long-read (PacBio) RNA-seq data to accurately distinguish true transcript
+  SNVs using stringent criteria.

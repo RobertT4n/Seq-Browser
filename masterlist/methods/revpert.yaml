@@ -1,0 +1,20 @@
+name: RevPert
+category: dry
+summary: Reverse perturbation model ranking genetic drivers of transcriptomic state transitions.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.19.745674
+  year: 2026
+  journal: bioRxiv
+  first_author: Liang S
+  last_author: Li Y
+  title: 'RevPert: predicting candidate drivers of transcriptomic state transitions via gallery-native reverse perturbation'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce RevPert, a gallery-native reverse perturbation model that ranks a fixed genetic catalog for a
+  query contrast {Delta}Y* = YB - YA by combining signed Pearson connectivity with a learned residual.

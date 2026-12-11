@@ -1,0 +1,24 @@
+name: DeepGxP
+category: dry
+summary: Deep learning prediction of protein and phosphoprotein abundance from transcriptomes.
+readouts:
+- rna
+- protein
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.isci.2026.114815
+  year: 2026
+  journal: iScience
+  first_author: Tsai HM
+  last_author: Chen Y
+  pmid: '41816284'
+  pmcid: PMC12972970
+  title: Predicting and interpreting protein and phosphoprotein abundance from pan-cancer and single-cell transcriptomes
+links: {}
+added: '2026-12-11'
+evidence: We developed DeepGxP, a deep-learning model trained on The Cancer Genome Atlas pan-cancer data, to predict protein
+  abundance from transcriptome profiles.

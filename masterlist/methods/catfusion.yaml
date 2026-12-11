@@ -1,0 +1,24 @@
+name: CATfusion
+category: dry
+summary: Cross-attention transformer fusing histology and genomic data for survival prediction.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbaf121
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Hu Y
+  last_author: Wang D
+  pmid: '40116660'
+  pmcid: PMC11926983
+  title: Deep learning-driven survival prediction in pan-cancer studies by integrating multimodal histology-genomic data
+links: {}
+added: '2026-12-11'
+evidence: To overcome these limitations, we developed cross-attention transformer-based multimodal fusion network (CATfusion),
+  a deep learning framework that integrates multimodal histology-genomic data for comprehensive cancer survival prediction.

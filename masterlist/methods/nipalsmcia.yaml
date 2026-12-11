@@ -1,0 +1,22 @@
+name: nipalsMCIA
+category: dry
+summary: R implementation of multiple co-inertia analysis using NIPALS.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf015
+  year: 2024
+  journal: Bioinformatics
+  first_author: Mattessich M
+  last_author: Konstorum A
+  pmid: '39799512'
+  pmcid: PMC11783316
+  title: 'nipalsMCIA: flexible multi-block dimensionality reduction in R via nonlinear iterative partial least squares'
+links: {}
+added: '2026-12-11'
+evidence: We introduce nipalsMCIA, an implementation of multiple co-inertia analysis (MCIA) for joint dimensionality reduction
+  that solves the objective function using an extension to Nonlinear Iterative Partial Least Squares.

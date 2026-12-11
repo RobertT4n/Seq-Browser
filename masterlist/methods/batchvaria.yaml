@@ -1,0 +1,20 @@
+name: BatchVaria
+category: dry
+summary: R package for variance-aware evaluation of batch correction.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.07.721996
+  year: 2026
+  journal: bioRxiv
+  first_author: Moir N
+  last_author: Simpson TI
+  title: 'BatchVaria: variance-based evaluation of batch correction with provenance tracking'
+links: {}
+added: '2026-12-11'
+evidence: We present BatchVaria, an R package that integrates correction, variance profiling and reassessment within SummarizedExperiment
+  objects.

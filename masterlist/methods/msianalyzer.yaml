@@ -1,0 +1,26 @@
+name: MSIanalyzer
+category: wet
+summary: Targeted nanopore profiling of microsatellite instability at single repeat-unit resolution.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+platform:
+- nanopore
+reference:
+  doi: 10.1016/j.jmb.2026.169812
+  year: 2026
+  journal: J Mol Biol
+  first_author: Zhai T
+  last_author: Nagel ZD
+  pmid: '41999939'
+  title: 'MSIanalyzer: Targeted Nanopore Sequencing Enables Single Nucleotide Resolution Analysis of Microsatellite Instability
+    Diversity'
+links: {}
+added: '2026-12-11'
+evidence: We present MSIanalyzer, a targeted sequencing-based pipeline profiling microsatellite instability (MSI) at single-nucleotide
+  repeat-unit resolution, with base-level annotation of non-repeat interruptions where identifiable.

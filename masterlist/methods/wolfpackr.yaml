@@ -1,0 +1,23 @@
+name: WolfPackR
+category: dry
+summary: R package combining genetic relatedness and spatial data to identify wolf packs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- other-vertebrate
+reference:
+  doi: 10.64898/2026.04.28.721440
+  year: 2026
+  journal: bioRxiv
+  first_author: Boncourt E
+  last_author: Boncourt E
+  title: 'WolfPackR: An R package for identifying wolf packs based on genetic and spatial data'
+links: {}
+added: '2026-12-11'
+evidence: We introduce WolfPackR, an R package designed to integrate genetic relatedness and spatial data for identifying
+  wolf packs, lone individuals, and spatially isolated but genetically linked "ugly ducklings." WolfPackR uses pairwise relatedness
+  estimators to define genetic groups and refines these groups through spatial overlap analysis based on Minimum Convex Polygons
+  (MCPs).

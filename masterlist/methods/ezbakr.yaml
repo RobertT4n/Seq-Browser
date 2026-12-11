@@ -1,0 +1,23 @@
+name: EZbakR
+category: dry
+summary: Isoform-resolved kinetic estimation of RNA synthesis and decay from nucleotide-recoding data.
+readouts:
+- rna
+- rna-degradation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-026-04204-w
+  year: 2026
+  journal: Genome Biol
+  first_author: Mabin JW
+  last_author: Hogg JR
+  pmid: '42458539'
+  pmcid: PMC13651330
+  title: Uncovering the isoform-resolution kinetic landscape of nonsense-mediated mRNA decay with EZbakR
+links: {}
+added: '2026-12-11'
+evidence: We extend the EZbakR-suite to infer isoform-level kinetics from nucleotide-recoding RNA-seq data, uncovering unexpected
+  variability in nonsense-mediated decay efficiency among transcripts with premature termination codons and rapid decay of
+  select mRNAs lacking premature termination codons.

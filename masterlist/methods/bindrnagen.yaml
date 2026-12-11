@@ -1,0 +1,20 @@
+name: BindRNAgen
+category: dry
+summary: Latent diffusion generation of RNA sequences that bind a given RNA-binding protein.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.jmb.2026.169939
+  year: 2026
+  journal: J Mol Biol
+  first_author: Zhou Y
+  last_author: Pan X
+  pmid: '42409279'
+  title: 'BindRNAgen: Protein-binding RNA Sequence Generation Using Latent Diffusion Models'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present BindRNAgen, a hybrid RNA design framework that couples a variational autoencoder (VAE) with a conditional
+  latent diffusion model (LDM), enabling the generation of binding RNA sequences given the RBP sequence as the input.

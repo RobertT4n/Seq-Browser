@@ -1,0 +1,22 @@
+name: PASTRI (lineage state transition rates)
+full_name: Phylogenetic Adjacency-based State Transition Rate Inference
+category: dry
+summary: Infers cell state transition rates from annotated lineage phylogenies.
+readouts:
+- rna
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.16.745065
+  year: 2026
+  journal: bioRxiv
+  first_author: Yang W
+  last_author: Yang J
+  title: 'PASTRI: Resolving Stage-Specific Cell-State Dynamics from Annotated Cell Lineage Trees'
+links: {}
+added: '2026-12-11'
+evidence: Here we present PASTRI (Phylogenetic Adjacency-based State Transition Rate Inference), a computational framework
+  that infers transition rates from cell lineages/phylogenies annotated with terminal phenotypic states, such as single-cell
+  transcriptomes.

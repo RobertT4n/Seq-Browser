@@ -1,0 +1,23 @@
+name: duoNovo
+category: dry
+summary: De novo variant calling from parent-proband duos using HiFi reads and haplotype blocks.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+platform:
+- pacbio
+reference:
+  doi: 10.1101/2025.02.24.25322424
+  year: 2025
+  journal: medRxiv
+  first_author: Boukas L
+  last_author: Berger SI
+  title: Identification of <i>de novo</i> variants from parent-proband duos via long-read sequencing
+links: {}
+added: '2026-12-11'
+evidence: Here, we develop duoNovo, which identifies de novo variants from parent-proband duos using long-read sequencing
+  followed by haplotype reconstruction and detection of identical-by-descent haplotype blocks.

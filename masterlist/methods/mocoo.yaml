@@ -1,0 +1,21 @@
+name: MoCoO
+full_name: Momentum Contrast ODE-Regularized VAE
+category: dry
+summary: VAE with neural ODE and momentum contrast for single-cell trajectory inference.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.27.714791
+  year: 2026
+  journal: bioRxiv
+  first_author: Fu Z
+  last_author: Fu Z
+  title: 'MoCoO: Momentum Contrast ODE-Regularized VAE for Single-Cell Trajectory Inference and Representation Learning'
+links: {}
+added: '2026-12-11'
+evidence: We present MOCOO, a modular framework integrating a Variational Autoencoder (VAE), Neural Ordinary Differential
+  Equations (Neural ODE), and Momentum Contrast (MoCo), complemented by a systematic Phase-2 Flow Matching (FM) refinement
+  step applicable to all model variants.

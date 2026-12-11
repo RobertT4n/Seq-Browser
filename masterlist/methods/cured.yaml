@@ -1,0 +1,24 @@
+name: CURED
+full_name: Classification Using Restriction Enzyme Diagnostics
+category: dry
+summary: Finds lineage-specific k-mers with restriction sites to design PCR diagnostics from genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1128/msystems.01063-25
+  year: 2026
+  journal: mSystems
+  first_author: Theiller E
+  last_author: Moustafa AM
+  pmid: '41854250'
+  pmcid: PMC13098284
+  title: 'Empowering global disease surveillance with CURED: a tool for rapid identification of unique genomic biomarkers'
+links: {}
+added: '2026-12-11'
+evidence: We present CURED (Classification Using Restriction Enzyme Diagnostics), which uses a training set of sequenced genomes
+  to identify unique k-mers with restriction sites specific to a clonal lineage.

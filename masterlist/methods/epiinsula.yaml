@@ -1,0 +1,22 @@
+name: EpiInsula
+category: dry
+summary: Dilated convolution predicting Hi-C insulation score from cell-type epigenomic tracks.
+readouts:
+- 3d-genome
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag589
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Jin Y
+  last_author: Shen Y
+  pmid: '42932848'
+  pmcid: PMC13704792
+  title: 'EpiInsula: calibrated regression of the Hi-C insulation score from cell-type-specific epigenomic signal'
+links: {}
+added: '2026-12-11'
+evidence: We developed EpiInsula, a dilated convolutional framework that predicts the 10-kb Hi-C insulation score as a continuous
+  quantity from six cell-type-specific epigenomic tracks read over a ±700-kb window.

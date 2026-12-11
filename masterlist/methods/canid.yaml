@@ -1,0 +1,23 @@
+name: CanID
+category: dry
+summary: RNA-seq expression classifier for diagnosing paediatric malignancies.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/gpbjnl/qzaf122
+  year: 2025
+  journal: Genomics Proteomics Bioinformatics
+  first_author: Putnam DK
+  last_author: Chen X
+  pmid: '41317384'
+  pmcid: PMC13222492
+  title: 'CanID: A Robust and Accurate RNA-seq Expression-based Diagnostic Classification Scheme for Pediatric Malignancies'
+links: {}
+added: '2026-12-11'
+evidence: To address these challenges, we constructed Cancer Identification (CanID), a stacked ensemble machine learning classification
+  scheme, using transcriptomic features derived from gene-level RNA sequencing count data as the sole input.

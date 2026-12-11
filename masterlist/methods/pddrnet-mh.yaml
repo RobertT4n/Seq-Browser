@@ -1,0 +1,25 @@
+name: PDDRNet-MH
+category: dry
+summary: Multiplex heterogeneous network inferring personalised drug response in breast cancer.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.1101/2025.06.09.658757
+  year: 2025
+  journal: bioRxiv
+  first_author: Bose B
+  last_author: Bozdag S
+  title: A network model for patient-derived drug response in breast cancer integrating multi-omics datasets
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce PDDRNet-MH, a multiplex heterogeneous network-based framework that integrates genomic, transcriptomic,
+  and epigenomic tumor profiles with drug chemical structures, pharmacological activity, and side-effect data to infer personalized
+  drug responses.

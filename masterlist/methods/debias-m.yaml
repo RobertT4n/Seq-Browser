@@ -1,0 +1,24 @@
+name: DEBIAS-M
+category: dry
+summary: Corrects processing bias for cross-study microbiome prediction models.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1038/s41564-025-01954-4
+  year: 2025
+  journal: Nat Microbiol
+  first_author: Austin GI
+  last_author: Korem T
+  pmid: '40148567'
+  pmcid: PMC12087262
+  title: Processing-bias correction with DEBIAS-M improves cross-study generalization of microbiome-based prediction models
+links: {}
+added: '2026-12-11'
+evidence: We present DEBIAS-M (domain adaptation with phenotype estimation and batch integration across studies of the microbiome),
+  an interpretable framework for inference and correction of processing bias, which facilitates domain adaptation in microbiome
+  studies.
