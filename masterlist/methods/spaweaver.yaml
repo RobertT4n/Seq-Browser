@@ -1,0 +1,22 @@
+name: SpaWeaver
+category: dry
+summary: Integrates weakly anchored spatial omics using a pathology foundation model and graph transformer.
+readouts:
+- rna
+- protein
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.10.731246
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang C
+  last_author: Guan R
+  title: Robust integration of weakly anchored spatial multi-omics
+links: {}
+added: '2026-12-11'
+evidence: To address this, we introduce SpaWeaver, a computational framework that couples a pathology foundation model with
+  a graph Transformer and a latent feature aligner module, providing a highly robust solution for weakly anchored spatial
+  omics data diagonal integration.

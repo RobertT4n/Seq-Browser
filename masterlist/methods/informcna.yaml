@@ -1,0 +1,23 @@
+name: informCNA
+category: dry
+summary: Tumour-informed copy number detection of circulating tumour DNA from shallow genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s44321-026-00399-4
+  year: 2026
+  journal: EMBO Mol Med
+  first_author: Zhou Z
+  last_author: Zhao H
+  pmid: '41857451'
+  pmcid: PMC13083984
+  title: ctDNA monitoring using tumor-informed copy number analysis
+links: {}
+added: '2026-12-11'
+evidence: We developed informCNA, a bioinformatics method that leverages CNA information from sWGS of tumor or pre-treatment
+  plasma samples with high TF as references, enabling ctDNA detection down to 0.2% TF across multiple cancer types.

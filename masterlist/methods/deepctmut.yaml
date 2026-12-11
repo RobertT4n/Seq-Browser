@@ -1,0 +1,25 @@
+name: DEEPctMUT
+category: dry
+summary: Tumour-naive ctDNA mutation calling with UMIs and learned error polishing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13073-026-01694-y
+  year: 2026
+  journal: Genome Med
+  first_author: Akbarinejad S
+  last_author: Weber D
+  pmid: '42332784'
+  pmcid: PMC13289477
+  title: Tumor-naïve ctDNA detection with deep learning-enhanced error suppression for sensitive mutation calling
+links: {}
+added: '2026-12-11'
+evidence: 'Methods Here, we developed DEEPctMUT, a computational pipeline for tumor-naïve ctDNA detection that integrates
+  unique molecular identifiers (UMIs) with three complementary error-polishing strategies: (1) machine learning-based sequencing
+  error suppression, (2) deep learning-based background noise filtering (DeepES), and (3) removal of clonal hematopoietic
+  and germline variants using patient matche'

@@ -1,0 +1,22 @@
+name: NIRD
+full_name: Network inference in reduced dimension
+category: dry
+summary: Matrix factorization network inference capturing non-linear gene dependencies.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.08.710347
+  year: 2026
+  journal: bioRxiv
+  first_author: Jha Ip
+  last_author: Kumar V
+  title: Inferring large networks with matrix factorisation to capture non-linear dependencies among genes using sparse single-cell
+    profiles
+links: {}
+added: '2026-12-11'
+evidence: Here, we propose a method of network inference in reduced dimension (NIRD) to handle sparsity and computational
+  complexity while still inferring non-linear dependencies among genes (features) using large, sparse gene-expression matrices
+  (feature scores).

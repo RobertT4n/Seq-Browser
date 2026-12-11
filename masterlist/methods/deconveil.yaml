@@ -1,0 +1,22 @@
+name: DeConveil
+category: dry
+summary: Differential expression testing that models copy number dosage in aneuploid cancers.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.03.29.646108
+  year: 2025
+  journal: bioRxiv
+  first_author: Davydzenka K
+  last_author: Sanguinetti G
+  title: Extending differential gene expression testing to handle genome aneuploidy in cancer
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed DeConveil, a computational framework that extends traditional DGE analysis by integrating
+  CNV data.

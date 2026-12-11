@@ -1,0 +1,19 @@
+name: G4-Attention
+category: dry
+summary: Attention network predicting G-quadruplex forming sequences.
+readouts:
+- dna-secondary-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.11.04.621797
+  year: 2024
+  journal: bioRxiv
+  first_author: Mukherjee S
+  last_author: Bhattacharya S
+  title: 'G4-Attention: Deep Learning Model with Attention for predicting DNA G-Quadruplexes'
+links: {}
+added: '2026-12-11'
+evidence: In response, here, we propose a novel convolutional neural network with Bi-LSTM and attention layers, named G4-Attention,
+  to predict the G4 forming sequences with improved accuracy.

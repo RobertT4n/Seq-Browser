@@ -1,0 +1,22 @@
+name: scClone2DR
+category: dry
+summary: Predicts drug response of individual tumour clones from single-cell DNA, RNA and ex vivo screens.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.05.06.723206
+  year: 2026
+  journal: bioRxiv
+  first_author: Duchemin Q
+  last_author: Kuipers J
+  title: Clone-level multi-modal prediction of tumour drug response
+links: {}
+added: '2026-12-11'
+evidence: To address this, we introduce scClone2DR, a probabilistic multi-modal framework that predicts drug responses at
+  the level of individual tumour clones by integrating single-cell DNA and RNA sequencing with ex-vivo drug-screening data.

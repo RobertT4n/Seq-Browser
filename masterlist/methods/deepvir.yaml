@@ -1,0 +1,23 @@
+name: DeepVir
+category: dry
+summary: Snakemake pipeline for discovering divergent RNA viruses with homology and profile searches.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.09.15.751837
+  year: 2026
+  journal: bioRxiv
+  first_author: Cosentino MAC
+  last_author: D’arc M
+  title: 'DeepVir: A reproducible workflow for large-scale viral dark matter discovery'
+links: {}
+added: '2026-12-11'
+evidence: To address the need for automated and scalable viral discovery, we developed DeepVir, a reproducible Snakemake pipeline
+  that integrates classical homology-based alignments with profile Hidden Markov Model (HMM) mining of the RNA-dependent RNA
+  polymerase (RdRp).

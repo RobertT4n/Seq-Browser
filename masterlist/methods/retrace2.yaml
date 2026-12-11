@@ -1,0 +1,26 @@
+name: RETrace2
+category: wet
+summary: Single-cell retrospective lineage tracing from mutable homopolymers with sparse methylation for cell typing.
+readouts:
+- lineage
+- dna-methylation
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- amplicon-pcr
+- plate-based
+species:
+- mouse
+variant_of:
+- retrace
+reference:
+  doi: 10.64898/2026.03.10.709901
+  year: 2026
+  journal: bioRxiv
+  first_author: Cheng P
+  last_author: Zhang K
+  title: High-resolution retrospective single cell lineage tracing with mutable homopolymers
+links: {}
+added: '2026-12-11'
+evidence: Here, we present RETrace2, a single-cell dual-omic method for simultaneous lineage tracing and cell-type identification.

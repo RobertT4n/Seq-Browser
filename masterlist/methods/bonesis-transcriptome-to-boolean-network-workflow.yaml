@@ -1,0 +1,22 @@
+name: BoNesis transcriptome-to-Boolean-network workflow
+category: dry
+summary: Turns transcriptome data and prior networks into ensembles of Boolean models that predict reprogramming targets.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41540-025-00569-z
+  year: 2025
+  journal: NPJ Syst Biol Appl
+  first_author: Chevalier S
+  last_author: Paulevé L
+  pmid: '41006334'
+  pmcid: PMC12475257
+  title: Data-driven inference of Boolean networks from transcriptomes to predict cellular differentiation and reprogramming
+links: {}
+added: '2026-12-11'
+evidence: We present a general methodology for integrating transcriptome data and prior knowledge on the underlying gene regulatory
+  network in order to generate automatically ensembles of Boolean networks able to reproduce the modeled qualitative behavior.

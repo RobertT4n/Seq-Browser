@@ -1,0 +1,22 @@
+name: scYeast
+category: dry
+summary: Yeast single-cell foundation model with regulatory priors.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2025.08.20.671179
+  year: 2025
+  journal: bioRxiv
+  first_author: Fan X
+  last_author: Lu H
+  title: 'scYeast: a Biological-knowledge-guided Foundation Model on Yeast Single-Cell Transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we present scYeast, the first foundational cell model tailored for yeast that seamlessly embeds
+  biological priors. scYeast employs a novel asymmetric parallel architecture to infuse transcriptional regulatory information
+  directly into the Transformers attention mechanism, leveraging established biological knowledge during training.

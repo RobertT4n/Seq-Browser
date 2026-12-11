@@ -1,0 +1,22 @@
+name: BGC-Finder
+category: dry
+summary: Protein language model pipeline detecting biosynthetic gene clusters.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2025.04.29.651206
+  year: 2025
+  journal: bioRxiv
+  first_author: Kang Z
+  last_author: Ning K
+  title: Uncovering Microbial Biosynthetic Potential with Genomic Context-aware Protein Language Model
+links: {}
+added: '2026-12-11'
+evidence: To address these, we present BGC-Finder, an end-to-end pipeline utilizing protein language models for BGC detection
+  and annotation from microbial genomes and metagenomes.

@@ -1,0 +1,23 @@
+name: GeneRAIN
+category: dry
+summary: Transformer models learning gene representations from bulk RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-025-03749-6
+  year: 2025
+  journal: Genome Biol
+  first_author: Su Z
+  last_author: Vafaee F
+  pmid: '40983974'
+  pmcid: PMC12455793
+  title: 'GeneRAIN: multifaceted representation of genes via deep learning of gene expression networks'
+links: {}
+added: '2026-12-11'
+evidence: We develop GeneRAIN, a suite of Transformer-based models that learn gene expression relationships from 410 K human
+  bulk RNA-seq samples.

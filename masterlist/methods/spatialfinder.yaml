@@ -1,0 +1,19 @@
+name: SpatialFinder
+category: dry
+summary: Vision-language framework that ranks tissue regions worth spatial profiling from H&E slides.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.08.16.670684
+  year: 2025
+  journal: bioRxiv
+  first_author: Xu J
+  last_author: Huang Z
+  title: 'SpatialFinder: A Human-in-the-Loop Vision-Language Framework for Prioritizing High-Value Regions in Spatial Transcriptomics'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce SpatialFinder, a framework that combines a biomedical vision-language model (VLM) with a human-in-the-loop
+  optimization pipeline to predict gene expression heterogeneity and rank high-value ROIs across routine H&E tissue slides.

@@ -1,0 +1,20 @@
+name: CytoType (ESM-2 cell classifier)
+category: dry
+summary: Small interpretable cell-type classifier using protein language model embeddings of transcripts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.16.711196
+  year: 2026
+  journal: bioRxiv
+  first_author: Mahmoudabadi G
+  last_author: Karaletsos T
+  title: Species-specific small models for cell type classification approach the performance of large single cell foundation
+    models
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce CytoType, a simple and interpretable model for cell type classification that leverages pre-trained
+  ESM-2 protein embeddings of protein-coding transcripts.

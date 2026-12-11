@@ -1,0 +1,21 @@
+name: scMoE
+category: dry
+summary: Sparse mixture-of-experts transformer for multimodal single-cell learning.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.11.12.623336
+  year: 2024
+  journal: bioRxiv
+  first_author: Yun S
+  last_author: Chen T
+  title: 'scMoE: single-cell Multi-Modal Multi-Task Learning via Sparse Mixture-of-Experts'
+links: {}
+added: '2026-12-11'
+evidence: Motivated by these challenges, we introduce scMoE1, a novel framework that, for the first time, applies Sparse Mixture-of-Experts
+  (SMoE) within the single-cell domain.

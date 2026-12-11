@@ -1,0 +1,25 @@
+name: MetaRanker
+category: dry
+summary: Ranks antibiotic resistance risk of metagenomes from gene abundance and co-occurrence.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1128/aem.02422-25
+  year: 2026
+  journal: Appl Environ Microbiol
+  first_author: Guo Z
+  last_author: Yang K
+  pmid: '41705822'
+  pmcid: PMC12997815
+  title: 'MetaRanker: precise profiling of antibiotic resistome risk in metagenomes by integrating abundance and genetic co-occurrence'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we developed MetaRanker (https://github.com/SteamedFish6/MetaRanker), a computational pipeline
+  that assesses resistome risk by integrating the abundance of ARGs, mobile genetic elements (MGEs), and virulence factors
+  (VFs)-calculated directly from sequencing reads-with their genetic co-occurrence on contigs into a unified risk index (RI).

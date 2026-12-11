@@ -1,0 +1,22 @@
+name: DeepCompARE
+category: dry
+summary: Lightweight sequence model with in silico ablation to study transcription factor cooperativity.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.06.19.660093
+  year: 2025
+  journal: bioRxiv
+  first_author: He X
+  last_author: Andersson R
+  title: Genome-wide rules of transcription factor cooperativity revealed through  <i>in silico</i>  binding site ablation
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce DeepCompARE, a lightweight model paired with an in silico ablation (ISA) framework for genome-wide
+  analysis of regulatory sequences.

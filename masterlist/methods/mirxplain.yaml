@@ -1,0 +1,20 @@
+name: miRXplain
+category: dry
+summary: IsomiR-aware transformer predicting microRNA targets.
+readouts:
+- rna-rna-interaction
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.02.11.703270
+  year: 2026
+  journal: bioRxiv
+  first_author: Maji RK
+  last_author: Schulz MH
+  title: 'miRXplain: explainable isomiR-aware microRNA target prediction using CLIP-L experiments and hybrid attention transformers'
+links: {}
+added: '2026-12-11'
+evidence: To fill this gap, we developed miRXplain, an isomiR-aware transformer that predicts miRNA-mRNA interactions using
+  miRNA and target sequences derived from CLIP-L data, directly linking precise miRNA variants to their target sites.

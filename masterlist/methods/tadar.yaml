@@ -1,0 +1,22 @@
+name: tadar
+category: dry
+summary: Bioconductor package accounting for differential allelic representation in expression analysis.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.02.11.637777
+  year: 2025
+  journal: bioRxiv
+  first_author: Baer L
+  last_author: Pederson SM
+  title: '<i>tadar</i>  : an R/Bioconductor package to reduce eQTL noise in differential expression analysis'
+links: {}
+added: '2026-12-11'
+evidence: To mitigate DAR in both new and existing datsets, we introduce tadar, a Bioconductor package designed to facilitate
+  transcriptome analysis by accounting for differential allelic representation. tadar implements a methodology that calculates
+  a DAR metric at each polymorphic locus across the genome, which then serves as a predictive measure of a locus potential
+  to cause eQTL-driven expression differ

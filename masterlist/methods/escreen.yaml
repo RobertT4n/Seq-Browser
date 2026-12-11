@@ -1,0 +1,24 @@
+name: eScreen
+category: dry
+summary: Deep model predicting regulatory element function at single-nucleotide resolution from screen data.
+readouts:
+- functional-screen
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.02.703403
+  year: 2026
+  journal: bioRxiv
+  first_author: Luo S
+  last_author: Huang J
+  title: 'eScreen: a deep learning framework for functionally decoding the regulatory genome at single-nucleotide resolution'
+links: {}
+added: '2026-12-11'
+evidence: 'Leveraging this resource, we develop eScreen, a deep learning model built on the StripedHyena2 architecture to
+  functionally decode the regulatory genome at single-nucleotide resolution. eScreen achieves three primary functions: (1)
+  predicts genome-wide cell-type-specific CRE functional activity with high accuracy, outperforming existing models; (2) provides
+  mechanistic interpretation of regulatory'

@@ -1,0 +1,25 @@
+name: TrUE-Net
+full_name: Transformer-based Uncertainty-aware Ensemble Network
+category: dry
+summary: Uncertainty-aware ensemble predicting Alzheimer disease from whole genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbaf587
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Jo T
+  last_author: Alzheimer’s Disease Neuroimaging Initiative (ADNI) and the Alzheimer’s Disease Sequencing Project (ADSP)
+  pmid: '41212591'
+  pmcid: PMC12599309
+  title: 'Uncertainty-aware genomic classification of Alzheimer''s disease: a transformer-based ensemble approach with Monte
+    Carlo dropout'
+links: {}
+added: '2026-12-11'
+evidence: We developed Transformer-based, Uncertainty-aware, Ensemble Network (TrUE-Net), a deep learning framework that combines
+  transformer and random forest models to predict AD from whole-genome sequencing data.

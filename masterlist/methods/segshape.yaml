@@ -1,0 +1,23 @@
+name: segSHAPE
+category: dry
+summary: Predicts RNA secondary structure from Nanopore direct RNA signals.
+readouts:
+- rna-structure
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.06.15.732177
+  year: 2026
+  journal: bioRxiv
+  first_author: Cheng G
+  last_author: Cheng L
+  title: 'segSHAPE: RNA secondary structure prediction from nanopore direct RNA sequencing'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce segSHAPE for RNA secondary structure prediction from Nanopore DRS data (both RNA002 and RNA004
+  chemistries), a probe-agnostic framework that improves signal alignment using prior information of basecalling and per-read
+  signal baseline shift correction, learns position-specific k-mer raw signal parameters, and estimates per-nucleotide modification
+  rates with an unsupervised anomal

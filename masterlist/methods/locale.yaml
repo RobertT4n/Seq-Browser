@@ -1,0 +1,19 @@
+name: LOCALE
+category: dry
+summary: Noise-robust sequence embeddings for large-scale DNA search.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.12.724581
+  year: 2026
+  journal: bioRxiv
+  first_author: Synk RP
+  last_author: Duraiswami R
+  title: 'LOCALE: Local-Alignment Embeddings for Noise-Robust DNA Search at Scale  <sup>†∗</sup>'
+links: {}
+added: '2026-12-11'
+evidence: 'We introduce LOCALE, an encoder trained with an InfoNCE objective on biologically informed augmentations: overlapping
+  crops of parent sequences corrupted with substitutions, insertions, and deletions.'

@@ -1,0 +1,22 @@
+name: GENETHOFF
+category: dry
+summary: Snakemake workflow detecting CRISPR off-target sites from GUIDE-seq and related assays.
+readouts:
+- genome-sequence
+- dna-damage
+resolution:
+- bulk
+scope: genome-wide
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1101/2025.09.30.679427
+  year: 2025
+  journal: bioRxiv
+  first_author: Guillaume C
+  last_author: Mario A
+  title: 'GENETH’OFF: a flexible workflow for genome-wide profiling of CRISPR/Cas off-targets'
+links: {}
+added: '2026-12-11'
+evidence: We developed GENETHOFF, a flexible single-command versatile Snakemake workflow designed for the comprehensive analysis
+  of CRISPR/Cas9 related OFF-targets genomic positions from GUIDE-Seq derived protocols.

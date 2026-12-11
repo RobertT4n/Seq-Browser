@@ -1,0 +1,23 @@
+name: mbSparse
+category: dry
+summary: Autoencoder imputation of sparse microbiome data.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1080/19490976.2025.2552347
+  year: 2025
+  journal: Gut Microbes
+  first_author: Qi C
+  last_author: Cheng L
+  pmid: '40888610'
+  pmcid: PMC12407639
+  title: 'mbSparse: an autoencoder-based imputation method to address sparsity in microbiome data'
+links: {}
+added: '2026-12-11'
+evidence: To overcome this, we developed mbSparse, an imputation algorithm that leverages deep learning rather than traditional
+  predefined count distributions.

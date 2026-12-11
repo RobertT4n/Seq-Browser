@@ -1,0 +1,23 @@
+name: GEDO
+category: dry
+summary: Topology-based inference of gene module activity between healthy and disease samples.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bib/bbag230
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Bézier C
+  last_author: PRECISESADS Clinical Consortium
+  pmid: '42132950'
+  pmcid: PMC13174405
+  title: 'GEDO: topology-based inference of gene module activity in Sjögren''s disease'
+links: {}
+added: '2026-12-11'
+evidence: We introduce GEDO, a graph and topology-based method that infers gene module activity through a transition score,
+  quantifying the shift from healthy controls to diseased individuals.

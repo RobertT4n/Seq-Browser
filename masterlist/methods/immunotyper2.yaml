@@ -1,0 +1,25 @@
+name: ImmunoTyper2
+category: dry
+summary: Genotypes immunoglobulin light chain and T cell receptor variable genes from short reads.
+readouts:
+- genome-sequence
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/gr.280314.124
+  year: 2025
+  journal: Genome Res
+  first_author: Ford MKB
+  last_author: Sahinalp SC
+  pmid: '40764056'
+  pmcid: PMC12401057
+  title: Genotyping of selected germline adaptive immune system loci using short-read sequencing data
+links: {}
+added: '2026-12-11'
+evidence: In this paper, we present ImmunoTyper2, a new computational toolkit for genotyping the variable genes of the IG
+  lambda and kappa, and the TR loci with short-read whole genome sequence data, using an integer linear programming formulation,
+  as an update to the ImmunoTyper-SR suite, which focused on IGHV region only.

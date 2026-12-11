@@ -1,0 +1,25 @@
+name: scGSDR
+category: dry
+summary: Drug response prediction in single cells using gene semantics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.1038/s42003-025-08788-0
+  year: 2025
+  journal: Commun Biol
+  first_author: Huang YA
+  last_author: Huang ZA
+  pmid: '41162674'
+  pmcid: PMC12572245
+  title: 'scGSDR: Harnessing gene semantics for single-cell pharmacological profiling'
+links: {}
+added: '2026-12-11'
+evidence: To this end, we developed scGSDR, integrating two computational pipelines grounded in the knowledge of cellular
+  states and gene signaling pathways, both essential for understanding biological gene semantics. scGSDR enhances predictive
+  performance by incorporating gene semantics and employs an interpretability module to identify pathways contributing to
+  drug resistance phenotypes.

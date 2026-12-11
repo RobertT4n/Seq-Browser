@@ -1,0 +1,22 @@
+name: MODE (multimodal deconvolution)
+category: dry
+summary: Multimodal autoencoder jointly predicting cell composition and multi-omic profiles of brain tumours.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1101/2025.01.02.631152
+  year: 2025
+  journal: bioRxiv
+  first_author: Sun J
+  last_author: Li Q
+  title: 'MODE: high-resolution digital dissociation with deep multimodal autoencoder'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present MODE, a multimodal autoencoder pipeline linking multi-dimensional features to jointly predict personalized
+  multi-omic profiles and cellular compositions, using pseudo-bulk data constructed by internal non-transcriptomic reference
+  and external scRNA-seq data.

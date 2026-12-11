@@ -1,0 +1,25 @@
+name: SSR_VibraProfiler
+category: dry
+summary: Classifies plant varieties from presence of simple sequence repeats in reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1186/s13007-025-01380-x
+  year: 2025
+  journal: Plant Methods
+  first_author: Jiang C
+  last_author: Zhang C
+  pmid: '40380148'
+  pmcid: PMC12082954
+  title: 'SSR_VibraProfiler: a Python package for accurate classification of varieties using SSRs with intra-variety specificity
+    and inter-variety polymorphism'
+links: {}
+added: '2026-12-11'
+evidence: Results We have developed a computational framework for variety identification, treating the presence or absence
+  of each SSR in sequencing data as a numerical characteristic while ignoring specific loci, flanking sequences, and occurrence
+  counts.

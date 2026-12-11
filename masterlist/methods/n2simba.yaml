@@ -1,0 +1,25 @@
+name: N2SIMBA
+category: dry
+summary: Simulates 16S count tables from known microbial interaction networks.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.3389/fbinf.2026.1783447
+  year: 2026
+  journal: Front Bioinform
+  first_author: Baldan M
+  last_author: Di Camillo B
+  pmid: '42245284'
+  pmcid: PMC13230013
+  title: 'N2SIMBA: from Network topology to SIMulation of interactions and BActerial abundance, using microbial consumer resource
+    model'
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce N2SIMBA, a modular simulation framework for bacterial communities that takes as input weighted
+  and directed interaction networks, interpreted as known ground-truth microbial interactions, and generates realistic 16S
+  rDNA sequencing count tables as output.

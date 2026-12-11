@@ -1,0 +1,22 @@
+name: ChromCall
+category: dry
+summary: Assigns chromatin status and enrichment to predefined genomic regions.
+readouts:
+- histone-modification
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag336
+  year: 2026
+  journal: Bioinformatics
+  first_author: Wang B
+  last_author: Stead LF
+  pmid: '42178345'
+  pmcid: PMC13238738
+  title: 'ChromCall: assigning chromatin status to defined genomic regions using epigenomic profiling data'
+links: {}
+added: '2026-12-11'
+evidence: This lack of region-based annotation limits downstream comparative and integrative analyses across multiple factors
+  and datasets, prompting us to create ChromCall.

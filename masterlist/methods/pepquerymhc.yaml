@@ -1,0 +1,24 @@
+name: PepQueryMHC
+category: dry
+summary: Prioritizes tumour antigens by matching MHC peptides to translated RNA-seq reads.
+readouts:
+- rna
+- protein
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-025-03923-w
+  year: 2025
+  journal: Genome Biol
+  first_author: Choi S
+  last_author: Zhang B
+  pmid: '41437377'
+  pmcid: PMC12723928
+  title: 'PepQueryMHC: rapid and comprehensive tumor antigen prioritization from immunopeptidomics data'
+links: {}
+added: '2026-12-11'
+evidence: We introduce PepQueryMHC, an ultra-fast tool that integrates MHC-bound peptide sequences with translated RNA-seq
+  reads for efficient tumor antigen prioritization.

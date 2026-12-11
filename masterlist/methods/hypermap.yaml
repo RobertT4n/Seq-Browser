@@ -1,0 +1,22 @@
+name: HyperMap
+category: dry
+summary: Meta-learning transfer of perturbation responses to new contexts from a few seed perturbations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+perturbation:
+- crispr-interference
+reference:
+  doi: 10.64898/2026.04.23.720505
+  year: 2026
+  journal: bioRxiv
+  first_author: Dhaka B
+  last_author: Ideker T
+  title: 'HyperMap: An Efficient Framework for Transferring Perturbation Responses Across Diverse Biological Contexts'
+links: {}
+added: '2026-12-11'
+evidence: To address this challenge, we present HyperMap, a meta-learning framework that translates existing atlases to predict
+  perturbation responses in new biological contexts using a small number of perturbation "seeds." Applied to CRISPR gene knockdowns
+  in induced pluripotent stem cells, HyperMap accurately captures responses of new iPSC donors.

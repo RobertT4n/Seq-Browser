@@ -1,0 +1,25 @@
+name: scTAPE
+category: dry
+summary: Disentangled transfer learning predicting patient drug response from tumour single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bioinformatics/btag269
+  year: 2026
+  journal: Bioinformatics
+  first_author: Sun X
+  last_author: Li M
+  pmid: '42412833'
+  pmcid: PMC13341125
+  title: A disentangled transformer-based transfer learning framework to predict patient drug response from tumor single-cell
+    transcriptomics
+links: {}
+added: '2026-12-11'
+evidence: Results In this study, we propose scTAPE, a disentangled transfer learning framework to predict patient drug response
+  using tumor single-cell transcriptomics. scTAPE follows a pre-training and fine-tuning paradigm.

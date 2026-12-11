@@ -1,0 +1,19 @@
+name: SQUALL
+category: dry
+summary: Foundation model pretrained on billions of aligned histology and transcriptome spots.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.01.729028
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhang Z
+  last_author: Zeng Z
+  title: A multimodal foundation model to integrate histology with spatial molecular programs
+links: {}
+added: '2026-12-11'
+evidence: We developed SQUALL, a multimodal foundation model pretrained on histMol, comprising 1.93 billion spatially aligned
+  histology-transcriptomics spots/bins from 3,446 sections across 33 tissues and 12 platforms.

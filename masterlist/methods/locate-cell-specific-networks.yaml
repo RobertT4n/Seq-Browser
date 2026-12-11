@@ -1,0 +1,21 @@
+name: locaTE (cell-specific networks)
+category: dry
+summary: Infers cell-specific causal gene networks from dynamics and manifold geometry.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2025.101399
+  year: 2025
+  journal: Cell Syst
+  first_author: Zhang SY
+  last_author: Stumpf MPH
+  pmid: '41038163'
+  title: Learning cell-specific networks from dynamics and geometry of single cells
+links: {}
+added: '2026-12-11'
+evidence: We introduce locaTE, an information theoretic approach that leverages single-cell, dynamical information, together
+  with geometry of the cell-state manifold, to infer cell-specific, causal gene interaction networks in a manner that is agnostic
+  to the topology of the underlying biological trajectory.

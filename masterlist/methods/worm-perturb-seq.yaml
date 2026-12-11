@@ -1,0 +1,30 @@
+name: Worm Perturb-Seq
+full_name: WPS
+category: wet
+summary: Multiplexed RNA-seq of hundreds of RNAi perturbations in whole Caenorhabditis elegans.
+readouts:
+- functional-screen
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- plate-based
+species:
+- invertebrate
+perturbation:
+- rna-targeting
+reference:
+  doi: 10.1038/s41467-025-60154-0
+  year: 2025
+  journal: Nat Commun
+  first_author: Zhang H
+  last_author: Walhout AJM
+  pmid: '40404656'
+  pmcid: PMC12098853
+  title: 'Worm Perturb-Seq: massively parallel whole-animal RNAi and RNA-seq'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present 'Worm Perturb-Seq (WPS)', a method that provides high-resolution RNA-sequencing profiles for hundreds
+  of replicate perturbations at a time in living animals.

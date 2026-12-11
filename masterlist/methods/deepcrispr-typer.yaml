@@ -1,0 +1,23 @@
+name: DeepCRISPR-Typer
+category: dry
+summary: Identifies and subtypes CRISPR-Cas systems in metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1021/acssynbio.6c00398
+  year: 2026
+  journal: ACS Synth Biol
+  first_author: Wen L
+  last_author: Liao X
+  pmid: '42915617'
+  title: 'DeepCRISPR-Typer: Accurate CRISPR-Cas Identification and Subtyping in Metagenomes via Integrated Deep Learning'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present DeepCRISPR-Typer, a comprehensive computational framework integrating a large protein language
+  model (TEMC-Cas), a deep sequence feature extractor (CRISPR-RepTyper), and an adaptive targeted HMM profiling strategy.

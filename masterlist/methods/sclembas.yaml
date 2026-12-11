@@ -1,0 +1,20 @@
+name: scLEMBAS
+category: dry
+summary: Knowledge-constrained recurrent network modelling signalling activity in single cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.20.739670
+  year: 2026
+  journal: bioRxiv
+  first_author: Baghdassarian HM
+  last_author: Lauffenburger DA
+  title: 'scLEMBAS: Context-Aware Modeling of Signaling Pathway Activity at Single-Cell Resolution'
+links: {}
+added: '2026-12-11'
+evidence: Here we present scLEMBAS, a context-aware, gray-box neural network that models signaling pathway activity at single-cell
+  resolution while preserving mechanistic grounding. scLEMBAS encodes a prior-knowledge network of protein-protein interactions
+  as a recurrent neural network whose learnable edge weights correspond to signaling interaction strengths.

@@ -1,0 +1,25 @@
+name: NanoSpeech and NanoListener
+category: dry
+summary: Modification-aware Nanopore basecaller and training data strategy detecting several RNA modifications at once.
+readouts:
+- rna-modification
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1093/bib/bbaf709
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Fonzino A
+  last_author: Picardi E
+  pmid: '41603648'
+  pmcid: PMC12848937
+  title: Ab initio detection of multiple epitranscriptomic modifications from Oxford nanopore technology direct RNA sequencing
+    data
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce NanoSpeech, a modification-aware basecaller for the ab initio simultaneous detection of multiple
+  modified bases using a transformer model, and NanoListener, which implements a simulated randomers strategy for robust training
+  datasets and a new generation of ONT basecallers.

@@ -1,0 +1,23 @@
+name: PVAED
+category: dry
+summary: Prior-guided variational autoencoder with diffusion denoising.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag259
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Niu Y
+  last_author: Ma W
+  pmid: '42202286'
+  pmcid: PMC13215596
+  title: 'PVAED: prior-guided variational autoencoders with diffusion denoising for interpretable single-cell representation
+    learning'
+links: {}
+added: '2026-12-11'
+evidence: To address this limitation, we present PVAED, a dimensionality reduction framework that integrates biological prior
+  knowledge into a variational autoencoder (VAE) and further refines its latent embeddings with a diffusion-based denoising
+  module.

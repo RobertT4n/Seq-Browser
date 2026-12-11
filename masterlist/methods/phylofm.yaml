@@ -1,0 +1,21 @@
+name: PhyloFM
+category: dry
+summary: Lineage-constrained flow matching of gene program dynamics.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.29.741462
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang Z
+  last_author: Zhou P
+  title: Reconstructing lineage-constrained gene-program dynamics with PhyloFM
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce PhyloFM, a lineage-constrained flow-matching framework that maps heterogeneous lineage information
+  onto a cell-fate-anchor topology and learns a continuous velocity field together with relative cell-abundance changes on
+  a topology-regularized latent geometry.

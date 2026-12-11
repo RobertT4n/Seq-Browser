@@ -1,0 +1,25 @@
+name: scEssentials
+category: dry
+summary: Reference set and score of essential genes across cell types.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+- mouse
+reference:
+  doi: 10.1093/bib/bbaf487
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Zheng H
+  last_author: Mar JC
+  pmid: '40991328'
+  pmcid: PMC12459261
+  title: Assessing tissue-specific gene expression of essential genes from human and mouse
+links: {}
+added: '2026-12-11'
+evidence: Our study leverages information from benchmarking datasets, single-cell tissue atlases, and databases of essential
+  genes, to develop a method, scEssentials, that uses a statistical framework to investigate the robustness and specificity
+  of essential genes across multiple cell types.

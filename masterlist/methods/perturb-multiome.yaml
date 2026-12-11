@@ -1,0 +1,31 @@
+name: Perturb-multiome
+category: wet
+summary: Joint single-cell chromatin accessibility and expression profiling after CRISPR perturbation of transcription factors.
+readouts:
+- functional-screen
+- chromatin-accessibility
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- droplet-microfluidics
+- tn5
+- reverse-transcription
+species:
+- human
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1126/science.ads7951
+  year: 2025
+  journal: Science
+  first_author: Martin-Rufino JD
+  last_author: Sankaran VG
+  pmid: '40179192'
+  pmcid: PMC12168499
+  title: Transcription factor networks disproportionately enrich for heritability of blood cell phenotypes
+links: {}
+added: '2026-12-11'
+evidence: We developed a highly efficient strategy, Perturb-multiome, to simultaneously profile chromatin accessibility and
+  gene expression in single cells with CRISPR-mediated perturbation of master transcription factors (TFs).

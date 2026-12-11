@@ -1,0 +1,24 @@
+name: MTBseq-nf
+category: dry
+summary: Nextflow wrapper parallelising the MTBseq tuberculosis genomics pipeline.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.3390/microorganisms13122685
+  year: 2025
+  journal: Microorganisms
+  first_author: Sharma A
+  last_author: Conceição EC
+  pmid: '41471889'
+  pmcid: PMC12734750
+  title: 'MTBseq-nf: Enabling Scalable Tuberculosis Genomics "Big Data" Analysis Through a User-Friendly Nextflow Wrapper
+    for MTBseq Pipeline'
+links: {}
+added: '2026-12-11'
+evidence: To overcome this limitation, we developed MTBseq-nf, a Nextflow wrapper that provides parallelization for faster
+  execution speeds in addition to several other significant enhancements.

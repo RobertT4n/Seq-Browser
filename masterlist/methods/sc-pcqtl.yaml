@@ -1,0 +1,22 @@
+name: sc-pcQTL
+category: dry
+summary: Maps variants affecting local co-expression clusters with hurdle modelling.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.08.18.745314
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhang J
+  last_author: Zhou W
+  title: 'sc-pcQTL: hurdle-based co-expression modeling for multi-gene QTL mapping in single-cell RNA-seq data'
+links: {}
+added: '2026-12-11'
+evidence: 'Results: We developed sc-pcQTL, a framework that applies two-component hurdle modeling and sliding-window clustering
+  to identify local co-expression clusters, summarizes each cluster using principal components, and maps cis-pcQTLs.'

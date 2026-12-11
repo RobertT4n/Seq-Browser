@@ -1,0 +1,28 @@
+name: icCITE-seq
+full_name: intracellular cellular indexing of transcriptomes and epitopes
+category: wet
+summary: Measures surface and intracellular proteins with barcoded antibodies together with gene expression in single cells.
+readouts:
+- protein
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- oligo-capture
+- reverse-transcription
+partition_unknown: not stated in the abstract
+variant_of:
+- cite-seq
+reference:
+  doi: 10.1101/2025.01.11.632564
+  year: 2025
+  journal: bioRxiv
+  first_author: Chen KY
+  last_author: Sakaguchi S
+  title: Joint single-cell measurements of surface proteins, intracellular proteins and gene expression with icCITE-seq
+links: {}
+added: '2026-12-11'
+evidence: In this work, we describe icCITE-seq (intracellular cellular indexing of transcriptomes and epitopes), a scalable
+  method that simultaneously measures surface and intracellular protein levels alongside gene expression across thousands
+  of cells.

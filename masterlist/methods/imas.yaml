@@ -1,0 +1,24 @@
+name: IMAS
+full_name: integrative multiomic augmentation system
+category: dry
+summary: Transfers regulatory structure learned across cancers to small tumour multiome datasets.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.04.09.717444
+  year: 2026
+  journal: bioRxiv
+  first_author: Deyang W
+  last_author: Inubushi T
+  title: IMAS resolves perturbation-sensitive regulatory architectures from matched tumour multiomics
+links: {}
+added: '2026-12-11'
+evidence: Here we present IMAS, an integrative multiomic augmentation system that learns transferable regulatory structure
+  from a pan-cancer foundation of matched single-cell RNA and chromatin-accessibility profiles and adapts it to data-limited
+  target datasets.

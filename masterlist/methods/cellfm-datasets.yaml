@@ -1,0 +1,20 @@
+name: Cellfm-datasets
+category: dry
+summary: Data infrastructure converting single-cell cohorts into memory-mapped corpora for model pretraining.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.06.11.731508
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhang L
+  last_author: He Y
+  title: 'Cellfm-datasets: A Unified Data Infrastructure for Single-Cell and Spatial Transcriptomics Foundation Model Pretraining'
+links: {}
+added: '2026-12-11'
+evidence: We present Cellfm-datasets, a data infrastructure artifact that converts H5AD cohorts into a self-describing compressed
+  sparse row (CSR) memmap layout and exposes the resulting corpus through Hugging Face Dataset and IterableDataset interfaces.

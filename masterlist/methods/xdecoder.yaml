@@ -1,0 +1,24 @@
+name: xDecoder
+category: dry
+summary: Few-shot decoder predicting personal gene expression from genomic model embeddings.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s44320-026-00238-1
+  year: 2026
+  journal: Mol Syst Biol
+  first_author: Li S
+  last_author: Huang Y
+  pmid: '42521815'
+  pmcid: PMC13728230
+  title: xDecoder unlocks the potential of genomic foundation models for few-shot personal gene expression prediction
+links: {}
+added: '2026-12-11'
+evidence: We developed xDecoder, a unified decoding framework that utilizes gLMs and sequence-to-function (S2F) embeddings
+  to learn how personal genetic variation shapes gene expression from paired genome-transcriptome data.

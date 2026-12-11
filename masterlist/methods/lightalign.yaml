@@ -1,0 +1,21 @@
+name: LightAlign
+category: dry
+summary: Low-memory overlap aligner for HiFi read assembly.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- pacbio
+reference:
+  doi: 10.64898/2026.07.30.741934
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu J
+  last_author: Zhang J
+  title: 'LightAlign: a lightweight pairwise aligner for memory-constrained HiFi read assembly'
+links: {}
+added: '2026-12-11'
+evidence: ResultsTo address this issue, we developed LightAlign, a lightweight alignment tool for HiFi data that innovatively
+  uses sequence-derived fuzzy features and reduces the peak memory usage during overlap detection.

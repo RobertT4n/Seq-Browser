@@ -1,0 +1,25 @@
+name: SpecImmune
+category: dry
+summary: Genotypes HLA, KIR, immune receptor and CYP genes from long reads.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.1002/advs.202521531
+  year: 2026
+  journal: Adv Sci (Weinh)
+  first_author: Wang S
+  last_author: Li SC
+  pmid: '41669879'
+  pmcid: PMC13088316
+  title: A Scalable Framework for Comprehensive Typing of Polymorphic Immune Genes from Long-Read Data
+links: {}
+added: '2026-12-11'
+evidence: Here, we present SpecImmune, the first unified computational framework to simultaneously genotype these genes alongside
+  the intricate CYP family from long-read data.

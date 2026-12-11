@@ -1,0 +1,23 @@
+name: DAGIP
+category: dry
+summary: Optimal transport correction of preanalytical biases in cell-free DNA data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1186/s13059-025-03511-y
+  year: 2025
+  journal: Genome Biol
+  first_author: Passemiers A
+  last_author: Moreau Y
+  pmid: '40055826'
+  pmcid: PMC11887355
+  title: 'DAGIP: alleviating cell-free DNA sequencing biases with optimal transport'
+links: {}
+added: '2026-12-11'
+evidence: We present DAGIP, a novel data correction method that builds on optimal transport theory and deep learning, which
+  explicitly corrects for the effect of such preanalytical variables and can infer technical biases.

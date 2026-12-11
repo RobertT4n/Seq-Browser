@@ -1,0 +1,25 @@
+name: QoALa
+category: dry
+summary: R workflow comparing viral quasispecies diversity from long reads.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- long-read
+reference:
+  doi: 10.1371/journal.pcbi.1014208
+  year: 2026
+  journal: PLoS Comput Biol
+  first_author: Pamornchainavakul N
+  last_author: VanderWaal K
+  pmid: '42048366'
+  pmcid: PMC13123935
+  title: 'QoALa: A comprehensive workflow for viral quasispecies diversity comparison using long-read sequencing data'
+links: {}
+added: '2026-12-11'
+evidence: We introduce a refined workflow, QoALa, implemented in the longreadvqs R package.

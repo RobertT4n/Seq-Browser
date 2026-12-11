@@ -1,0 +1,25 @@
+name: RepliChrom
+category: dry
+summary: Predicts enhancer-promoter interactions from replication timing.
+readouts:
+- replication-timing
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1002/imt2.70052
+  year: 2025
+  journal: Imeta
+  first_author: Dao F
+  last_author: Lyu H
+  pmid: '40860444'
+  pmcid: PMC12371266
+  title: 'RepliChrom: Interpretable machine learning predicts cancer-associated enhancer-promoter interactions using DNA replication
+    timing'
+links: {}
+added: '2026-12-11'
+evidence: RepliChrom is an interpretable machine learning model that predicts enhancer-promoter interactions using DNA replication
+  timing across multiple cell types.

@@ -1,0 +1,27 @@
+name: GNASTy
+category: dry
+summary: Pangenome graph matching for Nanopore adaptive sampling of pneumococcal serotypes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1101/gr.279435.124
+  year: 2025
+  journal: Genome Res
+  first_author: Horsfield ST
+  last_author: Croucher NJ
+  pmid: '40037844'
+  pmcid: PMC12047183
+  title: Optimizing nanopore adaptive sampling for pneumococcal serotype surveillance in complex samples using the graph-based
+    GNASTy algorithm
+links: {}
+added: '2026-12-11'
+evidence: To maximize the sensitivity of NAS to detect novel serotypes, we developed and benchmarked a new pangenome-graph
+  algorithm, named GNASTy.

@@ -1,0 +1,23 @@
+name: LongBow
+category: dry
+summary: Infers flowcell type and basecaller settings from Nanopore quality values.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-025-59378-x
+  year: 2025
+  journal: Nat Commun
+  first_author: Mencius J
+  last_author: Feng Z
+  pmid: '40316544'
+  pmcid: PMC12048652
+  title: Restoring flowcell type and basecaller configuration from FASTQ files of nanopore sequencing data
+links: {}
+added: '2026-12-11'
+evidence: To address this issue, we present LongBow, designed to infer flowcell type and basecaller configuration directly
+  from the base quality value patterns of FASTQ files.

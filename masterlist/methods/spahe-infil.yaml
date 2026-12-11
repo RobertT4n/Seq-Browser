@@ -1,0 +1,24 @@
+name: SpaHE-Infil
+category: dry
+summary: Predicts immune and stromal infiltration from H&E using spatial transcriptomics training.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.isci.2026.115155
+  year: 2026
+  journal: iScience
+  first_author: Wang F
+  last_author: Mao Y
+  pmid: '41971992'
+  pmcid: PMC13068657
+  title: 'SpaHE-Infil: A spatial heterogeneity framework for decoding TME infiltration from H&amp;E-stained slides'
+links: {}
+added: '2026-12-11'
+evidence: We developed SpaHE-Infil, a multimodal computational framework integrating spatial transcriptomics and whole-slide
+  images to train a Random forest model, extracting morphological, textural, and density features to identify 12 core TME
+  cell types in situ , with dynamic calibration correcting immune cell proportion biases in clinical samples.

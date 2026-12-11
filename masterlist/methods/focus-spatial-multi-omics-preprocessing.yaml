@@ -1,0 +1,23 @@
+name: FOCUS (spatial multi-omics preprocessing)
+category: dry
+summary: Preprocessing, alignment and resolution-matched integration of spatial omics and imaging.
+readouts:
+- rna
+- protein
+- raman-spectrum
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.04.742705
+  year: 2026
+  journal: bioRxiv
+  first_author: Venturelli L
+  last_author: Sifrim A
+  title: 'FOCUS: end-to-end preprocessing, alignment and resolution-matched integration of spatial multi-omics data'
+links: {}
+added: '2026-12-11'
+evidence: We present FOCUS, an open-source Python package that takes raw data from spatial transcriptomics, mass spectrometry
+  imaging, Raman spectroscopy imaging and brightfield or fluorescence microscopy through modality-specific preprocessing,
+  interactive spatial alignment and resolution-matching registration to a unified MuData object, driven by a single configuration
+  file.

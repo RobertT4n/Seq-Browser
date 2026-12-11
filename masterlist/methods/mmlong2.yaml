@@ -1,0 +1,27 @@
+name: mmlong2
+category: dry
+summary: Workflow recovering genomes from complex environmental long-read metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41564-025-02062-z
+  year: 2025
+  journal: Nat Microbiol
+  first_author: Sereika M
+  last_author: Albertsen M
+  pmid: '40707831'
+  pmcid: PMC12313526
+  title: Genome-resolved long-read sequencing expands known microbial diversity across terrestrial habitats
+links: {}
+added: '2026-12-11'
+evidence: Here we performed deep, long-read Nanopore sequencing of 154 soil and sediment samples collected during the Microflora
+  Danica project, yielding genomes of 15,314 previously undescribed microbial species, recovered using our custom mmlong2
+  workflow.

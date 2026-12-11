@@ -1,0 +1,23 @@
+name: SPaCeD
+full_name: Spatial Point Process Distances
+category: dry
+summary: Pairs B cell receptor heavy and light chains from spatial sequencing using spatial point pattern distances.
+readouts:
+- immune-repertoire
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.04.19.719512
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu Y
+  last_author: Nathoo FS
+  title: SPaCeD uses spatial point process distances to pair heavy and light chains of B cell receptors from spatial BCR-seq
+links: {}
+added: '2026-12-11'
+evidence: Leveraging spatial transcriptomics, we introduce SPaCeD, a framework that infers heavy-light chain pairs by integrating
+  expression matrices with spatial distances between point patterns derived via optimal transport.

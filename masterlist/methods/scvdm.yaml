@@ -1,0 +1,21 @@
+name: scVDM
+category: dry
+summary: Latent diffusion model for conditional generation and batch correction of single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/jbhi.2025.3585960
+  year: 2026
+  journal: IEEE J Biomed Health Inform
+  first_author: Peng D
+  last_author: Zhang Y
+  pmid: '40608883'
+  title: 'scVDM: A Diffusion Model Integrated With Conditional VAE for Generative Single-Cell Tasks'
+links: {}
+added: '2026-12-11'
+evidence: Considering the highly nonlinear and complex associations between gene expressions, we developed scVDM, a latent
+  diffusion model integrated with a transformer-based conditional denoiser to learn three different generative tasks in single-cell
+  data, including conditional data generation, batch effect correction and drug perturbation prediction.

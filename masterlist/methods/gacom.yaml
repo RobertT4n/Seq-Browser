@@ -1,0 +1,20 @@
+name: GACom
+category: dry
+summary: Attention model treating cell communication as a language problem.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.03.09.642280
+  year: 2025
+  journal: bioRxiv
+  first_author: Wang H
+  last_author: Shin D
+  title: 'Decipher cell communication with attention: CLARA'
+links: {}
+added: '2026-12-11'
+evidence: Here we present a cell-cell communication inference framework, called GACom, which converts a cell communication
+  problem into a natural language process problem and infers each cell pairs communication based on the cell-transformed word
+  relationship with an altered attention mechanism named ligand-receptor attention.

@@ -1,0 +1,23 @@
+name: HVRLocator
+category: dry
+summary: Identifies 16S amplicon boundaries, hypervariable regions and primers in large datasets.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1093/gigascience/giag040
+  year: 2026
+  journal: Gigascience
+  first_author: Arboleda-Baena C
+  last_author: Jurburg SD
+  pmid: '41964929'
+  pmcid: PMC13188219
+  title: 'HVRLocator: a computationally efficient tool for identifying hypervariable regions in large 16S rRNA datasets'
+links: {}
+added: '2026-12-11'
+evidence: To address this, we present HVRLocator, a computational tool that (1) identifies the start and end positions of
+  16S rRNA amplicons, (2) determines their corresponding hypervariable regions, and (3) detects the presence of primer sequences.

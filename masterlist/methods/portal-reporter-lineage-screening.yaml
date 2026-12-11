@@ -1,0 +1,30 @@
+name: PORTAL (reporter lineage screening)
+full_name: Perturbation Output via Reporter Transcriptional Activity in Lineages
+category: wet
+summary: Pooled CRISPR screening that encodes perturbation effects in expressed reporter transcripts, with clonal or single-cell
+  readout at very large scale.
+readouts:
+- functional-screen
+- lineage
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+partition_unknown: not stated in the abstract
+species:
+- human
+perturbation:
+- crispr-interference
+reference:
+  doi: 10.64898/2026.01.16.699948
+  year: 2026
+  journal: bioRxiv
+  first_author: Tang A
+  last_author: Norman TM
+  title: 'Scaling perturbations: beyond genome-scale CRISPR screens'
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce two synergistic technologies to address these limitations.

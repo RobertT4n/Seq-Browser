@@ -1,0 +1,21 @@
+name: IC3
+full_name: Infers the Cell-Cell Communication network
+category: dry
+summary: Infers communication networks between adjacent cells and finds hotspots with error control.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.06.21.660290
+  year: 2025
+  journal: bioRxiv
+  first_author: Li D
+  last_author: Hou L
+  title: Dissecting Tissue Architecture and Function through Mapping of Cellular Communication Networks
+links: {}
+added: '2026-12-11'
+evidence: Based on the heuristic that physically adjacent cells are more likely to communicate with each other, we develop
+  a computational framework that Infers the Cell-Cell Communication network (IC3) and subsequently identifies communication
+  hotspots with rigorous error control.

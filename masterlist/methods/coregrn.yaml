@@ -1,0 +1,25 @@
+name: CoReGRN
+full_name: Contextual Refinement of Gene Regulatory Networks
+category: dry
+summary: Post-processing that reweights inferred regulatory edges using mutual information and network context.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-026-13185-w
+  year: 2026
+  journal: BMC Genomics
+  first_author: M EP
+  last_author: Kumar GS
+  pmid: '42458246'
+  pmcid: PMC13651031
+  title: 'CoReGRN: a context-aware post-processing framework for gene regulatory network inference revealing regulatory signatures
+    in HIV-Leishmaniasis'
+links: {}
+added: '2026-12-11'
+evidence: We propose CoReGRN (Contextual Refinement of Gene Regulatory Networks), a nonparametric, context-aware post-processing
+  framework that refines inferred GRNs by reweighting candidate regulatory interactions using Mutual Information based association
+  strength and local network context.

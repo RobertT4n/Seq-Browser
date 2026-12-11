@@ -1,0 +1,21 @@
+name: PathogenSurveillance
+category: dry
+summary: Nextflow pipeline for pathogen identification and population genomics.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1101/2025.10.31.685798
+  year: 2025
+  journal: bioRxiv
+  first_author: Foster ZSL
+  last_author: Grünwald NJ
+  title: '<i>PathogenSurveillance</i>  : an automated pipeline for population genomic analyses and pathogen identification'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present PathogenSurveillance, an open-source and automated Nextflow pipeline for population genomic analyses
+  of WGS data.

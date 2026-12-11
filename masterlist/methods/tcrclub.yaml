@@ -1,0 +1,24 @@
+name: TCRclub
+category: dry
+summary: Groups functionally similar T cells from paired receptor and expression data.
+readouts:
+- immune-repertoire
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s44320-024-00070-5
+  year: 2024
+  journal: Mol Syst Biol
+  first_author: Zou Y
+  last_author: Li SC
+  pmid: '39496799'
+  pmcid: PMC11612385
+  title: Identifying T-cell clubs by embracing the local harmony between TCR and gene expressions
+links: {}
+added: '2026-12-11'
+evidence: We introduce TCRclub, a novel method integrating single-cell RNA sequencing data and single-cell TCR sequencing
+  data using local harmony to identify functionally similar T cell groups, termed 'clubs'.

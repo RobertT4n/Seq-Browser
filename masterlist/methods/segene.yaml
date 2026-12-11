@@ -1,0 +1,23 @@
+name: SEgene
+category: dry
+summary: Links super-enhancers to genes by correlating peaks with expression.
+readouts:
+- histone-modification
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41540-025-00533-x
+  year: 2025
+  journal: NPJ Syst Biol Appl
+  first_author: Shinkai N
+  last_author: Kaneko S
+  pmid: '40389443'
+  pmcid: PMC12089303
+  title: SEgene identifies links between super enhancers and gene expression across cell types
+links: {}
+added: '2026-12-11'
+evidence: To address these limitations, we developed the super-enhancer to gene links (SE-to-gene Links) analysis, a platform
+  named "SEgene" which incorporates the peak-to-gene links approach-a statistical method designed to reveal correlations between
+  genes and peak regions ( https://github.com/hamamoto-lab/SEgene ).

@@ -1,0 +1,24 @@
+name: scCirclehunter
+category: dry
+summary: Detects extrachromosomal DNA from single-cell ATAC-seq and assigns it to cell populations.
+readouts:
+- chromatin-accessibility
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41421-025-00842-9
+  year: 2025
+  journal: Cell Discov
+  first_author: Jiang R
+  last_author: Huang M
+  pmid: '41360770'
+  pmcid: PMC12686523
+  title: scCirclehunter delineates ecDNA-containing cells using single-cell ATAC-seq, with a focus on glioblastoma
+links: {}
+added: '2026-12-11'
+evidence: Here, we introduce scCirclehunter, a framework designed to identify ecDNA from scATAC-seq data and assign ecDNA
+  to specific cell populations.

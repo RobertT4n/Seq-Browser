@@ -1,0 +1,23 @@
+name: DVOUG
+full_name: Dynamic variable-order unitig-level assembly graph
+category: dry
+summary: Variable-order assembly graph that lowers k in low-coverage or noisy regions.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2025.101243
+  year: 2025
+  journal: Cell Rep Methods
+  first_author: Liu Z
+  last_author: Zhang Q
+  pmid: '41371225'
+  pmcid: PMC12859490
+  title: DVOUG enables robust DNA sequence assembly and reconstruction with a dynamic, variable-order graph
+links: {}
+added: '2026-12-11'
+evidence: To address these, this work introduces a dynamic variable-order unitig-level assembly graph (DVOUG), which constructs
+  an initial precise unitig-level assembly graph using a high k-value and progressively lowers the k-value in regions with
+  low coverage or high noise.

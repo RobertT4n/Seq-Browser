@@ -1,0 +1,22 @@
+name: scGENet
+category: dry
+summary: Builds gene interaction networks from foundation model embeddings.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.07.26.740813
+  year: 2026
+  journal: bioRxiv
+  first_author: Yin J
+  last_author: Fremeau RT
+  title: Interpretable gene networks from single-cell foundation models reveal conserved neurogenic dysfunction in Parkinson’s
+    disease
+links: {}
+added: '2026-12-11'
+evidence: Here we present scGENet, a computational framework that constructs context-specific gene interaction networks from
+  foundation model-derived gene embeddings.

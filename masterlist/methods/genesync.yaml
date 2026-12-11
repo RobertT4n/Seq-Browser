@@ -1,0 +1,21 @@
+name: geneSync
+category: dry
+summary: R package harmonising gene symbols before data integration.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.04.722831
+  year: 2026
+  journal: bioRxiv
+  first_author: Feng Z
+  last_author: Li T
+  title: 'geneSync: Gene Symbol Harmonization for Large-scale RNA-seq Data Integration'
+links: {}
+added: '2026-12-11'
+evidence: Here, we present geneSync, an R package that performs gene symbol harmonization as a quality-control (QC) step prior
+  to data integration. geneSync uses a hierarchical matching strategy, prioritizing exact matches to authoritative gene symbols,
+  then exact matches to National Center for Biotechnology Information (NCBI) gene symbols, and finally synonym-based fallback.

@@ -1,0 +1,23 @@
+name: EpitopeGen
+category: dry
+summary: Generates candidate epitopes from TCR sequences to group T cells by predicted specificity.
+readouts:
+- immune-repertoire
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.isci.2026.116505
+  year: 2026
+  journal: iScience
+  first_author: Ma M
+  last_author: Ding J
+  pmid: '42491743'
+  pmcid: PMC13378025
+  title: Computational identification of antigen-specific T cell groups through generative epitope modeling
+links: {}
+added: '2026-12-11'
+evidence: We introduce EpitopeGen, a transformer-based model that generates candidate epitope sequences from TCR sequences,
+  enabling population-level identification of T cell groups with shared predicted antigen specificity.

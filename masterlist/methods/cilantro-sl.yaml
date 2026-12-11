@@ -1,0 +1,21 @@
+name: CILANTRO-SL
+category: dry
+summary: Predicts synthetic lethal gene pairs with calibrated uncertainty using foundation models.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.02.25.708096
+  year: 2026
+  journal: bioRxiv
+  first_author: Hua K
+  last_author: Ma J
+  title: Uncertainty-aware synthetic lethality prediction with pretrained foundation models
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce CO_SCPLOWILANTROC_SCPLOWO_SCPCAP-C_SCPCAPO_SCPLOWSLC_SCPLOW, a two-stage, graph-free framework
+  that leverages pretrained biological foundation models to predict SL pairs with calibrated uncertainty.

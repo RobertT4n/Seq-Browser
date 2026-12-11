@@ -1,0 +1,26 @@
+name: SecAct
+full_name: Secreted Activity
+category: dry
+summary: Infers signalling activity of secreted proteins from transcriptomes.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/s41592-026-03172-0
+  year: 2026
+  journal: Nat Methods
+  first_author: Ru B
+  last_author: Jiang P
+  pmid: '42533123'
+  pmcid: PMC13452430
+  title: Inference of secreted protein signaling activities in intercellular communication
+links: {}
+added: '2026-12-11'
+evidence: Here we introduce SecAct (Secreted Activity, https://secact.ccr.cancer.gov ), a computational framework that infers
+  the signaling activities of 1,170 human secreted proteins from spatial, single-cell and bulk transcriptomic data.

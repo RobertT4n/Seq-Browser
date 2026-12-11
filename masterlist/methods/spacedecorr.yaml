@@ -1,0 +1,20 @@
+name: SpaceDecorr
+category: dry
+summary: Removes technical and spatial autocorrelation effects from spatial expression before graph analysis.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.07.23.666450
+  year: 2025
+  journal: bioRxiv
+  first_author: Vasconcelos AG
+  last_author: Shojaie A
+  title: Accounting for Spatial Correlation in Graphical Analysis of Spatial Transcriptomics Data
+links: {}
+added: '2026-12-11'
+evidence: To address this, we propose SpaceDecorr, a method that adjusts gene expression for technical artifacts and spatial
+  dependencies by modeling each gene independently using a Negative Binomial Generalized Additive Model (NB-GAM) with spatial
+  splines.
