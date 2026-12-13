@@ -1,0 +1,27 @@
+name: SPARP-seq
+full_name: single-molecule poly(A)-informed ribosome profiling
+category: wet
+summary: Ribosome profiling that reads the poly(A) tail length of mRNAs associated with monosomes and polysomes; an Active-SPARP
+  variant resolves tails on actively elongating ribosomes.
+readouts:
+- translation
+- rna
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1038/s41594-026-01944-y
+  year: 2026
+  journal: Nat Struct Mol Biol
+  first_author: Shu Y
+  last_author: Zhai J
+  pmid: '43149749'
+  title: SPARP-seq reveals poly(A) tail length as a signature of ribosome engagement
+links: {}
+added: '2026-12-12'
+evidence: Here, by developing single-molecule poly(A)-informed ribosome profiling (SPARP-seq), we show that poly(A) tail length
+  varies with ribosome association and translational state in HEK293T cells.
