@@ -1,0 +1,21 @@
+name: pertscan
+category: dry
+summary: Tests each perturbation in its own discriminative gene space to detect transcriptomic effects in CRISPR screens.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.09.772780
+  year: 2026
+  journal: bioRxiv
+  first_author: Hugi F
+  last_author: Tanna T
+  title: Perturbation-specific gene prioritization improves effect detection and representation learning for heterogeneous
+    CRISPR screens
+links: {}
+added: '2026-12-14'
+evidence: We develop pertscan, a statistical procedure that detects perturbations with transcriptomic effects by operating
+  in each perturbation's most discriminative gene space instead of a shared feature space.

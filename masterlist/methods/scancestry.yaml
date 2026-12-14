@@ -1,0 +1,23 @@
+name: scAncestry
+category: dry
+summary: Infers genetic ancestry and admixture directly from single-cell sequencing reads.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.08.772156
+  year: 2026
+  journal: bioRxiv
+  first_author: Neavin DR
+  last_author: Powell J
+  title: Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations
+links: {}
+added: '2026-12-14'
+evidence: To address this, we developed scAncestry, which infers genetic ancestry and admixture directly from single-cell
+  sequencing data, recovers 18-fold more high-confidence variants than existing approaches, and achieves genotype accuracy
+  of 98.7% (R2=0.99 concordance with whole-genome sequencing).

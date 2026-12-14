@@ -1,0 +1,23 @@
+name: ACVirus
+category: dry
+summary: Whole-proteome coverage and homology networks for traceable viral lineage assignment and novel taxon discovery.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.11.28.769837
+  year: 2026
+  journal: bioRxiv
+  first_author: Xia H
+  last_author: Jiang J
+  title: Whole-proteome coverage-weighted homology networks enable traceable viral lineage assignment and candidate novel
+    taxa discovery
+links: {}
+added: '2026-12-14'
+evidence: We present ACVirus, a framework that aggregates protein-homology alignments across all predicted proteins of a query
+  genome into a whole-proteome coverage (WPC) metric, normalized by total query protein length so that coding regions without
+  reference matches contribute to genome-wide relatedness.

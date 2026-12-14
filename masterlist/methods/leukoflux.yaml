@@ -1,0 +1,21 @@
+name: LeukoFlux
+category: dry
+summary: Zero-shot transcriptional perturbation modelling for drug sensitivity and CAR-T priming in acute myeloid leukaemia.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.09.772087
+  year: 2026
+  journal: bioRxiv
+  first_author: Bayindir Y
+  last_author: Bayindir Y
+  title: 'LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML'
+links: {}
+added: '2026-12-14'
+evidence: We present LeukoFlux, a zero-shot computational framework built on the autoregressive transcriptional foundation
+  model CellGemma-E4B and a log(1 + CP10K)-calibrated continuous expression decoder.

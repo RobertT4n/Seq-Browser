@@ -1,0 +1,22 @@
+name: RescueNet
+category: dry
+summary: Single-cell framework for disease modelling and drug repurposing that keeps only gene weights consistent with observed
+  disease changes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.04.771423
+  year: 2026
+  journal: bioRxiv
+  first_author: Li Z
+  last_author: Huang Y
+  title: 'RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing'
+links: {}
+added: '2026-12-14'
+evidence: 'We present RescueNet, a four-stage framework built on forward consistency: a gene''s weight is retained only when
+  its sign agrees with how that gene''s expression actually changes with disease.'

@@ -1,0 +1,21 @@
+name: CNATrace
+category: dry
+summary: Extracts copy-number profiles from existing sequencing data as routine karyotype quality control of cell lines.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- mouse
+reference:
+  doi: 10.64898/2026.12.01.770423
+  year: 2026
+  journal: bioRxiv
+  first_author: Huang H
+  last_author: Kang W
+  title: CNATrace uncovers hidden karyotypic confounders in cell lines
+links: {}
+added: '2026-12-14'
+evidence: Here we present CNATrace, a unified tool that extracts this signal from existing DNA sequencing data, enabling cost-free
+  routine CNA quality control.

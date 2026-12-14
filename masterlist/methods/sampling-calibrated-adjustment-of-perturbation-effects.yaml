@@ -1,0 +1,21 @@
+name: Sampling-Calibrated Adjustment of Perturbation Effects
+category: dry
+summary: Corrects perturbation effect sizes for the number of cells measured so that Perturb-seq datasets can be harmonised.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.30.769898
+  year: 2026
+  journal: bioRxiv
+  first_author: Csendes G
+  last_author: Szalai B
+  title: Sampling-Calibrated Adjustment of Perturbation Effects harmonizes Perturb-Seq datasets and improves Virtual Cell
+    models
+links: {}
+added: '2026-12-14'
+evidence: To address this bias, we developed Sampling-Calibrated Adjustment of Perturbation Effects (SCAPE), a normalization
+  method that calibrates perturbation-response magnitudes against the effect expected from sampling alone.

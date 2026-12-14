@@ -1,0 +1,28 @@
+name: microDBiT-FFPE
+category: wet
+summary: Deterministic microfluidic barcoding of host and bacterial RNA in the same FFPE section using cell-wall permeabilisation,
+  in situ polyadenylation and rRNA depletion.
+readouts:
+- rna
+- spatial-position
+- microbial-composition
+resolution:
+- spatial-barcoded
+scope: genome-wide
+chemistry:
+- spatial-barcode-array
+- microfluidic-chip
+species:
+- mouse
+reference:
+  doi: 10.64898/2026.12.03.771104
+  year: 2026
+  journal: bioRxiv
+  first_author: He S
+  last_author: Liu Y
+  title: Spatially resolved host and microbial RNA profiling in FFPE tissues
+links: {}
+added: '2026-12-14'
+evidence: Here, we developed microDBiT-FFPE, a deterministic microfluidic barcoding workflow that combines bacterial cell-wall
+  permeabilization, in situ RNA polyadenylation, oligo(dT)- and random-primed capture, and rRNA depletion to profile host
+  and microbial RNAs within the same FFPE section.

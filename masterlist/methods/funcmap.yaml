@@ -1,0 +1,23 @@
+name: FuncMap
+category: dry
+summary: Context-aware tabular transformer that predicts functional effects of genetic perturbations in T cells across assay
+  settings.
+readouts:
+- functional-screen
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.02.770971
+  year: 2026
+  journal: bioRxiv
+  first_author: Mao Y
+  last_author: Zou J
+  title: Predicting T Cell Function Beyond the Transcriptome
+links: {}
+added: '2026-12-14'
+evidence: We developed AI agents to construct TFuncDB, a comprehensive atlas of 1,237,673 gene-level measurements spanning
+  181 assays curated from 38 publications.

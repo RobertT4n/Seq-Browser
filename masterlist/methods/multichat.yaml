@@ -1,0 +1,22 @@
+name: MultiChat
+category: dry
+summary: Self-supervised inference of spatially resolved intercellular and intracellular signalling from multiomics data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41556-026-02127-z
+  year: 2026
+  journal: Nat Cell Biol
+  first_author: Zhen C
+  last_author: Zhang L
+  pmid: '43113792'
+  title: MultiChat infers spatially resolved cell-cell communication from multiomics data
+links: {}
+added: '2026-12-14'
+evidence: Here we present MultiChat, a self-supervised framework that dissects spatially resolved intercellular and intracellular
+  signalling networks from multiomics data by combining heterogeneous graph modelling of multimodal molecular features, attention-based
+  signalling scoring and transcriptional regulatory potential.

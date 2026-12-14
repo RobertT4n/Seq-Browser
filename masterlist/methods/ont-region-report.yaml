@@ -1,0 +1,22 @@
+name: ont-region-report
+category: dry
+summary: Gene-centred regional report of nanopore coverage, haplotype and modified-base evidence with auditable counts.
+readouts:
+- dna-methylation
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.12.09.772603
+  year: 2026
+  journal: bioRxiv
+  first_author: LOPES EN
+  last_author: Gai X
+  title: 'ont-region-report: an auditable gene centered regional evidence report for Oxford Nanopore sequencing'
+links: {}
+added: '2026-12-14'
+evidence: We developed ont-region-report to integrate read coverage and haplotype context with site modified base evidence,
+  allowing users to examine both the distribution of DNA modification across a genomic region of interest and the observational
+  support underlying that pattern.

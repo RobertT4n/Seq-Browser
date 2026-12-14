@@ -1,0 +1,21 @@
+name: KiPERT
+full_name: Knowledge-informed Perturbation Effect Regression and Transfer
+category: dry
+summary: Kernel regression that predicts unseen single and double perturbation responses and transfers them across cell lines.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.19.767987
+  year: 2026
+  journal: bioRxiv
+  first_author: Liang Q
+  last_author: Lyu QR
+  title: KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell
+    lines
+links: {}
+added: '2026-12-14'
+evidence: Here we present KiPERT (Knowledge-informed Perturbation Effect Regression and Transfer), which combines biological
+  similarity kernels with kernel regression to predict mean expression changes for unseen single-and double-gene perturbations.

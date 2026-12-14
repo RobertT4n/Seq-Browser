@@ -1,0 +1,20 @@
+name: gl1-seq
+category: dry
+summary: Content-addressed versioning of biological sequences that lets alignment and variant calling reuse earlier results
+  exactly.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.11.30.770141
+  year: 2026
+  journal: bioRxiv
+  first_author: Fedorov M
+  last_author: Fedorov M
+  title: Verifiable versioning of biological sequences enables exact incremental reanalysis
+links: {}
+added: '2026-12-14'
+evidence: We present gl1-seq, which identifies each sequence version by its content and records each update as a certificate
+  that anyone can check against the two versions' identifiers without holding the sequences.

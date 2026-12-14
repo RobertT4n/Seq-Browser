@@ -1,0 +1,21 @@
+name: FusePert
+category: dry
+summary: Multi-graph transformer that predicts transcriptional perturbation responses from expression, gene descriptions and
+  prior knowledge graphs.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.13.773655
+  year: 2026
+  journal: bioRxiv
+  first_author: Dong K
+  last_author: Zhang S
+  title: FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression
+    profiles
+links: {}
+added: '2026-12-14'
+evidence: Here we present FusePert, a neural network framework that models each gene in both roles by jointly integrating
+  expression profiles, language-model embeddings of gene descriptions and multiple prior knowledge graphs.

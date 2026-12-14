@@ -1,0 +1,21 @@
+name: CreatiPhage-1.6
+category: dry
+summary: Autoregressive DNA language model pretrained on bacteriophage genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.11.30.769980
+  year: 2026
+  journal: bioRxiv
+  first_author: Ding H
+  last_author: Qiu T
+  title: 'CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages'
+links: {}
+added: '2026-12-14'
+evidence: We present CreatiPhage-1.6, a 299.06M-parameter autoregressive DNA language model for bacteriophages pretrained
+  exclusively on 918,726 viral records spanning 39.90 billion bases.

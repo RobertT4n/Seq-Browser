@@ -1,0 +1,21 @@
+name: MAISE
+full_name: Multi-section Alignment-aware Inference of Spatial Effects
+category: dry
+summary: Carries section alignment error into spatially resolved differential expression across tissue sections.
+readouts:
+- rna
+- spatial-position
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.09.772618
+  year: 2026
+  journal: bioRxiv
+  first_author: Zhao Q
+  last_author: Zhang Q
+  title: Alignment-aware spatial inference of differential expression across tissue sections with MAISE
+links: {}
+added: '2026-12-14'
+evidence: Here we present MAISE (Multi-section Alignment-aware Inference of Spatial Effects), a two-stage method that treats
+  alignment error as Berkson measurement error and carries it into spatially resolved differential expression analysis.

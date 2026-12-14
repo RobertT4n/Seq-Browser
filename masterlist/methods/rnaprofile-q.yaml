@@ -1,0 +1,22 @@
+name: RNAProfile-Q
+category: dry
+summary: RNA foundation model that predicts protein binding, structure, modification, processing and translation at nucleotide
+  resolution.
+readouts:
+- rna
+- rna-protein-interaction
+- rna-modification
+resolution:
+- single-molecule
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.09.772736
+  year: 2026
+  journal: bioRxiv
+  first_author: Ding K
+  last_author: Wen J
+  title: 'RNAProfile-Q: an RNA foundation model for post-transcriptional regulation'
+links: {}
+added: '2026-12-14'
+evidence: Here we present RNAProfile-Q, an RNA foundation model in which a shared encoder reads the RNA sequence and each
+  experiment is a composable query of biological and assay-specific factors that conditions only the decoders.

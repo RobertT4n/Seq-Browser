@@ -1,0 +1,22 @@
+name: TCR Occurrence Score
+category: dry
+summary: Covariate built from HLA type that removes HLA confounding in TCR repertoire-wide association studies.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.01.770426
+  year: 2026
+  journal: bioRxiv
+  first_author: Nishino T
+  last_author: Ishigaki K
+  title: 'A statistical framework for case-control T-cell receptor repertoire-wide association studies in HLA-related diseases:
+    conditioning on HLA effects via TCR Occurrence Score'
+links: {}
+added: '2026-12-14'
+evidence: To efficiently address this confounding, we introduce the TCR Occurrence Score (TOS), an integrative metric designed
+  to represent the propensity of each clonotype to occur based on an individual's HLA profile.

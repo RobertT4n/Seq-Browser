@@ -1,0 +1,23 @@
+name: iDLC
+category: dry
+summary: Geometry-aware batch correction that disentangles biological and technical components with optimal-transport-regularised
+  alignment.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.282012.126
+  year: 2026
+  journal: Genome Res
+  first_author: Jiang C
+  last_author: Tao S
+  pmid: '43126669'
+  title: Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport
+links: {}
+added: '2026-12-14'
+evidence: Here, we present iDLC, a geometry-aware deep learning framework that performs dual-level correction through explicit
+  feature disentanglement and optimal transport-regularized adversarial alignment. iDLC separates biological and technical
+  components within a structured latent space, then leverages high-confidence mutual nearest neighbor pairs to guide geometrically
+  constrained distribution alignmen

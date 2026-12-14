@@ -1,0 +1,22 @@
+name: VibReport
+category: dry
+summary: Turns Vibrio cholerae genome analysis into surveillance report cards for different audiences.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.64898/2026.12.07.26369863
+  year: 2026
+  journal: medRxiv
+  first_author: Naughton EP
+  last_author: Dorman MJ
+  title: Automated genomic surveillance report cards to enable pathogen control and elimination exemplified by cholera
+links: {}
+added: '2026-12-14'
+evidence: Here, we use cholera as the exemplar for genomic reporting in support of pathogen elimination by presenting VibReport,
+  an open-source application that converts the output of a routine analysis in the Pathogenwatch platform, into four genomic
+  surveillance report cards, tailored to distinct audiences, from one-page Executive Summaries to exhaustive reports.

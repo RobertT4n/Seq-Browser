@@ -1,0 +1,25 @@
+name: catomatic
+category: dry
+summary: Automated binomial-test method that builds catalogues of resistance-associated variants from Mycobacterium tuberculosis
+  genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1016/j.lanmic.2026.101585
+  year: 2026
+  journal: Lancet Microbe
+  first_author: Adlard D
+  last_author: Fowler PW
+  pmid: '43126176'
+  title: 'Catalogues of resistance-associated genetic variants for Mycobacterium tuberculosis surveillance: an automated computational
+    framework'
+links: {}
+added: '2026-12-14'
+evidence: Methods We developed an automated method, catomatic, that uses a binomial test to associate informative isolates
+  with resistance or susceptibility and built a catalogue (catomatic-1) for 15 antibiotics from 39 349 quality-controlled
+  samples used to construct the first edition of the WHO catalogue (WHOv1).
