@@ -1,0 +1,31 @@
+name: FMDV-ONTAPS
+full_name: Oxford Nanopore Technologies Amplicon P1 Sequencing
+category: wet
+summary: RT-PCR amplification of the foot-and-mouth disease virus P1 region followed by nanopore sequencing to give serotype
+  and subtype from clinical samples.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.3390/v18040418
+  year: 2026
+  journal: Viruses
+  first_author: Yeo S
+  last_author: Babiuk S
+  pmid: '42043207'
+  pmcid: PMC13120243
+  title: 'Rapid Sequence Identification of Foot-and-Mouth Disease Virus Utilizing FMDV-ONTAPS: The Oxford Nanopore Technologies
+    Amplicon P1 Sequencing Protocol'
+links: {}
+added: '2026-12-15'
+evidence: 'In this study, we developed FMDV-ONTAPS: an Oxford Nanopore Technologies Amplicon P1 Sequencing protocol involving
+  reverse transcription-PCR to amplify P1 of the FMDV genome, and Nanopore sequencing of the amplicons.'
