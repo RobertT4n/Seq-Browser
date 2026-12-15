@@ -1,0 +1,30 @@
+name: SAM-seq
+full_name: Simultaneous Accessibility and DNA Methylation Sequencing
+category: wet
+summary: Nanopore sequencing of nuclei footprinted with an m6A methyltransferase reads accessibility and endogenous cytosine
+  methylation together in plant genomes.
+readouts:
+- chromatin-accessibility
+- dna-methylation
+- dna-5mc
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+species:
+- plant
+platform:
+- nanopore
+reference:
+  doi: 10.1093/nar/gkae306
+  year: 2024
+  journal: Nucleic Acids Res
+  first_author: Leduque B
+  last_author: Quadrana L
+  pmid: '38676941'
+  pmcid: PMC11194078
+  title: Simultaneous profiling of chromatin accessibility and DNA methylation in complete plant genomes using long-read sequencing
+links: {}
+added: '2026-12-15'
+evidence: Here, we performed Simultaneous Accessibility and DNA Methylation Sequencing (SAM-seq) of purified plant nuclei.

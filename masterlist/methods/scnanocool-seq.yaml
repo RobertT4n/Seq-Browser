@@ -1,0 +1,28 @@
+name: scNanoCOOL-seq
+category: wet
+summary: Long-read single-cell sequencing profiles chromatin state and DNA methylation together with genome features in individual
+  cells.
+readouts:
+- chromatin-accessibility
+- dna-methylation
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+partition_unknown: not stated in the abstract
+chemistry:
+- long-read-sequencing
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41422-023-00873-5
+  year: 2023
+  journal: Cell Res
+  first_author: Lin J
+  last_author: Tang F
+  pmid: '37700167'
+  pmcid: PMC10624858
+  title: 'scNanoCOOL-seq: a long-read single-cell sequencing method for multi-omics profiling within individual cells'
+links: {}
+added: '2026-12-15'
+evidence: 'Title: scNanoCOOL-seq: a long-read single-cell sequencing method for multi-omics profiling within individual cells'

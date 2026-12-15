@@ -1,0 +1,31 @@
+name: targeted Fiber-seq
+full_name: Targeted single-molecule chromatin fiber sequencing
+category: wet
+summary: Fiber-seq with targeted enrichment of loci over 100 kb profiles genetic variants and chromatin accessibility on the
+  same long molecules.
+readouts:
+- chromatin-accessibility
+- genome-sequence
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+platform:
+- pacbio
+variant_of:
+- fiber-seq
+reference:
+  doi: 10.1101/gr.279747.124
+  year: 2024
+  journal: Genome Res
+  first_author: Bohaczuk SC
+  last_author: Stergachis AB
+  pmid: '39653420'
+  pmcid: PMC11694741
+  title: Resolving the chromatin impact of mosaic variants with targeted Fiber-seq
+links: {}
+added: '2026-12-15'
+evidence: Targeted Fiber-seq reveals that pathogenic expansions of the DMPK CTG repeat that underlie Myotonic Dystrophy 1
+  are characterized by somatic instability and disruption of multiple nearby regulatory elements, both of which are repeat
+  length-dependent.
