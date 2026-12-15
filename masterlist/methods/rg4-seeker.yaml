@@ -1,0 +1,22 @@
+name: rG4-seeker
+category: dry
+summary: Bioinformatics pipeline with tailored noise models that calls RNA G-quadruplex sites from rG4-seq data without relying
+  on replicates.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1080/15476286.2020.1740470
+  year: 2020
+  journal: RNA Biol
+  first_author: Chow EY
+  last_author: Chan TF
+  pmid: '32338139'
+  pmcid: PMC7577744
+  title: rG4-seeker enables high-confidence identification of novel and non-canonical rG4 motifs from rG4-seq experiments
+links: {}
+added: '2026-12-15'
+evidence: We applied these findings to develop a novel bioinformatics pipeline named rG4-seeker, which uses tailored noise
+  models to autonomously assess and optimize rG4 detections in a replicate-independent manner.
