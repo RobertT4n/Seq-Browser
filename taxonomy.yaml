@@ -15,6 +15,7 @@ domains:             # top-level grouping, in display order (Family graph bands,
 readouts:            # WHAT molecular quantity the assay measures -> its domain. Order within a domain = graph lane order.
   # If none of these describes the measurement, do not force the nearest one: flag it (MISSING_TAG) for the curator.
   3d-genome: epigenome                  # chromatin contacts / conformation (3C, Hi-C, SPRITE, GAM)
+  3d-genome-multiway: epigenome         # sub-filter of 3d-genome: tag only when the method reports co-occurrence of 3 or more loci from one physical unit (molecule, complex, droplet or section) as an output (SPRITE, AMBER, GAM, ChIA-Drop, Pore-C, Tri-C); pairwise Hi-C/Micro-C/ChIA-PET stay 3d-genome only
   chromatin-accessibility: epigenome    # open vs closed chromatin, nucleosome positioning (ATAC, DNase, MNase, NOMe GpC)
   histone-modification: epigenome       # histone marks (ChIP / CUT&Tag on histone marks)
   protein-dna-binding: epigenome        # TF / chromatin-protein occupancy on DNA (ChIP, CUT&RUN, DamID)
