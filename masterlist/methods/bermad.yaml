@@ -1,0 +1,21 @@
+name: BERMAD
+category: dry
+summary: Batch-effect removal for scRNA-seq with a multi-layer adaptation autoencoder.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae127
+  year: 2024
+  journal: Bioinformatics
+  first_author: Zhan X
+  last_author: Zhang H
+  title: 'BERMAD: batch effect removal for single-cell RNA-seq data using a multi-layer adaptation autoencoder with dual-channel
+    framework'
+links: {}
+added: '2026-12-16'
+evidence: Results In this article, we propose a novel multi-layer adaptation autoencoder with dual-channel framework to address
+  the under-correction and over-correction problems in batch effect removal, which is called BERMAD and can achieve better
+  results of scRNA-seq data integration and joint analysis.

@@ -1,0 +1,19 @@
+name: ATACAmp
+category: dry
+summary: Detects ecDNA and homogeneously staining regions from bulk and single-cell ATAC-seq.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-023-09792-6
+  year: 2023
+  journal: BMC Genomics
+  first_author: Cheng H
+  last_author: Cai H
+  title: 'ATACAmp: a tool for detecting ecDNA/HSRs from bulk and single-cell ATAC-seq data'
+links: {}
+added: '2026-12-16'
+evidence: Results In the present study, an algorithm called “ATACAmp” that can identify ecDNA/HSRs in tumor genomes using
+  ATAC-seq data has been described.

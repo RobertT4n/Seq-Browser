@@ -1,0 +1,25 @@
+name: ChEC-seq2
+full_name: Chromatin endogenous cleavage sequencing 2
+category: wet
+summary: Simplified ChEC-seq with MNase-tagged transcription factors and minimal digestion plus the DoubleChEC pipeline that
+  removes non-specific cleavage.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- mnase
+species:
+- microbe
+reference:
+  doi: 10.1093/nargab/lqae012
+  year: 2024
+  journal: NAR Genomics and Bioinformatics
+  first_author: VanBelzen J
+  last_author: Brickner JH
+  title: 'ChEC-seq2: an improved chromatin endogenous cleavage sequencing method and bioinformatic analysis pipeline for mapping
+    in vivo protein–DNA interactions'
+links: {}
+added: '2026-12-16'
+evidence: ChEC-seq2 cleavage patterns were highly reproducible between replicates and with published ChEC-seq data.

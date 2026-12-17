@@ -1,0 +1,19 @@
+name: VODKA2
+category: dry
+summary: Detects non-standard viral genomes from large RNA-seq data sets.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1261/rna.079747.123
+  year: 2023
+  journal: RNA
+  first_author: Achouri E
+  last_author: López CB
+  title: 'VODKA2: a fast and accurate method to detect non-standard viral genomes from large RNA-seq data sets'
+links: {}
+added: '2026-12-16'
+evidence: Here, we present our data analysis pipeline, Viral Opensource DVG Key Algorithm 2 (VODKA2), that is optimized to
+  run on a parallel computing environment for fast and accurate detection of nsVGs from large data sets.

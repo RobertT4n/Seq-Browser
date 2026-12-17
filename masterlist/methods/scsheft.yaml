@@ -1,0 +1,19 @@
+name: scSHEFT
+category: dry
+summary: Label transfer from scRNA-seq to scATAC-seq through dual alignment.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.280410.125
+  year: 2026
+  journal: Genome Research
+  first_author: Huang Z
+  last_author: Li M
+  title: scSHEFT enables multiomics label transfer from scRNA-seq to scATAC-seq through dual alignment
+links: {}
+added: '2026-12-16'
+evidence: In this study, we propose a new label transfer tool scSHEFT, which simultaneously considers gene expression count
+  data, peak count data, and Gene Activity Scores as inputs to bridge the gap of heterogeneous features.
