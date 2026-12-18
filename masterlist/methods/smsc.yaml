@@ -1,0 +1,20 @@
+name: SMSC
+category: dry
+summary: Performs spectral clustering on single-cell RNA-seq data using self-weighted multiple kernel learning to jointly
+  infer similarities and cluster labels.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaa216
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Qi R
+  last_author: Zou Q
+  pmid: '33003206'
+  title: A spectral clustering with self-weighted multiple kernel learning method for single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: To this end, we propose to automatically learn similarity information from data.

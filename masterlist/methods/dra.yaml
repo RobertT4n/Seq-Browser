@@ -1,0 +1,23 @@
+name: DRA
+category: dry
+summary: Performs dimensionality reduction on sparse single-cell RNA-seq data using a deep adversarial variational autoencoder.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-020-3401-5
+  year: 2020
+  journal: BMC Bioinformatics
+  first_author: Lin E
+  last_author: Kannan S
+  pmid: '32085701'
+  pmcid: PMC7035735
+  title: A deep adversarial variational autoencoder model for dimensionality reduction in single-cell RNA sequencing analysis
+links: {}
+added: '2026-12-18'
+evidence: However, the scRNA-seq data are challenging for traditional methods due to their high dimensional measurements as
+  well as an abundance of dropout events (that is, zero expression measurements).ResultsTo overcome these difficulties, we
+  propose DR-A (Dimensionality Reduction with Adversarial variational autoencoder), a data-driven approach to fulfill the
+  task of dimensionality reduction.

@@ -1,0 +1,23 @@
+name: recall
+category: dry
+summary: Calibrates single-cell RNA-seq clustering using artificial variables to prevent over-clustering and control downstream
+  differential expression bias.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ajhg.2025.02.014
+  year: 2025
+  journal: Am J Hum Genet
+  first_author: DenAdel A
+  last_author: Crawford L
+  pmid: '40081375'
+  pmcid: PMC12081238
+  title: Artificial variables help to avoid over-clustering in single-cell RNA sequencing
+links: {}
+added: '2026-12-18'
+evidence: In this work, we present "recall" (calibrated clustering with artificial variables), a method for protecting against
+  over-clustering by controlling for the impact of reusing the same data twice when performing differential expression analysis,
+  commonly known as "double dipping." Importantly, our approach can be applied to a wide range of clustering algorithms.

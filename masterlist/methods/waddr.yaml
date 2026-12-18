@@ -1,0 +1,24 @@
+name: waddR
+category: dry
+summary: Detects and decomposes complex differences in single-cell RNA-seq gene expression distributions between conditions
+  using a fast 2-Wasserstein distance test.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab226
+  year: 2021
+  journal: Bioinformatics
+  first_author: Schefzik R
+  last_author: Goncalves A
+  pmid: '33792651'
+  pmcid: PMC8504634
+  title: Fast identification of differential distributions in single-cell RNA-sequencing data with waddR
+links: {}
+added: '2026-12-18'
+evidence: Finally, we derive mathematical generalizations that allow our method to be used in a broad range of disciplines
+  other than scRNA-seq or bioinformatics.Availability and implementationOur methods are implemented in the R/Bioconductor
+  package waddR, which is freely available at https://github.com/goncalves-lab/waddR, along with documentation and examples.Supplementary
+  informationSupplementary data a

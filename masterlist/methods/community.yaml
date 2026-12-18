@@ -1,0 +1,21 @@
+name: community
+category: dry
+summary: Assesses differential cell-cell communication in large case-control scRNA-seq cohorts across cell composition and
+  ligand-receptor expression changes.
+readouts:
+- rna
+- receptor-ligand
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.03.01.582941
+  year: 2024
+  journal: bioRxiv
+  first_author: Solovey M
+  last_author: Colomé-Tatché M
+  title: Community assesses differential cell communication using large multi-sample case-control scRNAseq datasets
+links: {}
+added: '2026-12-18'
+evidence: Here we present community , an R-based tool that is designed to perform differential communication analysis using
+  scRNAseq between large cohorts of cases and controls.

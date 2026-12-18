@@ -1,0 +1,22 @@
+name: scziDesk
+category: dry
+summary: Performs deep soft K-means clustering with self-training and dimensionality reduction to identify cell subpopulations
+  in sparse single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqaa039
+  year: 2020
+  journal: NAR Genom Bioinform
+  first_author: Chen L
+  last_author: Deng M
+  pmid: '33575592'
+  pmcid: PMC7671315
+  title: Deep soft K -means clustering with self-training for single-cell RNA sequence data
+links: {}
+added: '2026-12-18'
+evidence: Our method, called 'scziDesk', alternately performs data compression, data reconstruction and soft clustering iteratively,
+  and the results exhibit excellent compatibility and robustness in both simulated and real data.

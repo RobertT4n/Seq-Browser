@@ -1,0 +1,21 @@
+name: GraphSCI
+category: dry
+summary: Imputes dropout events in single-cell RNA-seq data by combining graph convolutional networks with autoencoders.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2021.102393
+  year: 2021
+  journal: iScience
+  first_author: Rao J
+  last_author: Yang Y
+  pmid: '33997678'
+  pmcid: PMC8091052
+  title: Imputing single-cell RNA-seq data by combining graph convolution and autoencoder neural networks
+links: {}
+added: '2026-12-18'
+evidence: In this study, we have developed an imputation method (GraphSCI) to impute the dropout events in scRNA-seq data
+  based on the graph convolution networks.

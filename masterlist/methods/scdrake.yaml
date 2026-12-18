@@ -1,0 +1,23 @@
+name: scdrake
+category: dry
+summary: Provides an automated, reproducible R pipeline built on drake for scalable secondary analysis of single-cell RNA-seq
+  feature-barcode matrices.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbad089
+  year: 2023
+  journal: Bioinform Adv
+  first_author: Kubovčiak J
+  last_author: Novotný J
+  pmid: '37465398'
+  pmcid: PMC10351969
+  title: 'Scdrake: a reproducible and scalable pipeline for scRNA-seq data analysis'
+links: {}
+added: '2026-12-18'
+evidence: There is no fully automated pipeline in the R statistical environment, which would follow the current best programming
+  practices and requirements for reproducibility.ResultsWe have developed scdrake, a fully automated workflow for secondary
+  analysis of scRNA-seq data, which is fully implemented in the R language and built within the drake framework.

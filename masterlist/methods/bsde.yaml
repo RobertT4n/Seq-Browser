@@ -1,0 +1,24 @@
+name: BSDE
+category: dry
+summary: Identifies differentially expressed genes between case and control individuals in single-cell sequencing data using
+  a barycenter approach.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac171
+  year: 2022
+  journal: Bioinformatics
+  first_author: Zhang M
+  last_author: Guo FR
+  pmid: '35561165'
+  pmcid: PMC9113363
+  title: 'BSDE: barycenter single-cell differential expression for case-control studies'
+links: {}
+added: '2026-12-18'
+evidence: As single-cell sequencing becomes cheaper and easier to use, an increasing number of datasets from case-control
+  studies are becoming available, which call for new methods for identifying differential expressions between case and control
+  individuals.ResultsTo bridge this gap, we propose barycenter single-cell differential expression (BSDE), a nonparametric
+  method for finding DEGs for case-control s

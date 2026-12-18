@@ -1,0 +1,25 @@
+name: powerEQTL
+category: dry
+summary: Calculates statistical power and required sample sizes for bulk tissue and single-cell expression quantitative trait
+  locus analyses.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab385
+  year: 2021
+  journal: Bioinformatics
+  first_author: Dong X
+  last_author: Qiu W
+  pmid: '34009297'
+  pmcid: PMC9492284
+  title: 'powerEQTL: an R package and shiny application for sample size and power calculation of bulk tissue and single-cell
+    eQTL analysis'
+links: {}
+added: '2026-12-18'
+evidence: Here, we presented an R package called powerEQTL with flexible functions to estimate power, minimal sample size
+  or detectable minor allele frequency for both bulk tissue and single-cell eQTL analysis.

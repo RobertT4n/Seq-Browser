@@ -1,0 +1,25 @@
+name: NetImpute
+category: dry
+summary: NetImpute imputes noisy single-cell RNA-seq data using prior gene association networks and fuses information to improve
+  cell type identification.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-020-03547-w
+  year: 2020
+  journal: BMC Bioinformatics
+  first_author: Qi Y
+  last_author: Shang X
+  pmid: '32527285'
+  pmcid: PMC7291547
+  title: A flexible network-based imputing-and-fusing approach towards the identification of cell types from single-cell RNA-seq
+    data
+links: {}
+added: '2026-12-18'
+evidence: Although many methods have been proposed to impute the noisy scRNA-seq data in recent years, few of them take into
+  account the prior associations across genes in imputation and integrate multiple types of imputation data to identify cell
+  types.ResultsWe present a new framework, NetImpute, towards the identification of cell types from scRNA-seq data by integrating
+  multiple types of biological netwo

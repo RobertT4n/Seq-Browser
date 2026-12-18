@@ -1,0 +1,22 @@
+name: TASIC
+category: dry
+summary: Reconstructs branching differentiation trajectories from time-series single-cell RNA-seq datasets containing mixed
+  cell populations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btx173
+  year: 2017
+  journal: Bioinformatics
+  first_author: Rashid S
+  last_author: Bar-Joseph Z
+  pmid: '28379537'
+  title: 'TASIC: determining branching models from time series single cell data'
+links: {}
+added: '2026-12-18'
+evidence: In addition, cells, even from the same time point, may be unsynchronized making it hard to rely on the measured
+  time for determining these trajectories.ResultsWe present TASIC a new method for determining temporal trajectories, branching
+  and cell assignments in single cell time series experiments.

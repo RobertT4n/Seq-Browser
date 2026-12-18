@@ -1,0 +1,22 @@
+name: GEDI
+category: dry
+summary: Learns interpretable latent embeddings for multi-sample, multi-condition single-cell datasets to perform cross-sample
+  integration and cluster-free differential expression analysis.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-50963-0
+  year: 2024
+  journal: Nat Commun
+  first_author: Madrigal A
+  last_author: Najafabadi HS
+  pmid: '39097589'
+  pmcid: PMC11298001
+  title: A unified model for interpretable latent embedding of multi-sample, multi-condition single-cell data
+links: {}
+added: '2026-12-18'
+evidence: We introduce GEDI, a generative model that identifies latent space variations in multi-sample, multi-condition single-cell
+  datasets and attributes them to sample-level covariates.

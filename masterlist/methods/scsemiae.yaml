@@ -1,0 +1,22 @@
+name: scSemiAE
+category: dry
+summary: Uses a semi-supervised deep autoencoder model for dimensionality reduction and downstream subpopulation analysis
+  of single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04703-0
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Dong J
+  last_author: Wang F
+  pmid: '35513780'
+  pmcid: PMC9069784
+  title: 'scSemiAE: a deep model with semi-supervised learning for single-cell transcriptomics'
+links: {}
+added: '2026-12-18'
+evidence: Usually, dimensionality reduction follows unsupervised approach.ResultsIn this paper, we introduce a semi-supervised
+  dimensionality reduction method named scSemiAE, which is based on an autoencoder model.

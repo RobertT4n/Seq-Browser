@@ -1,0 +1,21 @@
+name: rSuperCT
+category: dry
+summary: Supervised learning framework that trains cell type classifiers from scRNA-seq to replace manual cluster annotation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkz116
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: Xie P
+  last_author: Lin W
+  pmid: '30799483'
+  pmcid: PMC6486558
+  title: 'SuperCT: a supervised-learning framework for enhanced characterization of single-cell transcriptomic profiles'
+links: {}
+added: '2026-12-18'
+evidence: In this study, we present a technical framework of training the expandable supervised-classifier in order to reveal
+  the single-cell identities as soon as the single-cell expression profile is input.

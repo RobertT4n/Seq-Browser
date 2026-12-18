@@ -1,0 +1,21 @@
+name: Ibex
+category: dry
+summary: Encodes single-cell B cell receptor sequences using a variational autoencoder for downstream analysis alongside paired
+  single-cell RNA sequencing.
+readouts:
+- immune-repertoire
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.11.09.515787
+  year: 2022
+  journal: bioRxiv
+  first_author: Borcherding N
+  last_author: Brestoff JR
+  title: 'Ibex: Variational autoencoder for single-cell BCR sequencing'
+links: {}
+added: '2026-12-18'
+evidence: Here we report Ibex, which vectorizes the amino acid sequence of the complementarity-determining region 3 (cdr3)
+  of the immunoglobulin heavy and light chains, allowing for unbiased dimensional reduction of B cells using their BCR repertoire.

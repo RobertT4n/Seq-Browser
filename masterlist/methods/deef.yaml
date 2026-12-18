@@ -1,0 +1,24 @@
+name: DEEF
+category: dry
+summary: Embeds multiple single-cell marker expression distributions into a low-dimensional space using an extended exponential
+  family decomposition to compare population profiles.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0231250
+  year: 2020
+  journal: PLoS One
+  first_author: Okada D
+  last_author: Yamada R
+  pmid: '32275673'
+  pmcid: PMC7147751
+  title: Decomposition of a set of distributions in extended exponential family form for distinguishing multiple oligo-dimensional
+    marker expression profiles of single-cell populations and visualizing their dynamics
+links: {}
+added: '2026-12-18'
+evidence: In this study, we propose a nonparametric statistical method, called Decomposition into Extended Exponential Family
+  (DEEF), that embeds a set of single-cell expression profiles of several markers into a low-dimensional space and identifies
+  the principal distributions that describe their heterogeneity.

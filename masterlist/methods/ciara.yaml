@@ -1,0 +1,20 @@
+name: CIARA
+category: dry
+summary: Identifies marker genes of rare cell populations from single-cell RNA-seq data using a cluster-independent algorithm.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.08.01.501965
+  year: 2022
+  journal: bioRxiv
+  first_author: Lubatti G
+  last_author: Scialdone A
+  title: 'CIARA: a cluster-independent algorithm for the identification of markers of rare cell types from single-cell RNA
+    seq data'
+links: {}
+added: '2026-12-18'
+evidence: We have developed CIARA (Cluster Independent Algorithm for the identification of markers of RAre cell types), a
+  computational tool available in R and Python that outperforms existing methods for rare cell type detection.

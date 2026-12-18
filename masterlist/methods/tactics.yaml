@@ -1,0 +1,22 @@
+name: TACTiCS
+category: dry
+summary: Matches cell types across species from single-cell expression data using protein embeddings and transfer learning
+  beyond one-to-one orthologs.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad248
+  year: 2023
+  journal: Bioinformatics
+  first_author: Biharie K
+  last_author: Mahfouz A
+  pmid: '37387141'
+  pmcid: PMC10311290
+  title: Cell type matching across species using protein embeddings and transfer learning
+links: {}
+added: '2026-12-18'
+evidence: Some methods try to retain the information by explicitly including the relation between genes, however, not without
+  caveats.ResultsIn this work, we present a model to transfer and align cell types in cross-species analysis (TACTiCS).

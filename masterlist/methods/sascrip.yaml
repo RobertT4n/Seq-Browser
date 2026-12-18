@@ -1,0 +1,22 @@
+name: SASCRiP
+category: dry
+summary: Preprocesses and performs quality control on UMI count-based single-cell RNA-seq data in Python to transform raw
+  reads into clean counts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.12688/f1000research.75243.1
+  year: 2022
+  journal: F1000Res
+  first_author: Moonsamy D
+  last_author: Gentle N
+  title: 'SASCRiP: A Python workflow for preprocessing UMI count-based scRNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: We have therefore developed, SASCRiP (Sequencing Analysis of Single-Cell RNA in Python), a modular single-cell preprocessing
+  workflow that integrates functionality from existing, widely used R and Python packages, and additional custom features
+  and visualizations, to enable preprocessing of scRNA-seq data derived from technologies that use unique molecular identifier
+  (UMI) sequences in a single Py

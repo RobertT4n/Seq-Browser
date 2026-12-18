@@ -1,0 +1,20 @@
+name: UCell
+category: dry
+summary: Computes scalable, rank-based gene signature scores for single-cell datasets using the Mann-Whitney U statistic.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.csbj.2021.06.043
+  year: 2021
+  journal: Comput Struct Biotechnol J
+  first_author: Andreatta M
+  last_author: Carmona SJ
+  pmid: '34285779'
+  pmcid: PMC8271111
+  title: 'UCell: Robust and scalable single-cell gene signature scoring'
+links: {}
+added: '2026-12-18'
+evidence: UCell is an R package for evaluating gene signatures in single-cell datasets.

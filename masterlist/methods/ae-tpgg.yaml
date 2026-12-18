@@ -1,0 +1,24 @@
+name: AE-TPGG
+category: dry
+summary: Uses an autoencoder framework to impute missing values and perform dimensionality reduction on single-cell RNA-seq
+  data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1007/s11704-022-2011-y
+  year: 2023
+  journal: Front Comput Sci (Berl)
+  first_author: Zhao S
+  last_author: Liu X
+  pmid: '36320820'
+  pmcid: PMC9607720
+  title: 'AE-TPGG: a novel autoencoder-based approach for single-cell RNA-seq data imputation and dimensionality reduction'
+links: {}
+added: '2026-12-18'
+evidence: Considering the bimodal expression pattern and the right-skewed characteristic existed in normalized scRNA-seq data,
+  we propose a customized autoencoder based on a two-part-generalized-gamma distribution (AE-TPGG) for scRNA-seq data analysis,
+  which takes mixed discrete-continuous random variables of scRNA-seq data into account using a two-part model and utilizes
+  the generalized gamma (GG) distribu

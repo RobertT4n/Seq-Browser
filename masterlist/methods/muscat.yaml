@@ -1,0 +1,22 @@
+name: muscat
+category: dry
+summary: Detects subpopulation-specific differential state transitions across replicated multi-sample, multi-condition single-cell
+  RNA-seq datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-020-19894-4
+  year: 2020
+  journal: Nat Commun
+  first_author: Crowell HL
+  last_author: Robinson MD
+  pmid: '33257685'
+  pmcid: PMC7705760
+  title: muscat detects subpopulation-specific state transitions from multi-sample multi-condition single-cell transcriptomics
+    data
+links: {}
+added: '2026-12-18'
+evidence: To evaluate method performance, we developed a flexible simulation that mimics multi-sample scRNA-seq data.

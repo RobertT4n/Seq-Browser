@@ -1,0 +1,22 @@
+name: scSimClassify
+category: dry
+summary: Classifies single-cell RNA-seq cell types directly from raw sequencing reads using reference-free, alignment-free
+  compressed k-mer features.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2021.102855
+  year: 2021
+  journal: iScience
+  first_author: Sun Q
+  last_author: Liu J
+  pmid: '34381979'
+  pmcid: PMC8335627
+  title: A reference-free approach for cell type classification with scRNA-seq
+links: {}
+added: '2026-12-18'
+evidence: To overcome data sparsity and fully utilize original reads, we propose scSimClassify, a reference-free and alignment-free
+  approach to classify cell types with k-mer level features.

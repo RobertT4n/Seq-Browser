@@ -1,0 +1,21 @@
+name: graph-sc
+category: dry
+summary: Uses graph neural network embeddings to cluster single-cell RNA-seq data and identify cell types despite sparsity
+  and dropout.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab787
+  year: 2022
+  journal: Bioinformatics
+  first_author: Ciortan M
+  last_author: Defrance M
+  pmid: '34850828'
+  title: GNN-based embedding for clustering scRNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Nevertheless, there is still no consensus on the best performing method.Resultsgraph-sc is a new method leveraging
+  a graph autoencoder network to create embeddings for scRNA-seq cell data.

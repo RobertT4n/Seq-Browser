@@ -1,0 +1,20 @@
+name: DElegate
+category: dry
+summary: Evaluates normalization and differential expression strategies for scRNA-seq and implements pseudo-bulk testing with
+  pseudo-replicates for within-sample comparisons.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.03.28.534443
+  year: 2023
+  journal: bioRxiv
+  first_author: Hafemeister C
+  last_author: Halbritter F
+  title: Single-cell RNA-seq differential expression tests within a sample should use pseudo-bulk data of pseudo-replicates
+links: {}
+added: '2026-12-18'
+evidence: For within-sample comparisons, we advise the use of three pseudo-replicates, and provide a simple R package DElegate
+  to facilitate application of this approach.

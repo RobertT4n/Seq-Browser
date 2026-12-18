@@ -1,0 +1,22 @@
+name: CSHMM-TF
+category: dry
+summary: Integrates continuous-state hidden Markov models with transcription factor target information to infer trajectories
+  and regulator activation order in time-series scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1007644
+  year: 2020
+  journal: PLoS Comput Biol
+  first_author: Lin C
+  last_author: Bar-Joseph Z
+  pmid: '32069291'
+  pmcid: PMC7048296
+  title: Inferring TF activation order in time series scRNA-Seq studies
+links: {}
+added: '2026-12-18'
+evidence: We developed the Continuous-State Hidden Markov Models TF (CSHMM-TF) method which integrates probabilistic modeling
+  of scRNA-Seq data with the ability to assign TFs to specific activation points in the model.

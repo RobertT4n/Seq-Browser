@@ -1,0 +1,22 @@
+name: scDEED
+category: dry
+summary: Statistically identifies distorted two-dimensional single-cell embeddings and optimizes hyperparameters for t-SNE
+  and UMAP visualizations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-45891-y
+  year: 2024
+  journal: Nat Commun
+  first_author: Xia L
+  last_author: Li JJ
+  pmid: '38409103'
+  pmcid: PMC10897166
+  title: Statistical method scDEED for detecting dubious 2D single-cell embeddings and optimizing t-SNE and UMAP hyperparameters
+links: {}
+added: '2026-12-18'
+evidence: Motivated by this challenge, we present a statistical method, scDEED, for detecting dubious cell embeddings output
+  by a 2D-embedding method.

@@ -1,0 +1,20 @@
+name: scQcut
+category: dry
+summary: Performs parameter-free graph-based unsupervised clustering of single-cell RNA-seq expression profiles to identify
+  cell subtypes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.07.15.452521
+  year: 2021
+  journal: bioRxiv
+  first_author: Zand M
+  last_author: Ruan J
+  title: A completely parameter-free method for graph-based single cell RNA-seq clustering
+links: {}
+added: '2026-12-18'
+evidence: In this work, we propose a fairly simple but robust approach to estimate the best k for constructing the KNN graph
+  while simultaneously identifying the optimal clustering structure from the graph.

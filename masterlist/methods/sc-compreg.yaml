@@ -1,0 +1,23 @@
+name: sc-compReg
+category: dry
+summary: Integrates single-cell RNA-seq and ATAC-seq data to jointly cluster cells and compare gene regulatory networks across
+  conditions.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-021-25089-2
+  year: 2021
+  journal: Nat Commun
+  first_author: Duren Z
+  last_author: Wong WH
+  pmid: '34362918'
+  pmcid: PMC8346476
+  title: Sc-compReg enables the comparison of gene regulatory networks between conditions using single-cell data
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose sc-compReg as a method for the comparative analysis of gene expression regulatory networks between
+  two conditions using single cell gene expression (scRNA-seq) and single cell chromatin accessibility data (scATAC-seq).

@@ -1,0 +1,21 @@
+name: scREhurdle
+category: dry
+summary: Hurdle model with correlated random effects to detect differentially expressed genes in discrete scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1111/biom.13074
+  year: 2019
+  journal: Biometrics
+  first_author: Sekula M
+  last_author: Datta S
+  pmid: '31009065'
+  title: Detection of differentially expressed genes in discrete single-cell RNA sequencing data using a hurdle model with
+    correlated random effects
+links: {}
+added: '2026-12-18'
+evidence: Here, we present a novel statistical model for high dimensional and zero-inflated scRNA-seq count data to identify
+  differentially expressed (DE) genes across cell types.

@@ -1,0 +1,21 @@
+name: jackstraw
+category: dry
+summary: Assesses the statistical significance of cluster memberships to evaluate the reliability of inferred cell identities
+  in single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa087
+  year: 2020
+  journal: Bioinformatics
+  first_author: Chung NC
+  last_author: Chung NC
+  pmid: '32142108'
+  pmcid: PMC7214036
+  title: Statistical significance of cluster membership for unsupervised evaluation of cell identities
+links: {}
+added: '2026-12-18'
+evidence: Diverse simulation studies demonstrate accuracy of the jackstraw test for cluster membership.

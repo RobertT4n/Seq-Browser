@@ -1,0 +1,23 @@
+name: CL-Impute
+category: dry
+summary: Imputes dropout events in noisy single-cell RNA-seq profiles using contrastive learning to recover reliable cell
+  representations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.compbiomed.2023.107263
+  year: 2023
+  journal: Comput Biol Med
+  first_author: Shi Y
+  last_author: Yin Y
+  pmid: '37531858'
+  title: 'CL-Impute: A contrastive learning-based imputation for dropout single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Existing imputation methods often overlook the discrepancy between the established cell relationship from dropout
+  noisy data and reality, which limits their performances due to the learned untrustworthy cell representations.MethodHere,
+  we propose a novel approach called the CL-Impute (Contrastive Learning-based Impute) model for estimating missing genes
+  without relying on preconstructed cell relat

@@ -1,0 +1,22 @@
+name: scSDAE
+category: dry
+summary: Imputes dropout zeros in single-cell RNA-seq expression matrices using sparsity-penalized stacked denoising autoencoders.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3390/genes11050532
+  year: 2020
+  journal: Genes (Basel)
+  first_author: Chi W
+  last_author: Deng M
+  pmid: '32403260'
+  pmcid: PMC7291078
+  title: Sparsity-Penalized Stacked Denoising Autoencoders for Imputing Single-Cell RNA-Seq Data
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose sparsity-penalized stacked denoising autoencoders (scSDAEs) to impute scRNA-seq data. scSDAEs adopt
+  stacked denoising autoencoders with a sparsity penalty, as well as a layer-wise pretraining procedure to improve model fitting.
+  scSDAEs can capture nonlinear relationships among the data and incorporate information about the observed zeros.

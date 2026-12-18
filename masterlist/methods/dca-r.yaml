@@ -1,0 +1,23 @@
+name: DCA_R
+category: dry
+summary: Dynamic correlation algorithm that detects global changes in gene-gene correlation patterns in bulk and single-cell
+  RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1006391
+  year: 2018
+  journal: PLoS Comput Biol
+  first_author: Yu T
+  last_author: Yu T
+  pmid: '30080856'
+  pmcid: PMC6095616
+  title: A new dynamic correlation algorithm reveals novel functional aspects in single cell and bulk RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: 'In this study we develop a new method that directly identifies strong latent dynamic correlation signals from the
+  data matrix, named DCA: Dynamic Correlation Analysis.'

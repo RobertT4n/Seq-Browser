@@ -1,0 +1,22 @@
+name: GRNVBEM
+category: dry
+summary: Infers gene regulatory networks from time-series and pseudotime-ordered single-cell expression data using a Bayesian
+  framework.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btx605
+  year: 2018
+  journal: Bioinformatics
+  first_author: Sanchez-Castillo M
+  last_author: Huang Y
+  pmid: '29028984'
+  title: A Bayesian framework for the inference of gene regulatory networks from time and pseudo-time series data
+links: {}
+added: '2026-12-18'
+evidence: We validate our method with synthetic data and we apply it to single cell qPCR and RNA-Seq data for mouse embryonic
+  cells and hematopoietic cells in zebra fish.Availability and implementationThe method presented in this article is available
+  at https://github.com/mscastillo/GRNVBEM.Contactmscastillo@ugr.es.

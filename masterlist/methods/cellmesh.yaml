@@ -1,0 +1,23 @@
+name: CellMeSH
+category: dry
+summary: Probabilistically annotates single-cell RNA-seq clusters to cell types by matching cluster gene expression patterns
+  against indexed biomedical literature.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab834
+  year: 2022
+  journal: Bioinformatics
+  first_author: Mao S
+  last_author: Kannan S
+  pmid: '34893819'
+  pmcid: PMC8826164
+  title: 'CellMeSH: probabilistic cell-type identification using indexed literature'
+links: {}
+added: '2026-12-18'
+evidence: While the process of generating clusters has become largely automated, annotation remains a laborious ad hoc effort
+  that requires expert biological knowledge.ResultsHere, we introduce CellMeSH-a new automated approach to identifying cell
+  types for clusters based on prior literature.

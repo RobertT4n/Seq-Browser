@@ -1,0 +1,21 @@
+name: pcqc
+category: dry
+summary: Selects optimal principal components in single-cell RNA-seq data to filter noise while preserving rare cell populations
+  for clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.11.19.390542
+  year: 2020
+  journal: bioRxiv
+  first_author: Burstein D
+  last_author: Roussos P
+  title: 'PCQC: Selecting optimal principal components for identifying clusters with highly imbalanced class sizes in single-cell
+    RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: We present a computationally efficient alternative for identifying the optimal principal components based on the
+  tails of the distribution of variance explained for each observation.

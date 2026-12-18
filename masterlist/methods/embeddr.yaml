@@ -1,0 +1,19 @@
+name: embeddr
+category: dry
+summary: Laplacian eigenmaps and principal curves for pseudotemporal ordering of single cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/027219
+  year: 2015
+  journal: bioRxiv
+  first_author: Campbell K
+  last_author: Webber C
+  title: Laplacian eigenmaps and principal curves for high resolution pseudotemporal ordering of single-cell RNA-seq profiles
+links: {}
+added: '2026-12-18'
+evidence: Here, we introduce a new method that constructs a low-dimensional non-linear embedding of the data using laplacian
+  eigenmaps before assigning each cell a pseudotime using principal curves.

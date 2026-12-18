@@ -1,0 +1,21 @@
+name: MMIDAS
+category: dry
+summary: Jointly infers discrete cell types and continuous within-type latent variability from single-cell datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s43588-024-00683-8
+  year: 2024
+  journal: Nat Comput Sci
+  first_author: Marghi Y
+  last_author: Sümbül U
+  pmid: '39317764'
+  title: Joint inference of discrete cell types and continuous type-specific variability in single-cell datasets with MMIDAS
+links: {}
+added: '2026-12-18'
+evidence: Here we propose an unsupervised method, Mixture Model Inference with Discrete-coupled AutoencoderS (MMIDAS), which
+  combines a generalized mixture model with a multi-armed deep neural network to jointly infer the discrete type and continuous
+  type-specific variability.

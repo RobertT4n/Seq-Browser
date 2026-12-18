@@ -1,0 +1,21 @@
+name: scHPF
+category: dry
+summary: Uses Bayesian hierarchical Poisson matrix factorization to perform dimensionality reduction and integrate multi-condition
+  scRNA-seq data, capturing subtle cell states and drug responses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.12.05.570193
+  year: 2023
+  journal: bioRxiv
+  first_author: Levitin HM
+  last_author: Sims PA
+  title: Consensus scHPF Identifies Cell Type-Specific Drug Responses in Glioma by Integrating Large-Scale scRNA-seq
+links: {}
+added: '2026-12-18'
+evidence: We previously reported a Bayesian matrix factorization algorithm called single-cell hierarchical Poisson factorization
+  (scHPF) that identifies gene co-expression patterns directly from single-cell RNA-seq (scRNA-seq) count matrices while accounting
+  for transcript drop-out and noise.

@@ -1,0 +1,23 @@
+name: HPL
+category: dry
+summary: Learns and updates hierarchical cell-type annotations progressively across multiple single-cell datasets at differing
+  resolutions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-021-23196-8
+  year: 2021
+  journal: Nat Commun
+  first_author: Michielsen L
+  last_author: Mahfouz A
+  pmid: '33990598'
+  pmcid: PMC8121839
+  title: Hierarchical progressive learning of cell identities in single-cell data
+links: {}
+added: '2026-12-18'
+evidence: Here, we present scHPL, a hierarchical progressive learning method which allows continuous learning from single-cell
+  data by leveraging the different resolutions of annotations across multiple datasets to learn and continuously update a
+  classification tree.

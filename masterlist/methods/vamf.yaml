@@ -1,0 +1,20 @@
+name: VAMF
+category: dry
+summary: Applies varying-censoring-aware matrix factorization to single-cell RNA-seq data for dimensionality reduction and
+  unsupervised cell clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/166736
+  year: 2017
+  journal: bioRxiv
+  first_author: Townes FW
+  last_author: Irizarry RA
+  title: Varying-Censoring Aware Matrix Factorization for Single Cell RNA-Sequencing
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose an approach that accounts for cell-specific censoring with a varying-censoring aware matrix factorization
+  (VAMF) model that permits the identification of factors in the presence of the above described systematic bias.

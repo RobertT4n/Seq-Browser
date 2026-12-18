@@ -1,0 +1,20 @@
+name: SCQC
+category: dry
+summary: Data cleaning pipeline screening noisy genes and low-quality cell libraries in scRNA-seq via negative binomial regression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ygeno.2019.02.014
+  year: 2020
+  journal: Genomics
+  first_author: Bai YL
+  last_author: Liu YZ
+  pmid: '30802598'
+  title: Screen technical noise in single cell RNA sequencing data
+links: {}
+added: '2026-12-18'
+evidence: We proposed a data cleaning pipeline for single cell (SC) RNA-seq data, where we first screen genes (gene-wise screening)
+  followed by screening cell libraries (library-wise screening).

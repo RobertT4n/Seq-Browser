@@ -1,0 +1,22 @@
+name: MultiK
+category: dry
+summary: MultiK automatically estimates the optimal number of clusters in single-cell RNA-seq datasets using multi-resolution
+  consensus clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02445-5
+  year: 2021
+  journal: Genome Biol
+  first_author: Liu S
+  last_author: Perou CM
+  pmid: '34412669'
+  pmcid: PMC8375188
+  title: 'MultiK: an automated tool to determine optimal cluster numbers in single-cell RNA sequencing data'
+links: {}
+added: '2026-12-18'
+evidence: MultiK is a tool for objective selection of insightful Ks and achieves high robustness through a consensus clustering
+  approach.

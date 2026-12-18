@@ -1,0 +1,23 @@
+name: RVAgene
+category: dry
+summary: Models and reconstructs dynamic gene expression time-series data from single-cell and bulk experiments using a recurrent
+  variational autoencoder.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab260
+  year: 2021
+  journal: Bioinformatics
+  first_author: Mitra R
+  last_author: MacLean AL
+  pmid: '33974008'
+  pmcid: PMC8504625
+  title: 'RVAgene: generative modeling of gene expression time series data'
+links: {}
+added: '2026-12-18'
+evidence: 'Here, we extend these methods for use with gene expression time series data.ResultsWe present RVAgene: a recurrent
+  variational autoencoder to model gene expression dynamics.'

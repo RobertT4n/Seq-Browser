@@ -1,0 +1,20 @@
+name: scLKME
+category: dry
+summary: Generates per-sample representations from multi-sample single-cell datasets using a landmark-based kernel mean embedding
+  method.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.11.13.566846
+  year: 2023
+  journal: bioRxiv
+  first_author: Yi H
+  last_author: Stanley N
+  title: 'scLKME: A Landmark-based Approach for Generating Multi-cellular Sample Embeddings from Single-cell Data'
+links: {}
+added: '2026-12-18'
+evidence: To compute informative per-sample representations, we developed scLKME, a novel approach that uses a landmark-based
+  kernel mean embedding method to convert multi-sample single-cell data into compact per-sample embeddings.

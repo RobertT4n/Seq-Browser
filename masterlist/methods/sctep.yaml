@@ -1,0 +1,22 @@
+name: scTEP
+category: dry
+summary: Infers developmental trajectories and robust ensemble pseudotime orderings from single-cell RNA-seq datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-023-05179-2
+  year: 2023
+  journal: BMC Bioinformatics
+  first_author: Zhang Y
+  last_author: Harris FC
+  pmid: '36803767'
+  pmcid: PMC9942315
+  title: A robust and accurate single-cell data trajectory inference method using ensemble pseudotime
+links: {}
+added: '2026-12-18'
+evidence: Therefore, the calculated pseudotime suffers from such errors.ResultsWe proposed a novel framework for trajectory
+  inference called the single-cell data Trajectory inference method using Ensemble Pseudotime inference (scTEP). scTEP utilizes
+  multiple clustering results to infer robust pseudotime and then uses the pseudotime to fine-tune the learned trajectory.

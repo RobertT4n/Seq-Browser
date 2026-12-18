@@ -1,0 +1,21 @@
+name: cellstruct
+category: dry
+summary: Computes metric scores quantifying global and local biological preservation between two-dimensional embeddings and
+  higher-dimensional PCA representations in scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.11.13.566337
+  year: 2023
+  journal: bioRxiv
+  first_author: Loh JW
+  last_author: Ouyang JF
+  title: 'cellstruct: Metrics scores to quantify the biological preservation between two embeddings'
+links: {}
+added: '2026-12-18'
+evidence: Therefore, we implemented cellstruct, which calculates three metrics scores to quantify the global or local biological
+  similarity between a two-dimensional and its corresponding higher-dimensional PCA embeddings at either single-cell or cluster
+  level.

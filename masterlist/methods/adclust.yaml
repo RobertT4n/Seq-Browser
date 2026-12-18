@@ -1,0 +1,21 @@
+name: ADClust
+category: dry
+summary: Performs parameter-free deep embedded clustering of single-cell RNA-seq data without requiring the cluster count
+  in advance.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac172
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Zeng Y
+  last_author: Yang Y
+  pmid: '35524494'
+  title: A parameter-free deep embedded clustering method for single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Here, we have developed ADClust, an automatic deep embedding clustering method for scRNA-seq data, which can accurately
+  cluster cells without requiring a predefined number of clusters.

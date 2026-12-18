@@ -1,0 +1,21 @@
+name: SCIMITAR
+category: dry
+summary: Reconstructs single-cell transcriptome progression trajectories while modeling expression noise to trace dynamic
+  rewiring of gene co-regulatory networks.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/070151
+  year: 2016
+  journal: bioRxiv
+  first_author: Cordero P
+  last_author: Stuart JM
+  title: Tracing co-regulatory network dynamics in noisy, single-cell transcriptome trajectories
+links: {}
+added: '2026-12-18'
+evidence: Here, we present a framework called Single Cell Inference of MorphIng Trajectories and their Associated Regulation
+  (SCIMITAR) that infers progressions from static single-cell transcriptomes by employing a continuous parametrization of
+  Gaussian mixtures in high-dimensional curves.

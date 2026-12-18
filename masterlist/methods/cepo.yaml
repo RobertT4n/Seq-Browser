@@ -1,0 +1,21 @@
+name: Cepo
+category: dry
+summary: Identifies differentially stable genes in scRNA-seq data to define cell identity and support cell-type characterization
+  and spatial mapping.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s43588-021-00172-2
+  year: 2021
+  journal: Nat Comput Sci
+  first_author: Kim HJ
+  last_author: Yang P
+  pmid: '38217190'
+  title: Uncovering cell identity through differential stability with Cepo
+links: {}
+added: '2026-12-18'
+evidence: To get insights into cell identity using scRNA-seq data, we present Cepo, which generates cell-type-specific gene
+  statistics of differentially stable genes from scRNA-seq data to define cell identity.

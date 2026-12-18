@@ -1,0 +1,23 @@
+name: simpleaf
+category: dry
+summary: Provides a flexible, scalable framework that simplifies single-cell sequencing preprocessing workflows built on the
+  alevin-fry software ecosystem.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad614
+  year: 2023
+  journal: Bioinformatics
+  first_author: He D
+  last_author: Patro R
+  pmid: '37802884'
+  pmcid: PMC10580267
+  title: 'simpleaf: a simple, flexible, and scalable framework for single-cell data processing using alevin-fry'
+links: {}
+added: '2026-12-18'
+evidence: We introduce simpleaf, a program that simplifies the processing of single-cell data using tools from the alevin-fry
+  ecosystem, and adds new functionality and capabilities, while retaining the flexibility and performance of the underlying
+  tools.Availability and implementationSimpleaf is written in Rust and released under a BSD 3-Clause license.

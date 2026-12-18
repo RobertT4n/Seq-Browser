@@ -1,0 +1,24 @@
+name: scMVAE
+category: dry
+summary: Multimodal variational autoencoder with Gaussian mixture for joint learning from paired transcriptome and open chromatin
+  data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaa287
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Zuo C
+  last_author: Chen L
+  pmid: '33200787'
+  pmcid: PMC8293818
+  title: Deep-joint-learning analysis model of single cell transcriptome and open chromatin accessibility data
+links: {}
+added: '2026-12-18'
+evidence: Here, we present a single-cell multimodal variational autoencoder model, which combines three types of joint-learning
+  strategies with a probabilistic Gaussian Mixture Model to learn the joint latent features that accurately represent these
+  multilayer profiles.

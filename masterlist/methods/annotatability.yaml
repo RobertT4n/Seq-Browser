@@ -1,0 +1,24 @@
+name: Annotatability
+category: dry
+summary: Detects cell annotation mismatches and characterizes data structure in single-cell and spatial omics using deep neural
+  network training dynamics.
+readouts:
+- rna
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s43588-024-00721-5
+  year: 2024
+  journal: Nat Comput Sci
+  first_author: Karin J
+  last_author: Nitzan M
+  pmid: '39633094'
+  pmcid: PMC11659171
+  title: Interpreting single-cell and spatial omics data using deep neural network training dynamics
+links: {}
+added: '2026-12-18'
+evidence: Here we developed Annotatability, a framework for identifying annotation mismatches and characterizing biological
+  data structure by monitoring the dynamics and difficulty of training a deep neural network over such annotated data.

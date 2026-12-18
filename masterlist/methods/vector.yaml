@@ -1,0 +1,21 @@
+name: VECTOR
+category: dry
+summary: Infers single-cell developmental directions and starting cells unsupervisedly using principal component quantile
+  polarization in UMAP space.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.celrep.2020.108069
+  year: 2020
+  journal: Cell Rep
+  first_author: Zhang F
+  last_author: Tian W
+  pmid: '32846127'
+  title: Unsupervised Inference of Developmental Directions for Single Cells Using VECTOR
+links: {}
+added: '2026-12-18'
+evidence: Based on this finding, we developed a tool named VECTOR that infers vectors of developmental directions for cells
+  in Uniform Manifold Approximation and Projection (UMAP).

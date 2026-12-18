@@ -1,0 +1,22 @@
+name: CancerInSilico
+category: dry
+summary: Simulates ground-truth time-course bulk and single-cell gene expression data from mathematical cellular models to
+  benchmark bioinformatics tools.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/328807
+  year: 2018
+  journal: bioRxiv
+  first_author: Sherman TD
+  last_author: Fertig EJ
+  title: 'CancerInSilico: An R/Bioconductor package for combining mathematical and statistical modeling to simulate time course
+    bulk and single cell gene expression data in cancer'
+links: {}
+added: '2026-12-18'
+evidence: We develop an R/Bioconductor package, CancerInSilico , to simulate bulk and single cell transcriptional data from
+  a known ground truth obtained from mathematical models of cellular systems.

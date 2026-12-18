@@ -1,0 +1,24 @@
+name: CellTrek
+category: dry
+summary: Maps single-cell transcriptomes onto tissue sections by combining scRNA-seq and spatial transcriptomics through coembedding
+  and metric learning.
+readouts:
+- rna
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-022-01233-1
+  year: 2022
+  journal: Nat Biotechnol
+  first_author: Wei R
+  last_author: Navin NE
+  pmid: '35314812'
+  pmcid: PMC9673606
+  title: Spatial charting of single-cell transcriptomes in tissues
+links: {}
+added: '2026-12-18'
+evidence: Here, we developed a computational method called CellTrek that combines these two datasets to achieve single-cell
+  spatial mapping through coembedding and metric learning approaches.

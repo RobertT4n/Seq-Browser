@@ -1,0 +1,24 @@
+name: scapGNN
+category: dry
+summary: Uses a graph neural network on gene-cell association graphs to infer pathway activity scores and phenotype-associated
+  gene modules from single-cell multi-omics data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pbio.3002369
+  year: 2023
+  journal: PLoS Biol
+  first_author: Han X
+  last_author: Guo X
+  pmid: '37956172'
+  pmcid: PMC10681325
+  title: 'scapGNN: A graph neural network-based framework for active pathway and gene module inference from single-cell multi-omics
+    data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we present scapGNN, a graph neural network (GNN)-based framework that creatively transforms sparse single-cell
+  profile data into the stable gene-cell association network for inferring single-cell pathway activity scores and identifying
+  cell phenotype-associated gene modules from single-cell multi-omics data.

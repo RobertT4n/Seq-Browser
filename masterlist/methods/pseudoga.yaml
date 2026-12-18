@@ -1,0 +1,22 @@
+name: pseudoga
+category: dry
+summary: Reconstructs continuous single-cell pseudotime trajectories from single-cell RNA-seq expression profiles using a
+  genetic algorithm.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkab457
+  year: 2021
+  journal: Nucleic Acids Res
+  first_author: Mondal PK
+  last_author: Mukhopadhyay I
+  pmid: '34244782'
+  pmcid: PMC8661435
+  title: 'PseudoGA: cell pseudotime reconstruction based on genetic algorithm'
+links: {}
+added: '2026-12-18'
+evidence: We propose PseudoGA, a genetic algorithm based approach to order cells assuming that gene expressions vary according
+  to a smooth curve along the pseudotime trajectory.

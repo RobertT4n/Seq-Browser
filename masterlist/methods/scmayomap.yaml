@@ -1,0 +1,21 @@
+name: scMayoMap
+category: dry
+summary: Annotates cell types in single-cell RNA-seq data using a curated marker resource without needing labeled training
+  datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.05.03.538463
+  year: 2023
+  journal: bioRxiv
+  first_author: Yang L
+  last_author: Zhang X
+  title: 'Single-cell Mayo Map ( scMayoMap ): an easy-to-use tool for cell type annotation in single-cell RNA-sequencing data
+    analysis'
+links: {}
+added: '2026-12-18'
+evidence: We curated a comprehensive cell marker database named scMayoMapDatabase and developed a companion R package scMayoMap
+  , an easy-to-use single cell annotation tool, to provide fast and accurate cell type annotation.

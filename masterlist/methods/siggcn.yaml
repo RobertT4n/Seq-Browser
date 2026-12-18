@@ -1,0 +1,20 @@
+name: sigGCN
+category: dry
+summary: Classifies cells from single-cell RNA-seq gene expression profiles into known cell types using graph convolutional
+  networks.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.06.13.448259
+  year: 2021
+  journal: bioRxiv
+  first_author: Wang T
+  last_author: Nabavi S
+  title: Single-Cell Classification Using Graph Convolutional Networks
+links: {}
+added: '2026-12-18'
+evidence: Results In this study, we propose a multimodal end-to-end deep learning model, named sigGCN, for cell classification
+  that combines a graph convolutional network (GCN) and a neural network to exploit gene interaction networks.

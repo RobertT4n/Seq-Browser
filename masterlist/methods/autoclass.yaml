@@ -1,0 +1,22 @@
+name: AutoClass
+category: dry
+summary: Cleans and denoises single-cell RNA-seq data across multiple noise types using a combined autoencoder and classifier
+  neural network.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-29576-y
+  year: 2022
+  journal: Nat Commun
+  first_author: Li H
+  last_author: Luo W
+  pmid: '35393428'
+  pmcid: PMC8990021
+  title: A universal deep neural network for in-depth cleaning of single-cell RNA-Seq data
+links: {}
+added: '2026-12-18'
+evidence: Here we design and develop the AutoClass model, integrating two deep neural network components, an autoencoder,
+  and a classifier, as to maximize both noise removal and signal retention.

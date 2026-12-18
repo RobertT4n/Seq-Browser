@@ -1,0 +1,23 @@
+name: Spectrum
+category: dry
+summary: Performs density-aware spectral clustering to integrate patient multi-omic profiles and cluster single-cell RNA-seq
+  datasets.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz704
+  year: 2020
+  journal: Bioinformatics
+  first_author: John CR
+  last_author: Lewis MJ
+  pmid: '31501851'
+  pmcid: PMC7703791
+  title: 'Spectrum: fast density-aware spectral clustering for single and multi-omic data'
+links: {}
+added: '2026-12-18'
+evidence: Our motivation was therefore to develop a flexible and effective spectral clustering tool for both single and multi-omic
+  data.ResultsWe present Spectrum, a new spectral clustering method for complex omic data.

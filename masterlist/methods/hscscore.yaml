@@ -1,0 +1,21 @@
+name: hscScore
+category: dry
+summary: Applies machine learning to predict and score putative hematopoietic stem cells in large single-cell RNA-seq datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.exphem.2019.08.009
+  year: 2019
+  journal: Exp Hematol
+  first_author: Hamey FK
+  last_author: Göttgens B
+  pmid: '31513832'
+  pmcid: PMC6900257
+  title: Machine learning predicts putative hematopoietic stem cells within large single-cell transcriptomics data sets
+links: {}
+added: '2026-12-18'
+evidence: To address this, we tested a range of machine learning approaches and developed a tool, hscScore, to score single-cell
+  transcriptomes from murine bone marrow based on their similarity to gene expression profiles of validated HSCs.

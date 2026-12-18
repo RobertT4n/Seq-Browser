@@ -1,0 +1,20 @@
+name: GLM-PCA
+category: dry
+summary: Performs feature selection and dimensionality reduction directly on single-cell RNA-seq UMI counts using a multinomial
+  generalized principal component analysis model.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/574574
+  year: 2019
+  journal: bioRxiv
+  first_author: Townes FW
+  last_author: Irizarry RA
+  title: Feature Selection and Dimension Reduction for Single Cell RNA-Seq based on a Multinomial Model
+links: {}
+added: '2026-12-18'
+evidence: We pro-pose simple multinomial methods, including generalized principal component analysis (GLM-PCA) for non-normal
+  distributions, and feature selection using deviance.

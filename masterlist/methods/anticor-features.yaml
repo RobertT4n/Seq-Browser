@@ -1,0 +1,21 @@
+name: anticor_features
+category: dry
+summary: Anti-correlated feature selection that prevents false subdivision of homogeneous clusters in scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-43406-9
+  year: 2024
+  journal: Nat Commun
+  first_author: Tyler SR
+  last_author: Schadt EE
+  pmid: '38267438'
+  pmcid: PMC10808220
+  title: Anti-correlated feature selection prevents false discovery of subpopulations in scRNAseq
+links: {}
+added: '2026-12-18'
+evidence: Popular feature-selection/clustering algorithms fail the null-dataset problem, allowing erroneous subdivisions of
+  homogenous clusters until nearly each cell is called its own cluster.

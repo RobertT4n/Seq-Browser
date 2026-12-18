@@ -1,0 +1,23 @@
+name: scGAN
+category: dry
+summary: Uses conditional generative adversarial networks to learn gene-gene dependencies and generate realistic synthetic
+  scRNA-seq data for sample augmentation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-019-14018-z
+  year: 2020
+  journal: Nat Commun
+  first_author: Marouf M
+  last_author: Bonn S
+  pmid: '31919373'
+  pmcid: PMC6952370
+  title: Realistic in silico generation and augmentation of single-cell RNA-seq data using generative adversarial networks
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose the use of conditional single-cell generative adversarial neural networks (cscGAN) for the realistic
+  generation of single-cell RNA-seq data. cscGAN learns non-linear gene-gene dependencies from complex, multiple cell type
+  samples and uses this information to generate realistic cells of defined types.

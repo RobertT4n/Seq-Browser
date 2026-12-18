@@ -1,0 +1,23 @@
+name: FLOWMAPR
+category: dry
+summary: Maps cellular trajectories and visualizes population changes across single-cell time-course datasets using a force-directed
+  graph layout algorithm with sequential time ordering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41596-019-0246-3
+  year: 2020
+  journal: Nat Protoc
+  first_author: Ko ME
+  last_author: Zunder ER
+  pmid: '31932774'
+  pmcid: PMC7897424
+  title: 'FLOW-MAP: a graph-based, force-directed layout algorithm for trajectory mapping in single-cell time course datasets'
+links: {}
+added: '2026-12-18'
+evidence: To facilitate this analysis, we developed FLOW-MAP, a graphical user interface (GUI)-based software tool that uses
+  graph layout analysis with sequential time ordering to visualize cellular trajectories in high-dimensional single-cell datasets
+  obtained from flow cytometry, mass cytometry or single-cell RNA sequencing (scRNAseq) experiments.

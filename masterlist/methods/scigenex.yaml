@@ -1,0 +1,24 @@
+name: scigenex
+category: dry
+summary: R package that detects co-regulated gene modules in single-cell RNA-seq and spatial transcriptomics data to capture
+  pathway activity and cellular heterogeneity.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqaf043
+  year: 2025
+  journal: NAR Genom Bioinform
+  first_author: Bavais J
+  last_author: Puthier D
+  pmid: '40248490'
+  pmcid: PMC12004220
+  title: 'SciGeneX: enhancing transcriptional analysis through gene module detection in single-cell and spatial transcriptomics
+    data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we describe SciGeneX (Single-cell informative Gene eXplorer), a R package implementing a neighborhood analysis
+  and a graph partitioning method to generate co-expression gene modules.

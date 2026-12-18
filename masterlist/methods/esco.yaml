@@ -1,0 +1,24 @@
+name: ESCO
+category: dry
+summary: Simulates single-cell RNA-seq expression datasets incorporating realistic within-cell-type gene co-expression networks
+  for benchmarking computational tools.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab116
+  year: 2021
+  journal: Bioinformatics
+  first_author: Tian J
+  last_author: Roeder K
+  pmid: '33624750'
+  pmcid: PMC8388018
+  title: 'ESCO: single cell expression simulation incorporating gene co-expression'
+links: {}
+added: '2026-12-18'
+evidence: Most of these simulators, however, either do not incorporate gene co-expression or generate co-expression in an
+  inconvenient manner.ResultsTherefore, with the focus on gene co-expression, we propose a new simulator, ESCO, which adopts
+  the idea of the copula to impose gene co-expression, while preserving the highlights of available simulators, which perform
+  well for simulation of gene expression ma

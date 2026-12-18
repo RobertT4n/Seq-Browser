@@ -1,0 +1,22 @@
+name: JIND
+category: dry
+summary: Jointly integrates single-cell transcriptomic datasets and removes batch effects to perform automated cell-type annotation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac140
+  year: 2022
+  journal: Bioinformatics
+  first_author: Goyal M
+  last_author: Ochoa I
+  pmid: '35253844'
+  pmcid: PMC9278043
+  title: 'JIND: joint integration and discrimination for automated single-cell annotation'
+links: {}
+added: '2026-12-18'
+evidence: We propose JIND (joint integration and discrimination for automated single-cell annotation), a neural-network-based
+  framework for automated cell-type identification that performs integration in a space suitably chosen to facilitate cell
+  classification.

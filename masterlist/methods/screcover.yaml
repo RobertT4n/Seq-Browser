@@ -1,0 +1,21 @@
+name: scRecover
+category: dry
+summary: Distinguishes true unexpressed zeros from technical dropouts using a zero-inflated negative binomial model to impute
+  single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/sim.10334
+  year: 2025
+  journal: Stat Med
+  first_author: Miao Z
+  last_author: Zhang X
+  pmid: '39912305'
+  title: 'scRecover: Discriminating True and False Zeros in Single-Cell RNA-Seq Data for Imputation'
+links: {}
+added: '2026-12-18'
+evidence: In this study, we introduce a statistical framework that effectively differentiates true zeros (lack of expression)
+  from false zeros (dropouts).

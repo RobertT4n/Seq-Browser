@@ -1,0 +1,22 @@
+name: CosTaL
+category: dry
+summary: Clusters large high-dimensional single-cell datasets using Leiden community detection on a cosine-Tanimoto similarity-refined
+  k-nearest-neighbor graph.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad157
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Li Y
+  last_author: Arriaga EA
+  pmid: '37150778'
+  pmcid: PMC10199777
+  title: 'CosTaL: an accurate and scalable graph-based clustering algorithm for high-dimensional single-cell data analysis'
+links: {}
+added: '2026-12-18'
+evidence: With the aim of analyzing large-sized multidimensional single-cell datasets, we are describing a method for Cosine-based
+  Tanimoto similarity-refined graph for community detection using Leiden's algorithm (CosTaL).

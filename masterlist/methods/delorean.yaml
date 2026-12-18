@@ -1,0 +1,24 @@
+name: DeLorean
+category: dry
+summary: Uses a probabilistic model to estimate cellular pseudotime from single-cell time-series expression data while accounting
+  for noise and variable progression rates.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btw372
+  year: 2016
+  journal: Bioinformatics
+  first_author: Reid JE
+  last_author: Wernisch L
+  pmid: '27318198'
+  pmcid: PMC5039927
+  title: 'Pseudotime estimation: deconfounding single cell time series'
+links: {}
+added: '2026-12-18'
+evidence: We also show using held-out data that uncertainty in the temporal dimension is a common confounder and should be
+  accounted for in analyses of repeated cross-sectional time series.Availability and implementationOur method is available
+  on CRAN in the DeLorean package.Contactjohn.reid@mrc-bsu.cam.ac.ukSupplementary informationSupplementary data are available
+  at Bioinformatics online.

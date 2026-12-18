@@ -1,0 +1,21 @@
+name: miQC
+category: dry
+summary: Filters low-quality cells in single-cell RNA-seq data using an adaptive probabilistic model of mitochondrial read
+  fraction and detected gene count.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.03.03.433798
+  year: 2021
+  journal: bioRxiv
+  first_author: Hippen AA
+  last_author: Hicks SC
+  title: 'miQC: An adaptive probabilistic framework for quality control of single-cell RNA-sequencing data'
+links: {}
+added: '2026-12-18'
+evidence: Results We propose a data-driven QC metric (miQC) that jointly models both the proportion of reads mapping to mtDNA
+  genes and the number of detected genes with mixture models in a probabilistic framework to predict the low-quality cells
+  in a given dataset.

@@ -1,0 +1,22 @@
+name: EMBEDR
+category: dry
+summary: Evaluates dimensionality reduction embeddings of single-cell omics data to distinguish genuine biological structure
+  from algorithm-induced noise.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.patter.2022.100443
+  year: 2022
+  journal: Patterns (N Y)
+  first_author: Johnson EM
+  last_author: Mani M
+  pmid: '35510181'
+  pmcid: PMC9058925
+  title: 'EMBEDR: Distinguishing signal from noise in single-cell omics data'
+links: {}
+added: '2026-12-18'
+evidence: In this work we present EMBEDR, which assesses the output of any DR algorithm to distinguish evidence of structure
+  from algorithm-induced noise in DR outputs.

@@ -1,0 +1,20 @@
+name: mtANN
+category: dry
+summary: Annotates cell types in query single-cell RNA-seq datasets using multiple reference atlases while accurately detecting
+  unseen cell types.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.11.17.516980
+  year: 2022
+  journal: bioRxiv
+  first_author: Xiong Y
+  last_author: Zhang X
+  title: Cell-type Annotation with Accurate Unseen Cell-type Identification Using Multiple References
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose mtANN (multiple-reference-based scRNA-seq data annotation), a new method to automatically annotate
+  query data while accurately identifying unseen cell types with the aid of multiple references.

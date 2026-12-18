@@ -1,0 +1,22 @@
+name: AGImpute
+category: dry
+summary: Identifies and imputes dropout events in single-cell RNA-seq data using a hybrid generative adversarial network.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae068
+  year: 2024
+  journal: Bioinformatics
+  first_author: Zhu X
+  last_author: Peng X
+  pmid: '38317025'
+  pmcid: PMC10877090
+  title: 'AGImpute: imputation of scRNA-seq data based on a hybrid GAN with dropouts identification'
+links: {}
+added: '2026-12-18'
+evidence: The dropout event differences are not fully considered in assessing the similarities between cells and genes, which
+  compromises the reliability of downstream analysis.ResultsThis work proposes a hybrid Generative Adversarial Network with
+  dropouts identification to impute single-cell RNA sequencing data, named AGImpute.

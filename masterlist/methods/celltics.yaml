@@ -1,0 +1,23 @@
+name: CellTICS
+category: dry
+summary: Identifies and interprets cell types from single-cell RNA-seq data using an explainable neural network built on biological
+  pathway hierarchies and marker genes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad449
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Yin Q
+  last_author: Chen L
+  pmid: '38061196'
+  pmcid: PMC10703497
+  title: 'CellTICS: an explainable neural network for cell-type identification and interpretation based on single-cell RNA-seq
+    data'
+links: {}
+added: '2026-12-18'
+evidence: CellTICS prioritizes marker genes with cell-type-specific expression, using a hierarchy of biological pathways for
+  neural network construction, and applying a multi-predictive-layer strategy to predict cell and sub-cell types.

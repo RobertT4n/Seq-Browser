@@ -1,0 +1,23 @@
+name: hierarchicell
+category: dry
+summary: Estimates statistical power for single-cell RNA-seq differential expression tests while accounting for independent
+  experimental units.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-021-07635-w
+  year: 2021
+  journal: BMC Genomics
+  first_author: Zimmerman KD
+  last_author: Langefeld CD
+  pmid: '33932993'
+  pmcid: PMC8088563
+  title: 'Hierarchicell: an R-package for estimating power for tests of differential expression with single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: Thus, current methods grossly overestimate the power.ResultsHierarchicell is the first single-cell power calculator
+  to explicitly simulate and account for the hierarchical correlation structure (i.e., within sample correlation) that exists
+  in single-cell RNA-seq data.

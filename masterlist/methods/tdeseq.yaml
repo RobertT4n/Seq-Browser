@@ -1,0 +1,22 @@
+name: TDEseq
+category: dry
+summary: Identifies temporal gene expression patterns within cell types across multi-sample, multi-stage single-cell RNA-seq
+  datasets using smoothing splines and mixed models.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.09.12.557282
+  year: 2023
+  journal: bioRxiv
+  first_author: Fan Y
+  last_author: Sun S
+  title: Powerful and accurate detection of temporal gene expression patterns from multi-sample multi-stage single cell transcriptomics
+    data with TDEseq
+links: {}
+added: '2026-12-18'
+evidence: ABSTRACT We present a non-parametric statistical method called TDEseq that takes full advantage of smoothing splines
+  basis functions to account for the dependence of multiple time points, and uses hierarchical structure linear additive mixed
+  models to model the correlated cells within an individual.

@@ -1,0 +1,20 @@
+name: bigSCale
+category: dry
+summary: Provides a scalable single-cell RNA-seq analytical framework using a distribution-free numerical noise model for
+  datasets up to millions of cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/197244
+  year: 2017
+  journal: bioRxiv
+  first_author: Iacono G
+  last_author: Heyn H
+  title: 'bigSCale: An Analytical Framework for Big-Scale Single-Cell Data'
+links: {}
+added: '2026-12-18'
+evidence: Unlike previous methods, bigSCale does not constrain data to fit an a priori -defined distribution and instead uses
+  an accurate numerical model of noise.

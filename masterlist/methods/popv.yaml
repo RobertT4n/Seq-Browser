@@ -1,0 +1,22 @@
+name: PopV
+category: dry
+summary: Predicts cell-type labels from reference atlases in single-cell datasets using an ensemble of classifiers with ontology-based
+  voting and uncertainty estimation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41588-024-01993-3
+  year: 2024
+  journal: Nat Genet
+  first_author: Ergen C
+  last_author: Yosef N
+  pmid: '39567746'
+  pmcid: PMC11631762
+  title: Consensus prediction of cell type labels in single-cell data with popV
+links: {}
+added: '2026-12-18'
+evidence: To address this, we propose popular Vote (popV), an ensemble of prediction models with an ontology-based voting
+  scheme.

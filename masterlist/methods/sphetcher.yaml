@@ -1,0 +1,22 @@
+name: Sphetcher
+category: dry
+summary: Subsamples large single-cell RNA-seq datasets via spherical thresholding geometric sketching to preserve transcriptomic
+  heterogeneity and rare cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2020.101126
+  year: 2020
+  journal: iScience
+  first_author: Do VH
+  last_author: Canzar S
+  pmid: '32438285'
+  pmcid: PMC7235285
+  title: 'Sphetcher: Spherical Thresholding Improves Sketching of Single-Cell Transcriptomic Heterogeneity'
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose algorithm Sphetcher that makes use of the thresholding technique to efficiently pick representative
+  cells within spheres (as opposed to the typically used equal-sized boxes) that cover the entire transcriptomic space.

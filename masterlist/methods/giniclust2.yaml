@@ -1,0 +1,19 @@
+name: GiniClust2
+category: dry
+summary: Detects both rare and common cell types in single-cell expression data by combining Gini index and Fano factor ensemble
+  clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/246439
+  year: 2018
+  journal: bioRxiv
+  first_author: Tsoucas D
+  last_author: Yuan G
+  title: A cluster-aware, weighted ensemble clustering method for cell-type detection
+links: {}
+added: '2026-12-18'
+evidence: Here we present a new computational method, called GiniClust2, to overcome this challenge.

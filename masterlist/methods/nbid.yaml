@@ -1,0 +1,22 @@
+name: NBID
+category: dry
+summary: NBID performs differential expression analysis on single-cell RNA-seq UMI counts using a negative binomial model
+  with group-independent dispersions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-018-1438-9
+  year: 2018
+  journal: Genome Biol
+  first_author: Chen W
+  last_author: Chen X
+  pmid: '29855333'
+  pmcid: PMC5984373
+  title: UMI-count modeling and differential expression analysis for single-cell RNA sequencing
+links: {}
+added: '2026-12-18'
+evidence: We further propose a novel differential expression analysis algorithm based on a negative binomial model with independent
+  dispersions in each group (NBID).

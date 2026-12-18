@@ -1,0 +1,23 @@
+name: Normalisr
+category: dry
+summary: Normalisr normalizes scRNA-seq counts by removing library-size confounders and unifies differential expression, co-expression,
+  and single-cell CRISPR screen association testing.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-021-26682-1
+  year: 2021
+  journal: Nat Commun
+  first_author: Wang L
+  last_author: Wang L
+  pmid: '34737291'
+  pmcid: PMC8568964
+  title: Single-cell normalization and association testing unifying CRISPR screen and gene co-expression analyses with Normalisr
+links: {}
+added: '2026-12-18'
+evidence: Here we present Normalisr, a normalization and statistical association testing framework that unifies single-cell
+  differential expression, co-expression, and CRISPR screen analyses with linear models.

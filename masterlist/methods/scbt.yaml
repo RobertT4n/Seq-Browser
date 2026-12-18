@@ -1,0 +1,22 @@
+name: scBT
+category: dry
+summary: Multiplicity-corrected Bayesian differential expression test for dose-response scRNA-seq designs.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac019
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Nault R
+  last_author: Zacharewski T
+  pmid: '35061903'
+  pmcid: PMC9071439
+  title: Benchmarking of a Bayesian single cell RNAseq differential gene expression test for dose-response study designs
+links: {}
+added: '2026-12-18'
+evidence: To benchmark DGEA methods for dose-response scRNAseq experiments, we proposed a multiplicity corrected Bayesian
+  testing approach and compare it against 8 other methods including two frequentist fit-for-purpose tests using simulated
+  and experimental data.

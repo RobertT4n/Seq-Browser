@@ -1,0 +1,23 @@
+name: RankCorr
+category: dry
+summary: Selects compact sets of cell-population marker genes from high-throughput single-cell RNA-seq mRNA counts using a
+  rank-based approach.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-020-03641-z
+  year: 2020
+  journal: BMC Bioinformatics
+  first_author: Vargo AHS
+  last_author: Gilbert AC
+  pmid: '33097004'
+  pmcid: PMC7585212
+  title: A rank-based marker selection method for high throughput scRNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Many tools have been developed for marker selection on single cell data; most of them, however, are based on complex
+  statistical models and handle the multi-class case in an ad-hoc manner.ResultsWe introduce RANKCORR, a fast method with
+  strong mathematical underpinnings that performs multi-class marker selection in an informed manner.

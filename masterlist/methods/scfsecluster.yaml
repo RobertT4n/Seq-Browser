@@ -1,0 +1,23 @@
+name: scFseCluster
+category: dry
+summary: Enhances scRNA-seq clustering and cell-type identification with feature selection to improve generalization and reduce
+  computational cost.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.26508/lsa.202302103
+  year: 2023
+  journal: Life Sci Alliance
+  first_author: Wang Z
+  last_author: Ji Z
+  pmid: '37788907'
+  pmcid: PMC10547911
+  title: 'scFseCluster: a feature selection-enhanced clustering for single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: In this study, we established a novel computational framework, scFseCluster, for scRNA-seq clustering analysis.
+  scFseCluster incorporates a metaheuristic algorithm (Feature Selection based on Quantum Squirrel Search Algorithm) to extract
+  the optimal gene set, which largely guarantees the performance of cell clustering.

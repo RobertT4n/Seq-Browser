@@ -1,0 +1,25 @@
+name: secDrug
+category: dry
+summary: Combines pharmacogenomics greedy set-cover optimization with single-cell RNA-seq screening to discover drug combinations
+  targeting drug-resistant multiple myeloma cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41408-022-00636-2
+  year: 2022
+  journal: Blood Cancer J
+  first_author: Kumar H
+  last_author: Mitra AK
+  pmid: '35264575'
+  pmcid: PMC8907243
+  title: 'secDrug: a pipeline to discover novel drug combinations to kill drug-resistant multiple myeloma cells using a greedy
+    set cover algorithm and single-cell multi-omics'
+links: {}
+added: '2026-12-18'
+evidence: Multiple myeloma, the second-most common hematopoietic malignancy in the United States, still remains an incurable
+  disease with dose-limiting toxicities and resistance to primary drugs like proteasome inhibitors (PIs) and Immunomodulatory
+  drugs (IMiDs).We have created a computational pipeline that uses pharmacogenomics data-driven optimization-regularization/greedy
+  algorithm to predict novel drugs

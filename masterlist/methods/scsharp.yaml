@@ -1,0 +1,23 @@
+name: scSHARP
+category: dry
+summary: Automates single-cell RNA-seq cell type annotation by propagating high-confidence consensus labels through graph
+  convolutional networks.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad360
+  year: 2023
+  journal: Bioinformatics
+  first_author: Lewinsohn DP
+  last_author: Scott CB
+  pmid: '37267208'
+  pmcid: PMC10272704
+  title: Consensus label propagation with graph convolutional networks for single-cell RNA sequencing cell type annotation
+links: {}
+added: '2026-12-18'
+evidence: We present our completed pipeline, written in PyTorch, as an end-to-end tool for automating and interpreting the
+  classification of scRNA-seq data.Availability and implementationOur code for conducting the experiments in this paper and
+  using our model is available at https://github.com/lewinsohndp/scSHARP.

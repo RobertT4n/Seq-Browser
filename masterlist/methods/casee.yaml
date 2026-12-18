@@ -1,0 +1,22 @@
+name: CaSee
+category: dry
+summary: Uses a fast transfer-learning pipeline to discriminate cancer cells from normal cells directly in single-cell RNA-seq
+  expression matrices.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41388-022-02478-5
+  year: 2022
+  journal: Oncogene
+  first_author: Sh Y
+  last_author: Hu Z
+  pmid: '36192479'
+  title: 'CaSee: A lightning transfer-learning model directly used to discriminate cancer/normal cells from scRNA-seq'
+links: {}
+added: '2026-12-18'
+evidence: In this study, we developed a cancer/normal cell discrimination pipeline called pan-Cancer Seeker (CaSee) devoted
+  to scRNA-seq expression matrix, which is based on the traditional high-quality pan-cancer bulk sequencing data using transfer
+  learning.

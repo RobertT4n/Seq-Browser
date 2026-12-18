@@ -1,0 +1,20 @@
+name: Trajan
+category: dry
+summary: Compares complex single-cell RNA-seq developmental trajectories between two experimental conditions using dynamic
+  pseudo-time warping.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/522672
+  year: 2019
+  journal: bioRxiv
+  first_author: Do VH
+  last_author: Canzar S
+  title: Dynamic pseudo-time warping of complex single-cell trajectories
+links: {}
+added: '2026-12-18'
+evidence: We implement a suite of exact and heuristic algorithms suitable for the comparison of trajectories of different
+  characteristics in our tool Trajan.

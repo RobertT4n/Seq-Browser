@@ -1,0 +1,24 @@
+name: TRUmiCount
+category: dry
+summary: Estimates absolute molecule counts from UMI-tagged next-generation sequencing data by correcting for PCR amplification
+  bias, molecule loss, and chimera artifacts.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty283
+  year: 2018
+  journal: Bioinformatics
+  first_author: Pflug FG
+  last_author: von Haeseler A
+  pmid: '29672674'
+  pmcid: PMC6157883
+  title: 'TRUmiCount: correctly counting absolute numbers of molecules using unique molecular identifiers'
+links: {}
+added: '2026-12-18'
+evidence: 'This is true even if molecules are made distinguishable using unique molecular identifiers (UMIs) before PCR amplification,
+  and distinct UMIs are counted instead of reads: Molecules that are lost entirely during the sequencing process will still
+  cause underestimation of the molecule count, and amplification artifacts like PCR chimeras create phantom UMIs and thus
+  cause over-estimation.ResultsWe in'

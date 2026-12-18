@@ -1,0 +1,22 @@
+name: SCDE
+category: dry
+summary: Probabilistic model of technical noise in scRNA-seq enabling Bayesian differential expression and subpopulation detection.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.2967
+  year: 2014
+  journal: Nat Methods
+  first_author: Kharchenko PV
+  last_author: Scadden DT
+  pmid: '24836921'
+  pmcid: PMC4112276
+  title: Bayesian approach to single-cell differential expression analysis
+links: {}
+added: '2026-12-18'
+evidence: We describe a probabilistic model of expression-magnitude distortions typical of single-cell RNA-sequencing measurements,
+  which enables detection of differential expression signatures and identification of subpopulations of cells in a way that
+  is more tolerant of noise.

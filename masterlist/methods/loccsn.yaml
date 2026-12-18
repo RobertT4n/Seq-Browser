@@ -1,0 +1,22 @@
+name: locCSN
+category: dry
+summary: Constructs nonparametric cell-specific gene coexpression networks from single-cell RNA-seq data to preserve cellular
+  heterogeneity.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1073/pnas.2113178118
+  year: 2021
+  journal: Proc Natl Acad Sci U S A
+  first_author: Wang X
+  last_author: Roeder K
+  pmid: '34903665'
+  pmcid: PMC8713783
+  title: Constructing local cell-specific networks from single-cell data
+links: {}
+added: '2026-12-18'
+evidence: We develop an approach, locCSN, that estimates cell-specific networks (CSNs) for each cell, preserving information
+  about cellular heterogeneity that is lost with other approaches.

@@ -1,0 +1,23 @@
+name: scMM
+category: dry
+summary: Learns interpretable joint representations and performs cross-modal generation for single-cell multi-omics data via
+  a mixture-of-experts generative model.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2021.100071
+  year: 2021
+  journal: Cell Rep Methods
+  first_author: Minoura K
+  last_author: Shimamura T
+  pmid: '35474667'
+  pmcid: PMC9017195
+  title: A mixture-of-experts deep generative model for integrated analysis of single-cell multiomics data
+links: {}
+added: '2026-12-18'
+evidence: Here, we present scMM, a novel deep generative model-based framework for the extraction of interpretable joint representations
+  and crossmodal generation. scMM addresses the complexity of data by leveraging a mixture-of-experts multimodal variational
+  autoencoder.

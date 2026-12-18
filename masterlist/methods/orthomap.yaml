@@ -1,0 +1,24 @@
+name: orthomap
+category: dry
+summary: Extracts gene ages per orthogroup from orthology resources and links them with single-cell RNA sequencing atlases
+  across species.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad657
+  year: 2023
+  journal: Bioinformatics
+  first_author: Ullrich KK
+  last_author: Glytnasi NE
+  pmid: '37952198'
+  pmcid: PMC10663984
+  title: 'oggmap: a Python package to extract gene ages per orthogroup and link them with single-cell RNA data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose a Python package called oggmap, which allows for the easy extraction of an orthomap (gene ages
+  per orthogroup) for any given query species from OrthoFinder and other gene family data resources, like homologous groups
+  from eggNOG or PLAZA. oggmap provides extracted gene ages for more than thousand eukaryotic species which can be further
+  used to calculate gene age-weighted expressio

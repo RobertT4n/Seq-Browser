@@ -1,0 +1,22 @@
+name: Hotspot
+category: dry
+summary: Identifies informative variable genes and co-varying gene modules from cell-cell similarity metrics across single-cell
+  RNA-seq and multimodal datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2021.04.005
+  year: 2021
+  journal: Cell Syst
+  first_author: DeTomaso D
+  last_author: Yosef N
+  pmid: '33951459'
+  title: Hotspot identifies informative gene modules across modalities of single-cell genomics
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose a general approach to these problems, called "Hotspot," that operates directly on a given metric
+  of cell-cell similarity, allowing for its integration with any method (linear or non-linear) for identifying the primary
+  axes of transcriptional variation between cells.

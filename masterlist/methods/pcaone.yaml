@@ -1,0 +1,20 @@
+name: PCAone
+category: dry
+summary: PCAone implements an out-of-core randomized singular value decomposition algorithm for fast dimensionality reduction
+  of large-scale genomic biobank data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.05.25.493261
+  year: 2022
+  journal: bioRxiv
+  first_author: Li Z
+  last_author: Albrechtsen A
+  title: Fast and accurate out-of-core PCA framework for large scale biobank data
+links: {}
+added: '2026-12-18'
+evidence: In this paper, we propose a novel Randomized Singular Value Decomposition (RSVD) algorithm implemented in PCAone,
+  featuring a window-based optimization scheme that enables accelerated convergence while improving the accuracy.

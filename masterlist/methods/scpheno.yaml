@@ -1,0 +1,21 @@
+name: scPheno
+category: dry
+summary: Decomposes single-cell RNA-seq gene expression into biological signals and unwanted technical variation using a deep
+  auto-regressive factor model.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.03.04.531126
+  year: 2023
+  journal: bioRxiv
+  first_author: Zeng F
+  last_author: Han J
+  title: Extraction of biological signals by factorization enables the reliable analysis of single-cell transcriptomics
+links: {}
+added: '2026-12-18'
+evidence: Here we described a deep auto-regressive factor model known as scPheno XMBD , demonstrated that each gene’s expression
+  can be split into discrete components that represent biological signals and unwanted variations, which effectively mitigated
+  the effects of unwanted variations in the data of single-cell sequencing.

@@ -1,0 +1,20 @@
+name: Compartmap
+category: dry
+summary: Infers higher-order chromatin compartment structure in single cells directly from scRNA-seq and scATAC-seq data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.05.17.444465
+  year: 2021
+  journal: bioRxiv
+  first_author: Johnson BK
+  last_author: Triche T
+  title: Compartmap enables inference of higher-order chromatin structure in individual cells from scRNA-seq and scATAC-seq
+links: {}
+added: '2026-12-18'
+evidence: We introduce compartmap to reconstruct higher-order chromatin domains in individual cells from transcriptomic (RNAseq)
+  and epigenomic (ATACseq) assays.

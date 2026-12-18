@@ -1,0 +1,21 @@
+name: ALRA
+category: dry
+summary: Imputes false zeros in scRNA-seq counts with low-rank approximation while keeping true biological zeros at zero.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-021-27729-z
+  year: 2022
+  journal: Nat Commun
+  first_author: Linderman GC
+  last_author: Kluger Y
+  pmid: '35017482'
+  pmcid: PMC8752663
+  title: Zero-preserving imputation of single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: We present a method based on low-rank matrix approximation which imputes these values while preserving biologically
+  non-expressed genes (true biological zeros) at zero expression levels.

@@ -1,0 +1,23 @@
+name: COSG
+category: dry
+summary: Identifies cell-type marker genes across large-scale single-cell RNA-seq, single-cell ATAC-seq, and spatial transcriptomics
+  datasets using cosine similarity.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab579
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Dai M
+  last_author: Wang XJ
+  pmid: '35048116'
+  title: Accurate and fast cell marker gene identification with COSG
+links: {}
+added: '2026-12-18'
+evidence: Here, we report COSine similarity-based marker Gene identification (COSG) as a cosine similarity-based method for
+  more accurate and scalable marker gene identification.

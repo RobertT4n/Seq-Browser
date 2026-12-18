@@ -1,0 +1,21 @@
+name: scVEGs
+category: dry
+summary: Detects highly variable genes across cells in scRNA-seq accounting for discrete expression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-016-2897-6
+  year: 2016
+  journal: BMC Genomics
+  first_author: Chen HI
+  last_author: Chen Y
+  pmid: '27556924'
+  pmcid: PMC5001205
+  title: Detection of high variability in gene expression from single-cell RNA-seq profiling
+links: {}
+added: '2026-12-18'
+evidence: We also applied the GEVM on real scRNA-seq data to test the performance under distinct cases.ConclusionsIn this
+  paper, we proposed a gene expression variation model that can be used to determine significant variably expressed genes.

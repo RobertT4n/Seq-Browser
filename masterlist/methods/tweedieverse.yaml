@@ -1,0 +1,23 @@
+name: Tweedieverse
+category: dry
+summary: Identifies differentially expressed genes in single-cell RNA-seq data using statistical Tweedie models.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/sim.9430
+  year: 2022
+  journal: Stat Med
+  first_author: Mallick H
+  last_author: Hicks SC
+  pmid: '35656596'
+  pmcid: PMC9288986
+  title: Differential expression of single-cell RNA-seq data using Tweedie models
+links: {}
+added: '2026-12-18'
+evidence: To model the technological variability in cross-platform scRNA-seq data, here we propose to use Tweedie generalized
+  linear models that can flexibly capture a large dynamic range of observed scRNA-seq expression profiles across experimental
+  platforms induced by platform- and gene-specific statistical properties such as heavy tails, sparsity, and gene expression
+  distributions.

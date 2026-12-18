@@ -1,0 +1,24 @@
+name: Regionvelocity
+category: dry
+summary: Improves cellular RNA velocity inference by incorporating nascent, mature, and degrading RNA lifecycle profiles from
+  full-length single-cell RNA sequencing.
+readouts:
+- rna
+- nascent-rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkad969
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Zhang C
+  last_author: Tang C
+  pmid: '37941145'
+  pmcid: PMC10711548
+  title: Improving the RNA velocity approach with single-cell RNA lifecycle (nascent, mature and degrading RNAs) sequencing
+    technologies
+links: {}
+added: '2026-12-18'
+evidence: We presented an experimental method called FLOUR-seq, which combines BD Rhapsody and nanopore sequencing to detect
+  the RNA lifecycle (including nascent, mature, and degrading RNAs) in cells.

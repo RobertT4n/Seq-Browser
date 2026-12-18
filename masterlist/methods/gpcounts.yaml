@@ -1,0 +1,24 @@
+name: GPcounts
+category: dry
+summary: Models temporal and spatial gene expression counts from single-cell and spatial RNA-seq using scalable negative binomial
+  Gaussian process regression.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab486
+  year: 2021
+  journal: Bioinformatics
+  first_author: BinTayyash N
+  last_author: Rattray M
+  pmid: '34213536'
+  pmcid: PMC10186154
+  title: Non-parametric modelling of temporal and spatial counts data from RNA-seq experiments
+links: {}
+added: '2026-12-18'
+evidence: However, currently available GP regression methods that implement negative binomial likelihood models do not scale
+  to the increasingly large datasets being produced by single-cell and spatial transcriptomics.ResultsThe GPcounts package
+  implements GP regression methods for modelling counts data using a negative binomial likelihood function.

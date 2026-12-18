@@ -1,0 +1,22 @@
+name: EMEP
+category: dry
+summary: Identifies cell populations and subtypes from noisy, high-dimensional single-cell RNA-seq data using evolutionary
+  multiobjective ensemble pruning.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty1056
+  year: 2019
+  journal: Bioinformatics
+  first_author: Li X
+  last_author: Wong KC
+  pmid: '30596898'
+  title: Single-cell RNA-seq interpretations using evolutionary multiobjective ensemble pruning
+links: {}
+added: '2026-12-18'
+evidence: Unfortunately, the existing ones can suffer from realistic restrictions such as experimental noises, numerical instability,
+  high dimensionality and computational scalability.ResultsWe propose an evolutionary multiobjective ensemble pruning algorithm
+  (EMEP) that addresses those realistic restrictions.

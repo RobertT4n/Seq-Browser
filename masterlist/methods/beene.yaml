@@ -1,0 +1,24 @@
+name: BEENE
+category: dry
+summary: Uses deep learning-based nonlinear embeddings to estimate and visualize batch effects in large-scale single-cell
+  transcriptomic datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad479
+  year: 2023
+  journal: Bioinformatics
+  first_author: Rahman MA
+  last_author: Bayzid MS
+  pmid: '37561107'
+  pmcid: PMC10448987
+  title: 'BEENE: deep learning-based nonlinear embedding improves batch effect estimation'
+links: {}
+added: '2026-12-18'
+evidence: However, batch effects are inherently complex and existing linear dimensionality reduction methods could be inadequate
+  and imprecise in the presence of sophisticated nonlinear batch effects.ResultsWe present Batch Effect Estimation using Nonlinear
+  Embedding (BEENE), a deep nonlinear auto-encoder network which is specially tailored to generate an alternative lower dimensional
+  embedding suitable for

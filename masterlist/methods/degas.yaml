@@ -1,0 +1,22 @@
+name: DEGAS
+category: dry
+summary: Uses deep transfer learning to map patient bulk transcriptomic disease attributes such as diagnosis and prognosis
+  onto individual single cells.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.06.16.142984
+  year: 2020
+  journal: bioRxiv
+  first_author: Johnson TS
+  last_author: Zhang J
+  title: 'Diagnostic Evidence GAuge of Single cells (DEGAS): A flexible deep-transfer learning framework for prioritizing
+    cells in relation to disease'
+links: {}
+added: '2026-12-18'
+evidence: We propose DEGAS (Diagnostic Evidence GAuge of Single cells), a novel deep transfer learning framework, to transfer
+  disease information from patients to cells.

@@ -1,0 +1,22 @@
+name: Symphony
+category: dry
+summary: Constructs large-scale integrated single-cell reference atlases and rapidly maps query cells onto them to identify
+  cell states.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-021-25957-x
+  year: 2021
+  journal: Nat Commun
+  first_author: Kang JB
+  last_author: Raychaudhuri S
+  pmid: '34620862'
+  pmcid: PMC8497570
+  title: Efficient and precise single-cell reference atlas mapping with Symphony
+links: {}
+added: '2026-12-18'
+evidence: We present Symphony ( https://github.com/immunogenomics/symphony ), an algorithm for building large-scale, integrated
+  reference atlases in a convenient, portable format that enables efficient query mapping within seconds.

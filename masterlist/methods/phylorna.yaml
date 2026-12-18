@@ -1,0 +1,21 @@
+name: phyloRNA
+category: dry
+summary: Tests for phylogenetic signal in scRNA-seq data to reconstruct tumor evolution.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2022.0357
+  year: 2023
+  journal: J Comput Biol
+  first_author: Moravec JC
+  last_author: Gavryushkin A
+  pmid: '36475926'
+  pmcid: PMC10125402
+  title: Testing for Phylogenetic Signal in Single-Cell RNA-Seq Data
+links: {}
+added: '2026-12-18'
+evidence: Most currently used approaches utilize either bulk whole genome sequencing or single-cell DNA sequencing and are
+  based on calling copy number alterations and single nucleotide variants (SNVs).

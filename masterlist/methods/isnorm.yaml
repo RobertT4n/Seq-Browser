@@ -1,0 +1,22 @@
+name: ISnorm
+category: dry
+summary: Normalizes single-cell RNA-seq sequencing depth using a subset of constantly expressed genes as internal spike-in
+  references.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqaa059
+  year: 2020
+  journal: NAR Genom Bioinform
+  first_author: Lin L
+  last_author: Zhang L
+  pmid: '33575610'
+  pmcid: PMC7671304
+  title: Normalizing single-cell RNA sequencing data with internal spike-in-like genes
+links: {}
+added: '2026-12-18'
+evidence: Here, we develop an algorithm based on a small fraction of constantly expressed genes as internal spike-ins to normalize
+  single-cell RNA sequencing data.

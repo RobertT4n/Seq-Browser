@@ -1,0 +1,25 @@
+name: trendsceek
+category: dry
+summary: Uses marked point processes to identify genes with significant spatial expression trends in spatial transcriptomics,
+  seqFISH, and single-cell RNA-seq projections.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.4634
+  year: 2018
+  journal: Nat Methods
+  first_author: Edsgärd D
+  last_author: Sandberg R
+  pmid: '29553578'
+  pmcid: PMC6314435
+  title: Identification of spatial expression trends in single-cell gene expression data
+links: {}
+added: '2026-12-18'
+evidence: We present trendsceek, a method based on marked point processes that identifies genes with statistically significant
+  spatial expression trends. trendsceek finds these genes in spatial transcriptomic and sequential fluorescence in situ hybridization
+  data, and also reveals significant gene expression gradients and hot spots in low-dimensional projections of dissociated
+  single-cell RNA-seq data.

@@ -1,0 +1,22 @@
+name: singleCellHaystack-py
+category: dry
+summary: Predicts differentially active features in single-cell and spatial data without relying on cell clusters.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-023-38965-2
+  year: 2023
+  journal: Sci Rep
+  first_author: Vandenbon A
+  last_author: Diez D
+  pmid: '37481581'
+  pmcid: PMC10363154
+  title: A universal tool for predicting differentially active features in single-cell and spatial genomics data
+links: {}
+added: '2026-12-18'
+evidence: We previously developed singleCellHaystack, a method for predicting differentially expressed genes from single-cell
+  transcriptome data, without relying on comparisons between clusters of cells.

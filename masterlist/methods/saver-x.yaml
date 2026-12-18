@@ -1,0 +1,22 @@
+name: SAVER-X
+category: dry
+summary: Denoises sparse single-cell RNA-seq datasets by combining a deep autoencoder with a Bayesian model to transfer gene-gene
+  relationships across datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-019-0537-1
+  year: 2019
+  journal: Nat Methods
+  first_author: Wang J
+  last_author: Zhang NR
+  pmid: '31471617'
+  pmcid: PMC7781045
+  title: Data denoising with transfer learning in single-cell transcriptomics
+links: {}
+added: '2026-12-18'
+evidence: By coupling a deep autoencoder with a Bayesian model, SAVER-X extracts transferable gene-gene relationships across
+  data from different labs, varying conditions and divergent species, to denoise new target datasets.

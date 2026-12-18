@@ -1,0 +1,23 @@
+name: scCobra
+category: dry
+summary: Uses a deep generative neural network with contrastive learning and domain adaptation to integrate and harmonize
+  single-cell data while mitigating batch effects.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-025-07692-x
+  year: 2025
+  journal: Commun Biol
+  first_author: Zhao B
+  last_author: Ding J
+  pmid: '39948393'
+  pmcid: PMC11825689
+  title: scCobra allows contrastive cell embedding learning with domain adaptation for single cell data integration and harmonization
+links: {}
+added: '2026-12-18'
+evidence: Here, we present scCobra, a deep generative neural network designed to overcome these challenges through contrastive
+  learning with domain adaptation. scCobra effectively mitigates batch effects, minimizes over-correction, and ensures biologically
+  meaningful data integration without assuming specific gene expression distributions.

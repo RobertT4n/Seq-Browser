@@ -1,0 +1,22 @@
+name: PBLR
+category: dry
+summary: PBLR imputes dropout zeros in single-cell RNA-seq data using a subpopulation-based bounded low-rank method that accounts
+  for cell heterogeneity.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/jmcb/mjaa052
+  year: 2021
+  journal: J Mol Cell Biol
+  first_author: Zhang L
+  last_author: Zhang S
+  pmid: '33002136'
+  pmcid: PMC8035992
+  title: Imputing single-cell RNA-seq data by considering cell heterogeneity and prior expression of dropouts
+links: {}
+added: '2026-12-18'
+evidence: Taking into account the cell heterogeneity and the relationship between dropout rate and expected expression level,
+  we present a cell sub-population based bounded low-rank (PBLR) method to impute the dropouts of scRNA-seq data.

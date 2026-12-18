@@ -1,0 +1,23 @@
+name: SAIC
+category: dry
+summary: Identifies distinct cell populations with differing gene expression patterns in single-cell RNA-seq data using an
+  iterative clustering approach.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-017-4019-5
+  year: 2017
+  journal: BMC Genomics
+  first_author: Yang L
+  last_author: Wu X
+  pmid: '28984204'
+  pmcid: PMC5629617
+  title: 'SAIC: an iterative clustering approach for analysis of single cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Many studies rely on principal component analysis (PCA) with arbitrary parameters to identify the genes that will
+  be used to cluster the single cells.ResultsWe have developed a novel algorithm, called SAIC (Single cell Analysis via Iterative
+  Clustering), that identifies the optimal set of signature genes to separate single cells into distinct groups.

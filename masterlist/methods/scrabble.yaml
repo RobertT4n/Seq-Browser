@@ -1,0 +1,22 @@
+name: SCRABBLE
+category: dry
+summary: Imputes dropout events in single-cell RNA-seq data using bulk RNA-seq profiles as a constraint to reduce expression
+  bias.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-019-1681-8
+  year: 2019
+  journal: Genome Biol
+  first_author: Peng T
+  last_author: Tan K
+  pmid: '31060596'
+  pmcid: PMC6501316
+  title: 'SCRABBLE: single-cell RNA-seq imputation constrained by bulk RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we describe the SCRABBLE algorithm to address this problem.

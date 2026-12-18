@@ -1,0 +1,23 @@
+name: FEM
+category: dry
+summary: Performs cell-level gene set enrichment analysis on single-cell RNA-seq data by converting all expressed genes into
+  a functional expression matrix.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.7717/peerj.12570
+  year: 2021
+  journal: PeerJ
+  first_author: Liu Y
+  last_author: Lu Z
+  pmid: '34909283'
+  pmcid: PMC8641482
+  title: 'FEM: mining biological meaning from cell level in single-cell RNA sequencing data'
+links: {}
+added: '2026-12-18'
+evidence: However, every gene expressed in a cell is valuable information for GSE for single-cell RNA sequencing (scRNA-SEQ)
+  data and not should be discarded.MethodsWe developed the functional expression matrix (FEM) algorithm to utilize the information
+  from all expressed genes.

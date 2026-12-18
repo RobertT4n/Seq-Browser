@@ -1,0 +1,21 @@
+name: Sargent
+category: dry
+summary: Annotates cell types of origin in single-cell RNA-seq data using marker genes without clustering or data transformation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.mex.2023.102196
+  year: 2023
+  journal: MethodsX
+  first_author: Nouri N
+  last_author: Savova V
+  pmid: '37424758'
+  pmcid: PMC10326446
+  title: A marker gene-based method for identifying the cell-type of origin from single-cell RNA sequencing data
+links: {}
+added: '2026-12-18'
+evidence: We present Sargent, a transformation-free, cluster-free, single-cell annotation algorithm for rapidly identifying
+  the cell types of origin based on cell type-specific markers.

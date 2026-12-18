@@ -1,0 +1,21 @@
+name: dynDeepDRIM
+category: dry
+summary: Dynamic deep learning model that infers direct transcription factor-target interactions and gene regulatory networks
+  from time-course scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac424
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Xu Y
+  last_author: Zhang L
+  pmid: '36168811'
+  title: 'dynDeepDRIM: a dynamic deep learning model to infer direct regulatory interactions using time-course single-cell
+    gene expression data'
+links: {}
+added: '2026-12-18'
+evidence: We proposed dynDeepDRIM, a novel deep learning model to reconstruct GRNs using time-course scRNA-seq data.

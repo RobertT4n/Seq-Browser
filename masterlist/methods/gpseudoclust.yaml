@@ -1,0 +1,22 @@
+name: GPseudoClust
+category: dry
+summary: Clusters genes by temporal mRNA expression dynamics in single-cell data while accounting for pseudotime uncertainty.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz778
+  year: 2020
+  journal: Bioinformatics
+  first_author: Strauss ME
+  last_author: Wernisch L
+  pmid: '31608923'
+  pmcid: PMC7703763
+  title: 'GPseudoClust: deconvolution of shared pseudo-profiles at single-cell resolution'
+links: {}
+added: '2026-12-18'
+evidence: However, pseudotime estimates are subject to high levels of uncertainty, and failing to account for this uncertainty
+  is liable to lead to erroneous and/or over-confident gene clusters.ResultsThe proposed method, GPseudoClust, is a novel
+  approach that jointly infers pseudotemporal ordering and gene clusters, and quantifies the uncertainty in both.

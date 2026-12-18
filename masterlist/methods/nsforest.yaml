@@ -1,0 +1,23 @@
+name: NSForest
+category: dry
+summary: NS-Forest applies machine learning to single-cell RNA-seq data to identify minimal combinations of marker genes that
+  objectively define cell types.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.09.23.308932
+  year: 2020
+  journal: bioRxiv
+  first_author: Aevermann B
+  last_author: Scheuermann RH
+  title: 'NS-Forest: A machine learning method for the objective identification of minimum marker gene combinations for cell
+    type determination from single cell RNA sequencing'
+links: {}
+added: '2026-12-18'
+evidence: Here we describe a machine learning-based marker gene selection algorithm, NS-Forest version 2.0, which leverages
+  the non-linear attributes of random forest feature selection and a binary expression scoring approach to discover the minimal
+  marker gene expression combinations that precisely captures the cell type identity represented in the complete scRNA-seq
+  transcriptional profiles.

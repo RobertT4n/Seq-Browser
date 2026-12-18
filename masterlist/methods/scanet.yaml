@@ -1,0 +1,25 @@
+name: SCANet
+category: dry
+summary: Infers cell-type-specific co-expression modules, driver genes, differential gene regulatory networks, and mechanistic
+  drug repurposing candidates from scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad644
+  year: 2023
+  journal: Bioinformatics
+  first_author: Oubounyt M
+  last_author: Elkjaer ML
+  pmid: '37862243'
+  pmcid: PMC10628438
+  title: Inference of differential key regulatory networks and mechanistic drug repurposing candidates from scRNA-seq data
+    with SCANet
+links: {}
+added: '2026-12-18'
+evidence: MotivationThe reconstruction of small key regulatory networks that explain the differences in the development of
+  cell (sub)types from single-cell RNA sequencing is a yet unresolved computational problem.ResultsTo this end, we have developed
+  SCANet, an all-in-one package for single-cell profiling that covers the whole differential mechanotyping workflow, from
+  inference of trait/cell-type-specific g

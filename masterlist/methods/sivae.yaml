@@ -1,0 +1,22 @@
+name: siVAE
+category: dry
+summary: Implements an interpretable variational autoencoder for genomic dimensionality reduction that quantifies which input
+  features drive each embedding dimension.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.09.15.460498
+  year: 2021
+  journal: bioRxiv
+  first_author: Choi Y
+  last_author: Quon G
+  title: Interpretable deep generative models for genomics
+links: {}
+added: '2026-12-18'
+evidence: 'Here we present a scalable, interpretable variational autoencoder (siVAE) that is interpretable by design: it learns
+  feature embeddings that guide the interpretation of the cell embeddings in a manner analogous to factor loadings of factor
+  analysis. siVAE is as powerful and nearly as fast to train as the standard VAE but achieves full interpretability of the
+  embedding dimensions.'

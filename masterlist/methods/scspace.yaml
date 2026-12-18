@@ -1,0 +1,25 @@
+name: scSpace
+category: dry
+summary: Reconstructs cellular pseudo-space from single-cell RNA-seq data using spatial transcriptomics references to identify
+  spatially variable subpopulations.
+readouts:
+- rna
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-38121-4
+  year: 2023
+  journal: Nat Commun
+  first_author: Qian J
+  last_author: Fan X
+  pmid: '37120608'
+  pmcid: PMC10148590
+  title: Reconstruction of the cell pseudo-space from single-cell RNA sequencing data with scSpace
+links: {}
+added: '2026-12-18'
+evidence: Herein, we propose single-cell spatial position associated co-embeddings (scSpace), an integrative method to identify
+  spatially variable cell subpopulations by reconstructing cells onto a pseudo-space with spatial transcriptome references
+  (Visium, STARmap, Slide-seq, etc.).

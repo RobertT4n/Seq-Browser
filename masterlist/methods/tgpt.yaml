@@ -1,0 +1,23 @@
+name: tGPT
+category: dry
+summary: Pretrains an autoregressive generative model on millions of single-cell transcriptomes to learn gene-rank feature
+  representations for downstream single-cell analysis.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2023.106536
+  year: 2023
+  journal: iScience
+  first_author: Shen H
+  last_author: Li X
+  pmid: '37187700'
+  pmcid: PMC10176267
+  title: Generative pretraining from large-scale transcriptomes for single-cell deciphering
+links: {}
+added: '2026-12-18'
+evidence: Here, we present an approach entitled generative pretraining from transcriptomes (tGPT) for learning feature representation
+  of transcriptomes. tGPT is conceptually simple in that it autoregressive models the ranking of a gene in the context of
+  its preceding neighbors.

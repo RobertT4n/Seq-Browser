@@ -1,0 +1,23 @@
+name: scSemiCluster
+category: dry
+summary: Performs semi-supervised clustering and cell type annotation of single-cell RNA-seq data via structurally regularized
+  domain adaptation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa908
+  year: 2021
+  journal: Bioinformatics
+  first_author: Chen L
+  last_author: Deng M
+  pmid: '33098418'
+  title: Single-cell RNA-seq data semi-supervised clustering and annotation via structural regularized domain adaptation
+links: {}
+added: '2026-12-18'
+evidence: However, such label transference strategy carries with risks, such as susceptibility to batch effect and further
+  compromise of inherent discrimination of target data.ResultsIn this article, inspired by unsupervised domain adaptation,
+  we propose a flexible single cell semi-supervised clustering and annotation framework, scSemiCluster, which integrates the
+  reference data and target data for training

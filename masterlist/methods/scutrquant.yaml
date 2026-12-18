@@ -1,0 +1,22 @@
+name: scUTRquant
+category: dry
+summary: Quantifies 3' untranslated region length and cleavage site usage from single-cell RNA-seq data using expanded cleavage
+  site annotations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-48254-9
+  year: 2024
+  journal: Nat Commun
+  first_author: Fansler MM
+  last_author: Mayr C
+  pmid: '38744866'
+  pmcid: PMC11094166
+  title: Quantifying 3'UTR length from scRNA-seq data reveals changes independent of gene expression
+links: {}
+added: '2026-12-18'
+evidence: We incorporate the CS annotations into a computational pipeline, called scUTRquant, for rapid, accurate, and simultaneous
+  quantification of gene and 3'UTR isoform expression from single-cell RNA sequencing (scRNA-seq) data.

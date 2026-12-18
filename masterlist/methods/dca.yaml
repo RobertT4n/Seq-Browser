@@ -1,0 +1,21 @@
+name: DCA
+category: dry
+summary: Denoises and imputes sparse scRNA-seq count matrices using a deep count autoencoder with a negative binomial noise
+  model.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-018-07931-2
+  year: 2019
+  journal: Nat Commun
+  first_author: Eraslan G
+  last_author: Theis FJ
+  pmid: '30674886'
+  pmcid: PMC6344535
+  title: Single-cell RNA-seq denoising using a deep count autoencoder
+links: {}
+added: '2026-12-18'
+evidence: We propose a deep count autoencoder network (DCA) to denoise scRNA-seq datasets.

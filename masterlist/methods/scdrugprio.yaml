@@ -1,0 +1,23 @@
+name: scDrugPrio
+category: dry
+summary: Constructs cellular and molecular network models from scRNA-seq data to prioritize and repurpose candidate drugs
+  for immune-mediated inflammatory diseases.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.11.08.566249
+  year: 2023
+  journal: bioRxiv
+  first_author: Schäfer S
+  last_author: Benson M
+  title: 'scDrugPrio: A framework for the analysis of single-cell transcriptomics to address multiple problems in precision
+    medicine in immune-mediated inflammatory diseases'
+links: {}
+added: '2026-12-18'
+evidence: Methods Here, we propose a computational framework, scDrugPrio, which constructs network models of inflammatory
+  disease based on single-cell RNA sequencing (scRNA-seq) data. scDrugPrio constructs detailed network models of inflammatory
+  diseases that integrate information on cell type-specific expression changes, altered cellular crosstalk and pharmacological
+  properties for the selection and rankin

@@ -1,0 +1,20 @@
+name: WEDGE
+category: dry
+summary: Imputes missing gene expression values in sparse single-cell RNA-seq matrices using biased low-rank matrix decomposition.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab085
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Hu Y
+  last_author: Qu K
+  pmid: '33834202'
+  title: 'WEDGE: imputation of gene expression values from single-cell RNA-seq datasets using biased matrix decomposition'
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose a new algorithm, WEDGE (WEighted Decomposition of Gene Expression), to impute gene expression matrices
+  by using a biased low-rank matrix decomposition method.

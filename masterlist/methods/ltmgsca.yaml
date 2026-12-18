@@ -1,0 +1,22 @@
+name: LTMGSCA
+category: dry
+summary: Uses a left-truncated mixture Gaussian model to infer multimodal transcriptional expression states while accounting
+  for dropouts in single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkz655
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: Wan C
+  last_author: Zhang C
+  pmid: '31372654'
+  pmcid: PMC6765121
+  title: 'LTMG: a novel statistical modeling of transcriptional expression states in single-cell RNA-Seq data'
+links: {}
+added: '2026-12-18'
+evidence: We developed a left truncated mixture Gaussian (LTMG) model, from the kinetic relationships of the transcriptional
+  regulatory inputs, mRNA metabolism and abundance in single cells.

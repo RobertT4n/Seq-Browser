@@ -1,0 +1,21 @@
+name: Demuxalot
+category: dry
+summary: Infers genotypes probabilistically from aligned single-cell RNA-seq reads to demultiplex pooled samples across batches
+  while incorporating prior genotype information.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.05.22.443646
+  year: 2021
+  journal: bioRxiv
+  first_author: Rogozhnikov A
+  last_author: Escola GS
+  title: 'Demuxalot: scaled up genetic demultiplexing for single-cell sequencing'
+links: {}
+added: '2026-12-18'
+evidence: 'Here, we present demuxalot : a method for probabilistic genotype inference from aligned reads, with no assumptions
+  about allele ratios and efficient incorporation of prior genotype information from historical experiments in a multi-batch
+  setting.'

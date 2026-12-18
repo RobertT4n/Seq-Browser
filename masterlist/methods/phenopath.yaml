@@ -1,0 +1,22 @@
+name: PhenoPath
+category: dry
+summary: Pseudotime inference that accounts for covariates and background effects in single-cell and bulk expression data.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-018-04696-6
+  year: 2018
+  journal: Nat Commun
+  first_author: Campbell KR
+  last_author: Yau C
+  pmid: '29934517'
+  pmcid: PMC6015076
+  title: Uncovering pseudotemporal trajectories with covariates from single cell and bulk expression data
+links: {}
+added: '2026-12-18'
+evidence: We describe a novel statistical framework that learns how pseudotime trajectories can be modulated through covariates
+  that encode such factors.

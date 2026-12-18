@@ -1,0 +1,22 @@
+name: HighlyRegionalGenes
+category: dry
+summary: Selects informative feature genes from single-cell RNA-seq data by detecting regional expression patterns across
+  a cell-cell similarity graph.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.jgg.2022.01.004
+  year: 2022
+  journal: J Genet Genomics
+  first_author: Wu Y
+  last_author: Gu J
+  pmid: '35144027'
+  title: 'Highly Regional Genes: graph-based gene selection for single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Compared with the commonly used variance-based methods, by mimicking the human maker selection in the 2D visualization
+  of cells, a new feature selection method called HRG (Highly Regional Genes) is proposed to find the informative genes, which
+  show regional expression patterns in the cell-cell similarity network.

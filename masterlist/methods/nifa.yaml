@@ -1,0 +1,23 @@
+name: NIFA
+category: dry
+summary: NIFA performs interpretable dimensionality reduction on scRNA-seq data via non-negative independent factor analysis
+  to separate discrete and continuous biological variation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac136
+  year: 2022
+  journal: Bioinformatics
+  first_author: Mao W
+  last_author: Chikina M
+  pmid: '35561207'
+  pmcid: PMC9113312
+  title: Non-negative Independent Factor Analysis disentangles discrete and continuous sources of variation in scRNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Maximizing biological interpretability necessitates making assumption about the data structures and the choice of
+  the model is critical.ResultsWe present a new probabilistic single-cell factor analysis model, Non-negative Independent
+  Factor Analysis (NIFA), that incorporates different interpretability inducing assumptions into a single modeling framework.

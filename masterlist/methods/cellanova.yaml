@@ -1,0 +1,21 @@
+name: CellANOVA
+category: dry
+summary: Integrates single-cell datasets across batches while preserving and recovering biological variation using a cell
+  state space analysis of variance model.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-024-02463-1
+  year: 2025
+  journal: Nat Biotechnol
+  first_author: Zhang Z
+  last_author: Zhang NR
+  pmid: '39592777'
+  title: Recovery of biological signals lost in single-cell batch integration with CellANOVA
+links: {}
+added: '2026-12-18'
+evidence: We present a statistical model and computationally scalable algorithm, CellANOVA (cell state space analysis of variance),
+  that harnesses experimental design to explicitly recover biological signals that are erased during single-cell data integration.

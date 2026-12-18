@@ -1,0 +1,23 @@
+name: BTR
+category: dry
+summary: Trains asynchronous Boolean gene regulatory network models from noisy single-cell gene expression data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-016-1235-y
+  year: 2016
+  journal: BMC Bioinformatics
+  first_author: Lim CY
+  last_author: Göttgens B
+  pmid: '27600248'
+  pmcid: PMC5012073
+  title: 'BTR: training asynchronous Boolean models using single-cell expression data'
+links: {}
+added: '2026-12-18'
+evidence: While many algorithms exist to infer a gene regulatory network, very few of them are able to harness the extra expression
+  states present in single-cell expression data without getting adversely affected by the substantial technical noise present.ResultsHere
+  we introduce BTR, an algorithm for training asynchronous Boolean models with single-cell expression data using a novel Boolean
+  state space sco

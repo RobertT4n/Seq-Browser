@@ -1,0 +1,25 @@
+name: FAVA
+category: dry
+summary: Infers functional protein association networks from sparse single-cell RNA-seq and proteomics datasets using variational
+  autoencoders.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae010
+  year: 2024
+  journal: Bioinformatics
+  first_author: Koutrouli M
+  last_author: Jensen LJ
+  pmid: '38192003'
+  pmcid: PMC10868155
+  title: 'FAVA: high-quality functional association networks inferred from scRNA-seq and proteomics data'
+links: {}
+added: '2026-12-18'
+evidence: Due to data sparseness and redundancy, functional association analysis becomes complex.ResultsTo address this, we
+  have developed FAVA (Functional Associations using Variational Autoencoders), which compresses high-dimensional data into
+  a low-dimensional space.

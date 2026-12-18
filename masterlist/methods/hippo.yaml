@@ -1,0 +1,20 @@
+name: HIPPO
+category: dry
+summary: Resolves cell-type heterogeneity in single-cell UMI RNA-seq data by leveraging zero-count patterns rather than treating
+  zeros purely as technical dropouts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.03.31.018911
+  year: 2020
+  journal: bioRxiv
+  first_author: Kim T
+  last_author: Chen M
+  title: Demystifying “drop-outs” in single cell UMI data
+links: {}
+added: '2026-12-18'
+evidence: Inspired by these analyses, we propose a zero inflation test that can select gene features contributing to cell-type
+  heterogeneity.

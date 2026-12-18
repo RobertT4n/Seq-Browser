@@ -1,0 +1,24 @@
+name: GEDI-2
+category: dry
+summary: Provides a high-performance C++ reimplementation of GEDI for atlas-scale single-cell batch correction, latent representation
+  learning, and clustering-free differential expression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag334
+  year: 2026
+  journal: Bioinformatics
+  first_author: Mikaeili Namini A
+  last_author: Najafabadi HS
+  pmid: '42178201'
+  pmcid: PMC13224958
+  title: Atlas-level single-cell integration and clustering-free differential expression analysis with GEDI 2.0
+links: {}
+added: '2026-12-18'
+evidence: However, the original implementation suffered from prohibitive memory use and runtime, preventing its application
+  to modern atlas-scale datasets.ResultsWe present GEDI 2.0, a complete high-performance reimplementation featuring a standalone
+  C++ computational core with pre-allocated workspaces, strict sparse-matrix preservation, optimized BLAS routines, and multi-threaded
+  block-coordinate descent.

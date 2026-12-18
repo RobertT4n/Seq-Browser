@@ -1,0 +1,23 @@
+name: CHOIR
+category: dry
+summary: Uses iterative random forest classifiers and statistical inference testing to optimize cluster hierarchies and detect
+  cell types and states in single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41588-025-02148-8
+  year: 2025
+  journal: Nat Genet
+  first_author: Sant C
+  last_author: Corces MR
+  pmid: '40195561'
+  pmcid: PMC12108546
+  title: CHOIR improves significance-based detection of cell types and states from single-cell data
+links: {}
+added: '2026-12-18'
+evidence: To address these challenges, we present CHOIR (cluster hierarchy optimization by iterative random forests), which
+  applies a framework of random forest classifiers and permutation tests across a hierarchical clustering tree to statistically
+  determine clusters representing distinct populations.

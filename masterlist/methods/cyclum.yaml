@@ -1,0 +1,22 @@
+name: Cyclum
+category: dry
+summary: Applies an autoencoder to infer latent circular trajectories and periodic biological processes such as the cell cycle
+  from scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-020-15295-9
+  year: 2020
+  journal: Nat Commun
+  first_author: Liang S
+  last_author: Chen K
+  pmid: '32188848'
+  pmcid: PMC7080821
+  title: Latent periodic process inference from single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: To address this, we develop Cyclum, an autoencoder approach identifying circular trajectories in the gene expression
+  space.

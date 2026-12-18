@@ -1,0 +1,23 @@
+name: SOUP
+category: dry
+summary: Applies semisoft clustering to single-cell expression data to classify pure cell types and estimate soft memberships
+  for transitional cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1073/pnas.1817715116
+  year: 2019
+  journal: Proc Natl Acad Sci U S A
+  first_author: Zhu L
+  last_author: Roeder K
+  pmid: '30587579'
+  pmcid: PMC6329952
+  title: Semisoft clustering of single-cell data
+links: {}
+added: '2026-12-18'
+evidence: Motivated by the dynamics of development, in which cells of recognizable types, or pure cell types, transition into
+  other types over time, we propose a method of semisoft clustering that can classify both pure and intermediate cell types
+  from data on gene expression from individual cells.

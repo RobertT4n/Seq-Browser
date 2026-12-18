@@ -1,0 +1,21 @@
+name: scDART
+category: dry
+summary: Uses a deep learning framework to integrate unmatched scRNA-seq and scATAC-seq datasets while jointly learning cross-modality
+  relationships and cellular trajectories.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.04.16.440230
+  year: 2021
+  journal: bioRxiv
+  first_author: Zhang Z
+  last_author: Zhang X
+  title: Integrating unmatched scRNA-seq and scATAC-seq data and learning cross-modality relationship simultaneously
+links: {}
+added: '2026-12-18'
+evidence: We propose scDART ( s ingle c ell D eep learning model for A TAC-seq and R NA-seq T rajectory), a deep learning
+  framework that integrates scRNA-seq and scATAC-seq data and learns cross-modalities relationships simultaneously.

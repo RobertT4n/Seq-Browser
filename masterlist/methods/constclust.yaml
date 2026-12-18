@@ -1,0 +1,21 @@
+name: constclust
+category: dry
+summary: Meta-clustering method that identifies consistent and reproducible cell populations across varying clustering parameters
+  in scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.12.08.417105
+  year: 2020
+  journal: bioRxiv
+  first_author: Virshup I
+  last_author: Wells CA
+  title: 'constclust: Consistent Clusters for scRNA-seq'
+links: {}
+added: '2026-12-18'
+evidence: The adjustment of clustering parameters is therefore ad-hoc, with most users deviating minimally from default settings.
+  constclust is a novel meta-clustering method based on the idea that if the data contains distinct populations which a clustering
+  method can identify, meaningful clusters should be robust to small changes in the parameters used to derive them.

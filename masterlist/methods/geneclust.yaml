@@ -1,0 +1,22 @@
+name: GeneClust
+category: dry
+summary: Selects non-redundant and complementary feature genes via cofunctional grouping to improve unannotated single-cell
+  RNA-seq clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad042
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Deng T
+  last_author: Sun X
+  pmid: '36754847'
+  pmcid: PMC10025445
+  title: A cofunctional grouping-based approach for non-redundant feature gene selection in unannotated single-cell RNA-seq
+    analysis
+links: {}
+added: '2026-12-18'
+evidence: We develop a novel computational method GeneClust to select feature genes for scRNA-seq cell clustering.

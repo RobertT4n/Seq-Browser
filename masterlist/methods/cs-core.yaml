@@ -1,0 +1,22 @@
+name: CS-CORE
+category: dry
+summary: Estimates and tests cell-type-specific gene co-expression from single-cell RNA-seq data while explicitly modeling
+  sequencing depth variations and measurement errors.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-40503-7
+  year: 2023
+  journal: Nat Commun
+  first_author: Su C
+  last_author: Zhang J
+  pmid: '37563115'
+  pmcid: PMC10415381
+  title: Cell-type-specific co-expression inference from single cell RNA-sequencing data
+links: {}
+added: '2026-12-18'
+evidence: We propose a statistical approach, CS-CORE, for estimating and testing cell-type-specific co-expressions, that explicitly
+  models sequencing depth variations and measurement errors in scRNA-seq data.

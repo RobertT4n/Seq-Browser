@@ -1,0 +1,21 @@
+name: ZINBAE
+category: dry
+summary: Model-based autoencoder that imputes false zero counts in discrete scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ymeth.2020.09.010
+  year: 2021
+  journal: Methods
+  first_author: Tian T
+  last_author: Wei Z
+  pmid: '32971193'
+  pmcid: PMC8592282
+  title: Model-based autoencoders for imputing discrete single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: In this paper, we propose a novel Zero-Inflated Negative Binomial (ZINB) model-based autoencoder for imputing discrete
+  scRNA-seq data.

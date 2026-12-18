@@ -1,0 +1,20 @@
+name: scLANE
+category: dry
+summary: Identifies trajectory-associated differentially expressed genes in single-cell RNA-seq data using interpretable linear
+  adaptive negative-binomial models.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.12.19.572477
+  year: 2023
+  journal: bioRxiv
+  first_author: Leary JR
+  last_author: Bacher R
+  title: Interpretable Trajectory Inference with Single Cell Linear Adaptive Negative-binomial Expression (scLANE) Testing
+links: {}
+added: '2026-12-18'
+evidence: To address this challenge, we propose scLANE testing, which is built around an interpretable generalized linear
+  model and handles nonlinearity with basis splines chosen empirically for each gene.

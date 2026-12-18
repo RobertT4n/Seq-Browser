@@ -1,0 +1,20 @@
+name: DeepSort
+category: dry
+summary: Annotates cell types in single-cell RNA-seq datasets without external references using a weighted graph neural network.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.05.13.094953
+  year: 2020
+  journal: bioRxiv
+  first_author: Shao X
+  last_author: Fan X
+  title: Reference-free Cell-type Annotation for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural
+    Network
+links: {}
+added: '2026-12-18'
+evidence: Here, we introduce scDeepSort ( https://github.com/ZJUFanLab/scDeepSort ), a reference-free cell-type annotation
+  tool for single-cell transcriptomics that uses a deep learning model with a weighted graph neural network.

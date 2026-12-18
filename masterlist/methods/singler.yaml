@@ -1,0 +1,23 @@
+name: SingleR
+category: dry
+summary: Annotates cell types in single-cell RNA-seq datasets by matching single-cell profiles against bulk reference transcriptomes.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41590-018-0276-y
+  year: 2019
+  journal: Nat Immunol
+  first_author: Aran D
+  last_author: Bhattacharya M
+  pmid: '30643263'
+  pmcid: PMC6340744
+  title: Reference-based analysis of lung single-cell sequencing reveals a transitional profibrotic macrophage
+links: {}
+added: '2026-12-18'
+evidence: A novel computational framework for the annotation of scRNA-seq by reference to bulk transcriptomes (SingleR) enabled
+  the subclustering of macrophages and revealed a disease-associated subgroup with a transitional gene expression profile
+  intermediate between monocyte-derived and alveolar macrophages.

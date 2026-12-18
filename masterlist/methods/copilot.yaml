@@ -1,0 +1,23 @@
+name: COPILOT
+category: dry
+summary: Performs non-arbitrary quality control and background noise removal for single-cell RNA-seq data by comparing low-quality
+  and high-quality cell distributions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.xpro.2022.101729
+  year: 2022
+  journal: STAR Protoc
+  first_author: Hsu CW
+  last_author: Ohler U
+  pmid: '36181683'
+  pmcid: PMC9530667
+  title: Protocol for fast scRNA-seq raw data processing using scKB and non-arbitrary quality control with COPILOT
+links: {}
+added: '2026-12-18'
+evidence: We describe a protocol to perform fast and non-arbitrary quality control of single-cell RNA sequencing (scRNA-seq)
+  raw data using scKB and COPILOT. scKB is a wrapper script of kallisto and bustools for accelerated alignment and transcript
+  count matrix generation, which runs significantly faster than the popular tool Cell Ranger.

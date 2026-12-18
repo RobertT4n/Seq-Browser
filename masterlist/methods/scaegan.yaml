@@ -1,0 +1,20 @@
+name: scAEGAN
+category: dry
+summary: Unifies single-cell datasets across libraries, samples, and paired or unpaired modalities using a hybrid autoencoder
+  and cycleGAN architecture.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.04.19.488745
+  year: 2022
+  journal: bioRxiv
+  first_author: Khan SA
+  last_author: Tegner J
+  title: 'scAEGAN: Unification of Single-Cell Genomics Data by Adversarial Learning of Latent Space Correspondences'
+links: {}
+added: '2026-12-18'
+evidence: To this end, we design a hybrid architecture using an autoencoder (AE) network together with adversarial learning
+  by a cycleGAN (cGAN) network, jointly referred to as scAEGAN.

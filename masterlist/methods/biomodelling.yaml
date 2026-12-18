@@ -1,0 +1,20 @@
+name: Biomodelling
+category: dry
+summary: Generates synthetic single-cell RNA-seq data to benchmark dropout imputation methods for gene regulatory network
+  inference.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.10.13.464275
+  year: 2021
+  journal: bioRxiv
+  first_author: Lasri A
+  last_author: Sturrock M
+  title: Benchmarking imputation methods for network inference using a novel method of synthetic scRNA-seq data generation
+links: {}
+added: '2026-12-18'
+evidence: Here, we introduce Biomodelling.jl, a tool for generation of synthetic scRNA-seq data using multiscale modelling
+  of stochastic gene regulatory networks in growing and dividing cells.

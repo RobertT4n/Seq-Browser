@@ -1,0 +1,22 @@
+name: BatchAIF
+category: dry
+summary: Batch-effect correction for scRNA-seq using adversarial information factorization without needing cell-type labels
+  or a specific normalization.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1011880
+  year: 2024
+  journal: PLoS Comput Biol
+  first_author: Monnier L
+  last_author: Cournède PH
+  pmid: '38386700'
+  pmcid: PMC10914288
+  title: A novel batch-effect correction method for scRNA-seq data based on Adversarial Information Factorization
+links: {}
+added: '2026-12-18'
+evidence: Nevertheless, scRNA-seq data suffer from high variations due to the experimental conditions, called batch effects,
+  preventing any aggregated downstream analysis.

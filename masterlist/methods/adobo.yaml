@@ -1,0 +1,23 @@
+name: adobo
+category: dry
+summary: Provides a web server pipeline for single-cell RNA-seq quality filtering, normalization, batch correction, clustering,
+  and cell type annotation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa269
+  year: 2020
+  journal: Bioinformatics
+  first_author: Franzén O
+  last_author: Björkegren JLM
+  pmid: '32324845'
+  pmcid: PMC7320629
+  title: 'alona: a web server for single-cell RNA-seq analysis'
+links: {}
+added: '2026-12-18'
+evidence: We have developed a web server, alona that incorporates several of the most popular single-cell analysis algorithms
+  into a flexible pipeline. alona can perform quality filtering, normalization, batch correction, clustering, cell type annotation
+  and differential gene expression analysis.

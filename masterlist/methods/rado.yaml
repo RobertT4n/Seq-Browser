@@ -1,0 +1,20 @@
+name: RADO
+category: dry
+summary: Detects doublet and multiplet barcode artifacts in droplet-based single-cell sequencing data by maximizing the area
+  under the precision-recall curve.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.10.30.564840
+  year: 2023
+  journal: bioRxiv
+  first_author: Chen Y
+  last_author: Huang H
+  title: Robust and Accurate Doublet Detection of Single-Cell Sequencing Data via Maximizing Area Under Precision-Recall Curve
+links: {}
+added: '2026-12-18'
+evidence: To address this, we introduce RADO (Robust and Accurate DOublet detection) - an algorithm designed to annotate doublets
+  by maximizing the AUPRC, effectively tackling the imbalance challenge.

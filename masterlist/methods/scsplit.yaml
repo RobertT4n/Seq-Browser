@@ -1,0 +1,21 @@
+name: scSplit
+category: dry
+summary: Demultiplexes pooled single-cell RNA-seq samples from multiple individuals without prior genotype or hashtag data
+  using inferred genetic variants.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/570614
+  year: 2019
+  journal: bioRxiv
+  first_author: Xu J
+  last_author: Coin L
+  title: Genotype-free demultiplexing of pooled single-cell RNA-seq
+links: {}
+added: '2026-12-18'
+evidence: We introduce scSplit which utilises genetic differences inferred from scRNA-Seq data alone to demultiplex pooled
+  samples. scSplit also extracts a minimal set of high confidence presence/absence genotypes in each cluster which can be
+  used to map clusters to original samples.

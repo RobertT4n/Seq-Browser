@@ -1,0 +1,21 @@
+name: STEGO-R
+category: dry
+summary: Performs T-cell receptor-centric multimodal analysis combining TCR repertoire sequences and single-cell gene expression
+  data to characterize T cells.
+readouts:
+- immune-repertoire
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.09.27.559702
+  year: 2023
+  journal: bioRxiv
+  first_author: Mullan KA
+  last_author: Meysman P
+  title: T cell receptor-centric perspective to multimodal single-cell data analysis
+links: {}
+added: '2026-12-18'
+evidence: The TCR, despite its importance, is underutilized in single cell transcriptomics, with gene expression (GEx) features
+  solely driving current analysis strategies.

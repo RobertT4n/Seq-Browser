@@ -1,0 +1,23 @@
+name: SNN-Cliq
+category: dry
+summary: Groups cells into distinct cell types from high-dimensional single-cell transcriptome data using shared nearest-neighbor
+  clique clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btv088
+  year: 2015
+  journal: Bioinformatics
+  first_author: Xu C
+  last_author: Su Z
+  pmid: '25805722'
+  pmcid: PMC6280782
+  title: Identification of cell types from single-cell transcriptomes using a novel clustering method
+links: {}
+added: '2026-12-18'
+evidence: The corresponding computational problem is to cluster a noisy high dimensional dataset with substantially fewer
+  objects (cells) than the number of variables (genes).ResultsIn this article, we describe a novel algorithm named shared
+  nearest neighbor (SNN)-Cliq that clusters single-cell transcriptomes.

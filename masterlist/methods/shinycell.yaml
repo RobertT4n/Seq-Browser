@@ -1,0 +1,22 @@
+name: ShinyCell
+category: dry
+summary: Converts single-cell RNA-seq datasets into interactive shareable web applications for exploring gene expression data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab209
+  year: 2021
+  journal: Bioinformatics
+  first_author: Ouyang JF
+  last_author: Rackham OJL
+  pmid: '33774659'
+  title: 'ShinyCell: simple and sharable visualization of single-cell gene expression data'
+links: {}
+added: '2026-12-18'
+evidence: Whilst it is often the case that data is deposited for future bioinformatic analysis many studies do not release
+  their data in a way that is easy to explore by non-computational researchers.ResultsIn order to help address this we have
+  developed ShinyCell, an R package that converts single-cell RNA sequencing datasets into explorable and shareable interactive
+  interfaces.

@@ -1,0 +1,24 @@
+name: scDisco
+category: dry
+summary: Integrates scRNA-seq datasets across experimental batches and biological conditions using disentangled representation
+  learning with condition-specific domain adaptation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-024-05706-9
+  year: 2024
+  journal: BMC Bioinformatics
+  first_author: Liu R
+  last_author: Li H
+  pmid: '38493095'
+  pmcid: PMC10944609
+  title: Integration of scRNA-seq data by disentangled representation learning with condition domain adaptation
+links: {}
+added: '2026-12-18'
+evidence: BackgroundThe integration of single-cell RNA sequencing data from multiple experimental batches and diverse biological
+  conditions holds significant importance in the study of cellular heterogeneity.ResultsTo expedite the exploration of systematic
+  disparities under various biological contexts, we propose a scRNA-seq integration method called scDisco, which involves
+  a domain-adaptive decoupling repr

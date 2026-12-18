@@ -1,0 +1,22 @@
+name: Velorama
+category: dry
+summary: Infers causal gene regulatory networks from branching single-cell differentiation trajectories and RNA velocity by
+  representing cellular dynamics as directed acyclic graphs.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2024.04.005
+  year: 2024
+  journal: Cell Syst
+  first_author: Singh R
+  last_author: Berger B
+  pmid: '38754366'
+  pmcid: PMC12204218
+  title: Causal gene regulatory analysis with RNA velocity reveals an interplay between slow and fast transcription factors
+links: {}
+added: '2026-12-18'
+evidence: We introduce Velorama, an approach to causal GRN inference that represents single-cell differentiation dynamics
+  as a directed acyclic graph of cells, constructed from pseudotime or RNA velocity measurements.

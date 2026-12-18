@@ -1,0 +1,24 @@
+name: scDesign3
+category: dry
+summary: Fits a unified probabilistic model to generate realistic synthetic multimodal single-cell and spatial omics data
+  for benchmarking and goodness-of-fit evaluation.
+readouts:
+- rna
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-023-01772-1
+  year: 2024
+  journal: Nat Biotechnol
+  first_author: Song D
+  last_author: Li JJ
+  pmid: '37169966'
+  pmcid: PMC11182337
+  title: scDesign3 generates realistic in silico data for multimodal single-cell and spatial omics
+links: {}
+added: '2026-12-18'
+evidence: We present a statistical simulator, scDesign3, to generate realistic single-cell and spatial omics data, including
+  various cell states, experimental designs and feature modalities, by learning interpretable parameters from real data.

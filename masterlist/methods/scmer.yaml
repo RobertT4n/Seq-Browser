@@ -1,0 +1,23 @@
+name: SCMER
+category: dry
+summary: Performs unsupervised manifold-preserving feature selection on single-cell data to identify compact molecular features
+  defining rare cell populations.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s43588-021-00070-7
+  year: 2021
+  journal: Nat Comput Sci
+  first_author: Liang S
+  last_author: Chen K
+  pmid: '36969355'
+  pmcid: PMC10035340
+  title: Single-cell manifold-preserving feature selection for detecting rare cell populations
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose an unsupervised approach, SCMER (Single-Cell Manifold presERving feature selection), which selects
+  a compact set of molecular features with definitive meanings that preserve the manifold of the data.

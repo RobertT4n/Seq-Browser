@@ -1,0 +1,21 @@
+name: ddqc
+category: dry
+summary: Data-driven quality control method for scRNA-seq that adapts filtering thresholds to tissue- and cell-state-specific
+  biological variation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.10.27.466176
+  year: 2021
+  journal: bioRxiv
+  first_author: Subramanian A
+  last_author: Li B
+  title: Biology-inspired data-driven quality control for scientific discovery in single-cell transcriptomics
+links: {}
+added: '2026-12-18'
+evidence: We propose data-driven QC ( ddqc ), an unsupervised adaptive quality control framework that performs flexible and
+  data-driven quality control at the level of cell states while retaining critical biological insights and improved power
+  for downstream analysis.

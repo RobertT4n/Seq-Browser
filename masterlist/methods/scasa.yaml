@@ -1,0 +1,22 @@
+name: scasa
+category: dry
+summary: Performs isoform-level mRNA quantification for 3'-biased high-throughput single-cell RNA-seq data such as 10x Genomics
+  Chromium.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab807
+  year: 2022
+  journal: Bioinformatics
+  first_author: Pan L
+  last_author: Vu TN
+  pmid: '34864849'
+  pmcid: PMC8826380
+  title: Isoform-level quantification for single-cell RNA sequencing
+links: {}
+added: '2026-12-18'
+evidence: The method, called Scasa, compares well in simulations against competing approaches including Alevin, Cellranger,
+  Kallisto, Salmon, Terminus and STARsolo at both isoform- and gene-level expression.

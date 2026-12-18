@@ -1,0 +1,21 @@
+name: dreamlet
+category: dry
+summary: Scalable R package for cell-type-specific differential expression analysis across many subjects in large-scale single-cell
+  and single-nucleus transcriptomics studies.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.03.17.533005
+  year: 2023
+  journal: bioRxiv
+  first_author: Hoffman GE
+  last_author: Roussos P
+  title: Efficient differential expression analysis of large-scale single cell transcriptomics data using dreamlet
+links: {}
+added: '2026-12-18'
+evidence: Our open-source R package dreamlet ( DiseaseNeurogenomics.github.io/dreamlet ) uses a pseudobulk approach based
+  on precision-weighted linear mixed models to identify genes differentially expressed with traits across subjects for each
+  cell cluster.

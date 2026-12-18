@@ -1,0 +1,22 @@
+name: pCMF
+category: dry
+summary: Applies probabilistic count matrix factorization to learn low-dimensional representations of sparse single-cell gene
+  expression data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz177
+  year: 2019
+  journal: Bioinformatics
+  first_author: Durif G
+  last_author: Picard F
+  pmid: '30865271'
+  title: Probabilistic count matrix factorization for single cell expression data analysis
+links: {}
+added: '2026-12-18'
+evidence: Unfortunately, classical PCA is based on Euclidean distance and projections that poorly work in presence of over-dispersed
+  count data with dropout events like single-cell expression data.ResultsWe propose a probabilistic Count Matrix Factorization
+  (pCMF) approach for single-cell expression data analysis that relies on a sparse Gamma-Poisson factor model.

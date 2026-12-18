@@ -1,0 +1,24 @@
+name: CAMLU
+category: dry
+summary: Uses machine learning to annotate cell types and automatically detect novel cell populations in single-cell RNA-seq
+  data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac617
+  year: 2022
+  journal: Bioinformatics
+  first_author: Li Z
+  last_author: Do KA
+  pmid: '36083008'
+  pmcid: PMC9801963
+  title: A machine learning-based method for automatically identifying novel cells in annotating single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Extensive numerical experiments using five real scRNA-seq datasets demonstrated favorable performance of the proposed
+  method over existing methods serving similar purposes.Availability and implementationOur R software package CAMLU is publicly
+  available through the Zenodo repository (https://doi.org/10.5281/zenodo.7054422) or GitHub repository (https://github.com/ziyili20/CAMLU).Supplementary
+  info

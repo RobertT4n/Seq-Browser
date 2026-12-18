@@ -1,0 +1,23 @@
+name: schex
+category: dry
+summary: R package using hexagonal binning to prevent overplotting when visualizing large single-cell RNA-seq datasets while
+  improving speed and storage efficiency.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz907
+  year: 2020
+  journal: Bioinformatics
+  first_author: Freytag S
+  last_author: Lister R
+  pmid: '31794001'
+  title: schex avoids overplotting for large single-cell RNA-sequencing datasets
+links: {}
+added: '2026-12-18'
+evidence: Our R package schex overcomes this by implementing hexagonal binning, which has the additional advantages of improving
+  speed and reducing storage for resulting plots.Availability and implementationschex is freely available from Bioconductor
+  via http://bioconductor.org/packages/release/bioc/html/schex.html and its development version can be accessed on GitHub
+  via https://github.com/SaskiaFreytag/sc

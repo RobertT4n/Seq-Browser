@@ -1,0 +1,23 @@
+name: scAnCluster
+category: dry
+summary: Combines supervised, self-supervised, and unsupervised deep learning to leverage external cell annotations for clustering
+  and annotating single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3390/genes11070792
+  year: 2020
+  journal: Genes (Basel)
+  first_author: Chen L
+  last_author: Deng M
+  pmid: '32674393'
+  pmcid: PMC7397036
+  title: Integrating Deep Supervised, Self-Supervised and Unsupervised Learning for Single-Cell RNA-seq Clustering and Annotation
+links: {}
+added: '2026-12-18'
+evidence: Therefore, in this paper, we propose a novel end-to-end cell supervised clustering and annotation framework called
+  scAnCluster, which fully utilizes the cell type labels available from reference data to facilitate the cell clustering and
+  annotation on the unlabeled target data.

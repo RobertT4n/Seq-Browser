@@ -1,0 +1,23 @@
+name: scMalignantFinder
+category: dry
+summary: Distinguishes malignant from normal cells in single-cell and spatial transcriptomics using machine learning calibrated
+  with pan-cancer gene signatures.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-025-07942-y
+  year: 2025
+  journal: Commun Biol
+  first_author: Yu Q
+  last_author: Chen Y
+  pmid: '40148533'
+  pmcid: PMC11950360
+  title: scMalignantFinder distinguishes malignant cells in single-cell and spatial transcriptomics by leveraging cancer signatures
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose scMalignantFinder, a machine learning tool specifically designed to distinguish malignant cells
+  from their normal counterparts using a data- and knowledge-driven strategy.

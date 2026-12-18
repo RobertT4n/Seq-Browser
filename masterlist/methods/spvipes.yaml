@@ -1,0 +1,22 @@
+name: spVIPES
+category: dry
+summary: Integrates unpaired single-cell RNA-seq groups across conditions or modalities using supervised variational inference
+  to separate shared from group-specific representations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.11.07.565957
+  year: 2023
+  journal: bioRxiv
+  first_author: Novella-Rausell C
+  last_author: Mahfouz A
+  title: Integrative learning of disentangled representations from single-cell RNA-sequencing datasets
+links: {}
+added: '2026-12-18'
+evidence: Here we present shared-private Variational Inference via Product of Experts with Supervision (spVIPES), a framework
+  to analyze the shared and private components of unpaired groups of cells with non-matching features. spVIPES represents
+  the cells from the different groups as a composite of private and shared factors of variation using a probabilistic latent
+  variable model.

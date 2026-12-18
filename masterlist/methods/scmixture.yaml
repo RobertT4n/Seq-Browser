@@ -1,0 +1,21 @@
+name: scmixture
+category: dry
+summary: Bayesian mixture model handling zero inflation to identify cell subpopulations with uncertainty in scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2022.0273
+  year: 2023
+  journal: J Comput Biol
+  first_author: Wilson T
+  last_author: Thorne T
+  pmid: '37871291'
+  title: 'Identifying Subpopulations of Cells in Single-Cell Transcriptomic Data: A Bayesian Mixture Modeling Approach to
+    Zero Inflation of Counts'
+links: {}
+added: '2026-12-18'
+evidence: We develop a novel Dirichlet process mixture model that employs both a mixture at the cell level to model multiple
+  populations of cells and a zero-inflated negative binomial mixture of counts at the transcript level.

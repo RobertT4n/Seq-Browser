@@ -1,0 +1,23 @@
+name: scMGCA
+category: dry
+summary: Uses a deep graph-embedding autoencoder to jointly learn cell-cell topological representations and cluster assignments
+  from single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-36134-7
+  year: 2023
+  journal: Nat Commun
+  first_author: Yu Z
+  last_author: Li X
+  pmid: '36697410'
+  pmcid: PMC9877026
+  title: Topological identification and interpretation for single-cell gene regulation elucidation across multiple platforms
+    using scMGCA
+links: {}
+added: '2026-12-18'
+evidence: To address these concerns, we develop a deep graph learning method, scMGCA, for single-cell data analysis. scMGCA
+  is based on a graph-embedding autoencoder that simultaneously learns cell-cell topology representation and cluster assignments.

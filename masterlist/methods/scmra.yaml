@@ -1,0 +1,22 @@
+name: scMRA
+category: dry
+summary: Annotates single-cell RNA-seq cell types with a deep learning model trained on an aggregated meta-dataset of multiple
+  references.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab700
+  year: 2022
+  journal: Bioinformatics
+  first_author: Yuan M
+  last_author: Deng M
+  pmid: '34623390'
+  title: 'scMRA: a robust deep learning method to annotate scRNA-seq data with multiple reference datasets'
+links: {}
+added: '2026-12-18'
+evidence: Existing supervised or semi-supervised annotation methods suffer from batch effects caused by different sequencing
+  platforms, the effect of which increases in severity with multiple reference datasets.ResultsHerein, a robust deep learning-based
+  single-cell Multiple Reference Annotator (scMRA) is introduced.

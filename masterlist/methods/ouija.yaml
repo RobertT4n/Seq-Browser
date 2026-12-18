@@ -1,0 +1,24 @@
+name: Ouija
+category: dry
+summary: Ouija uses an interpretable Bayesian model of marker gene expression behavior to infer pseudotime trajectories from
+  single-cell transcriptomic data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty498
+  year: 2019
+  journal: Bioinformatics
+  first_author: Campbell KR
+  last_author: Yau C
+  pmid: '29939207'
+  pmcid: PMC6298060
+  title: A descriptive marker gene approach to single-cell pseudotime inference
+links: {}
+added: '2026-12-18'
+evidence: However, the resulting trajectories can only be understood in terms of abstract geometric structures and not in
+  terms of interpretable models of gene behaviour.ResultsHere we introduce an orthogonal Bayesian approach termed 'Ouija'
+  that learns pseudotimes from a small set of marker genes that might ordinarily be used to retrospectively confirm the accuracy
+  of unsupervised pseudotime algorithms.

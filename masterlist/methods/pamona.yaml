@@ -1,0 +1,24 @@
+name: Pamona
+category: dry
+summary: Pamona integrates heterogeneous single-cell multi-omics sequencing datasets via partial Gromov-Wasserstein manifold
+  alignment without assuming identical underlying cellular structures.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab594
+  year: 2021
+  journal: Bioinformatics
+  first_author: Cao K
+  last_author: Wan L
+  pmid: '34398192'
+  pmcid: PMC8696097
+  title: Manifold alignment for heterogeneous single-cell multi-omics data integration using Pamona
+links: {}
+added: '2026-12-18'
+evidence: Existing manifold alignment methods demonstrated the state-of-the-art performance on single-cell multi-omics data
+  integration, but they are often limited by requiring that single-cell datasets be derived from the same underlying cellular
+  structure.ResultsIn this study, we present Pamona, a partial Gromov-Wasserstein distance-based manifold alignment framework
+  that integrates heterogeneous single-c

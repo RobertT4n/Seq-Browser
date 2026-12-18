@@ -1,0 +1,23 @@
+name: SCATTome
+category: dry
+summary: Analyzes targeted single-cell transcriptomes from myeloma tumors to distinguish cellular subpopulations and predict
+  their individual drug sensitivities.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/leu.2015.361
+  year: 2016
+  journal: Leukemia
+  first_author: Mitra AK
+  last_author: Van Ness B
+  pmid: '26710886'
+  title: Single-cell analysis of targeted transcriptome predicts drug sensitivity of single cells within human myeloma tumors
+links: {}
+added: '2026-12-18'
+evidence: 'Using our previously reported drug response gene expression profile signature at the single-cell level, we developed
+  an R Statistical analysis package available at https://github.com/bvnlabSCATTome, SCATTome (single-cell analysis of targeted
+  transcriptome), that restructures the data obtained from Fluidigm single-cell quantitative real-time-PCR analysis run, filters
+  missing data, performs scaling '

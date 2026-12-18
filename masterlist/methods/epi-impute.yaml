@@ -1,0 +1,23 @@
+name: Epi-Impute
+category: dry
+summary: Imputes gene expression dropouts in sparse single-cell RNA-seq datasets by integrating chromatin accessibility gene
+  activity signals from single-cell ATAC-seq data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3390/ijms24076229
+  year: 2023
+  journal: Int J Mol Sci
+  first_author: Raevskiy M
+  last_author: Medvedeva YA
+  pmid: '37047200'
+  pmcid: PMC10094055
+  title: 'Epi-Impute: Single-Cell RNA-seq Imputation via Integration with Single-Cell ATAC-seq'
+links: {}
+added: '2026-12-18'
+evidence: Here, we present Epi-Impute, a computational method for dropout imputation by reconciling expression and epigenomic
+  data.

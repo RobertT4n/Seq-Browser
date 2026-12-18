@@ -1,0 +1,22 @@
+name: ivis
+category: dry
+summary: Performs structure-preserving dimensionality reduction and visualization of single-cell expression data using a siamese
+  neural network with triplet loss.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-019-45301-0
+  year: 2019
+  journal: Sci Rep
+  first_author: Szubert B
+  last_author: Drozdov I
+  pmid: '31222035'
+  pmcid: PMC6586841
+  title: Structure-preserving visualisation of high dimensional single-cell datasets
+links: {}
+added: '2026-12-18'
+evidence: We present a novel framework, ivis, for dimensionality reduction of single-cell expression data. ivis utilizes a
+  siamese neural network architecture that is trained using a novel triplet loss function.

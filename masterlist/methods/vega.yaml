@@ -1,0 +1,23 @@
+name: VEGA
+category: dry
+summary: Uses a gene-annotation-wired sparse variational autoencoder to learn interpretable latent representations and infer
+  biological network activity in single-cell transcriptomics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-021-26017-0
+  year: 2021
+  journal: Nat Commun
+  first_author: Seninge L
+  last_author: Stuart J
+  pmid: '34584103'
+  pmcid: PMC8478947
+  title: VEGA is an interpretable generative model for inferring biological network activity in single-cell transcriptomics
+links: {}
+added: '2026-12-18'
+evidence: To provide further biological insights, we introduce a novel sparse Variational Autoencoder architecture, VEGA (VAE
+  Enhanced by Gene Annotations), whose decoder wiring mirrors user-provided gene modules, providing direct interpretability
+  to the latent variables.

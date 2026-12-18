@@ -1,0 +1,22 @@
+name: EDClust
+category: dry
+summary: Clusters cells in multi-subject single-cell RNA-seq datasets using an EM-MM hybrid model that accounts for subject-specific
+  variation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac168
+  year: 2022
+  journal: Bioinformatics
+  first_author: Wei X
+  last_author: Wu H
+  pmid: '35561178'
+  pmcid: PMC9113373
+  title: 'EDClust: an EM-MM hybrid method for cell clustering in multiple-subject single-cell RNA sequencing'
+links: {}
+added: '2026-12-18'
+evidence: Existing methods seeking to address such effects suffer from several limitations.ResultsWe develop a novel statistical
+  method, EDClust, for multi-subject scRNA-seq cell clustering.

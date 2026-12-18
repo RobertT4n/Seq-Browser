@@ -1,0 +1,22 @@
+name: Tempo
+category: dry
+summary: Uses an unsupervised Bayesian model to infer single-cell circadian phases and quantify estimation uncertainty from
+  single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-34185-w
+  year: 2022
+  journal: Nat Commun
+  first_author: Auerbach BJ
+  last_author: Li M
+  pmid: '36323668'
+  pmcid: PMC9630322
+  title: 'Tempo: an unsupervised Bayesian algorithm for circadian phase inference in single-cell transcriptomics'
+links: {}
+added: '2026-12-18'
+evidence: To address these unmet needs, we introduce Tempo, a Bayesian variational inference approach that incorporates domain
+  knowledge of the clock and quantifies phase estimation uncertainty.

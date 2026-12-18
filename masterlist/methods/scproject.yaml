@@ -1,0 +1,22 @@
+name: scProject
+category: dry
+summary: Identifies gene-wise differences in transfer-learned latent space projections across cell types and species in single-cell
+  datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.08.25.457650
+  year: 2021
+  journal: bioRxiv
+  first_author: Baraban A
+  last_author: Stein-O’Brien G
+  title: Identifying Gene-wise Differences in Latent Space Projections Across Cell Types and Species in Single Cell Data using
+    scProject
+links: {}
+added: '2026-12-18'
+evidence: To address this challenge, we have developed a new framework, scProject, and a new metric, projectionDrivers, to
+  quantitatively examine latent space usage across single-cell experimental systems while concurrently extracting the genes
+  driving the differential usage of the latent space between defined contrasts.

@@ -1,0 +1,22 @@
+name: Sanity
+category: dry
+summary: Performs Bayesian normalization of single-cell RNA-seq data to infer sampling-noise-corrected gene expression states
+  and fold changes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-021-00875-x
+  year: 2021
+  journal: Nat Biotechnol
+  first_author: Breda J
+  last_author: van Nimwegen E
+  pmid: '33927416'
+  title: Bayesian inference of gene expression states from single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Starting from the basic requirements that inferred expression states should correct for both biological and measurement
+  sampling noise and that changes in expression should be measured in terms of fold changes, we here derive a Bayesian normalization
+  procedure called Sanity (SAmpling-Noise-corrected Inference of Transcription activitY) from first principles.

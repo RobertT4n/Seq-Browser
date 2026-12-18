@@ -1,0 +1,24 @@
+name: JOINT
+category: dry
+summary: Performs scalable soft-clustering and differential expression analysis on large single-cell RNA-seq datasets using
+  parallel computing.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-020-07302-6
+  year: 2021
+  journal: BMC Genomics
+  first_author: Cui T
+  last_author: Wang T
+  pmid: '33430769'
+  pmcid: PMC7798298
+  title: JOINT for large-scale single-cell RNA-sequencing analysis via soft-clustering and parallel computing
+links: {}
+added: '2026-12-18'
+evidence: The single-cell transcriptomics field desperately need new tools and framework to facilitate large-scale single-cell
+  analysis.ResultsIn order to improve the accuracy, robustness, and speed of scRNA-Seq data processing, we propose a generalized
+  zero-inflated negative binomial mixture model, "JOINT," that can perform probability-based cell-type discovery and DEG analysis
+  simultaneously without the n

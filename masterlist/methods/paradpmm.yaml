@@ -1,0 +1,23 @@
+name: ParaDPMM
+category: dry
+summary: ParaDPMM clusters massive single-cell transcriptomic datasets in parallel using split-merge sampling on Dirichlet
+  process mixture models without preset cluster counts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty702
+  year: 2019
+  journal: Bioinformatics
+  first_author: Duan T
+  last_author: Xie X
+  pmid: '30165477'
+  title: Parallel clustering of single cell transcriptomic data with split-merge sampling on Dirichlet process mixtures
+links: {}
+added: '2026-12-18'
+evidence: 'While state-of-the-art clustering methods have been applied to the data, they face challenges in the following
+  aspects: (i) the clustering quality still needs to be improved; (ii) most models need prior knowledge on number of clusters,
+  which is not always available; (iii) there is a demand for faster computational speed.ResultsWe propose to tackle these
+  challenges with Parallelized Split Merge Sam'

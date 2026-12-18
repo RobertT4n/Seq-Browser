@@ -1,0 +1,20 @@
+name: TBSP
+category: dry
+summary: Detects cell-type specific mutations from scRNA-seq to infer cell lineage trees.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkz146
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: Ding J
+  last_author: Bar-Joseph Z
+  pmid: '30820578'
+  pmcid: PMC6547431
+  title: Cell lineage inference from SNP and scRNA-Seq data
+links: {}
+added: '2026-12-18'
+evidence: Here, we develop a method to detect significant, cell type specific, sequence mutations from scRNA-Seq data.

@@ -1,0 +1,23 @@
+name: AmbientContaminationMetrics
+category: dry
+summary: Contamination-focused quantitative metrics assessing ambient RNA in droplet scRNA-seq data to judge quality before
+  filtering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2023.107242
+  year: 2023
+  journal: iScience
+  first_author: Arceneaux D
+  last_author: Lau KS
+  pmid: '37496679'
+  pmcid: PMC10366499
+  title: A contamination focused approach for optimizing the single-cell RNA-seq experiment
+links: {}
+added: '2026-12-18'
+evidence: Through a series of controlled experiments, we report improvements that can minimize ambient contamination outside
+  of tissue dissociation, via cell fixation, improved cell loading, microfluidic dilution, and nuclei versus cell preparation;
+  many of these parameters are inaccessible on commercial platforms.

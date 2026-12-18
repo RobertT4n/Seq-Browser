@@ -1,0 +1,22 @@
+name: CSHMM
+category: dry
+summary: Reconstructs probabilistic branching developmental trajectories from time-series single-cell RNA-seq data using continuous-state
+  hidden Markov models.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz296
+  year: 2019
+  journal: Bioinformatics
+  first_author: Lin C
+  last_author: Bar-Joseph Z
+  pmid: '31038684'
+  pmcid: PMC6853676
+  title: Continuous-state HMMs for modeling time-series single-cell RNA-Seq data
+links: {}
+added: '2026-12-18'
+evidence: While both types have been successful, each suffers from shortcomings that can impact their accuracy.ResultsWe developed
+  a new method based on continuous-state HMMs (CSHMMs) for representing and modeling time-series scRNA-Seq data.

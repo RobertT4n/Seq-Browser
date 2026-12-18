@@ -1,0 +1,23 @@
+name: SEGtool
+category: dry
+summary: Detects specifically expressed genes across human tissues and single-cell RNA-seq datasets using fuzzy c-means, Jaccard
+  index, and greedy annealing.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbx074
+  year: 2018
+  journal: Brief Bioinform
+  first_author: Zhang Q
+  last_author: Guo AY
+  pmid: '28981576'
+  title: 'SEGtool: a specifically expressed gene detection tool and applications in human tissue and single-cell sequencing
+    data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we presented SEGtool, a tool based on fuzzy c-means, Jaccard index and greedy annealing method for SEG detection
+  automatically and self-adaptively ignoring data distribution.

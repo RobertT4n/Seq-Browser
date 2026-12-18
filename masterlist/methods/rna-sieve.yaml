@@ -1,0 +1,22 @@
+name: RNA-Sieve
+category: dry
+summary: Deconvolves bulk gene expression samples into accurate cell-type composition estimates using a likelihood-based model
+  informed by single-cell RNA-seq references.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.10.01.322867
+  year: 2020
+  journal: bioRxiv
+  first_author: Erdmann-Pham DD
+  last_author: Song YS
+  title: A likelihood-based deconvolution of bulk gene expression data using single-cell references
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose a generative model and a likelihood-based inference method that uses asymptotic statistical theory
+  and a novel optimization procedure to perform deconvolution of bulk RNA-seq data to produce accurate cell type proportion
+  estimates.

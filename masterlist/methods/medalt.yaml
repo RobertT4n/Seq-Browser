@@ -1,0 +1,21 @@
+name: MEDALT
+category: dry
+summary: Reconstructs cellular lineage trees from single-cell DNA copy number profiles using minimal event distances to identify
+  fitness-associated dosage changes.
+readouts:
+- genome-sequence
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.04.12.038281
+  year: 2020
+  journal: bioRxiv
+  first_author: Wang F
+  last_author: Chen K
+  title: Single-cell copy number lineage tracing enabling gene discovery
+links: {}
+added: '2026-12-18'
+evidence: Here, we present a Minimal Event Distance Aneuploidy Lineage Tree (MEDALT) algorithm that infers the evolution history
+  of a cell population based on single-cell copy number (SCCN) profiles.

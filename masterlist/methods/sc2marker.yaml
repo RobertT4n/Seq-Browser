@@ -1,0 +1,23 @@
+name: sc2marker
+category: dry
+summary: Selects specific marker genes for rare cell types from single-cell RNA-seq data using a maximum margin index and
+  protein database.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04817-5
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Li R
+  last_author: Costa IG
+  pmid: '35831796'
+  pmcid: PMC9281170
+  title: Detection of cell markers from single cell RNA-seq with sc2marker
+links: {}
+added: '2026-12-18'
+evidence: However, only a few computational approaches consider the problem of selecting specific marker genes from scRNA-seq
+  data.ResultsHere, we propose sc2marker, which is based on the maximum margin index and a database of proteins with antibodies,
+  to select markers for flow cytometry or imaging.

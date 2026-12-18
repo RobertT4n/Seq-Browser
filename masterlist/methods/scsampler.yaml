@@ -1,0 +1,22 @@
+name: scSampler
+category: dry
+summary: Performs fast diversity-preserving subsampling of large-scale single-cell transcriptomic datasets while retaining
+  rare cell populations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac271
+  year: 2022
+  journal: Bioinformatics
+  first_author: Song D
+  last_author: Wang L
+  pmid: '35426898'
+  pmcid: PMC9991884
+  title: 'scSampler: fast diversity-preserving subsampling of large-scale single-cell transcriptomic data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose scSampler, an algorithm for fast diversity-preserving subsampling of single-cell transcriptomic
+  data.Availability and implementationscSampler is implemented in Python and is published under the MIT source license.

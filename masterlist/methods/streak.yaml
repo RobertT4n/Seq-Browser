@@ -1,0 +1,22 @@
+name: STREAK
+category: dry
+summary: Estimates cell surface receptor abundance from single-cell RNA-seq data via supervised feature selection and thresholded
+  gene set scoring.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.11.10.516050
+  year: 2022
+  journal: bioRxiv
+  first_author: Javaid A
+  last_author: Frost HR
+  title: 'STREAK: A Supervised Cell Surface Receptor Abundance Estimation Strategy for Single Cell RNA-Sequencing Data using
+    Feature Selection and Thresholded Gene Set Scoring'
+links: {}
+added: '2026-12-18'
+evidence: We previously developed an unsupervised receptor abundance estimation technique named SPECK (Surface Protein abundance
+  Estimation using CKmeans-based clustered thresholding) to address the challenges associated with accurate abundance estimation.

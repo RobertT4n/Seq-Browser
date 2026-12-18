@@ -1,0 +1,26 @@
+name: CeTF
+category: dry
+summary: Constructs gene co-expression networks and identifies key transcription factors from bulk RNA-seq, single-cell RNA-seq,
+  and microarray data using PCIT and RIF.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-021-07918-2
+  year: 2021
+  journal: BMC Genomics
+  first_author: Oliveira de Biagi CA
+  last_author: Araújo Silva W
+  pmid: '34416858'
+  pmcid: PMC8379792
+  title: 'CeTF: an R/Bioconductor package for transcription factor co-expression networks using regulatory impact factors
+    (RIF) and partial correlation and information (PCIT) analysis'
+links: {}
+added: '2026-12-18'
+evidence: BackgroundFinding meaningful gene-gene interaction and the main Transcription Factors (TFs) in co-expression networks
+  is one of the most important challenges in gene expression data mining.ResultsHere, we developed the R package "CeTF" that
+  integrates the Partial Correlation with Information Theory (PCIT) and Regulatory Impact Factors (RIF) algorithms applied
+  to gene expression data from microarra

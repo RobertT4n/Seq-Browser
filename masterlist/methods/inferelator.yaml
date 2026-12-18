@@ -1,0 +1,23 @@
+name: Inferelator
+category: dry
+summary: Infers transcription factor and target gene regulatory networks at scale from large single-cell gene expression datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac117
+  year: 2022
+  journal: Bioinformatics
+  first_author: Skok Gibbs C
+  last_author: Bonneau R
+  pmid: '35188184'
+  pmcid: PMC9048651
+  title: 'High-performance single-cell gene regulatory network inference at scale: the Inferelator 3.0'
+links: {}
+added: '2026-12-18'
+evidence: The scale of data collection has increased dramatically; the largest genome-wide gene expression datasets have grown
+  from thousands of measurements to millions of single cells, and new technologies are on the horizon to increase to tens
+  of millions of cells and above.ResultsIn this work, we present the Inferelator 3.0, which has been significantly updated
+  to integrate data from distinct cell types

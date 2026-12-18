@@ -1,0 +1,24 @@
+name: scGOclust
+category: dry
+summary: Maps single-cell gene expression through Gene Ontology annotations to identify functionally analogous cell types
+  across phylogenetically distant species.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf195
+  year: 2025
+  journal: Bioinformatics
+  first_author: Song Y
+  last_author: Papatheodorou I
+  pmid: '40662793'
+  pmcid: PMC12261464
+  title: 'ScGOclust: leveraging gene ontology to find functionally analogous cell types between distant species'
+links: {}
+added: '2026-12-18'
+evidence: The gene ontology (GO) knowledgebase offers a solution by serving as the most comprehensive resource of gene functions
+  across a vast diversity of species, providing a bridge for distant species comparisons.ResultsHere, we present scGOclust,
+  a computational tool that constructs de novo cellular functional profiles using GO terms, facilitating systematic and robust
+  comparisons within and across spec

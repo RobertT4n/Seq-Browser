@@ -1,0 +1,22 @@
+name: FlowGrid
+category: dry
+summary: Performs fast density-based clustering with automated parameter tuning on very large single-cell RNA-seq datasets
+  within Scanpy workflows.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab521
+  year: 2021
+  journal: Bioinformatics
+  first_author: Fang X
+  last_author: Ho JWK
+  pmid: '34289014'
+  title: FlowGrid enables fast clustering of very large single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: MotivationScalable clustering algorithms are needed to analyze millions of cells in single cell RNA-seq (scRNA-seq)
+  data.ResultsHere, we present an open source python package called FlowGrid that can integrate into the Scanpy workflow to
+  perform clustering on very large scRNA-seq datasets.

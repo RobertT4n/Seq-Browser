@@ -1,0 +1,22 @@
+name: novoSpaRc
+category: dry
+summary: Reconstructs tissue spatial positions of individual cells from dissociated single-cell RNA-seq data with minimal
+  or no prior marker gene knowledge.
+readouts:
+- rna
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41586-019-1773-3
+  year: 2019
+  journal: Nature
+  first_author: Nitzan M
+  last_author: Rajewsky N
+  pmid: '31748748'
+  title: Gene expression cartography
+links: {}
+added: '2026-12-18'
+evidence: Our framework ('novoSpaRc') can incorporate prior spatial information and is compatible with any single-cell technology.

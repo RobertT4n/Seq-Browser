@@ -1,0 +1,23 @@
+name: scBridge
+category: dry
+summary: Integrates single-cell RNA-seq and ATAC-seq profiles by exploiting cellular heterogeneity to separate modality differences
+  from cell-type differences.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-41795-5
+  year: 2023
+  journal: Nat Commun
+  first_author: Li Y
+  last_author: Peng X
+  pmid: '37770437'
+  pmcid: PMC10539354
+  title: scBridge embraces cell heterogeneity in single-cell RNA-seq and ATAC-seq data integration
+links: {}
+added: '2026-12-18'
+evidence: Hence, unlike most existing works that homogeneously treat and integrate all cells, we propose a multi-omics data
+  integration method (dubbed scBridge) that integrates cells in a heterogeneous manner.

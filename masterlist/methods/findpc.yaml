@@ -1,0 +1,21 @@
+name: findPC
+category: dry
+summary: Automatically selects the optimal number of principal components in single-cell RNA-seq analysis using six elbow-based
+  methods.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac235
+  year: 2022
+  journal: Bioinformatics
+  first_author: Zhuang H
+  last_author: Ji Z
+  pmid: '35561205'
+  title: 'findPC: An R package to automatically select the number of principal components in single-cell analysis'
+links: {}
+added: '2026-12-18'
+evidence: To address this limitation, we developed six methods to automatically select the optimal number of PCs based on
+  the elbow method.

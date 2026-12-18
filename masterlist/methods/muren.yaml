@@ -1,0 +1,21 @@
+name: MUREN
+category: dry
+summary: Normalizes RNA-seq transcript counts using robust pairwise comparisons against multiple representative reference
+  samples without requiring universal housekeeping genes.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-021-04288-0
+  year: 2021
+  journal: BMC Bioinformatics
+  first_author: Feng Y
+  last_author: Li LM
+  pmid: '34320923'
+  pmcid: PMC8317383
+  title: 'MUREN: a robust and multi-reference approach of RNA-seq transcript normalization'
+links: {}
+added: '2026-12-18'
+evidence: The proposed method (MUREN) is compared with other existing tools on some standard data sets.

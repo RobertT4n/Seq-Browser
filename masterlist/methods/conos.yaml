@@ -1,0 +1,22 @@
+name: Conos
+category: dry
+summary: Constructs a joint inter-sample graph across heterogeneous scRNA-seq collections to identify recurrent cell clusters
+  and propagate annotations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-019-0466-z
+  year: 2019
+  journal: Nat Methods
+  first_author: Barkas N
+  last_author: Kharchenko PV
+  pmid: '31308548'
+  pmcid: PMC6684315
+  title: Joint analysis of heterogeneous single-cell RNA-seq dataset collections
+links: {}
+added: '2026-12-18'
+evidence: To identify recurrent cell subpopulations in such heterogeneous collections, we developed Conos, an approach that
+  relies on multiple plausible inter-sample mappings to construct a global graph connecting all measured cells.

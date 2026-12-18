@@ -1,0 +1,24 @@
+name: scMOG
+category: dry
+summary: Generates paired single-cell multi-omics profiles across modalities such as transcriptomes, epitopes, and chromatin
+  accessibility using deep learning.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/advs.202301169
+  year: 2023
+  journal: Adv Sci (Weinh)
+  first_author: Lan M
+  last_author: Gao L
+  pmid: '37114830'
+  pmcid: PMC10375161
+  title: Efficient Generation of Paired Single-Cell Multiomics Profiles by Deep Learning
+links: {}
+added: '2026-12-18'
+evidence: Here, single-cell multiomics generation (scMOG), a deep learning-based framework to generate single-cell assay for
+  transposase-accessible chromatin (ATAC) data in silico is developed from experimentally available single-cell RNA-seq measurements
+  and vice versa.

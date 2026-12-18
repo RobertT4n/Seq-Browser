@@ -1,0 +1,21 @@
+name: Pando
+category: dry
+summary: Pando integrates single-cell transcriptome and chromatin accessibility data to infer gene regulatory networks and
+  model cell fate regulome perturbations.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.08.24.457460
+  year: 2021
+  journal: bioRxiv
+  first_author: Fleck JS
+  last_author: Treutlein B
+  title: Inferring and perturbing cell fate regulomes in human cerebral organoids
+links: {}
+added: '2026-12-18'
+evidence: We develop Pando, a flexible linear model-based framework that incorporates multi-omic data and transcription binding
+  site predictions to infer a global GRN describing organoid development.

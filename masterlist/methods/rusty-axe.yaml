@@ -1,0 +1,19 @@
+name: rusty_axe
+category: dry
+summary: Random forest factorization that reveals gene co-regulation structure and candidate regulatory networks in scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.09.13.460168
+  year: 2021
+  journal: bioRxiv
+  first_author: Brenerman BM
+  last_author: Battle A
+  title: Random Forest Factorization Reveals Latent Structure in Single Cell RNA Sequencing Data
+links: {}
+added: '2026-12-18'
+evidence: We apply random forest regression to scRNAseq data from mouse brains, which identifies the co-regulation of genes
+  within specific cellular contexts.

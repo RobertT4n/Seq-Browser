@@ -1,0 +1,23 @@
+name: scSorter
+category: dry
+summary: Assigns single-cell RNA-seq cells to known cell types using marker gene lists without requiring a reference expression
+  dataset.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02281-7
+  year: 2021
+  journal: Genome Biol
+  first_author: Guo H
+  last_author: Li J
+  pmid: '33618746'
+  pmcid: PMC7898451
+  title: 'scSorter: assigning cells to known cell types according to marker genes'
+links: {}
+added: '2026-12-18'
+evidence: Based on an observation that the expected over-expression of marker genes is often absent in a nonnegligible proportion
+  of cells, we develop a method called scSorter. scSorter allows marker genes to express at a low level and borrows information
+  from the expression of non-marker genes.

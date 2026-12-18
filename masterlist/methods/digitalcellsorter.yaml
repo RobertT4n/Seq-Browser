@@ -1,0 +1,22 @@
+name: DigitalCellSorter
+category: dry
+summary: Automatically identifies cell types, detects anomalies, and constructs Hopfield energy landscapes from single-cell
+  RNA-seq data without manual curation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.07.17.208710
+  year: 2020
+  journal: bioRxiv
+  first_author: Domanskyi S
+  last_author: Piermarocchi C
+  title: 'Digital Cell Sorter (DCS): a cell type identification, anomaly detection, and Hopfield landscapes toolkit for single-cell
+    transcriptomics'
+links: {}
+added: '2026-12-18'
+evidence: 'Here, we introduce: (i) two methods for automatic cell type identification (i.e. without expert curator) based
+  on a voting algorithm and a Hopfield classifier, (ii) a method for cell anomaly quantification based on isolation forest,
+  and (iii) a tool for the visualization of cell phenotypic landscapes based on Hopfield energy-like functions.'

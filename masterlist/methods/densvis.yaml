@@ -1,0 +1,22 @@
+name: densVis
+category: dry
+summary: Density-preserving versions of t-SNE and UMAP that retain local transcriptional variability.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-020-00801-7
+  year: 2021
+  journal: Nat Biotechnol
+  first_author: Narayan A
+  last_author: Cho H
+  pmid: '33462509'
+  pmcid: PMC8195812
+  title: Assessing single-cell transcriptomic variability through density-preserving data visualization
+links: {}
+added: '2026-12-18'
+evidence: Here we present den-SNE and densMAP, which are density-preserving visualization tools based on t-SNE and UMAP, respectively,
+  and demonstrate their ability to accurately incorporate information about transcriptomic variability into the visual interpretation
+  of single-cell RNA sequencing data.

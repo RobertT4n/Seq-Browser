@@ -1,0 +1,24 @@
+name: TRIPOD
+category: dry
+summary: Nonparametrically detects trio regulatory relationships among transcription factors, target genes, and accessible
+  cis-regulatory regions from single-cell RNA and ATAC multiomic data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2022.08.004
+  year: 2022
+  journal: Cell Syst
+  first_author: Jiang Y
+  last_author: Zhang NR
+  pmid: '36055233'
+  pmcid: PMC9509445
+  title: Nonparametric single-cell multiomic characterization of trio relationships between transcription factors, target
+    genes, and cis-regulatory regions
+links: {}
+added: '2026-12-18'
+evidence: We propose a nonparametric approach, TRIPOD, to detect and characterize the three-way relationships between a TF,
+  its target gene, and the accessibility of the TF's binding site using single-cell RNA and ATAC multiomic data.

@@ -1,0 +1,21 @@
+name: scCODE
+category: dry
+summary: Provides an R package for data-specific differential expression testing in single-cell RNA-seq that incorporates
+  gene filtering strategies.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac180
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Zou J
+  last_author: Hao J
+  pmid: '35598331'
+  title: 'scCODE: an R package for data-specific differentially expressed gene detection on single-cell RNA-sequencing data'
+links: {}
+added: '2026-12-18'
+evidence: Based on two new metrics, we propose single-cell Consensus Optimization of Differentially Expressed gene detection,
+  an R package to automatically optimize DE gene detection for each experimental scRNA-seq dataset.

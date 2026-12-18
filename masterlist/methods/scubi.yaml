@@ -1,0 +1,23 @@
+name: SCUBI
+category: dry
+summary: Produces unbiased low-dimensional visualizations of single-cell gene expression and sample cell-type compositions
+  without overplotting or cell-count distortion.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2021.100135
+  year: 2022
+  journal: Cell Rep Methods
+  first_author: Hou W
+  last_author: Ji Z
+  pmid: '35224531'
+  pmcid: PMC8871596
+  title: Unbiased visualization of single-cell genomic data with SCUBI
+links: {}
+added: '2026-12-18'
+evidence: We developed SCUBI, an unbiased method that visualizes the aggregated information of cells within non-overlapping
+  squares to address the first bias and visualizes the differences of cell proportions across samples to address the second
+  bias.

@@ -1,0 +1,21 @@
+name: PreCanCell
+category: dry
+summary: Classifies malignant and non-malignant cells from single-cell transcriptomes using ensemble learning trained on differentially
+  expressed genes shared across multiple cancers.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.csbj.2023.07.009
+  year: 2023
+  journal: Comput Struct Biotechnol J
+  first_author: Yang T
+  last_author: Wang X
+  pmid: '37501705'
+  pmcid: PMC10371765
+  title: 'PreCanCell: An ensemble learning algorithm for predicting cancer and non-cancer cells from single-cell transcriptomes'
+links: {}
+added: '2026-12-18'
+evidence: We propose PreCanCell, a novel algorithm for predicting malignant and non-malignant cells from single-cell transcriptomes.

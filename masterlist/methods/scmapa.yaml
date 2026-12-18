@@ -1,0 +1,23 @@
+name: scMAPA
+category: dry
+summary: Identifies cell-type-specific alternative polyadenylation genes across multiple cell types in single-cell RNA-seq
+  datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giac033
+  year: 2022
+  journal: Gigascience
+  first_author: Bai Y
+  last_author: Park HJ
+  pmid: '35488860'
+  pmcid: PMC9055853
+  title: 'scMAPA: Identification of cell-type-specific alternative polyadenylation in complex tissues'
+links: {}
+added: '2026-12-18'
+evidence: Third, they do not control undesired source of variance, which potentially introduces noise to the cell-type-specific
+  identification of APA genes.FindingsWe developed a combination of a computational change-point algorithm and a statistical
+  model, single-cell Multi-group identification of APA (scMAPA).

@@ -1,0 +1,23 @@
+name: speckle
+category: dry
+summary: Tests for statistically significant differences in cell type proportions across experimental conditions with biological
+  replicates in single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac582
+  year: 2022
+  journal: Bioinformatics
+  first_author: Phipson B
+  last_author: Oshlack A
+  pmid: '36005887'
+  pmcid: PMC9563678
+  title: 'propeller: testing for differences in cell type proportions in single cell data'
+links: {}
+added: '2026-12-18'
+evidence: We applied propeller to test for significant changes in cell type proportions related to human heart development,
+  ageing and COVID-19 disease severity.Availability and implementationThe propeller method is publicly available in the open
+  source speckle R package (https://github.com/phipsonlab/speckle).

@@ -1,0 +1,20 @@
+name: CellPLM
+category: dry
+summary: Pre-trains a cell language foundation model on single-cell RNA-seq data by modeling bag-of-genes representations
+  and intercellular relationships.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.10.03.560734
+  year: 2023
+  journal: bioRxiv
+  first_author: Wen H
+  last_author: Tang J
+  title: 'CellPLM: Pre-training of Cell Language Model Beyond Single Cells'
+links: {}
+added: '2026-12-18'
+evidence: In light of these characteristics, we propose a new pre-trained model CellPLM , which takes cells as tokens and
+  tissues as sentences.

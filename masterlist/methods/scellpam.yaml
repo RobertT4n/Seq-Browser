@@ -1,0 +1,23 @@
+name: scellpam
+category: dry
+summary: Implements memory-efficient parallel partitioning around medoids in R and C++ to cluster large single-cell RNA-seq
+  datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-023-05471-1
+  year: 2023
+  journal: BMC Bioinformatics
+  first_author: Domingo J
+  last_author: Dura E
+  pmid: '37710192'
+  pmcid: PMC10503022
+  title: 'Scellpam: an R package/C++ library to perform parallel partitioning around medoids on scRNAseq data sets'
+links: {}
+added: '2026-12-18'
+evidence: The software is available as an R package at https://CRAN.R-project.org/package=scellpam and as C++ libraries at
+  https://github.com/JdMDE/jmatlib and https://github.com/JdMDE/ppamlib The package is useful for single cell RNA-seq studies
+  but it is also applicable in other contexts where clustering of large data sets is required.

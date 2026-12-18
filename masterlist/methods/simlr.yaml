@@ -1,0 +1,21 @@
+name: SIMLR
+category: dry
+summary: Uses multi-kernel learning to derive cell similarity matrices for dimensionality reduction, clustering, and visualization
+  of single-cell expression data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/pmic.201700232
+  year: 2018
+  journal: Proteomics
+  first_author: Wang B
+  last_author: Batzoglou S
+  pmid: '29265724'
+  title: 'SIMLR: A Tool for Large-Scale Genomic Analyses by Multi-Kernel Learning'
+links: {}
+added: '2026-12-18'
+evidence: SIMLR (Single-cell Interpretation via Multi-kernel LeaRning), an open-source tool that implements a novel framework
+  to learn a sample-to-sample similarity measure from expression data observed for heterogenous samples, is presented here.

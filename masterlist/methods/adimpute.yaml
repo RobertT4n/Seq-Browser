@@ -1,0 +1,19 @@
+name: ADImpute
+category: dry
+summary: Imputes dropout values in single-cell RNA-seq data by incorporating external gene regulatory network information.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/611517
+  year: 2019
+  journal: bioRxiv
+  first_author: Leote AC
+  last_author: Beyer A
+  title: Regulatory network-based imputation of dropouts in single-cell RNA sequencing data
+links: {}
+added: '2026-12-18'
+evidence: We thus implemented an R-package called ADImpute (available via Bioconductor https://bioconductor.org/packages/release/bioc/html/ADImpute.html
+  ) that automatically determines the best imputation method for each gene in a dataset.

@@ -1,0 +1,21 @@
+name: scDEA
+category: dry
+summary: Performs differential gene expression analysis across cell groups in scRNA-seq data using an ensemble learning strategy.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab402
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Li HS
+  last_author: Zhang XF
+  pmid: '34571530'
+  title: 'scDEA: differential expression analysis in single-cell RNA-sequencing data via ensemble learning'
+links: {}
+added: '2026-12-18'
+evidence: In this paper, we propose a new ensemble learning-based differential expression analysis method, scDEA, to produce
+  a more stable and accurate result. scDEA integrates the P-values obtained from 12 individual differential expression analysis
+  methods for each gene using a P-value combination method.

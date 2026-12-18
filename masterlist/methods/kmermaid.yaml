@@ -1,0 +1,21 @@
+name: kmermaid
+category: dry
+summary: Enables reference-free single-cell RNA-seq cell type identification across non-model species using degenerate protein
+  k-mer homology and MinHash subsampling.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.07.09.450799
+  year: 2021
+  journal: bioRxiv
+  first_author: Botvinnik OB
+  last_author: Brown CT
+  title: Single-cell transcriptomics for the 99.9% of species without reference genomes
+links: {}
+added: '2026-12-18'
+evidence: To enable scRNA-seq for the vast majority of animals on the planet, here we introduce the concept of “ k -mer homology,”
+  combining biochemical synonyms in degenerate protein alphabets with uniform data subsampling via MinHash into a pipeline
+  called Kmermaid .

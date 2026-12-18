@@ -1,0 +1,25 @@
+name: SPECK
+category: dry
+summary: Estimates cell surface receptor protein abundance directly from single-cell RNA-seq expression profiles using unsupervised
+  learning.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbad073
+  year: 2023
+  journal: Bioinform Adv
+  first_author: Javaid A
+  last_author: Frost HR
+  pmid: '37359727'
+  pmcid: PMC10290233
+  title: 'SPECK: an unsupervised learning approach for cell surface receptor abundance estimation for single-cell RNA-sequencing
+    data'
+links: {}
+added: '2026-12-18'
+evidence: Therefore, we developed a new unsupervised method for receptor abundance estimation using scRNA-seq data called
+  SPECK (Surface Protein abundance Estimation using CKmeans-based clustered thresholding) and primarily evaluated its performance
+  against unsupervised approaches for at least 25 human receptors and multiple tissue types.

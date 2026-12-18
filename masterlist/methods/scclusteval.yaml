@@ -1,0 +1,24 @@
+name: scclusteval
+category: dry
+summary: Evaluates the stability and parameter sensitivity of single-cell RNA-seq clustering results using the Jaccard similarity
+  index.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa956
+  year: 2021
+  journal: Bioinformatics
+  first_author: Tang M
+  last_author: Sackton TB
+  pmid: '33165513'
+  pmcid: PMC8352506
+  title: Evaluating single-cell cluster stability using the Jaccard similarity index
+links: {}
+added: '2026-12-18'
+evidence: Popular clustering algorithms are sensitive to parameter choices, and can produce different clustering solutions
+  with even small changes in the number of principal components used, the k nearest neighbor and the resolution parameters,
+  among others.ResultsHere, we present a set of tools to evaluate cluster stability by subsampling, which can guide parameter
+  choice and aid in biological interpretati

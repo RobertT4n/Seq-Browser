@@ -1,0 +1,23 @@
+name: EmptyNN
+category: dry
+summary: Uses a positive-unlabeled learning neural network to filter cell-free droplets and recover valid cell barcodes in
+  droplet-based single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.patter.2021.100311
+  year: 2021
+  journal: Patterns (N Y)
+  first_author: Yan F
+  last_author: Simon LM
+  pmid: '34430929'
+  pmcid: PMC8369248
+  title: 'EmptyNN: A neural network based on positive and unlabeled learning to remove cell-free droplets and recover lost
+    cells in scRNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we introduce a novel cell-calling algorithm called EmptyNN, which trains a neural network based on positive-unlabeled
+  learning for improved filtering of barcodes.

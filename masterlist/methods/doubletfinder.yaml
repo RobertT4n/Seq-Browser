@@ -1,0 +1,22 @@
+name: DoubletFinder
+category: dry
+summary: Detects technical doublets in single-cell RNA-seq datasets by evaluating each cell's gene expression proximity to
+  simulated artificial doublets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2019.03.003
+  year: 2019
+  journal: Cell Syst
+  first_author: McGinnis CS
+  last_author: Gartner ZJ
+  pmid: '30954475'
+  pmcid: PMC6853612
+  title: 'DoubletFinder: Doublet Detection in Single-Cell RNA Sequencing Data Using Artificial Nearest Neighbors'
+links: {}
+added: '2026-12-18'
+evidence: Here, we present a computational doublet detection tool-DoubletFinder-that identifies doublets using only gene expression
+  data.

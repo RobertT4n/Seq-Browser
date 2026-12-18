@@ -1,0 +1,23 @@
+name: Dino
+category: dry
+summary: Normalizes high-throughput single-cell RNA-seq expression counts via distributional resampling to remove library-size
+  technical artifacts across the full expression distribution.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab450
+  year: 2021
+  journal: Bioinformatics
+  first_author: Brown J
+  last_author: Kendziorski C
+  pmid: '34146085'
+  pmcid: PMC9502161
+  title: Normalization by distributional resampling of high throughput single-cell RNA-sequencing data
+links: {}
+added: '2026-12-18'
+evidence: This often results in reduced power and increased false discoveries in downstream analyses, a problem which is exacerbated
+  by the high proportion of zeros present in most datasets.ResultsTo address this, we present Dino, a normalization method
+  based on a flexible negative-binomial mixture model of gene expression.

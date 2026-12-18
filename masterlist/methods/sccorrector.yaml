@@ -1,0 +1,22 @@
+name: scCorrector
+category: dry
+summary: Uses a variational autoencoder with study-specific adaptive normalization to map multi-study single-cell datasets
+  across batches, modalities, and species into a shared space.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad525
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Guo ZH
+  last_author: Huang DS
+  pmid: '38271483'
+  pmcid: PMC10810333
+  title: 'scCorrector: a robust method for integrating multi-study single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: To address these problems, we propose scCorrector, a variational autoencoder-based model that can integrate single-cell
+  data from different studies and map them into a common space.

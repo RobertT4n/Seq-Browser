@@ -1,0 +1,25 @@
+name: SnapCCESS
+category: dry
+summary: Learns ensemble deep embeddings to cluster multimodal single-cell gene expression, chromatin accessibility, and protein
+  datasets.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad382
+  year: 2023
+  journal: Bioinformatics
+  first_author: Yu L
+  last_author: Yang P
+  pmid: '37314966'
+  pmcid: PMC10287920
+  title: Ensemble deep learning of embeddings for clustering multimodal single-cell omics data
+links: {}
+added: '2026-12-18'
+evidence: 'While the increasing availability of multiple data modalities is expected to provide a more accurate clustering
+  and characterization of cells, the development of computational methods that are capable of extracting information embedded
+  across data modalities is still in its infancy.ResultsWe propose SnapCCESS for clustering cells by integrating data modalities
+  in multimodal single-cell omics data '

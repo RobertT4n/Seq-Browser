@@ -1,0 +1,24 @@
+name: scPOP
+category: dry
+summary: Integrates and compares single-cell transcriptome datasets across independent projects while accounting for batch
+  effects to build a meta-atlas.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giab061
+  year: 2021
+  journal: Gigascience
+  first_author: Swamy VS
+  last_author: McGaughey DM
+  pmid: '34651173'
+  pmcid: PMC8514335
+  title: Building the mega single-cell transcriptome ocular meta-atlas
+links: {}
+added: '2026-12-18'
+evidence: While many single-cell transcriptome-specific batch correction methods purport to remove the technical noise, it
+  is difficult to ascertain which method functions best.ResultsWe developed a lightweight R package (scPOP, single-cell Pick
+  Optimal Parameters) that brings in batch integration methods and uses a simple heuristic to balance batch merging and cell
+  type/cluster purity.

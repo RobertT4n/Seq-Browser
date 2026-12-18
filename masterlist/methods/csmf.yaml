@@ -1,0 +1,24 @@
+name: CSMF
+category: dry
+summary: Applies matrix factorization across related ChIP-seq, bulk RNA-seq, and single-cell RNA-seq datasets to extract shared
+  and condition-specific patterns.
+readouts:
+- rna
+- protein-dna-binding
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkz488
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: Zhang L
+  last_author: Zhang S
+  pmid: '31175825'
+  pmcid: PMC6649783
+  title: Learning common and specific patterns from data of multiple interrelated biological scenarios with matrix factorization
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose a flexible framework CSMF to combine them into one paradigm to simultaneously reveal Common and
+  Specific patterns via Matrix Factorization from data generated under interrelated biological scenarios.

@@ -1,0 +1,23 @@
+name: CellDrift
+category: dry
+summary: Uses generalized linear model-based functional data analysis to infer temporally consistent gene program responses
+  to perturbations in time-series single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac324
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Jin K
+  last_author: Aronow BJ
+  pmid: '35998893'
+  pmcid: PMC9487655
+  title: 'CellDrift: inferring perturbation responses in temporally sampled single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: To leverage the occurrence of these patterns for perturbation analyses, we developed CellDrift (https://github.com/KANG-BIOINFO/CellDrift),
+  a generalized linear model-based functional data analysis method that is capable of identifying covarying temporal patterns
+  of various cell types in response to perturbations.

@@ -1,0 +1,23 @@
+name: TFvelo
+category: dry
+summary: Estimates RNA velocity and cell fate dynamics from single-cell RNA-seq data by modeling transcriptional regulation
+  rather than splicing dynamics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-45661-w
+  year: 2024
+  journal: Nat Commun
+  first_author: Li J
+  last_author: Shen HB
+  pmid: '38360714'
+  pmcid: PMC11258302
+  title: 'TFvelo: gene regulation inspired RNA velocity estimation'
+links: {}
+added: '2026-12-18'
+evidence: Motivated by the idea that RNA velocity could be driven by the transcriptional regulation, we propose TFvelo, which
+  expands RNA velocity concept to various single-cell datasets without relying on splicing information, by introducing gene
+  regulatory information.

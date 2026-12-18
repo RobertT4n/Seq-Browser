@@ -1,0 +1,20 @@
+name: Superscan
+category: dry
+summary: Performs fast supervised cell type annotation of single-cell RNA-seq data incorporating CITE-seq surface protein
+  references.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.05.20.445014
+  year: 2021
+  journal: bioRxiv
+  first_author: Shasha C
+  last_author: Gottardo R
+  title: 'Superscan: Supervised Single-Cell Annotation'
+links: {}
+added: '2026-12-18'
+evidence: This data was then used as training data to develop Superscan, a supervised machine learning-based prediction model.

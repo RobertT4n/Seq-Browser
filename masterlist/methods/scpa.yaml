@@ -1,0 +1,22 @@
+name: SCPA
+category: dry
+summary: Implements a distribution-free multisample statistical framework in R to detect altered pathway activity in single-cell
+  RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.celrep.2022.111697
+  year: 2022
+  journal: Cell Rep
+  first_author: Bibby JA
+  last_author: Zhang NR
+  pmid: '36417885'
+  pmcid: PMC10704209
+  title: Systematic single-cell pathway analysis to characterize early T cell activation
+links: {}
+added: '2026-12-18'
+evidence: We recently developed a sensitive and distribution-free statistical framework for multisample distribution testing,
+  which we implement here in the open-source R package single-cell pathway analysis (SCPA).

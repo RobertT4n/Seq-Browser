@@ -1,0 +1,24 @@
+name: scds
+category: dry
+summary: Identifies and annotates putative technical doublets in single-cell RNA-seq datasets to prevent bias in downstream
+  analyses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz698
+  year: 2020
+  journal: Bioinformatics
+  first_author: Bais AS
+  last_author: Kostka D
+  pmid: '31501871'
+  pmcid: PMC7703774
+  title: 'scds: computational annotation of doublets in single-cell RNA sequencing data'
+links: {}
+added: '2026-12-18'
+evidence: 'Treating doublets as single cells in downstream analyses can severely bias a study''s conclusions, and therefore
+  computational strategies for the identification of doublets are needed.ResultsWith scds, we propose two new approaches for
+  in silico doublet identification: Co-expression based doublet scoring (cxds) and binary classification based doublet scoring
+  (bcds).'

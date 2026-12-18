@@ -1,0 +1,24 @@
+name: scNBMF
+category: dry
+summary: Applies count-based matrix factorization directly to raw single-cell RNA-seq counts to extract low-dimensional embeddings
+  and detect cell types.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12918-019-0699-6
+  year: 2019
+  journal: BMC Syst Biol
+  first_author: Sun S
+  last_author: Shang X
+  pmid: '30953530'
+  pmcid: PMC6449882
+  title: A fast and efficient count-based matrix factorization method for detecting cell types from single-cell RNAseq data
+links: {}
+added: '2026-12-18'
+evidence: But the existing approaches either are unable to directly model the raw count of scRNAseq data or are really time-consuming
+  when handling a large number of cells (e.g. n>500).ResultsIn this paper, we developed a fast and efficient count-based matrix
+  factorization method (single-cell negative binomial matrix factorization, scNBMF) based on the TensorFlow framework to infer
+  the low dimensional struc

@@ -1,0 +1,20 @@
+name: eSVD2
+category: dry
+summary: Cohort-wide differential expression for scRNA-seq using exponential-family embeddings to handle individual-level
+  confounding.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.11.22.568369
+  year: 2023
+  journal: bioRxiv
+  first_author: Lin KZ
+  last_author: Roeder K
+  title: 'eSVD-DE: Cohort-wide differential expression in single-cell RNA-seq data using exponential-family embeddings'
+links: {}
+added: '2026-12-18'
+evidence: Results We develop the eSVD-DE, a matrix factorization that pools information across genes and removes confounding
+  covariate effects, followed by a novel two-sample test in mean expression between case and control individuals.

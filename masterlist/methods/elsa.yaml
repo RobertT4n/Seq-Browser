@@ -1,0 +1,22 @@
+name: ELSA
+category: dry
+summary: Uses boosted ensemble learning to classify cell types, including rare populations, and project single-cell RNA-seq
+  datasets across reference atlases.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa137
+  year: 2020
+  journal: Bioinformatics
+  first_author: Wang L
+  last_author: Diaz A
+  pmid: '32105316'
+  pmcid: PMC7267838
+  title: Ensemble learning for classifying single-cell data and projection across reference atlases
+links: {}
+added: '2026-12-18'
+evidence: 'We developed a boosted learner that overcomes the greatest challenge with status quo classifiers: low sensitivity,
+  especially when dealing with rare cell types.'

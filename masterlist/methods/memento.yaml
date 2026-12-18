@@ -1,0 +1,22 @@
+name: memento
+category: dry
+summary: Performs scalable differential analysis of gene expression mean, variability, and correlation in single-cell RNA-seq
+  data via a method-of-moments framework.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cell.2024.09.044
+  year: 2024
+  journal: Cell
+  first_author: Kim MC
+  last_author: Ye CJ
+  pmid: '39454576'
+  pmcid: PMC11556465
+  title: Method of moments framework for differential expression analysis of single-cell RNA sequencing data
+links: {}
+added: '2026-12-18'
+evidence: We introduce Memento, a tool for robust and efficient differential analysis of mean expression, variability, and
+  gene correlation from scRNA-seq data, scalable to millions of cells and thousands of samples.

@@ -1,0 +1,21 @@
+name: scpoisson
+category: dry
+summary: Models UMI-based single-cell RNA-seq counts with an independent Poisson distribution to avoid crude gene- or cell-level
+  aggregation approximations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-023-05349-2
+  year: 2023
+  journal: BMC Bioinformatics
+  first_author: Pan Y
+  last_author: Dittmer DP
+  pmid: '37330471'
+  pmcid: PMC10276395
+  title: The Poisson distribution model fits UMI-based single-cell RNA-sequencing data
+links: {}
+added: '2026-12-18'
+evidence: This new clustering pipeline is implemented in the R (CRAN) package scpoisson.

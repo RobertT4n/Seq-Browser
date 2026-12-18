@@ -1,0 +1,21 @@
+name: SCmut
+category: dry
+summary: Detects cell-level somatic mutations directly from single-cell RNA sequencing profiles.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz288
+  year: 2019
+  journal: Bioinformatics
+  first_author: Vu TN
+  last_author: Pawitan Y
+  pmid: '31028395'
+  pmcid: PMC6853710
+  title: Cell-level somatic mutation detection from single-cell RNA sequencing
+links: {}
+added: '2026-12-18'
+evidence: We develop a novel and robust statistical method-called SCmut-to identify specific cells that harbor mutations discovered
+  in bulk-cell data.

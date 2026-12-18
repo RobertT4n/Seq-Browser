@@ -1,0 +1,22 @@
+name: scPSM
+category: dry
+summary: Jointly performs batch-effect correction and dropout imputation in single-cell RNA-seq data via propensity score
+  matching.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac275
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Xu X
+  last_author: Li X
+  pmid: '35821114'
+  title: Propensity score matching enables batch-effect-corrected imputation in single-cell RNA-seq analysis
+links: {}
+added: '2026-12-18'
+evidence: Here, inspired by the idea of causal inference, we propose a novel propensity score matching method for scRNA-seq
+  data (scPSM) by borrowing information and taking the weighted average from similar cells in the deep sequenced batch, which
+  simultaneously removes the batch effect, imputes dropout and denoises data in the entire gene expression space.

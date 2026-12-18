@@ -1,0 +1,24 @@
+name: scKINETICS
+category: dry
+summary: Simultaneously infers per-cell transcriptional velocities and governing gene regulatory networks from single-cell
+  transcriptomics data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad267
+  year: 2023
+  journal: Bioinformatics
+  first_author: Burdziak C
+  last_author: Pe'er D
+  pmid: '37387147'
+  pmcid: PMC10311321
+  title: 'scKINETICS: inference of regulatory velocity with single-cell transcriptomics data'
+links: {}
+added: '2026-12-18'
+evidence: RNA velocity methods for tracking phenotypic dynamics ignore information on the regulatory drivers of gene expression
+  variability through time.ResultsWe introduce scKINETICS (Key regulatory Interaction NETwork for Inferring Cell Speed), a
+  dynamical model of gene expression change which is fit with the simultaneous learning of per-cell transcriptional velocities
+  and a governing gene regulatory netw

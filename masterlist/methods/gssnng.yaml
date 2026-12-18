@@ -1,0 +1,23 @@
+name: gssnng
+category: dry
+summary: Computes single-cell gene set enrichment scores using nearest-neighbor graph smoothing to capture pathway activity
+  and cell identities.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbad150
+  year: 2023
+  journal: Bioinform Adv
+  first_author: Gibbs DL
+  last_author: Huang S
+  pmid: '37886712'
+  pmcid: PMC10599965
+  title: Single-cell gene set scoring with nearest neighbor graph smoothed data (gssnng)
+links: {}
+added: '2026-12-18'
+evidence: In this work, we use the nearest neighbor graph of cells for matrix smoothing to produce high quality gene set scores
+  on a per-cell, per-group, level which is useful for visualization and statistical analysis.Availability and implementationThe
+  gssnng software is available using the python package index (PyPI) and works with Scanpy AnnData objects.

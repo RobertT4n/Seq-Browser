@@ -1,0 +1,24 @@
+name: mitch
+category: dry
+summary: Performs multi-contrast pathway and gene set enrichment analysis across multi-omics and single-cell datasets using
+  a rank-MANOVA approach.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-020-06856-9
+  year: 2020
+  journal: BMC Genomics
+  first_author: Kaspi A
+  last_author: Ziemann M
+  pmid: '32600408'
+  pmcid: PMC7325150
+  title: 'mitch: multi-contrast pathway enrichment for multi-omics and single-cell profiling data'
+links: {}
+added: '2026-12-18'
+evidence: With the proliferation of new omics profiling approaches and ever-growing size of data sets generated, there is
+  a lack of tools available to perform and visualise gene set enrichments in analyses involving multiple contrasts.ResultsTo
+  address this, we developed mitch, an R package for multi-contrast gene set enrichment analysis.

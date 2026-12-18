@@ -1,0 +1,21 @@
+name: PseudotimeDE
+category: dry
+summary: Identifies differentially expressed genes along inferred single-cell RNA-seq pseudotime while accounting for pseudotime
+  uncertainty to yield well-calibrated p-values.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2020.11.17.387779
+  year: 2020
+  journal: bioRxiv
+  first_author: Song D
+  last_author: Li JJ
+  title: 'PseudotimeDE: inference of differential gene expression along cell pseudotime with well-calibrated p-values from
+    single-cell RNA sequencing data'
+links: {}
+added: '2026-12-18'
+evidence: Here we propose PseudotimeDE, a DE gene identification method that adapts to various pseudotime inference methods,
+  accounts for pseudotime inference uncertainty, and outputs well-calibrated p -values.

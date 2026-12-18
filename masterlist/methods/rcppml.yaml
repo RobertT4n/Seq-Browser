@@ -1,0 +1,20 @@
+name: RcppML
+category: dry
+summary: Performs fast, interpretable non-negative matrix factorization on sparse, atlas-scale single-cell transcript abundance
+  matrices.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.09.01.458620
+  year: 2021
+  journal: bioRxiv
+  first_author: DeBruine ZJ
+  last_author: Triche TJ
+  title: Fast and interpretable non-negative matrix factorization for atlas-scale single cell data
+links: {}
+added: '2026-12-18'
+evidence: We present an extremely fast NMF implementation made available in the RcppML (Rcpp Machine Learning library) R package
+  that rivals the runtimes of state-of-the-art Singular Value Decomposition (SVD).

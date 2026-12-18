@@ -1,0 +1,23 @@
+name: PhitestR
+category: dry
+summary: PhitestR evaluates the homogeneity and quality of inferred cell clusters in single-cell RNA-seq datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac130
+  year: 2022
+  journal: Bioinformatics
+  first_author: Li WV
+  last_author: Li WV
+  pmid: '35238346'
+  pmcid: PMC9048696
+  title: Phitest for analyzing the homogeneity of single-cell populations
+links: {}
+added: '2026-12-18'
+evidence: Phitest is able to distinguish between homogeneous and heterogeneous cell populations, providing an objective and
+  automatic method to optimize the performance of single-cell clustering analysis.Availability and implementationThe PhitestR
+  package is freely available on both Github (https://github.com/Vivianstats/PhitestR) and the Comprehensive R Archive Network
+  (CRAN).

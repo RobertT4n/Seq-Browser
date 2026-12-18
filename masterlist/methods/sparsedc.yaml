@@ -1,0 +1,23 @@
+name: SparseDC
+category: dry
+summary: Simultaneously clusters cell types, tracks condition-specific population shifts, and identifies marker genes in single-cell
+  RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkx1113
+  year: 2018
+  journal: Nucleic Acids Res
+  first_author: Barron M
+  last_author: Li J
+  pmid: '29140455'
+  pmcid: PMC5815159
+  title: A sparse differential clustering algorithm for tracing cell type changes via single-cell RNA-sequencing data
+links: {}
+added: '2026-12-18'
+evidence: Using single-cell RNA-sequencing data that measure the gene expression of cells before and after the condition change,
+  we propose an algorithm, SparseDC, which identifies cell types, traces their changes across conditions and identifies genes
+  which are marker genes for these changes.

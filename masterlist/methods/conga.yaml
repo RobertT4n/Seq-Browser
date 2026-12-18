@@ -1,0 +1,23 @@
+name: CoNGA
+category: dry
+summary: Uses similarity graphs to integrate T cell receptor sequences and single-cell gene expression profiles to uncover
+  clonotype-phenotype correlations.
+readouts:
+- rna
+- immune-repertoire
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-021-00989-2
+  year: 2022
+  journal: Nat Biotechnol
+  first_author: Schattgen SA
+  last_author: Bradley P
+  pmid: '34426704'
+  pmcid: PMC8832949
+  title: Integrating T cell receptor sequences and transcriptional profiles by clonotype neighbor graph analysis (CoNGA)
+links: {}
+added: '2026-12-18'
+evidence: Here we present clonotype neighbor graph analysis (CoNGA), a graph theoretic approach that identifies correlations
+  between GEX profile and TCR sequence through statistical analysis of GEX and TCR similarity graphs.

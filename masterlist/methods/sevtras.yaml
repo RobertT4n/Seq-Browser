@@ -1,0 +1,22 @@
+name: SEVtras
+category: dry
+summary: Identifies small extracellular vesicle-containing droplets in droplet-based scRNA-seq data and estimates cellular
+  vesicle secretion activity.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-023-02117-1
+  year: 2024
+  journal: Nat Methods
+  first_author: He R
+  last_author: Zhao F
+  pmid: '38049696'
+  pmcid: PMC10864178
+  title: SEVtras delineates small extracellular vesicles at droplet resolution from single-cell transcriptomes
+links: {}
+added: '2026-12-18'
+evidence: Here we leverage droplet-based single-cell RNA sequencing (scRNA-seq) and introduce an algorithm, SEVtras, to identify
+  sEV-containing droplets and estimate the sEV secretion activity (ESAI) of individual cells.

@@ -1,0 +1,21 @@
+name: miRSCAPE
+category: dry
+summary: Infers sample-level and cell-type-specific microRNA expression and activity from bulk and single-cell RNA-seq profiles.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2022.104962
+  year: 2022
+  journal: iScience
+  first_author: Olgun G
+  last_author: Hannenhalli S
+  pmid: '36060076'
+  pmcid: PMC9437856
+  title: miRSCAPE - inferring miRNA expression from scRNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: We introduce a novel tool, miRSCAPE, to infer miRNA expression in a sample from its RNA-seq profile.

@@ -1,0 +1,21 @@
+name: SelfE
+category: dry
+summary: Selects informative genes from sparse single-cell RNA-seq matrices using a self-expression model to improve downstream
+  analysis.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbb.2020.2997326
+  year: 2022
+  journal: IEEE/ACM Trans Comput Biol Bioinform
+  first_author: Rai P
+  last_author: Majumdar A
+  pmid: '32750851'
+  title: 'SelfE: Gene Selection via Self-Expression for Single-Cell Data'
+links: {}
+added: '2026-12-18'
+evidence: We propose SelfE, a novel l2,0 -minimization algorithm that determines an optimal subset of feature vectors that
+  preserves sub-space structures as observed in the data.

@@ -1,0 +1,24 @@
+name: aggregateBioVar
+category: dry
+summary: Models multi-subject biological variation in single-cell RNA-seq gene counts to perform differential gene expression
+  analysis across replicates.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab337
+  year: 2021
+  journal: Bioinformatics
+  first_author: Thurman AL
+  last_author: Pezzulo AA
+  pmid: '33970215'
+  pmcid: PMC8504643
+  title: Differential gene expression analysis for multi-subject single-cell RNA-sequencing studies with aggregateBioVar
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose a statistical model for scRNA-seq gene counts, describe a simple method for estimating model parameters
+  and show that failing to account for additional biological variation in scRNA-seq studies can inflate false discovery rates
+  (FDRs) of statistical tests.ResultsFirst, in a simulation study, we show that when the gene expression distribution of a
+  population of cells varies between

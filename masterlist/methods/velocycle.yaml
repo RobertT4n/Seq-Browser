@@ -1,0 +1,22 @@
+name: VeloCycle
+category: dry
+summary: Uses a manifold-constrained Bayesian RNA velocity model to infer dynamically consistent single-cell expression velocity
+  fields and cell cycle speed modulations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-024-02471-8
+  year: 2024
+  journal: Nat Methods
+  first_author: Lederer AR
+  last_author: La Manno G
+  pmid: '39482463'
+  pmcid: PMC11621032
+  title: Statistical inference with a manifold-constrained RNA velocity model uncovers cell cycle speed modulations
+links: {}
+added: '2026-12-18'
+evidence: To address these challenges, we introduce a Bayesian model of RNA velocity that couples velocity field and manifold
+  estimation in a reformulated, unified framework, identifying the parameters of an explicit dynamical system.

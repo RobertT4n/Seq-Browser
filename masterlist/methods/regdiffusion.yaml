@@ -1,0 +1,23 @@
+name: RegDiffusion
+category: dry
+summary: Infers gene regulatory networks from noisy, high-dimensional gene expression data using a denoising diffusion probabilistic
+  neural network model.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2024.0607
+  year: 2024
+  journal: J Comput Biol
+  first_author: Zhu H
+  last_author: Slonim D
+  pmid: '39387266'
+  pmcid: PMC11698671
+  title: 'From Noise to Knowledge: Diffusion Probabilistic Model-Based Neural Inference of Gene Regulatory Networks'
+links: {}
+added: '2026-12-18'
+evidence: Here we introduce RegDiffusion, a new class of Denoising Diffusion Probabilistic Models focusing on the regulatory
+  effects among feature variables.

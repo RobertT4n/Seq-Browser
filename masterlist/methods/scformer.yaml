@@ -1,0 +1,20 @@
+name: scFormer
+category: dry
+summary: Uses a transformer architecture to learn universal cell and gene representations from single-cell sequencing data
+  for diverse downstream tasks.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.11.20.517285
+  year: 2022
+  journal: bioRxiv
+  first_author: Cui H
+  last_author: Wang B
+  title: 'scFormer: A Universal Representation Learning Approach for Single-Cell Data Using Transformers'
+links: {}
+added: '2026-12-18'
+evidence: We hereby propose scFormer, a novel transformer-based deep learning framework to jointly optimize cell and gene
+  embeddings for single-cell biology in an unsupervised manner.

@@ -1,0 +1,22 @@
+name: scVAEIT
+category: dry
+summary: Integrates single-cell multi-omics datasets with partially shared features and imputes missing molecular modalities
+  via probabilistic deep generative modeling.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1073/pnas.2214414119
+  year: 2022
+  journal: Proc Natl Acad Sci U S A
+  first_author: Du JH
+  last_author: Roeder K
+  pmid: '36459654'
+  pmcid: PMC9894175
+  title: Robust probabilistic modeling for single-cell multimodal mosaic integration and imputation via scVAEIT
+links: {}
+added: '2026-12-18'
+evidence: By contrast, we propose a probabilistic variational autoencoder model, scVAEIT, to integrate and impute multimodal
+  datasets with mosaic measurements.

@@ -1,0 +1,20 @@
+name: trVAE
+category: dry
+summary: Uses a transfer variational autoencoder to learn joint distributions across conditions and perform conditional out-of-distribution
+  generation for unpaired data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa800
+  year: 2020
+  journal: Bioinformatics
+  first_author: Lotfollahi M
+  last_author: Wolf FA
+  pmid: '33381839'
+  title: Conditional out-of-distribution generation for unpaired data using transfer VAE
+links: {}
+added: '2026-12-18'
+evidence: As this amount to solving a style-transfer problem, we refer to the model as transfer VAE (trVAE).

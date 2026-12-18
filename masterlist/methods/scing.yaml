@@ -1,0 +1,23 @@
+name: SCING
+category: dry
+summary: Infers robust gene regulatory networks from single-cell, single-nucleus, and spatial transcriptomics data using gradient
+  boosting and mutual information.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2023.107124
+  year: 2023
+  journal: iScience
+  first_author: Littman R
+  last_author: Yang X
+  pmid: '37434694'
+  pmcid: PMC10331489
+  title: 'SCING: Inference of robust, interpretable gene regulatory networks from single cell and spatial transcriptomics'
+links: {}
+added: '2026-12-18'
+evidence: Here, we present Single Cell INtegrative Gene regulatory network inference (SCING), a gradient boosting and mutual
+  information-based approach for identifying robust GRNs from scRNA-seq, snRNA-seq, and spatial transcriptomics data.

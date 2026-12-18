@@ -1,0 +1,22 @@
+name: GNNImpute
+category: dry
+summary: Imputes dropout events in single-cell RNA-seq expression data using a graph attention network.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-021-04493-x
+  year: 2021
+  journal: BMC Bioinformatics
+  first_author: Xu C
+  last_author: Gao J
+  pmid: '34876032'
+  pmcid: PMC8650344
+  title: An efficient scRNA-seq dropout imputation method using graph attention network
+links: {}
+added: '2026-12-18'
+evidence: At present, the mainstream dropout imputation methods cannot effectively recover the true expression of cells from
+  dropout noise such as DCA, MAGIC, scVI, scImpute and SAVER.ResultsIn this paper, we propose an autoencoder structure network,
+  named GNNImpute.

@@ -1,0 +1,21 @@
+name: IEntropy
+category: dry
+summary: Intrinsic entropy model for selecting informative feature genes to improve scRNA-seq clustering.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/jmcb/mjac008
+  year: 2022
+  journal: J Mol Cell Biol
+  first_author: Li L
+  last_author: Chen L
+  pmid: '35102420'
+  pmcid: PMC9175189
+  title: Intrinsic entropy model for feature selection of scRNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Here, by deriving an entropy decomposition formula, we propose a feature selection method, i.e. an intrinsic entropy
+  (IE) model, to identify the informative genes for accurately clustering analysis.

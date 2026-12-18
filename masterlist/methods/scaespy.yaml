@@ -1,0 +1,20 @@
+name: scAEspy
+category: dry
+summary: Uses autoencoder architectures to learn low-dimensional representations and integrate single-cell RNA-seq datasets
+  for cell-type identification.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/727867
+  year: 2019
+  journal: bioRxiv
+  first_author: Tangherloni A
+  last_author: Cvejic A
+  title: Analysis of single-cell RNA sequencing data based on autoencoders
+links: {}
+added: '2026-12-18'
+evidence: 'We introduce here scAEspy, a unifying tool that embodies: (1) four of the most advanced AEs, (2) two novel AEs
+  that we developed on purpose, (3) different loss functions.'

@@ -1,0 +1,21 @@
+name: scRCA
+category: dry
+summary: Uses a Siamese neural network pipeline to annotate single-cell RNA-seq cell types even when reference annotations
+  contain noise.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.compbiomed.2025.110068
+  year: 2025
+  journal: Comput Biol Med
+  first_author: Liu Y
+  last_author: Yu DJ
+  pmid: '40158457'
+  title: 'scRCA: A Siamese network-based pipeline for annotating cell types using noisy single-cell RNA-seq reference data'
+links: {}
+added: '2026-12-18'
+evidence: Here, we built a Siamese network-based pipeline, termed scRCA, to accurately annotate cell types based on noisy
+  reference data.

@@ -1,0 +1,23 @@
+name: CausalDAG
+category: dry
+summary: Learns causal structural differences between gene regulatory networks across conditions, cell types, disease states,
+  and developmental time points from gene expression data.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab167
+  year: 2021
+  journal: Bioinformatics
+  first_author: Belyaeva A
+  last_author: Uhler C
+  pmid: '33704425'
+  pmcid: PMC9991896
+  title: 'DCI: learning causal differences between gene regulatory networks'
+links: {}
+added: '2026-12-18'
+evidence: Here, we describe an algorithm that efficiently learns the differences in gene regulatory mechanisms between different
+  conditions.

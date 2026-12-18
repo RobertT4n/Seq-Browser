@@ -1,0 +1,22 @@
+name: dsb
+category: dry
+summary: Normalizes and denoises oligo-conjugated antibody protein counts from droplet-based multimodal single-cell profiling
+  by removing background technical noise.
+readouts:
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-29356-8
+  year: 2022
+  journal: Nat Commun
+  first_author: Mulè MP
+  last_author: Tsang JS
+  pmid: '35440536'
+  pmcid: PMC9018908
+  title: Normalizing and denoising protein expression data from droplet-based single cell profiling
+links: {}
+added: '2026-12-18'
+evidence: Here we integrate experiments and computational analyses to reveal two major noise sources and develop a method
+  called "dsb" (denoised and scaled by background) to normalize and denoise droplet-based protein expression data.

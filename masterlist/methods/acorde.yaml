@@ -1,0 +1,23 @@
+name: acorde
+category: dry
+summary: Combines bulk long-read and single-cell RNA-seq data to detect alternative splicing isoform co-usage and co-expression
+  networks.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-29497-w
+  year: 2022
+  journal: Nat Commun
+  first_author: Arzalluz-Luque A
+  last_author: Conesa A
+  pmid: '35383181'
+  pmcid: PMC8983708
+  title: acorde unravels functionally interpretable networks of isoform co-usage from single cell data
+links: {}
+added: '2026-12-18'
+evidence: Here, we present acorde, a pipeline that successfully leverages bulk long reads and single-cell data to confidently
+  detect alternative isoform co-expression relationships.

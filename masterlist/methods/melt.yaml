@@ -1,0 +1,23 @@
+name: MELT
+category: dry
+summary: Learns data-adaptive dissimilarity metrics with triplet networks for comparing genomic sequences, binning metagenomic
+  contigs, and clustering single-cell expression profiles.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac345
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Ma Z
+  last_author: Wang Y
+  pmid: '36049234'
+  title: Metric learning for comparing genomic data with triplet network
+links: {}
+added: '2026-12-18'
+evidence: Therefore, in this study, we proposed MEtric Learning with Triplet network (MELT), which learns a nonlinear mapping
+  from original space to the embedding space in order to keep similar data closer and dissimilar data far apart.

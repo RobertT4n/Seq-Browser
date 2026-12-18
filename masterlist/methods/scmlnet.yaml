@@ -1,0 +1,25 @@
+name: scMLnet
+category: dry
+summary: Constructs multilayer networks modeling both intercellular communications and intracellular gene regulatory networks
+  from single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaa327
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Cheng J
+  last_author: Sun X
+  pmid: '33341869'
+  pmcid: PMC7799217
+  title: Inferring microenvironmental regulation of gene expression from single-cell RNA sequencing data using scMLnet with
+    an application to COVID-19
+links: {}
+added: '2026-12-18'
+evidence: In this study, we present a single-cell RNA-sequencing data based multilayer network method (scMLnet) that models
+  not only functional intercellular communications but also intracellular gene regulatory networks (https://github.com/SunXQlab/scMLnet).
+  scMLnet was applied to a scRNA-seq dataset of COVID-19 patients to decipher the microenvironmental regulation of expression
+  of SARS-CoV-2 receptor ACE

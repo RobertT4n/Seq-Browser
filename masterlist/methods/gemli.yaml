@@ -1,0 +1,23 @@
+name: GEMLI
+category: dry
+summary: Predicts small to medium-sized cellular lineages directly from single-cell RNA-seq datasets without experimental
+  lineage tracing by leveraging gene-expression memory.
+readouts:
+- rna
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-47158-y
+  year: 2024
+  journal: Nat Commun
+  first_author: Eisele AS
+  last_author: Suter DM
+  pmid: '38553478'
+  pmcid: PMC10980719
+  title: Gene-expression memory-based prediction of cell lineages from scRNA-seq datasets
+links: {}
+added: '2026-12-18'
+evidence: Here we introduce Gene Expression Memory-based Lineage Inference (GEMLI), a computational tool allowing to robustly
+  identify small to medium-sized cell lineages solely from scRNA-seq datasets.

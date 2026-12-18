@@ -1,0 +1,24 @@
+name: GPseudoRank
+category: dry
+summary: Samples distributions of single-cell pseudotime orderings from scRNA-seq data to quantify ordering uncertainty during
+  biological development.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty664
+  year: 2019
+  journal: Bioinformatics
+  first_author: Strauß ME
+  last_author: Wernisch L
+  pmid: '30052778'
+  pmcid: PMC6230469
+  title: 'GPseudoRank: a permutation sampler for single cell orderings'
+links: {}
+added: '2026-12-18'
+evidence: However, there is still a need for a method to sample from complicated and multi-modal distributions of orders,
+  and to estimate changes in the amount of the uncertainty of the order during the course of a biological development, as
+  this can support the selection of suitable cells for the clustering of genes or for network inference.ResultsIn applications
+  to scRNA-seq data we demonstrate the potent

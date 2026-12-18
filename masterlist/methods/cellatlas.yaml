@@ -1,0 +1,23 @@
+name: cellatlas
+category: dry
+summary: Machine-readable specification of sequenced library structure that standardizes read preprocessing and assay comparison.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae168
+  year: 2024
+  journal: Bioinformatics
+  first_author: Booeshaghi AS
+  last_author: Pachter L
+  pmid: '38579259'
+  pmcid: PMC11009023
+  title: A machine-readable specification for genomics assays
+links: {}
+added: '2026-12-18'
+evidence: Currently, different assays and sequencing technologies require custom scripts and programs that do not leverage
+  the common structure of sequence elements present in genomics libraries.ResultsWe present seqspec, a machine-readable specification
+  for libraries produced by genomics assays that facilitates standardization of preprocessing and enables tracking and comparison
+  of genomics assays.Availabi

@@ -1,0 +1,23 @@
+name: psupertime
+category: dry
+summary: Performs supervised pseudotime ordering on time-series single-cell RNA-seq data to identify genes varying coherently
+  across experimental time points.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac227
+  year: 2022
+  journal: Bioinformatics
+  first_author: Macnair W
+  last_author: Claassen M
+  pmid: '35758781'
+  pmcid: PMC9235474
+  title: 'psupertime: supervised pseudotime analysis for time-series single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: In addition, the orderings they estimate are based only on the major sources of variation in the data, which may
+  not correspond to the processes related to the time labels.ResultsWe introduce psupertime, a supervised pseudotime approach
+  based on a regression model, which explicitly uses time-series labels as input.

@@ -1,0 +1,21 @@
+name: SEPIRA
+category: dry
+summary: Uses large bulk RNA-seq data to infer tissue-specific regulatory networks and transcription factor activity in single
+  cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/553040
+  year: 2019
+  journal: bioRxiv
+  first_author: Wang N
+  last_author: Teschendorff AE
+  title: Leveraging high-powered RNA-Seq datasets to improve inference of regulatory activity in single-cell RNA-Seq data
+links: {}
+added: '2026-12-18'
+evidence: Here we present a novel statistical inference framework called SCIRA (Single Cell Inference of Regulatory Activity),
+  which leverages the power of large-scale bulk RNA-Seq datasets to infer high-quality tissue-specific regulatory networks,
+  from which regulatory activity estimates in single cells can be subsequently obtained.

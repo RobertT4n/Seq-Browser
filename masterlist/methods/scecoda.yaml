@@ -1,0 +1,21 @@
+name: scECODA
+category: dry
+summary: Summarizes single-cell RNA-seq cohorts into sample-level representations accounting for cell-type composition to
+  enable unsupervised patient stratification.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.03.27.714811
+  year: 2026
+  journal: bioRxiv
+  first_author: Halter C
+  last_author: Carmona SJ
+  title: Cell type composition drives patient stratification in single-cell RNA-seq cohorts
+links: {}
+added: '2026-12-18'
+evidence: We provide scECODA, an open-source R package for scalable and interpretable cohort-level Exploratory COmpositional
+  Data Analysis of scRNA-seq data, and establish cell-type compositional representations as a powerful and interpretable baseline
+  for unsupervised patient stratification.

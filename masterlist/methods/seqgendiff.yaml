@@ -1,0 +1,21 @@
+name: seqgendiff
+category: dry
+summary: Simulates realistic bulk and single-cell RNA-seq datasets by adding controlled signal to real data via binomial thinning
+  for method benchmarking.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/758524
+  year: 2019
+  journal: bioRxiv
+  first_author: Gerard D
+  last_author: Gerard D
+  title: Data-based RNA-seq Simulations by Binomial Thinning
+links: {}
+added: '2026-12-18'
+evidence: Rather than generate data from a theoretical model, in this paper we develop methods to add signal to real RNA-seq
+  datasets.

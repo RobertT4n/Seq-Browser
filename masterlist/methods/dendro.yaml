@@ -1,0 +1,19 @@
+name: DENDRO
+category: dry
+summary: Infers somatic mutations and genetically distinct tumor subclones directly from single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/457622
+  year: 2018
+  journal: bioRxiv
+  first_author: Zhou Z
+  last_author: Zhang NR
+  title: Genetic Heterogeneity Profiling by Single Cell RNA Sequencing
+links: {}
+added: '2026-12-18'
+evidence: We propose DENDRO, an analysis method for scRNA-seq data that detects genetically distinct subclones, assigns each
+  single cell to a subclone, and reconstructs the phylogenetic tree describing the tumor’s evolutionary history.

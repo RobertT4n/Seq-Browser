@@ -1,0 +1,21 @@
+name: ImmClassifier
+category: dry
+summary: Classifies fine-grained immune cell types from single-cell RNA-seq expression profiles using a knowledge-based framework.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab039
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Liu X
+  last_author: Chang JT
+  pmid: '33681983'
+  pmcid: PMC8536868
+  title: Knowledge-based classification of fine-grained immune cell types in single-cell RNA-Seq data
+links: {}
+added: '2026-12-18'
+evidence: To address this, we developed a machine learning classifier called ImmClassifier that leverages a hierarchical ontology
+  of cell type.

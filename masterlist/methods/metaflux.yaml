@@ -1,0 +1,23 @@
+name: METAFlux
+category: dry
+summary: Estimates cellular metabolic fluxes and characterizes cancer metabolic reprogramming from bulk and single-cell RNA-seq
+  data using flux balance analysis.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-40457-w
+  year: 2023
+  journal: Nat Commun
+  first_author: Huang Y
+  last_author: Chen K
+  pmid: '37573313'
+  pmcid: PMC10423258
+  title: Characterizing cancer metabolism from bulk and single-cell RNA-seq data using METAFlux
+links: {}
+added: '2026-12-18'
+evidence: Here, we present a computational framework METAFlux (METAbolic Flux balance analysis) to infer metabolic fluxes
+  from bulk or single-cell transcriptomic data.

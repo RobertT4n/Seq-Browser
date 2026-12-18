@@ -1,0 +1,20 @@
+name: scCorr
+category: dry
+summary: Merges homologous cells via graph-based k-partitioning to reduce zeros and reliably estimate gene-gene correlations
+  from single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.03.04.433945
+  year: 2021
+  journal: bioRxiv
+  first_author: Xu H
+  last_author: Xu K
+  title: 'scCorr: A graph-based k-partitioning approach for single-cell gene-gene correlation analysis'
+links: {}
+added: '2026-12-18'
+evidence: Here, we present a novel graph-based k-partitioning method by merging “homology” cells to reduce the number of zero
+  values.

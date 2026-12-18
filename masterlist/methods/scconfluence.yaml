@@ -1,0 +1,23 @@
+name: scConfluence
+category: dry
+summary: Performs diagonal integration of unpaired multimodal single-cell datasets by combining uncoupled autoencoders with
+  regularized inverse optimal transport on weakly connected features.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-51382-x
+  year: 2024
+  journal: Nat Commun
+  first_author: Samaran J
+  last_author: Cantini L
+  pmid: '39237488'
+  pmcid: PMC11377776
+  title: 'scConfluence: single-cell diagonal integration with regularized Inverse Optimal Transport on weakly connected features'
+links: {}
+added: '2026-12-18'
+evidence: To overcome these crucial limitations, we here introduce scConfluence, a method for single-cell diagonal integration.
+  scConfluence combines uncoupled autoencoders on the complete set of features with regularized Inverse Optimal Transport
+  on weakly connected features.

@@ -1,0 +1,25 @@
+name: CAISC
+category: dry
+summary: Integrates copy number variations and single nucleotide variants from single-cell RNA-seq data to cluster cells into
+  tumor subclones.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04625-x
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Kannan J
+  last_author: Gao S
+  pmid: '35313800'
+  pmcid: PMC8939069
+  title: 'CAISC: A software to integrate copy number variations and single nucleotide mutations for genetic heterogeneity
+    profiling and subclone detection by single-cell RNA sequencing'
+links: {}
+added: '2026-12-18'
+evidence: BackgroundAlthough both copy number variations (CNVs) and single nucleotide variations (SNVs) detected by single-cell
+  RNA sequencing (scRNA-seq) are used to study intratumor heterogeneity and detect clonal groups, a software that integrates
+  these two types of data in the same cells is unavailable.ResultsWe developed Clonal Architecture with Integration of SNV
+  and CNV (CAISC), an R package for scRN

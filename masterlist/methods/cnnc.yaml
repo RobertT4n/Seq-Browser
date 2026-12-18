@@ -1,0 +1,22 @@
+name: CNNC
+category: dry
+summary: Infers gene coexpression, functional assignments, and directed regulatory relationships from single-cell expression
+  data using convolutional neural networks.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1073/pnas.1911536116
+  year: 2019
+  journal: Proc Natl Acad Sci U S A
+  first_author: Yuan Y
+  last_author: Bar-Joseph Z
+  pmid: '31822622'
+  pmcid: PMC6936704
+  title: Deep learning for inferring gene relationships from single-cell expression data
+links: {}
+added: '2026-12-18'
+evidence: Using an encoding for gene expression data, followed by deep neural networks analysis, we present a framework that
+  can successfully address all of these diverse tasks.

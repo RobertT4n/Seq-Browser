@@ -1,0 +1,24 @@
+name: GRM
+category: dry
+summary: Normalizes single-cell RNA-seq data and reduces technical noise using ERCC spike-in molecules to estimate true gene
+  expression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btv122
+  year: 2015
+  journal: Bioinformatics
+  first_author: Ding B
+  last_author: Wang W
+  pmid: '25717193'
+  pmcid: PMC4481848
+  title: Normalization and noise reduction for single cell RNA-seq experiments
+links: {}
+added: '2026-12-18'
+evidence: We present here a powerful but simple method to remove technical noise and explicitly compute the true gene expression
+  levels based on spike-in ERCC molecules.Availability and implementationThe software is implemented by R and the download
+  version is available at http://wanglab.ucsd.edu/star/GRM.Contactwei-wang@ucsd.eduSupplementary informationSupplementary
+  data are available at Bioinformatics onl

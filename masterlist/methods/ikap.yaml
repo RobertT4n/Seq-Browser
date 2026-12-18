@@ -1,0 +1,24 @@
+name: IKAP
+category: dry
+summary: Identifies well-differentiated major cell populations in single-cell RNA-seq data by jointly optimizing clustering
+  parameters and differential expression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giz121
+  year: 2019
+  journal: Gigascience
+  first_author: Chen YC
+  last_author: Pirooznia M
+  pmid: '31574155'
+  pmcid: PMC6771546
+  title: IKAP-Identifying K mAjor cell Population groups in single-cell RNA-sequencing analysis
+links: {}
+added: '2026-12-18'
+evidence: This interdependency often creates a bottleneck in the analysis pipeline, requiring researchers to repeat these
+  2 steps multiple times by setting different clustering parameters to identify a set of cell groups that are more differentiated
+  and biologically relevant.FindingsTo accelerate this process, we have developed IKAP-an algorithm to identify major cell
+  groups and improve differentiating cell

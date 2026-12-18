@@ -1,0 +1,24 @@
+name: scSensitiveGeneDefine
+category: dry
+summary: Detects environmentally sensitive genes with high variability in single-cell RNA-seq data using Shannon entropy to
+  refine cell type annotation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-021-04136-1
+  year: 2021
+  journal: BMC Bioinformatics
+  first_author: Chen Z
+  last_author: Hao P
+  pmid: '33888056'
+  pmcid: PMC8063398
+  title: 'scSensitiveGeneDefine: sensitive gene detection in single-cell RNA sequencing data by Shannon entropy'
+links: {}
+added: '2026-12-18'
+evidence: However, we have discovered that a group of genes, which sensitively respond to environmental stimuli with high
+  coefficients of variation (CV), might impose overwhelming influences on the cell type annotation.ResultIn this research,
+  we developed a method, based on the CV-rank and Shannon entropy, to identify these noise genes, and termed them as "sensitive
+  genes".

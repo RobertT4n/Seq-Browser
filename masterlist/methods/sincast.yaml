@@ -1,0 +1,22 @@
+name: Sincast
+category: dry
+summary: Predicts cell identities in single-cell RNA-seq data by projecting cells onto bulk transcriptomic reference atlases.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac088
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Deng Y
+  last_author: Lê Cao KA
+  pmid: '35362513'
+  pmcid: PMC9155616
+  title: 'Sincast: a computational framework to predict cell identities in single-cell transcriptomes using bulk atlases as
+    references'
+links: {}
+added: '2026-12-18'
+evidence: Sincast is a computational framework to query scRNA-seq data by projection onto bulk reference atlases.

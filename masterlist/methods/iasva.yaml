@@ -1,0 +1,23 @@
+name: iasva
+category: dry
+summary: Detects correlated hidden technical and biological factors driving expression variation in single-cell RNA-seq data
+  using iteratively adjusted surrogate variable analysis.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-018-35365-9
+  year: 2018
+  journal: Sci Rep
+  first_author: Lee D
+  last_author: Ucar D
+  pmid: '30451954'
+  pmcid: PMC6242813
+  title: Detection of correlated hidden factors from single cell transcriptomes using Iteratively Adjusted-SVA (IA-SVA)
+links: {}
+added: '2026-12-18'
+evidence: We developed iteratively adjusted surrogate variable analysis (IA-SVA) that can estimate hidden factors even when
+  they are correlated with other sources of variation by identifying a set of genes associated with each hidden factor in
+  an iterative manner.

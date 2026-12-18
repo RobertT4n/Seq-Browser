@@ -1,0 +1,23 @@
+name: chooseR
+category: dry
+summary: Selects optimal single-cell transcriptomic clustering parameters systematically using subsampling-based robustness
+  metrics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-021-03957-4
+  year: 2021
+  journal: BMC Bioinformatics
+  first_author: Patterson-Cross RB
+  last_author: Menon V
+  pmid: '33522897'
+  pmcid: PMC7852188
+  title: Selecting single cell clustering parameter values using subsampling-based robustness metrics
+links: {}
+added: '2026-12-18'
+evidence: In addition, an optimal parameter set does not guarantee that all clusters are equally well-resolved, given the
+  heterogeneity in transcriptomic signatures in most biological systems.ResultsHere, we illustrate a subsampling-based approach
+  (chooseR) that simultaneously guides parameter selection and characterizes cluster robustness.

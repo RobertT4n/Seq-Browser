@@ -1,0 +1,22 @@
+name: SequencingCancerFinder
+category: dry
+summary: Domain generalization deep learning model that annotates malignant cells in pan-cancer single-cell and spatial transcriptomics.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-46413-6
+  year: 2024
+  journal: Nat Commun
+  first_author: Zhong Z
+  last_author: Song J
+  pmid: '38431724'
+  pmcid: PMC10908802
+  title: Domain generalization enables general cancer cell annotation in single-cell and spatial transcriptomics
+links: {}
+added: '2026-12-18'
+evidence: To address this issue, we present Cancer-Finder, a domain generalization-based deep-learning algorithm that can
+  rapidly identify malignant cells in single-cell data with an average accuracy of 95.16%.

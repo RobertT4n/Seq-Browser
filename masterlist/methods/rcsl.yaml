@@ -1,0 +1,22 @@
+name: RCSL
+category: dry
+summary: Clusters single-cell RNA-seq data into distinct cell types using rank-constrained similarity learning to handle technical
+  noise and high dimensionality.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab276
+  year: 2021
+  journal: Bioinformatics
+  first_author: Mei Q
+  last_author: Su Z
+  pmid: '33961003'
+  title: Clustering single-cell RNA-seq data by rank constrained similarity learning
+links: {}
+added: '2026-12-18'
+evidence: Consequently, although numerous tools have been developed, their accuracy remains to be improved.ResultsHere, we
+  introduce a novel clustering algorithm and tool RCSL (Rank Constrained Similarity Learning) to accurately identify various
+  cell types using scRNA-seq data from a complex tissue.

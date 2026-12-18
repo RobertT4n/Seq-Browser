@@ -1,0 +1,23 @@
+name: ccImpute
+category: dry
+summary: Consensus clustering algorithm that imputes dropout events in single-cell RNA-seq expression count matrices.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04814-8
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Malec M
+  last_author: Dalkilic M
+  pmid: '35869420'
+  pmcid: PMC9306045
+  title: 'ccImpute: an accurate and scalable consensus clustering based algorithm to impute dropout events in the single-cell
+    RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: This issue makes any subsequent downstream analysis difficult.ResultsTo address this problem, we propose an approach
+  to measure cell similarity using consensus clustering and demonstrate an effective and efficient algorithm that takes advantage
+  of this new similarity measure to impute the most probable dropout events in the scRNA-seq datasets.

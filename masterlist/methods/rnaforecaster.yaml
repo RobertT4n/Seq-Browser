@@ -1,0 +1,22 @@
+name: RNAForecaster
+category: dry
+summary: Forecasts single-cell gene expression states across multiple future time steps using embedding-independent neural
+  ordinary differential equations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.patter.2023.100793
+  year: 2023
+  journal: Patterns (N Y)
+  first_author: Erbe R
+  last_author: Fertig EJ
+  pmid: '37602211'
+  pmcid: PMC10435954
+  title: Transcriptomic forecasting with neural ordinary differential equations
+links: {}
+added: '2026-12-18'
+evidence: To address this challenge, we have developed a neural ordinary differential-equation-based method, RNAForecaster,
+  for predicting gene expression states in single cells for multiple future time steps in an embedding-independent manner.

@@ -1,0 +1,20 @@
+name: MURP
+category: dry
+summary: Downsamples single-cell RNA-seq data into minimal unbiased representative points to reduce noise and improve downstream
+  clustering and integration.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.jbi.2022.104093
+  year: 2022
+  journal: J Biomed Inform
+  first_author: Ren J
+  last_author: Li Q
+  pmid: '35537690'
+  title: A downsampling method enables robust clustering and integration of single-cell transcriptome data
+links: {}
+added: '2026-12-18'
+evidence: Here we propose a model-based downsampling algorithm based on minimal unbiased representative points (MURPXMBD).

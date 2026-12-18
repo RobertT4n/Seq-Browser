@@ -1,0 +1,24 @@
+name: scDiffCom
+category: dry
+summary: Performs differential cell-cell communication analysis between conditions in scRNA-seq data using curated ligand-receptor
+  interaction pairs.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s43587-023-00514-x
+  year: 2023
+  journal: Nat Aging
+  first_author: Lagger C
+  last_author: de Magalhães JP
+  pmid: '37919434'
+  pmcid: PMC10645595
+  title: 'scDiffCom: a tool for differential analysis of cell-cell interactions provides a mouse atlas of aging changes in
+    intercellular communication'
+links: {}
+added: '2026-12-18'
+evidence: To better quantify and explore changes in intercellular communication, we present scDiffCom and scAgeCom. scDiffCom
+  is an R package, relying on approximately 5,000 curated ligand-receptor interactions, that performs differential intercellular
+  communication analysis between two conditions from single-cell transcriptomics data.

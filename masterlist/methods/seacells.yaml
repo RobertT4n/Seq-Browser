@@ -1,0 +1,23 @@
+name: SEACells
+category: dry
+summary: Aggregates single-cell RNA-seq and ATAC-seq profiles into compact metacells to reduce sparsity while preserving granular
+  cellular states.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-023-01716-9
+  year: 2023
+  journal: Nat Biotechnol
+  first_author: Persad S
+  last_author: Pe'er D
+  pmid: '36973557'
+  pmcid: PMC10713451
+  title: SEACells infers transcriptional and epigenomic cellular states from single-cell genomics data
+links: {}
+added: '2026-12-18'
+evidence: Here we present single-cell aggregation of cell states (SEACells), an algorithm for identifying metacells that overcome
+  the sparsity of single-cell data while retaining heterogeneity obscured by traditional cell clustering.

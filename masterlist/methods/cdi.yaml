@@ -1,0 +1,20 @@
+name: CDI
+category: dry
+summary: Computes an unsupervised Clustering Deviation Index to evaluate how well a clustering label set fits observed single-cell
+  RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.01.03.474840
+  year: 2022
+  journal: bioRxiv
+  first_author: Fang J
+  last_author: Xie J
+  title: 'Clustering Deviation Index (CDI): A robust and accurate unsupervised measure for evaluating scRNA-seq data clustering'
+links: {}
+added: '2026-12-18'
+evidence: In this paper, we propose a new Clustering Deviation Index (CDI) that measures the deviation of any clustering label
+  set from the observed single-cell data.

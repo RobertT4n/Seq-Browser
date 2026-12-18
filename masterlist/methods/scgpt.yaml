@@ -1,0 +1,21 @@
+name: scGPT
+category: dry
+summary: Pretrains a generative transformer foundation model on large-scale single-cell sequencing datasets to support diverse
+  multi-omics and cellular biology tasks.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-024-02201-0
+  year: 2024
+  journal: Nat Methods
+  first_author: Cui H
+  last_author: Wang B
+  pmid: '38409223'
+  title: 'scGPT: toward building a foundation model for single-cell multi-omics using generative AI'
+links: {}
+added: '2026-12-18'
+evidence: Using burgeoning single-cell sequencing data, we have constructed a foundation model for single-cell biology, scGPT,
+  based on a generative pretrained transformer across a repository of over 33 million cells.

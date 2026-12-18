@@ -1,0 +1,24 @@
+name: CDSKNN
+category: dry
+summary: Clusters large-scale and imbalanced single-cell RNA-seq datasets using community detection over a stable k-nearest
+  neighbor graph structure.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12967-024-05009-w
+  year: 2024
+  journal: J Transl Med
+  first_author: Ren J
+  last_author: Li Q
+  pmid: '38433205'
+  pmcid: PMC10910752
+  title: 'CDSKNN XMBD : a novel clustering framework for large-scale single-cell data based on a stable graph structure'
+links: {}
+added: '2026-12-18'
+evidence: Therefore, there is a need for improved methods that can handle the increasing size of scRNA-seq datasets while
+  maintaining high accuracy and efficiency.MethodsWe propose CDSKNNXMBD (Community Detection based on a Stable K-Nearest Neighbor
+  Graph Structure), a novel single-cell clustering framework integrating partition clustering algorithm and community detection
+  algorithm, which achieves accurate

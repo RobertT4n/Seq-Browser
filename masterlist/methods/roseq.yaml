@@ -1,0 +1,20 @@
+name: ROSeq
+category: dry
+summary: Performs noise-tolerant differential gene expression analysis on single-cell RNA-seq data by modeling expression
+  ranks rather than parametric count distributions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/374025
+  year: 2018
+  journal: bioRxiv
+  first_author: Gupta K
+  last_author: Sengupta D
+  title: 'ROSeq: Modeling expression ranks for noise-tolerant differential expression analysis of scRNA-Seq data'
+links: {}
+added: '2026-12-18'
+evidence: Besides striking a reasonable balance between Type 1 and Type 2 errors, we concluded that ROSeq, the proposed differential
+  expression test is exceptionally robust to expression noise and scales rapidly with increasing sample size.

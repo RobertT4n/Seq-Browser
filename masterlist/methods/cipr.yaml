@@ -1,0 +1,22 @@
+name: CIPR
+category: dry
+summary: Provides a web-based R/Shiny interface and R package for annotating cell clusters in single-cell RNA-seq experiments.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-020-3538-2
+  year: 2020
+  journal: BMC Bioinformatics
+  first_author: Ekiz HA
+  last_author: O'Connell RM
+  pmid: '32414321'
+  pmcid: PMC7227235
+  title: 'CIPR: a web-based R/shiny app and R package to annotate cell clusters in single cell RNA sequencing experiments'
+links: {}
+added: '2026-12-18'
+evidence: To improve the quality and efficiency of annotating cell clusters in scRNAseq data, we present a web-based R/Shiny
+  app and R package, Cluster Identity PRedictor (CIPR), which provides a graphical user interface to quickly score gene expression
+  profiles of unknown cell clusters against mouse or human references, or a custom dataset provided by the user.

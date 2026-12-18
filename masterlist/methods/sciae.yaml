@@ -1,0 +1,22 @@
+name: scIAE
+category: dry
+summary: Classifies cell types and predicts disease status from single-cell RNA-seq data using an integrative autoencoder-based
+  ensemble framework.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab508
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Yin Q
+  last_author: Ji G
+  pmid: '34913057'
+  title: 'scIAE: an integrative autoencoder-based ensemble classification framework for single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Since single-cell gene expression data are high-dimensional and sparse with dropouts, we propose scIAE, an integrative
+  autoencoder-based ensemble classification framework, to firstly perform multiple random projections and apply integrative
+  and devisable autoencoders (integrating stacked, denoising and sparse autoencoders) to obtain compressed representations.

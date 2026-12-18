@@ -1,0 +1,20 @@
+name: ANS
+category: dry
+summary: Computes adjusted neighborhood gene signature scores to improve cell annotation across batches in single-cell RNA-seq
+  data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2023.09.20.558114
+  year: 2023
+  journal: bioRxiv
+  first_author: Ciernik L
+  last_author: Boeva V
+  title: 'ANS: Adjusted Neighborhood Scoring to improve gene signature-based cell annotation in single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: On eight cancer and healthy scRNA-seq datasets, we reported that none of the existing methods provide fair gene
+  signature scores that can be used in unsupervised cell state annotation based on the highest signature values.

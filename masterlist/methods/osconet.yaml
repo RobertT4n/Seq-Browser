@@ -1,0 +1,20 @@
+name: OscoNet
+category: dry
+summary: OscoNet infers oscillatory genes and co-oscillatory gene networks from unsynchronized snapshot single-cell RNA-seq
+  data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/600049
+  year: 2019
+  journal: bioRxiv
+  first_author: Boukouvalas A
+  last_author: Rattray M
+  title: 'OscoNet: Inferring oscillatory gene networks'
+links: {}
+added: '2026-12-18'
+evidence: We also describe how our proposed pseudo-time estimation method is more accurate in recovering the true cell order
+  for each gene cluster while-requiring substantially less computation time than the extended nearest insertion approach.

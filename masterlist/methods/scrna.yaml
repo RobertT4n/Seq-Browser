@@ -1,0 +1,22 @@
+name: scRNA
+category: dry
+summary: Applies transfer learning from large reference datasets to improve unsupervised clustering of small single-cell RNA-seq
+  datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-019-56911-z
+  year: 2019
+  journal: Sci Rep
+  first_author: Mieth B
+  last_author: Ziemek D
+  pmid: '31889137'
+  pmcid: PMC6937257
+  title: Using transfer learning from prior reference knowledge to improve the clustering of single-cell RNA-Seq data
+links: {}
+added: '2026-12-18'
+evidence: We propose a method to apply the machine learning concept of transfer learning to unsupervised clustering problems
+  and show its effectiveness in the field of single-cell RNA sequencing (scRNA-Seq).

@@ -1,0 +1,21 @@
+name: rpca
+category: dry
+summary: Extends robust principal component analysis with truncation and L2 regularization for faster dimensionality reduction
+  and noise removal in scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2018.0255
+  year: 2019
+  journal: J Comput Biol
+  first_author: Gogolewski K
+  last_author: Gambin A
+  pmid: '31045436'
+  title: Truncated Robust Principal Component Analysis and Noise Reduction for Single Cell RNA Sequencing Data
+links: {}
+added: '2026-12-18'
+evidence: In our study, we are interested in extracting the systematic patterns of scRNA-seq data in an unsupervised manner;
+  thus, we have developed two extensions of robust principal component analysis (RPCA).

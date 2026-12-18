@@ -1,0 +1,23 @@
+name: SCHNEL
+category: dry
+summary: Performs automated, scalable clustering of high-dimensional single-cell datasets containing thousands to millions
+  of cells without presetting cluster counts.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa816
+  year: 2020
+  journal: Bioinformatics
+  first_author: Abdelaal T
+  last_author: Mahfouz A
+  pmid: '33381821'
+  title: 'SCHNEL: scalable clustering of high dimensional single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: Graph clustering tools provide automated and reliable clustering for single cell data, but suffer heavily from scalability
+  to large datasets.ResultsWe developed SCHNEL, a scalable, reliable and automated clustering tool for high-dimensional single-cell
+  data.

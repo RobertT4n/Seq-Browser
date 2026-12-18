@@ -1,0 +1,22 @@
+name: CHETAH
+category: dry
+summary: Assigns single-cell RNA-seq cells to known, intermediate, or unassigned cell types using a hierarchical reference
+  classification tree with confidence scores.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkz543
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: de Kanter JK
+  last_author: Holstege FCP
+  pmid: '31226206'
+  pmcid: PMC6895264
+  title: 'CHETAH: a selective, hierarchical cell type identification method for single-cell RNA sequencing'
+links: {}
+added: '2026-12-18'
+evidence: CHETAH (CHaracterization of cEll Types Aided by Hierarchical classification) is an accurate cell type identification
+  algorithm that is rapid and selective, including the possibility of intermediate or unassigned categories.

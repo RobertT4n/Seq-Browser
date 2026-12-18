@@ -1,0 +1,20 @@
+name: sleepwalk
+category: dry
+summary: Interactive visualization tool for inspecting single-cell dimension-reduced embeddings by coloring points according
+  to original high-dimensional distances to detect local distortions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/603589
+  year: 2019
+  journal: bioRxiv
+  first_author: Ovchinnikova S
+  last_author: Anders S
+  title: Exploring dimension-reduced embeddings with Sleepwalk
+links: {}
+added: '2026-12-18'
+evidence: We present Sleepwalk, a simple but powerful tool that allows the user to interactively explore an embedding, using
+  colour to depict original or any other distances from all points to the cell under the mouse cursor.

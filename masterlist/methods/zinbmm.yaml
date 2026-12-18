@@ -1,0 +1,23 @@
+name: ZINBMM
+category: dry
+summary: Uses a zero-inflated negative binomial mixture model to simultaneously cluster single-cell RNA-seq data and select
+  cluster-specific genes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-023-03046-0
+  year: 2023
+  journal: Genome Biol
+  first_author: Li Y
+  last_author: Wu M
+  pmid: '37697330'
+  pmcid: PMC10496184
+  title: 'ZINBMM: a general mixture model for simultaneous clustering and gene selection using single-cell transcriptomic
+    data'
+links: {}
+added: '2026-12-18'
+evidence: In this study, we propose a zero-inflated negative binomial mixture model (ZINBMM) that simultaneously achieves
+  effective scRNA-seq data clustering and gene selection.

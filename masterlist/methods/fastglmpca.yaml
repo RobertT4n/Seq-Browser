@@ -1,0 +1,23 @@
+name: fastglmpca
+category: dry
+summary: Performs accelerated Poisson GLM-PCA dimensionality reduction on single-cell RNA-seq count data using alternating
+  Poisson regression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae494
+  year: 2024
+  journal: Bioinformatics
+  first_author: Weine E
+  last_author: Stephens M
+  pmid: '39110511'
+  pmcid: PMC11322042
+  title: Accelerated dimensionality reduction of single-cell RNA sequencing data with fastglmpca
+links: {}
+added: '2026-12-18'
+evidence: The new algorithms are implemented in an R package, fastglmpca.Availability and implementationThe fastglmpca R package
+  is released on CRAN for Windows, macOS and Linux, and the source code is available at github.com/stephenslab/fastglmpca
+  under the open source GPL-3 license.

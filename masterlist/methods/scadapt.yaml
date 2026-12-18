@@ -1,0 +1,23 @@
+name: scAdapt
+category: dry
+summary: Classifies single-cell RNA-seq cell types across platforms and species using a virtual adversarial domain adaptation
+  network to handle batch variation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab281
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Zhou X
+  last_author: Yang Y
+  pmid: '34308480'
+  title: 'scAdapt: virtual adversarial domain adaptation network for single cell RNA-seq data classification across platforms
+    and species'
+links: {}
+added: '2026-12-18'
+evidence: In this study, we developed scAdapt, a virtual adversarial domain adaptation network, to transfer cell labels between
+  datasets with batch effects. scAdapt used both the labeled source and unlabeled target data to train an enhanced classifier
+  and aligned the labeled source centroids and pseudo-labeled target centroids to generate a joint embedding.

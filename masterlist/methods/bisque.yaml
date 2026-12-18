@@ -1,0 +1,22 @@
+name: Bisque
+category: dry
+summary: Estimates cell-type proportions in bulk RNA-seq data by integrating single-cell or single-nucleus RNA-seq reference
+  profiles via regression transformations.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-020-15816-6
+  year: 2020
+  journal: Nat Commun
+  first_author: Jew B
+  last_author: Halperin E
+  pmid: '32332754'
+  pmcid: PMC7181686
+  title: Accurate estimation of cell composition in bulk expression through robust integration of single-cell information
+links: {}
+added: '2026-12-18'
+evidence: We present Bisque, a tool for estimating cell type proportions in bulk expression.

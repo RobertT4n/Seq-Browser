@@ -1,0 +1,24 @@
+name: DeepDRIM
+category: dry
+summary: Reconstructs cell-type-specific gene regulatory networks from scRNA-seq data using a supervised deep neural network
+  on joint gene-pair expression distributions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab325
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Chen J
+  last_author: Zhang L
+  pmid: '34424948'
+  pmcid: PMC8499812
+  title: 'DeepDRIM: a deep neural network to reconstruct cell-type-specific gene regulatory network using single-cell RNA-seq
+    data'
+links: {}
+added: '2026-12-18'
+evidence: In this paper, we represent the joint gene expression distribution of a gene pair as an image and propose a novel
+  supervised deep neural network called DeepDRIM which utilizes the image of the target TF-gene pair and the ones of the potential
+  neighbors to reconstruct GRN from scRNA-seq data.

@@ -1,0 +1,23 @@
+name: BarCounter
+category: dry
+summary: Computes sample barcode counts from multiplexed barcoded single-cell genomics data to support sample demultiplexing.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04620-2
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Swanson E
+  last_author: Skene PJ
+  pmid: '35346022'
+  pmcid: PMC8962164
+  title: 'BarWare: efficient software tools for barcoded single-cell genomics'
+links: {}
+added: '2026-12-18'
+evidence: Despite advantages in flexibility of sample collection and scale, there are additional complications in the data
+  deconvolution steps required to assign each cell to their originating samples.ResultsTo meet computational needs for efficient
+  sample deconvolution, we developed the tools BarCounter and BarMixer that compute barcode counts and deconvolute mixed single-cell
+  data into sample-specific fil

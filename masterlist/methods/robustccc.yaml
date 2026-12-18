@@ -1,0 +1,22 @@
+name: RobustCCC
+category: dry
+summary: Evaluates the robustness of single-cell cell-cell communication inference methods against data replicates, transcriptomic
+  noise, and prior knowledge perturbations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3389/fgene.2023.1236956
+  year: 2023
+  journal: Front Genet
+  first_author: Zhang C
+  last_author: Huang Z
+  pmid: '37547470'
+  pmcid: PMC10400800
+  title: 'RobustCCC: a robustness evaluation tool for cell-cell communication methods'
+links: {}
+added: '2026-12-18'
+evidence: We develop a user-friendly tool, RobustCCC, to facilitate the robustness evaluation of CCC methods with respect
+  to three perspectives, including replicated data, transcriptomic data noise and prior knowledge noise.

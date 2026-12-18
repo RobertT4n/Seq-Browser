@@ -1,0 +1,22 @@
+name: mrtree
+category: dry
+summary: Reconstructs hierarchical cell type taxonomies from single-cell RNA-seq data by reconciling multi-resolution clustering
+  trees.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkab481
+  year: 2021
+  journal: Nucleic Acids Res
+  first_author: Peng M
+  last_author: Roeder K
+  pmid: '34125905'
+  pmcid: PMC8450107
+  title: Cell type hierarchy reconstruction via reconciliation of multi-resolution cluster tree
+links: {}
+added: '2026-12-18'
+evidence: To overcome these challenges, we built Multi-resolution Reconciled Tree (MRtree), a highly flexible tree-construction
+  algorithm that generates a cluster hierarchy from flat clustering results attained for a range of resolutions.

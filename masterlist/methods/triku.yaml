@@ -1,0 +1,23 @@
+name: Triku
+category: dry
+summary: Performs nearest-neighbor feature selection on single-cell RNA-seq data to prioritize genes defining cell populations
+  rather than highly expressed genes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giac017
+  year: 2022
+  journal: Gigascience
+  first_author: M Ascensión A
+  last_author: Araúzo-Bravo MJ
+  pmid: '35277963'
+  pmcid: PMC8917514
+  title: 'Triku: a feature selection method based on nearest neighbors for single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: Despite the use of correction methods, the generality of these feature selection methods biases the genes selected
+  towards highly expressed genes, instead of the genes defining the cell populations of the dataset.ResultsTriku is a feature
+  selection method that favors genes defining the main cell populations.

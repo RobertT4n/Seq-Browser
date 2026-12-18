@@ -1,0 +1,24 @@
+name: ICAnet
+category: dry
+summary: Infers subpopulation-specific gene co-expression networks using independent component analysis to improve single-cell
+  clustering and batch integration.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkab089
+  year: 2021
+  journal: Nucleic Acids Res
+  first_author: Wang W
+  last_author: Ni T
+  pmid: '33619563'
+  pmcid: PMC8136772
+  title: Independent component analysis based gene co-expression network inference (ICAnet) to decipher functional modules
+    for better single-cell clustering and batch integration
+links: {}
+added: '2026-12-18'
+evidence: Here, we developed independent component analysis-based gene co-expression network inference (ICAnet) that decomposed
+  scRNA-seq data into a series of independent gene expression components and inferred co-expression modules, which improved
+  cell clustering and rare cell-type discovery.

@@ -1,0 +1,20 @@
+name: countland
+category: dry
+summary: Count-based mathematical framework for cell identification and differential expression analysis in scRNA-seq without
+  sequencing-depth normalization.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1007/s12064-023-00408-x
+  year: 2024
+  journal: Theory Biosci
+  first_author: Church SH
+  last_author: Dunn CW
+  pmid: '37947999'
+  title: 'Normalizing need not be the norm: count-based math for analyzing single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: We implement our approach in the package countland, available in python and R.

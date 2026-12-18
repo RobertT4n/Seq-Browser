@@ -1,0 +1,23 @@
+name: scDA
+category: dry
+summary: Builds a cell-by-cell representation graph to jointly identify cell populations, extract discriminant metagenes,
+  and annotate cells in scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.csbj.2021.05.046
+  year: 2021
+  journal: Comput Struct Biotechnol J
+  first_author: Shi Q
+  last_author: Chen L
+  pmid: '34141142'
+  pmcid: PMC8187165
+  title: 'scDA: Single cell discriminant analysis for single-cell RNA sequencing data'
+links: {}
+added: '2026-12-18'
+evidence: Single cell discriminant analysis (scDA) solves this problem by simultaneously identifying cell groups and discriminant
+  metagenes based on the construction of cell-by-cell representation graph, and then using them to annotate unlabeled cells
+  in data.

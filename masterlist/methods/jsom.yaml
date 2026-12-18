@@ -1,0 +1,23 @@
+name: JSOM
+category: dry
+summary: Aligns single-cell datasets across batches or technologies and identifies related cell clusters using jointly-evolving
+  self-organizing maps.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1008804
+  year: 2021
+  journal: PLoS Comput Biol
+  first_author: Lim HS
+  last_author: Qiu P
+  pmid: '33724985'
+  pmcid: PMC7963045
+  title: 'JSOM: Jointly-evolving self-organizing maps for alignment of biological datasets and identification of related clusters'
+links: {}
+added: '2026-12-18'
+evidence: Our proposed algorithm called JSOM, a variation of the Self-organizing map, aligns two related datasets that contain
+  similar clusters, by constructing two maps-low-dimensional discretized representation of datasets-that jointly evolve according
+  to both datasets.

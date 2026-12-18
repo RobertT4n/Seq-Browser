@@ -1,0 +1,20 @@
+name: cNMF
+category: dry
+summary: Applies matrix factorization to single-cell RNA-seq data to disentangle gene expression programs of cell-type identity
+  and cellular activity.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/310599
+  year: 2018
+  journal: bioRxiv
+  first_author: Kotliar D
+  last_author: Sabeti PC
+  title: Identifying Gene Expression Programs of Cell-type Identity and Cellular Activity with Single-Cell RNA-Seq
+links: {}
+added: '2026-12-18'
+evidence: We show with simulations that a method that we call consensus non-negative matrix factorization (cNMF) accurately
+  infers identity and activity programs, including the relative contribution of programs in each cell.

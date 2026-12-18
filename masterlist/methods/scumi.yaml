@@ -1,0 +1,22 @@
+name: scumi
+category: dry
+summary: Systematically benchmarks and compares seven low- and high-throughput single-cell and single-nucleus RNA-sequencing
+  profiling methods across multiple sample types.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-020-0465-8
+  year: 2020
+  journal: Nat Biotechnol
+  first_author: Ding J
+  last_author: Levin JZ
+  pmid: '32341560'
+  pmcid: PMC7289686
+  title: Systematic comparison of single-cell and single-nucleus RNA-sequencing methods
+links: {}
+added: '2026-12-18'
+evidence: To directly compare the methods and avoid processing differences introduced by the existing pipelines, we developed
+  scumi, a flexible computational pipeline that can be used with any single-cell RNA-sequencing method.

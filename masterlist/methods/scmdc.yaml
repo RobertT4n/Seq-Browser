@@ -1,0 +1,23 @@
+name: scMDC
+category: dry
+summary: Clusters single-cell multi-omics sequencing datasets to identify distinct cell types using a multimodal deep learning
+  framework.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-35031-9
+  year: 2022
+  journal: Nat Commun
+  first_author: Lin X
+  last_author: Hakonarson H
+  pmid: '36513636'
+  pmcid: PMC9748135
+  title: Clustering of single-cell multi-omics data with a multimodal deep learning method
+links: {}
+added: '2026-12-18'
+evidence: Here, we develop a novel multimodal deep learning method, scMDC, for single-cell multi-omics data clustering analysis.
+  scMDC is an end-to-end deep model that explicitly characterizes different data sources and jointly learns latent features
+  of deep embedding for clustering analysis.

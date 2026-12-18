@@ -1,0 +1,24 @@
+name: MarkovHC
+category: dry
+summary: Performs topological hierarchical clustering on single-cell omics data using perturbed Markov chains to cluster cells,
+  trace trajectories, and detect transition points.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkab1132
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Wang Z
+  last_author: Zhang MQ
+  pmid: '34850940'
+  pmcid: PMC8754642
+  title: 'MarkovHC: Markov hierarchical clustering for the topological structure of high-dimensional single-cell omics data
+    with transition pathway and critical point detection'
+links: {}
+added: '2026-12-18'
+evidence: To overcome these, we proposed a novel Markov hierarchical clustering algorithm (MarkovHC), a topological clustering
+  method that leverages the metastability of exponentially perturbed Markov chains for systematically reconstructing the cellular
+  landscape.

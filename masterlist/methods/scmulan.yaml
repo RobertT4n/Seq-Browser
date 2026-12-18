@@ -1,0 +1,21 @@
+name: scMulan
+category: dry
+summary: Pre-trained generative foundation model on 100 million human cells that synthesizes single-cell transcriptomic profiles
+  with specified meta-attributes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.01.25.577152
+  year: 2024
+  journal: bioRxiv
+  first_author: Chen Y
+  last_author: Zhang X
+  title: Toward mastering the cell language by learning to generate
+links: {}
+added: '2026-12-18'
+evidence: The success of AI large language models (LLMs) in mastering the human language inspired us to develop a large AI
+  model scMulan with 368 million parameters to generate cell transcriptomics with designated attributes by learning the cell
+  language.

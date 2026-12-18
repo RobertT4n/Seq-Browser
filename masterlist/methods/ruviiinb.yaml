@@ -1,0 +1,22 @@
+name: ruvIIInb
+category: dry
+summary: Normalizes single-cell RNA-seq counts by removing unwanted technical variation from both cell embeddings and gene-level
+  counts for downstream analyses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac486
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Salim A
+  last_author: Speed TP
+  pmid: '35758618'
+  pmcid: PMC9458465
+  title: 'RUV-III-NB: normalization of single cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: We propose RUV-III-NB, a method that can be used to remove unwanted variation from both the cell embedding and gene-level
+  counts.

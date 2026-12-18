@@ -1,0 +1,21 @@
+name: solo
+category: dry
+summary: Detects cell doublets in single-cell RNA-seq datasets using a semi-supervised deep learning classifier built on variational
+  autoencoder embeddings.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2020.05.010
+  year: 2020
+  journal: Cell Syst
+  first_author: Bernstein NJ
+  last_author: Kelley DR
+  pmid: '32592658'
+  title: 'Solo: Doublet Identification in Single-Cell RNA-Seq via Semi-Supervised Deep Learning'
+links: {}
+added: '2026-12-18'
+evidence: Here, we describe Solo, a semi-supervised deep learning approach that identifies doublets with greater accuracy
+  than existing methods.

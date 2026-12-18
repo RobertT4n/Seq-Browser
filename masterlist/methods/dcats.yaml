@@ -1,0 +1,20 @@
+name: DCATS
+category: dry
+summary: Performs differential cell-type abundance analysis across complex single-cell experimental designs using beta-binomial
+  regression while accounting for annotation uncertainty.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.03.21.485232
+  year: 2022
+  journal: bioRxiv
+  first_author: Lin X
+  last_author: Ho JW
+  title: 'DCATS: differential composition analysis for complex single-cell experimental designs'
+links: {}
+added: '2026-12-18'
+evidence: Here, we introduce a statistical model and an open source R package, DCATS, for differential composition analysis
+  based on a beta-binomial regression framework that addresses these challenges.

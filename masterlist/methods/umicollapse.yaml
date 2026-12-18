@@ -1,0 +1,22 @@
+name: UMICollapse
+category: dry
+summary: Efficiently deduplicates sequencing reads sharing alignment coordinates and unique molecular identifiers while handling
+  substitution errors.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/648683
+  year: 2019
+  journal: bioRxiv
+  first_author: Liu D
+  last_author: Liu D
+  title: Algorithms for efficiently collapsing reads with Unique Molecular Identifiers
+links: {}
+added: '2026-12-18'
+evidence: We implement our data structures and optimizations in a tool called UMICollapse, which is able to deduplicate over
+  one million unique UMIs of length 9 at a single alignment position in around 26 seconds.

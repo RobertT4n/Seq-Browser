@@ -1,0 +1,23 @@
+name: scTopoGAN
+category: dry
+summary: Performs unsupervised manifold alignment to integrate single-cell datasets across modalities without requiring overlapping
+  cells or shared features.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbad171
+  year: 2023
+  journal: Bioinform Adv
+  first_author: Singh A
+  last_author: Abdelaal T
+  pmid: '38075479'
+  pmcid: PMC10701792
+  title: 'scTopoGAN: unsupervised manifold alignment of single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: Current integration methods rely on overlapping features or cells to link datasets measuring different modalities,
+  limiting their application to experiments where different molecular layers are profiled in different subsets of cells.ResultsWe
+  present scTopoGAN, a method for unsupervised manifold alignment of single-cell datasets with non-overlapping cells or features.

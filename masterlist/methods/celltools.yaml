@@ -1,0 +1,21 @@
+name: CellTools
+category: dry
+summary: Denoises single-cell RNA-seq reference datasets and optimizes anchor weights to improve reference mapping and classification
+  of query cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.10.15.464552
+  year: 2021
+  journal: bioRxiv
+  first_author: Rheaume BA
+  last_author: Trakhtenberg EF
+  title: CellTools algorithm for mapping scRNA-seq query cells to the reference dataset improves the classification of resilient
+    and susceptible retinal ganglion cell types
+links: {}
+added: '2026-12-18'
+evidence: Here, we developed an algorithm that removes sources of noise from scRNA-seq reference dataset, and in the next
+  step optimizes weight-assignment to anchors, cumulatively improving the accuracy of query cells mapping to reference dataset.

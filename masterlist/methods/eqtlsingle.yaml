@@ -1,0 +1,21 @@
+name: eQTLsingle
+category: dry
+summary: Discovers cell-type-specific single-cell eQTLs from scRNA-seq alone by detecting genetic mutations and testing expression
+  associations without separate DNA sequencing.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.gene.2022.146520
+  year: 2022
+  journal: Gene
+  first_author: Ma T
+  last_author: Zhang X
+  pmid: '35452708'
+  title: Discovering single-cell eQTLs from scRNA-seq data only
+links: {}
+added: '2026-12-18'
+evidence: We present a new method, eQTLsingle, to discover eQTLs only with single-cell RNA-seq (scRNA-seq) data, without genomic
+  data.

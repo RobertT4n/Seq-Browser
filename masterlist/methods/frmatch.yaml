@@ -1,0 +1,24 @@
+name: FRmatch
+category: dry
+summary: Matches cell type clusters across single-cell RNA-seq experiments to identify shared and novel cell types using supervised
+  feature selection and the Friedman-Rafsky test.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaa339
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Zhang Y
+  last_author: Scheuermann RH
+  pmid: '33249453'
+  pmcid: PMC8294536
+  title: 'FR-Match: robust matching of cell type clusters from single cell RNA sequencing data using the Friedman-Rafsky non-parametric
+    test'
+links: {}
+added: '2026-12-18'
+evidence: Here, we introduce a cluster-to-cluster cell type matching method-FR-Match-that utilizes supervised feature selection
+  for dimensionality reduction and incorporates shared information among cells to determine whether two cell type clusters
+  share the same underlying multivariate gene expression distribution.

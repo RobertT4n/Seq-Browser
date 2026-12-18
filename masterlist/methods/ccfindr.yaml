@@ -1,0 +1,21 @@
+name: ccfindR
+category: dry
+summary: Matrix factorization procedure that estimates the number of cell types in scRNA-seq and tumor microenvironments.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.26508/lsa.201900443
+  year: 2019
+  journal: Life Sci Alliance
+  first_author: Woo J
+  last_author: Wang J
+  pmid: '31266885'
+  pmcid: PMC6607449
+  title: De novo prediction of cell-type complexity in single-cell RNA-seq and tumor microenvironments
+links: {}
+added: '2026-12-18'
+evidence: A significant drawback of currently available algorithms is the need to use empirical parameters or rely on indirect
+  quality measures to estimate the degree of complexity, i.e., the number of subgroups present in the sample.

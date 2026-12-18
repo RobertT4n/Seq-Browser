@@ -1,0 +1,23 @@
+name: supCPM
+category: dry
+summary: Performs clustering-guided supervised dimensionality reduction for single-cell RNA-seq data to preserve geometric
+  relationships between distinct cell populations in visualizations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac131
+  year: 2022
+  journal: Bioinformatics
+  first_author: Zhai Z
+  last_author: Xie Y
+  pmid: '35253834'
+  pmcid: PMC9048682
+  title: 'Supervised capacity preserving mapping: a clustering guided visualization method for scRNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Through the embedding of t-SNE and UMAP, the variance of a cluster is not only associated with the true variance
+  but also is proportional to the sample size.ResultsWe present supCPM, a robust supervised visualization method, which separates
+  different clusters, preserves the global structure and tracks the cluster variance.

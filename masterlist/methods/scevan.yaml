@@ -1,0 +1,22 @@
+name: SCEVAN
+category: dry
+summary: Infers tumor clonal copy number substructure and shared breakpoints from single-cell RNA-seq expression profiles
+  using a fast variational segmentation algorithm.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-36790-9
+  year: 2023
+  journal: Nat Commun
+  first_author: De Falco A
+  last_author: Ceccarelli M
+  pmid: '36841879'
+  pmcid: PMC9968345
+  title: A variational algorithm to detect the clonal copy number substructure of tumors from scRNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Here we report Single CEll Variational ANeuploidy analysis (SCEVAN), a fast variational algorithm for the deconvolution
+  of the clonal substructure of tumors from single-cell RNA-seq data.

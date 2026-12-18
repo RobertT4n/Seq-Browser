@@ -1,0 +1,25 @@
+name: scTenifoldNet
+category: dry
+summary: Constructs and compares single-cell gene regulatory networks across conditions using principal-component regression,
+  tensor approximation, and manifold alignment.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.patter.2020.100139
+  year: 2020
+  journal: Patterns (N Y)
+  first_author: Osorio D
+  last_author: Cai JJ
+  pmid: '33336197'
+  pmcid: PMC7733883
+  title: 'scTenifoldNet: A Machine Learning Workflow for Constructing and Comparing Transcriptome-wide Gene Regulatory Networks
+    from Single-Cell Data'
+links: {}
+added: '2026-12-18'
+evidence: We present scTenifoldNet-a machine learning workflow built upon principal-component regression, low-rank tensor
+  approximation, and manifold alignment-for constructing and comparing single-cell gene regulatory networks (scGRNs) using
+  data from single-cell RNA sequencing. scTenifoldNet reveals regulatory changes in gene expression between samples by comparing
+  the constructed scGRNs.

@@ -1,0 +1,23 @@
+name: scaffold
+category: dry
+summary: Simulates single-cell RNA-seq protocols to evaluate how cDNA library equalization impacts gene detection rates, biological
+  signals, and technical artifacts.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkab1071
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Bacher R
+  last_author: Kendziorski C
+  pmid: '34850101'
+  pmcid: PMC8789062
+  title: Enhancing biological signals and detection rates in single-cell RNA-seq experiments with cDNA library equalization
+links: {}
+added: '2026-12-18'
+evidence: We here present evidence that equalizing the concentration of cDNA libraries prior to pooling, a step not consistently
+  performed in single-cell experiments, improves gene detection rates, enhances biological signals, and reduces technical
+  artifacts in scRNA-seq data.

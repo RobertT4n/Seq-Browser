@@ -1,0 +1,21 @@
+name: Cytopath
+category: dry
+summary: Infers consensus cellular differentiation trajectories from single-cell RNA velocity fields using Markov chain simulations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.crmeth.2022.100359
+  year: 2022
+  journal: Cell Rep Methods
+  first_author: Gupta R
+  last_author: Claassen M
+  pmid: '36590685'
+  pmcid: PMC9795361
+  title: Simulation-based inference of differentiation trajectories from RNA velocity fields
+links: {}
+added: '2026-12-18'
+evidence: We report Cytopath, a method for trajectory inference that takes advantage of transcriptional activity information
+  from the RNA velocity of single cells to perform trajectory inference.

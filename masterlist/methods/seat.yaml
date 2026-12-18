@@ -1,0 +1,22 @@
+name: SEAT
+category: dry
+summary: Constructs hierarchical cell clusters from single-cell graphs using structure entropy to uncover and visualize nested
+  functional diversity.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac1044
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Chen L
+  last_author: Li SC
+  pmid: '36373664'
+  pmcid: PMC9881154
+  title: Incorporating cell hierarchy to decipher the functional diversity of single cells
+links: {}
+added: '2026-12-18'
+evidence: Accordingly, we implement a package, SEAT, to construct cell hierarchies utilizing structure entropy by minimizing
+  the global uncertainty in cell-cell graphs.

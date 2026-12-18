@@ -1,0 +1,22 @@
+name: ELVAR
+category: dry
+summary: Detects differentially abundant cell populations across conditions in single-cell RNA-seq data using cell-attribute
+  aware community detection.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-39017-z
+  year: 2023
+  journal: Nat Commun
+  first_author: Maity AK
+  last_author: Teschendorff AE
+  pmid: '37277399'
+  pmcid: PMC10241145
+  title: Cell-attribute aware community detection improves differential abundance testing from single-cell RNA-Seq data
+links: {}
+added: '2026-12-18'
+evidence: Here we present a differential abundance testing paradigm called ELVAR that uses cell attribute aware clustering
+  when inferring differentially enriched communities within the single-cell manifold.

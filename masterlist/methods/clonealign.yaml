@@ -1,0 +1,21 @@
+name: clonealign
+category: dry
+summary: Statistical model that integrates independently measured single-cell RNA-seq and single-cell DNA-seq to map cancer
+  transcriptomes onto genomic tumor clones.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/344309
+  year: 2018
+  journal: bioRxiv
+  first_author: Campbell KR
+  last_author: Shah SP
+  title: 'clonealign: statistical integration of independent single-cell RNA & DNA-seq from human cancers'
+links: {}
+added: '2026-12-18'
+evidence: Here we present clonealign , a robust statistical framework to assign gene expression states to cancer clones using
+  single-cell RNA-seq and DNA-seq independently sampled from an heterogeneous cancer cell population.

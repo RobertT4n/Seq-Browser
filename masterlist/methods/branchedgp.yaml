@@ -1,0 +1,20 @@
+name: BranchedGP
+category: dry
+summary: Identifies gene-specific branching dynamics and estimates branching times along differentiation trajectories in single-cell
+  expression data using branched Gaussian processes.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/166868
+  year: 2017
+  journal: bioRxiv
+  first_author: Boukouvalas A
+  last_author: Rattray M
+  title: 'BGP: Branched Gaussian processes for identifying gene-specific branching dynamics in single cell data'
+links: {}
+added: '2026-12-18'
+evidence: We develop the branching Gaussian process (BGP), a non-parametric model that is able to identify branching dynamics
+  for individual genes and provides an estimate of branching times for each gene with an associated credible region.

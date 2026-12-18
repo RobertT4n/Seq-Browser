@@ -1,0 +1,22 @@
+name: scTITANS
+category: dry
+summary: Identifies temporally variable genes and dynamic cell subclusters from multi-timepoint single-cell RNA-seq data while
+  accounting for cellular asynchrony.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.csbj.2021.07.016
+  year: 2021
+  journal: Comput Struct Biotechnol J
+  first_author: Shao L
+  last_author: Fan X
+  pmid: '34527187'
+  pmcid: PMC8342909
+  title: Identify differential genes and cell subclusters from time-series scRNA-seq data using scTITANS
+links: {}
+added: '2026-12-18'
+evidence: Here, we propose scTITANS (https://github.com/ZJUFanLab/scTITANS), a method that takes full advantage of individual
+  cells from all time points at the same time by correcting cell asynchrony using pseudotime from trajectory inference analysis.

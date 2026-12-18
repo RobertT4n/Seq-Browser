@@ -1,0 +1,23 @@
+name: Compound-SNE
+category: dry
+summary: Aligns t-SNE embeddings across multiple single-cell omics datasets for comparative visualization while preserving
+  sample-specific local structure.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae471
+  year: 2024
+  journal: Bioinformatics
+  first_author: Cess CG
+  last_author: Haghverdi L
+  pmid: '39052868'
+  pmcid: PMC11290359
+  title: 'Compound-SNE: comparative alignment of t-SNEs for multiple single-cell omics data visualization'
+links: {}
+added: '2026-12-18'
+evidence: Therefore, in order to improve in visual comparisons between large numbers of samples (e.g. multiple patients, omic
+  modalities, different time points), we introduce Compound-SNE, which performs what we term a soft alignment of samples in
+  embedding space.

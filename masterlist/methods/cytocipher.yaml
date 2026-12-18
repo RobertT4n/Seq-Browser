@@ -1,0 +1,23 @@
+name: cytocipher
+category: dry
+summary: Scverse-compatible statistical tool that identifies transcriptionally distinct cell clusters in single-cell RNA-seq
+  data without manual curation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad435
+  year: 2023
+  journal: Bioinformatics
+  first_author: Balderson B
+  last_author: Bodén M
+  pmid: '37449901'
+  pmcid: PMC10368802
+  title: Cytocipher determines significantly different populations of cells in single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: However, typical single-cell RNA-seq analysis often involves post hoc manual curation to ensure clusters are transcriptionally
+  distinct, which is time-consuming, error-prone, and irreproducible.ResultsTo overcome these obstacles, we developed Cytocipher,
+  a bioinformatics method and scverse compatible software package that statistically determines significant clusters.

@@ -1,0 +1,24 @@
+name: scNetViz
+category: dry
+summary: Cytoscape application that computes differential gene expression across single-cell RNA-seq clusters and builds networks
+  for biological interpretation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.12688/f1000research.52460.1
+  year: 2021
+  journal: F1000Res
+  first_author: Choudhary K
+  last_author: Morris JH
+  pmid: '34912541'
+  pmcid: PMC8593621
+  title: 'scNetViz: from single cells to networks using Cytoscape'
+links: {}
+added: '2026-12-18'
+evidence: Here, we present scNetViz- a Cytoscape app to aid biological interpretation of cell clusters in scRNA-seq data using
+  network analysis. scNetViz calculates the differential expression of each gene across clusters and then creates a cluster-specific
+  gene functional interaction network between the significantly differentially expressed genes for further analysis, such
+  as pathway enrichment analysis.

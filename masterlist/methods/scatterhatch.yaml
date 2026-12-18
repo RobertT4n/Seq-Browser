@@ -1,0 +1,21 @@
+name: scatterHatch
+category: dry
+summary: Generates colorblind-friendly reduced-dimension and spatial scatter plots for single-cell data using patterns alongside
+  color cues.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.10.07.463279
+  year: 2021
+  journal: bioRxiv
+  first_author: Guha T
+  last_author: Deshpande A
+  title: 'scatterHatch: an R/Bioconductor package for generating colorblind-friendly scatter plots for single-cell data'
+links: {}
+added: '2026-12-18'
+evidence: In this paper, we present scatterHatch, an R package that creates easily interpretable scatter plots by redundant
+  coding of cell groups using colors as well as patterns.

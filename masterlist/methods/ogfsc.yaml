@@ -1,0 +1,22 @@
+name: OGFSC
+category: dry
+summary: OGFSC adaptively filters genes in single-cell RNA-seq data to reduce technical noise for downstream differential
+  expression and clustering analyses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty1016
+  year: 2019
+  journal: Bioinformatics
+  first_author: Hao J
+  last_author: Han ZG
+  pmid: '30535000'
+  title: Optimal Gene Filtering for Single-Cell data (OGFSC)-a gene filtering algorithm for single-cell RNA-seq data
+links: {}
+added: '2026-12-18'
+evidence: Investigators usually filter out genes based on single fixed threshold, which commonly leads to both over- and under-stringent
+  errors.ResultsIn this study, we propose a novel algorithm, termed as Optimal Gene Filtering for Single-Cell data, to construct
+  a thresholding curve based on gene expression levels and the corresponding variances.

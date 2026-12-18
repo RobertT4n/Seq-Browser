@@ -1,0 +1,20 @@
+name: DropletQC
+category: dry
+summary: Distinguishes empty ambient-RNA droplets and damaged cells from intact cell-containing droplets in droplet-based
+  single-cell RNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2021.08.02.454717
+  year: 2021
+  journal: bioRxiv
+  first_author: Muskovic W
+  last_author: Powell JE
+  title: 'DropletQC: improved identification of empty droplets and damaged cells in single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: Here we describe DropletQC , a new method that is able to detect empty droplets, damaged, and intact cells, and
+  accurately distinguish from one another.
