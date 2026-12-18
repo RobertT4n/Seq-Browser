@@ -1,0 +1,26 @@
+name: TAS-seq (adenosine profiling)
+full_name: TadA-8e adenosine sequencing
+category: wet
+summary: Subcellular-targeted TadA-8e deaminase edits single-stranded adenosines, mapping RNA structure and compartment-specific
+  RNA stability in bulk and single cells.
+readouts:
+- rna-structure
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+chemistry_unknown: chemistry not in vocabulary (enzymatic deamination), homonym of existing TAS-seq (scRNA-seq amplification)
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1016/j.crmeth.2025.101087
+  year: 2025
+  journal: Cell Rep Methods
+  first_author: Wang L
+  last_author: Ma L
+  pmid: '40570838'
+  pmcid: PMC12296453
+  title: TAS-seq enables subcellular single-stranded adenosine profiling by signal peptide-assisted adenosine deamination
+links: {}
+added: '2026-12-18'
+evidence: To study these dynamics, we developed TAS sequencing (TAS-seq), which expresses the deaminase TadA-8e in specific
+  subcellular compartments to modify single-stranded adenosines, particularly within hairpin loops.

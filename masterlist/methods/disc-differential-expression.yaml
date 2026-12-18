@@ -1,0 +1,23 @@
+name: DiSC (differential expression)
+category: dry
+summary: Individual-level differential expression for multi-sample scRNA-seq by jointly testing several distributional characteristics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf327
+  year: 2025
+  journal: Bioinformatics
+  first_author: Zhang L
+  last_author: Chen J
+  pmid: '40444783'
+  pmcid: PMC12203077
+  title: 'DiSC: a statistical tool for fast differential expression analysis of individual-level single-cell RNA-seq data'
+links: {}
+added: '2026-12-18'
+evidence: The surge in scRNA-seq data across multiple individuals calls for efficient and statistically powerful methods for
+  differential expression (DE) analysis that addresses individual-level biological variability.ResultsWe introduced DiSC,
+  a method for conducting individual-level DE analysis by extracting multiple distributional characteristics, jointly testing
+  their association with a variable of inte

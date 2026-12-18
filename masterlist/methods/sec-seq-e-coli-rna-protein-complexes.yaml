@@ -1,0 +1,27 @@
+name: SEC-seq (E. coli RNA-protein complexes)
+full_name: Size-exclusion chromatography sequencing
+category: wet
+summary: Separates RNA and protein complexes of Escherichia coli by size-exclusion chromatography followed by RNA-seq and
+  mass spectrometry, as an alternative to Grad-seq.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not in vocabulary (size-exclusion chromatography), homonym of existing SEC-seq (nanovials)
+species:
+- microbe
+reference:
+  doi: 10.1261/rna.079439.122
+  year: 2022
+  journal: RNA
+  first_author: Chihara K
+  last_author: Vogel J
+  pmid: '36328526'
+  pmcid: PMC9808575
+  title: Global profiling of the RNA and protein complexes of Escherichia coli by size exclusion chromatography followed by
+    RNA sequencing and mass spectrometry (SEC-seq)
+links: {}
+added: '2026-12-18'
+evidence: Here, we expand this tool kit by developing SEC-seq, a method based on a similar concept as the established Grad-seq
+  approach.
