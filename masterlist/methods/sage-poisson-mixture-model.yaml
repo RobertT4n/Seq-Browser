@@ -1,0 +1,22 @@
+name: SAGE Poisson mixture model
+category: dry
+summary: Poisson mixture model that accounts for excess variance between replicate libraries for significance testing of SAGE
+  tag counts.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/1471-2105-8-282
+  year: 2007
+  journal: BMC Bioinformatics
+  first_author: Zuyderduyn SD
+  last_author: Zuyderduyn SD
+  pmid: '17683533'
+  pmcid: PMC2147036
+  title: Statistical analysis and significance testing of serial analysis of gene expression data using a Poisson mixture
+    model
+links: {}
+added: '2026-12-19'
+evidence: These profiles are count-based and are assumed to follow a Binomial or Poisson distribution.

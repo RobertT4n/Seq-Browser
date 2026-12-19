@@ -1,0 +1,22 @@
+name: ChIP-Seq histone domain clustering
+category: dry
+summary: Method that identifies spatial clusters of enriched signal in histone modification ChIP-Seq data by pooling information
+  from neighboring nucleosomes.
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btp340
+  year: 2009
+  journal: Bioinformatics
+  first_author: Zang C
+  last_author: Peng W
+  pmid: '19505939'
+  pmcid: PMC2732366
+  title: A clustering approach for identification of enriched domains from histone modification ChIP-Seq data
+links: {}
+added: '2026-12-19'
+evidence: Results Based on the biological observation that histone modifications tend to cluster to form domains, we present
+  a method that identifies spatial clusters of signals unlikely to appear by chance.

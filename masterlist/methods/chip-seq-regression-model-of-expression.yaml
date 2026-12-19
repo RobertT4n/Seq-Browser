@@ -1,0 +1,25 @@
+name: ChIP-Seq regression model of expression
+category: dry
+summary: Integrated analysis of ChIP-Seq and RNA-Seq using feature extraction and PCA and regression-based component selection
+  to predict expression.
+readouts:
+- protein-dna-binding
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- mouse
+reference:
+  doi: 10.1073/pnas.0904863106
+  year: 2009
+  journal: Proc Natl Acad Sci U S A
+  first_author: Ouyang Z
+  last_author: Wong WH
+  pmid: '19995984'
+  pmcid: PMC2789751
+  title: ChIP-Seq of transcription factors predicts absolute and differential gene expression in embryonic stem cells
+links: {}
+added: '2026-12-19'
+evidence: We propose an approach for an integrated analysis of these data based on feature extraction of ChIP-Seq signals,
+  principal component analysis, and regression-based component selection.

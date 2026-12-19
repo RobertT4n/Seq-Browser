@@ -1,0 +1,24 @@
+name: mrFAST
+category: dry
+summary: Algorithm to map next-generation reads to duplicated regions and predict absolute copy number of segmental duplications
+  and genes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/ng.437
+  year: 2009
+  journal: Nat Genet
+  first_author: Alkan C
+  last_author: Eichler EE
+  pmid: '19718026'
+  pmcid: PMC2875196
+  title: Personalized copy number and segmental duplication maps using next-generation sequencing
+links: {}
+added: '2026-12-19'
+evidence: We present an algorithm (mrFAST) to comprehensively map next-generation sequence reads, which allows for the prediction
+  of absolute copy-number variation of duplicated segments and genes.

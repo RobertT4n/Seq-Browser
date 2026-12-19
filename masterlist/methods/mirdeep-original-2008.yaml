@@ -1,0 +1,21 @@
+name: miRDeep (original 2008)
+category: dry
+summary: Algorithm that scores position and frequency of sequenced small RNAs against a probabilistic model of miRNA biogenesis
+  to discover microRNAs from deep sequencing data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nbt1394
+  year: 2008
+  journal: Nat Biotechnol
+  first_author: Friedländer MR
+  last_author: Rajewsky N
+  pmid: '18392026'
+  title: Discovering microRNAs from deep sequencing data using miRDeep
+links: {}
+added: '2026-12-19'
+evidence: Here, we present an algorithm, miRDeep, which uses a probabilistic model of miRNA biogenesis to score compatibility
+  of the position and frequency of sequenced RNA with the secondary structure of the miRNA precursor.

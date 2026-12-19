@@ -1,0 +1,25 @@
+name: Randomly primed cDNA short-read RNA-seq
+category: wet
+summary: Massively parallel sequencing of randomly primed cDNA to measure mRNA and exon abundance along transcript length
+  in HeLa S3 cells.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.2144/000112900
+  year: 2008
+  journal: Biotechniques
+  first_author: Morin R
+  last_author: Marra M
+  pmid: '18611170'
+  title: Profiling the HeLa S3 transcriptome using randomly primed cDNA and massively parallel short-read sequencing
+links: {}
+added: '2026-12-19'
+evidence: Although such approaches have the potential to enumerate transcripts by counting sequence tags derived from them,
+  they typically do not robustly survey the majority of transcripts along their entire length.

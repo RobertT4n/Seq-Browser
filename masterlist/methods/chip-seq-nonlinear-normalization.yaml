@@ -1,0 +1,21 @@
+name: ChIP-seq nonlinear normalization
+category: dry
+summary: Non-linear normalization algorithm and mixture modelling for comparing ChIP-seq data across samples.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btp384
+  year: 2009
+  journal: Bioinformatics
+  first_author: Taslim C
+  last_author: Huang K
+  pmid: '19561022'
+  pmcid: PMC2800347
+  title: 'Comparative study on ChIP-seq data: normalization and binding pattern characterization'
+links: {}
+added: '2026-12-19'
+evidence: Here, we present a non-linear normalization algorithm and a mixture modeling method for comparing ChIP-seq data
+  from multiple samples and characterizing genes based on their RNA polymerase II (Pol II) binding patterns.

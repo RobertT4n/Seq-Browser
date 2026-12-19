@@ -1,0 +1,22 @@
+name: Alta-Cyclic
+category: dry
+summary: Self-optimizing machine-learning base caller for the Illumina Genome Analyzer that reduces error rates and systematic
+  bias.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.1230
+  year: 2008
+  journal: Nat Methods
+  first_author: Erlich Y
+  last_author: Hannon GJ
+  pmid: '18604217'
+  pmcid: PMC2978646
+  title: 'Alta-Cyclic: a self-optimizing base caller for next-generation sequencing'
+links: {}
+added: '2026-12-19'
+evidence: We systematically analyzed sources of noise in the Illumina Genome Analyzer that contribute to these high error
+  rates and developed a base caller, Alta-Cyclic, that uses machine learning to compensate for noise factors.

@@ -1,0 +1,23 @@
+name: GLITR
+full_name: GLobal Identifier of Target Regions
+category: dry
+summary: Peak caller that calculates fold-change from random control samples and classifies ChIP-Seq regions to extract transcription
+  factor targets.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkp536
+  year: 2009
+  journal: Nucleic Acids Res
+  first_author: Tuteja G
+  last_author: Kaestner KH
+  pmid: '19553195'
+  pmcid: PMC2761252
+  title: Extracting transcription factor targets from ChIP-Seq data
+links: {}
+added: '2026-12-19'
+evidence: Here, we present GLITR (GLobal Identifier of Target Regions), which accurately identifies enriched regions in target
+  data by calculating a fold-change based on random samples of control (input chromatin) data.

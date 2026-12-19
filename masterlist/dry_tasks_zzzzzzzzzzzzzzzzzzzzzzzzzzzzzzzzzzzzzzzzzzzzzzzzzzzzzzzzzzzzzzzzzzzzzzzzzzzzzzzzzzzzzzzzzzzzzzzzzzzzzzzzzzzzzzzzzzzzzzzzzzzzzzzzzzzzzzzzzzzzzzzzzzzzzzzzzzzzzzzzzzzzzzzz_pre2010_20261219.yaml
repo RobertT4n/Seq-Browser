@@ -1,0 +1,85 @@
+ab-initio-transcriptome-construction:
+- transcript-quantification
+actg:
+- read-alignment
+alta-cyclic:
+- preprocessing-qc
+bayesian-snp-detection-for-illumina-resequencing:
+- variants-clones
+chip-seq-histone-domain-clustering:
+- peak-calling-signal
+chip-seq-nonlinear-normalization:
+- preprocessing-qc
+chip-seq-peak-detection-pipeline:
+- peak-calling-signal
+chip-seq-positioned-nucleosome-identification:
+- peak-calling-signal
+chip-seq-regression-model-of-expression:
+- multimodal-integration
+chipdiff:
+- differential-analysis
+cisgenome:
+- peak-calling-signal
+csdeconv:
+- peak-calling-signal
+deepcage-expression-analysis-methods:
+- transcript-quantification
+eagleview:
+- genome-visualization
+empirical-chip-seq-peak-fdr:
+- peak-calling-signal
+findpeaks-3-1:
+- peak-calling-signal
+frequency-based-short-read-clustering:
+- preprocessing-qc
+gast:
+- metagenomics-taxonomy
+glitr:
+- peak-calling-signal
+hierarchical-hmm-for-chip-chip-and-chip-seq:
+- peak-calling-signal
+isolate:
+- disease-classification
+lookseq:
+- genome-visualization
+miranalyzer:
+- transcript-quantification
+mirdeep-original-2008:
+- transcript-quantification
+mirexpress:
+- transcript-quantification
+mpss-noise-model:
+- differential-analysis
+mrfast:
+- read-alignment
+- variants-clones
+mumrescuelite:
+- read-alignment
+pash-2-0:
+- read-alignment
+peakseq:
+- peak-calling-signal
+poissons-and-poissonhc:
+- clustering-annotation
+pol-ii-poisson-mixture-model:
+- differential-analysis
+quest-chip-seq-peak-caller:
+- peak-calling-signal
+rna-seq-isoform-poisson-estimation:
+- transcript-quantification
+sage-poisson-mixture-model:
+- differential-analysis
+sage-seriation:
+- clustering-annotation
+sage-tag-to-gene-mapping:
+- read-alignment
+segseq:
+- variants-clones
+sissrs:
+- peak-calling-signal
+tagdust:
+- preprocessing-qc
+vaal:
+- variants-clones
+varscan:
+- variants-clones

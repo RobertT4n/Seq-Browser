@@ -1,0 +1,22 @@
+name: CSDeconv
+category: dry
+summary: Blind deconvolution method that locates transcription factor binding sites from ChIP-seq data and resolves closely
+  spaced sites.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/gb-2009-10-12-r142
+  year: 2009
+  journal: Genome Biol
+  first_author: Lun DS
+  last_author: Galagan JE
+  pmid: '20028542'
+  pmcid: PMC2812949
+  title: A blind deconvolution approach to high-resolution mapping of transcription factor binding sites from ChIP-seq data
+links: {}
+added: '2026-12-19'
+evidence: We present CSDeconv, a computational method that determines locations of transcription factor binding from ChIP-seq
+  data.

@@ -1,0 +1,24 @@
+name: Frequency-based short-read clustering
+category: dry
+summary: De novo short-read clustering that organizes erroneous reads from an abundant sequence into a tree for sequencing-error
+  trimming.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.089151.108
+  year: 2009
+  journal: Genome Res
+  first_author: Qu W
+  last_author: Morishita S
+  pmid: '19439514'
+  pmcid: PMC2704438
+  title: Efficient frequency-based de novo short-read clustering for error trimming in next-generation sequencing
+links: {}
+added: '2026-12-19'
+evidence: Toward this aim, we herein report a frequency-based, de novo short-read clustering method that organizes erroneous
+  short sequences originating in a single abundant sequence into a tree structure; in this structure, each "child" sequence
+  is considered to be stochastically derived from its more abundant "parent" sequence with one mutation through sequencing
+  errors.

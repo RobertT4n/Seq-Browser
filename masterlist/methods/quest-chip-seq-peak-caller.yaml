@@ -1,0 +1,23 @@
+name: QuEST (ChIP-seq peak caller)
+full_name: Quantitative Enrichment of Sequence Tags
+category: dry
+summary: Statistical framework using kernel density estimation to determine positions of protein-DNA contact from ChIP-Seq
+  data.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.1246
+  year: 2008
+  journal: Nat Methods
+  first_author: Valouev A
+  last_author: Sidow A
+  pmid: '19160518'
+  pmcid: PMC2917543
+  title: Genome-wide analysis of transcription factor binding sites based on ChIP-Seq data
+links: {}
+added: '2026-12-19'
+evidence: We here introduce quantitative enrichment of sequence tags (QuEST), a powerful statistical framework based on the
+  kernel density estimation approach, which uses ChIP-Seq data to determine positions where protein complexes contact DNA.

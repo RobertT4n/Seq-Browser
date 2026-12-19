@@ -1,0 +1,24 @@
+name: GAST
+full_name: Global Alignment for Sequence Taxonomy
+category: dry
+summary: Assigns taxonomy to hypervariable rRNA tag sequences by comparison to an extensive rRNA database rather than building
+  gene trees.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pgen.1000255
+  year: 2008
+  journal: PLoS Genet
+  first_author: Huse SM
+  last_author: Sogin ML
+  pmid: '19023400'
+  pmcid: PMC2577301
+  title: Exploring microbial diversity and taxonomy using SSU rRNA hypervariable tag sequencing
+links: {}
+added: '2026-12-19'
+evidence: However, rather than assigning taxonomy by creating gene trees de novo that include all experimental sequences and
+  certain reference taxa, we compare the hypervariable region tags to an extensive database of rRNA sequences and assign taxonomy
+  based on the best match in a Global Alignment for Sequence Taxonomy (GAST) process.

@@ -1,0 +1,22 @@
+name: SISSRs
+full_name: Site Identification from Short Sequence Reads
+category: dry
+summary: Algorithm that determines exact protein-DNA binding sites within enriched regions from short ChIP-Seq reads.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkn488
+  year: 2008
+  journal: Nucleic Acids Res
+  first_author: Jothi R
+  last_author: Zhao K
+  pmid: '18684996'
+  pmcid: PMC2532738
+  title: Genome-wide identification of in vivo protein-DNA binding sites from ChIP-Seq data
+links: {}
+added: '2026-12-19'
+evidence: Here, we present SISSRs (Site Identification from Short Sequence Reads), a novel algorithm for precise identification
+  of binding sites from short reads generated from ChIP-Seq experiments.

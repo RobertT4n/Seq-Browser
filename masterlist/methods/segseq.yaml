@@ -1,0 +1,25 @@
+name: SegSeq
+category: dry
+summary: Algorithm that segments massively parallel sequencing data to map copy-number alterations at high resolution and
+  a power analysis for detection.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1038/nmeth.1276
+  year: 2009
+  journal: Nat Methods
+  first_author: Chiang DY
+  last_author: Lander ES
+  pmid: '19043412'
+  pmcid: PMC2630795
+  title: High-resolution mapping of copy-number alterations with massively parallel sequencing
+links: {}
+added: '2026-12-19'
+evidence: 'Here we present: (i) a statistical analysis of the power to detect copy-number alterations of a given size; (ii)
+  SegSeq, an algorithm to segment equal copy numbers from massively parallel sequence data; and (iii) analysis of experimental
+  data from three matched pairs of tumor and normal cell lines.'

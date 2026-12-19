@@ -1,0 +1,21 @@
+name: PeakSeq
+category: dry
+summary: Two-pass approach to score ChIP-seq peaks relative to input controls accounting for mappability.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nbt.1518
+  year: 2009
+  journal: Nat Biotechnol
+  first_author: Rozowsky J
+  last_author: Gerstein MB
+  pmid: '19122651'
+  pmcid: PMC2924752
+  title: PeakSeq enables systematic scoring of ChIP-seq experiments relative to controls
+links: {}
+added: '2026-12-19'
+evidence: Using two deeply sequenced data sets for human RNA polymerase II and STAT1, each with matching input-DNA controls,
+  we describe a general scoring approach to address unique challenges in ChIP-seq data analysis.

@@ -1,0 +1,25 @@
+name: VAAL
+full_name: Variant Ascertainment Algorithm
+category: dry
+summary: Algorithm using massively parallel sequence data to identify differences between bacterial genomes with high sensitivity
+  and specificity.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- microbe
+reference:
+  doi: 10.1038/nmeth.1286
+  year: 2009
+  journal: Nat Methods
+  first_author: Nusbaum C
+  last_author: Jaffe DB
+  pmid: '19079253'
+  pmcid: PMC2613166
+  title: Sensitive, specific polymorphism discovery in bacteria using massively parallel sequencing
+links: {}
+added: '2026-12-19'
+evidence: Our variant ascertainment algorithm, VAAL, uses massively parallel DNA sequence data to identify differences between
+  bacterial genomes with high sensitivity and specificity.
