@@ -8,13 +8,15 @@ resolution:
 - single-cell
 scope: genome-wide
 reference:
-  doi: 10.1101/2021.06.15.448478
-  year: 2021
-  journal: bioRxiv
+  doi: 10.1038/s43588-022-00263-8
+  year: 2022
+  journal: Nat Comput Sci
   first_author: Chen X
   last_author: Thomson M
-  title: Active feature selection discovers minimal gene sets for classifying cell types and disease states with single-cell
-    mRNA-seq data
+  pmid: '38177588'
+  pmcid: PMC10766518
+  title: Minimal gene set discovery in single-cell mRNA-seq datasets with ActiveSVM
+  preprint_doi: 10.1101/2021.06.15.448478
 links: {}
 added: '2026-11-21'
 evidence: ActiveSVM iteratively examines misclassified cells to identify informative genes for cell-type classification.
