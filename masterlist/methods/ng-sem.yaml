@@ -1,0 +1,22 @@
+name: NG-SEM
+full_name: Non-Gaussian structural equation modeling
+category: dry
+summary: Structural equation modelling with Gaussian mixture noise for gene regulatory network inference from scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad369
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Zhao J
+  last_author: Cheng X
+  pmid: '37864293'
+  title: 'NG-SEM: an effective non-Gaussian structural equation modeling framework for gene regulatory network inference from
+    single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: The proposed non-Gaussian SEM framework is called NG-SEM, which can be optimized by iteratively performing Expectation-Maximization
+  algorithm and weighted least-squares method.

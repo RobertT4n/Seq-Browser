@@ -1,0 +1,21 @@
+name: G4mismatch
+category: dry
+summary: Deep neural network trained on G4-seq mismatch data to predict G-quadruplex propensity from DNA sequence.
+readouts:
+- dna-secondary-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1010948
+  year: 2023
+  journal: PLoS Comput Biol
+  first_author: Barshai M
+  last_author: Orenstein Y
+  pmid: '36897885'
+  pmcid: PMC10079223
+  title: 'G4mismatch: Deep neural networks to predict G-quadruplex propensity based on G4-seq data'
+links: {}
+added: '2026-12-19'
+evidence: We developed G4mismatch, a novel algorithm to accurately and efficiently predict G-quadruplex propensity for any
+  genomic sequence.

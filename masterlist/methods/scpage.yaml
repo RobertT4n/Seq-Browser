@@ -1,0 +1,22 @@
+name: scPAGE
+full_name: single-cell pair-wise gene expression
+category: dry
+summary: Builds single-cell gene pair signatures that transfer from scRNA-seq to improve bulk RNA-seq classification.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac002
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Wang R
+  last_author: Cheng L
+  pmid: '35136933'
+  title: Improving bulk RNA-seq classification by transferring gene signature from single cells in acute myeloid leukemia
+links: {}
+added: '2026-12-19'
+evidence: Here, we propose single-cell pair-wise gene expression (scPAGE), a novel method to develop single-cell gene pair
+  signatures (scGPSs) that were beneficial to bulk RNA-seq classification to transfer knowledge across platforms.

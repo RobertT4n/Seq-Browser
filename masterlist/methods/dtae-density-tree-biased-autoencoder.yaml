@@ -1,0 +1,23 @@
+name: DTAE (density tree-biased autoencoder)
+full_name: Density tree-biased autoencoder
+category: dry
+summary: Extracts a density-based tree from scRNA-seq data and uses a tree-biased autoencoder to visualise hierarchical differentiation
+  structure in two dimensions.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac249
+  year: 2022
+  journal: Bioinformatics
+  first_author: Garrido Q
+  last_author: Hamprecht FA
+  pmid: '35758814'
+  pmcid: PMC9235514
+  title: Visualizing hierarchies in scRNA-seq data using a density tree-biased autoencoder
+links: {}
+added: '2026-12-19'
+evidence: We then introduce density-tree biased autoencoder (DTAE), a tree-biased autoencoder that emphasizes the tree structure
+  of the data in low dimensional space.

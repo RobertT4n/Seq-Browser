@@ -1,0 +1,23 @@
+name: SurviveAI
+category: dry
+summary: Random forest models trained on TCGA RNA-seq expression to predict long-term survival of cancer patients across 16
+  cancer types.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1177/11769351221127875
+  year: 2022
+  journal: Cancer Inform
+  first_author: Nayshool O
+  last_author: Rechavi G
+  pmid: '36225330'
+  pmcid: PMC9549197
+  title: 'SurviveAI: Long Term Survival Prediction of Cancer Patients Based on Somatic RNA-Seq Expression'
+links: {}
+added: '2026-12-19'
+evidence: They are freely accessible via a friendly web interface we called surviveAI at https://tinyurl.com/surviveai.

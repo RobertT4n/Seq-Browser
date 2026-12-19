@@ -1,0 +1,23 @@
+name: RNA-Seq-Pop
+category: dry
+summary: Snakemake workflow for end-to-end RNA-seq analysis with differential expression, variant calling, diversity statistics
+  and selection scans.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1111/1755-0998.13759
+  year: 2023
+  journal: Mol Ecol Resour
+  first_author: Nagi SC
+  last_author: Donnelly MJ
+  pmid: '36695302'
+  pmcid: PMC10568660
+  title: 'RNA-Seq-Pop: Exploiting the sequence in RNA sequencing-A Snakemake workflow reveals patterns of insecticide resistance
+    in the malaria vector Anopheles gambiae'
+links: {}
+added: '2026-12-19'
+evidence: We provide a reproducible and scalable Snakemake workflow, called RNA-Seq-Pop, which provides end-to-end analysis
+  of RNA sequencing data sets.

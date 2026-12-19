@@ -1,0 +1,20 @@
+name: CNNSE
+category: dry
+summary: Supervised convolutional neural network for gene regulatory network inference from scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2022.0355
+  year: 2023
+  journal: J Comput Biol
+  first_author: Mao G
+  last_author: Liu J
+  pmid: '36877552'
+  title: Gene Regulatory Network Inference Using Convolutional Neural Networks from scRNA-seq Data
+links: {}
+added: '2026-12-19'
+evidence: In this article, we propose a novel supervised convolutional neural network (CNNSE), which can extract gene expression
+  information from 2D co-expression matrices of gene doublets and identify interactions between genes.

@@ -1,0 +1,22 @@
+name: SemanticCS
+full_name: Semantic ChIP-seq
+category: dry
+summary: Deep learning model trained on an ensemble of ChIP-seq datasets to learn DNA sequence representations that predict
+  transcription factor binding specificity.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbb.2020.3026787
+  year: 2022
+  journal: IEEE/ACM Trans Comput Biol Bioinform
+  first_author: Quan L
+  last_author: Lyu Q
+  pmid: '32976105'
+  title: Learning Useful Representations of DNA Sequences From ChIP-Seq Datasets for Exploring Transcription Factor Binding
+    Specificities
+links: {}
+added: '2026-12-19'
+evidence: Here, we designed a deep learning model named SemanticCS (Semantic ChIP-seq)to predict TF binding specificities.

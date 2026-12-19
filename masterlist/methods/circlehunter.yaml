@@ -1,0 +1,21 @@
+name: Circlehunter
+category: dry
+summary: Identifies extrachromosomal circular DNA from ATAC-seq data using its enhanced chromatin accessibility.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41389-023-00476-0
+  year: 2023
+  journal: Oncogenesis
+  first_author: Yang M
+  last_author: Huang M
+  pmid: '37217468'
+  pmcid: PMC10202962
+  title: 'Circlehunter: a tool to identify extrachromosomal circular DNA from ATAC-Seq data'
+links: {}
+added: '2026-12-19'
+evidence: We developed circlehunter ( https://github.com/suda-huanglab/circlehunter ), a tool for identifying ecDNA from ATAC-Seq
+  data using the enhanced chromatin accessibility of ecDNA.

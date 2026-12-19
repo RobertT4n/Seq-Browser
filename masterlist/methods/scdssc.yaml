@@ -1,0 +1,23 @@
+name: scDSSC
+full_name: single-cell Deep Sparse Subspace Clustering
+category: dry
+summary: Deep sparse subspace clustering for scRNA-seq that jointly learns denoised low-dimensional features and cluster assignments.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1010772
+  year: 2022
+  journal: PLoS Comput Biol
+  first_author: Wang H
+  last_author: Su Y
+  pmid: '36534702'
+  pmcid: PMC9810169
+  title: 'scDSSC: Deep Sparse Subspace Clustering for scRNA-seq Data'
+links: {}
+added: '2026-12-19'
+evidence: In this paper, we propose a deep sparse subspace clustering method scDSSC combining noise reduction and dimensionality
+  reduction for scRNA-seq data, which simultaneously learns feature representation and clustering via explicit modelling of
+  scRNA-seq data generation.

@@ -1,0 +1,24 @@
+name: scInt
+full_name: single-cell integration
+category: dry
+summary: Integrates heterogeneous scRNA-seq data sets by learning contrastive biological variation from accurate cell-cell
+  similarities.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.277522.122
+  year: 2023
+  journal: Genome Res
+  first_author: Zhou Y
+  last_author: Jin S
+  pmid: '37308294'
+  pmcid: PMC10317120
+  title: Accurate integration of multiple heterogeneous single-cell RNA-seq data sets by learning contrastive biological variation
+links: {}
+added: '2026-12-19'
+evidence: We introduce single-cell integration (scInt), an integration method based on accurate, robust cell-cell similarity
+  construction and unified contrastive biological variation learning from multiple scRNA-seq data sets. scInt provides a flexible
+  and effective approach to transfer knowledge from the already integrated reference to the query.

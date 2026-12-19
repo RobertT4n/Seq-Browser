@@ -1,0 +1,24 @@
+name: T3E
+full_name: Transposable Element Enrichment Estimator
+category: dry
+summary: Tool that characterises the epigenetic profile of transposable element families from ChIP-seq including multimapping
+  reads with a better background model.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13100-022-00285-z
+  year: 2022
+  journal: Mob DNA
+  first_author: Almeida da Paz M
+  last_author: Taher L
+  pmid: '36451223'
+  pmcid: PMC9710123
+  title: 'T3E: a tool for characterising the epigenetic profile of transposable elements using ChIP-seq data'
+links: {}
+added: '2026-12-19'
+evidence: To address these problems, we present the Transposable Element Enrichment Estimator (T3E), a tool that makes use
+  of ChIP-seq data to characterise the epigenetic profile of associated TE families/subfamilies.

@@ -1,0 +1,21 @@
+name: Adaptive filtering for RNA-seq differential expression
+category: dry
+summary: Adaptive strategy that picks among several low-expression filters to maximise the number of rejections without extra
+  multiplicity adjustment.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04928-z
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Zehetmayer S
+  last_author: Graf A
+  pmid: '36153479'
+  pmcid: PMC9509565
+  title: Impact of adaptive filtering on power and false discovery rate in RNA-seq experiments
+links: {}
+added: '2026-12-19'
+evidence: We propose an adaptive filtering strategy which selects one of several filters to maximise the number of rejections.

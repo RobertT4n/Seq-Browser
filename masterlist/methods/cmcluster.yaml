@@ -1,0 +1,22 @@
+name: cmCluster
+full_name: cell marker-based clustering strategy
+category: dry
+summary: Modified Louvain clustering that searches optimal clusters with a genetic algorithm guided by cell marker based annotation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.15302/j-qb-022-0311
+  year: 2023
+  journal: Quant Biol
+  first_author: Huang Y
+  last_author: Zhang G
+  pmid: '41675663'
+  pmcid: PMC12807422
+  title: A cell marker-based clustering strategy (cmCluster) for precise cell type identification of scRNA-seq data
+links: {}
+added: '2026-12-19'
+evidence: Methods The cell marker-based clustering strategy (cmCluster), which is a modified Louvain clustering method, aims
+  to search the optimal clusters through genetic algorithm (GA) and grid search based on the cell type annotation results.

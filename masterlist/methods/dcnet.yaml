@@ -1,0 +1,25 @@
+name: DCNet
+category: dry
+summary: Deep learning framework with marker-gene-informed network structure that infers more than 400 cell types from bulk
+  RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1080/2162402x.2022.2043662
+  year: 2022
+  journal: Oncoimmunology
+  first_author: Wang X
+  last_author: Wang Z
+  pmid: '35251771'
+  pmcid: PMC8890395
+  title: Deep learning using bulk RNA-seq data expands cell landscape identification in tumor microenvironment
+links: {}
+added: '2026-12-19'
+evidence: Here, we developed a deep learning-based frame with a design visible, DCNet, that embeds the relationships between
+  cells and their marker genes in the neural network, and can infer the cell landscape with more than 400 cell types based
+  on bulk RNA-seq data.

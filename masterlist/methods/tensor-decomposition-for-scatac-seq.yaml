@@ -1,0 +1,20 @@
+name: Tensor decomposition for scATAC-seq
+category: dry
+summary: Tensor decomposition fills missing values in huge sparse scATAC-seq matrices and yields embeddings that separate
+  tissues.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.bbagen.2023.130360
+  year: 2023
+  journal: Biochim Biophys Acta Gen Subj
+  first_author: Taguchi YH
+  last_author: Turki T
+  pmid: '37003566'
+  title: Tensor decomposition discriminates tissues using scATAC-seq
+links: {}
+added: '2026-12-19'
+evidence: The problem with scATAC-seq is data sparsity and most of the genomic sites are inaccessible.

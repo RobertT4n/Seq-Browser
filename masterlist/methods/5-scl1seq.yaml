@@ -1,0 +1,28 @@
+name: 5' scL1seq
+category: wet
+summary: Uses 10x Genomics 5-prime single-cell RNA-seq to measure LINE-1 retrotransposon expression in tens of thousands of
+  single cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+species:
+- human
+- mouse
+reference:
+  doi: 10.1093/nar/gkad049
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: McKerrow W
+  last_author: Fenyö D
+  pmid: '36744437'
+  pmcid: PMC10018344
+  title: LINE-1 retrotransposon expression in cancerous, epithelial and neuronal cells revealed by 5' single-cell RNA-Seq
+links: {}
+added: '2026-12-19'
+evidence: We therefore developed a method-5' scL1seq-that makes use of a widely available library preparation method (10x
+  Genomics 5' single cell RNA-seq) to measure LINE-1 expression in tens of thousands of single cells.

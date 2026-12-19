@@ -1,0 +1,24 @@
+name: Antibody titration ChIP-seq normalization
+category: wet
+summary: Quick method to quantify chromatin input and normalize antibody amount to the optimal titer in each ChIP reaction,
+  demonstrated with H3K27ac ChIP-seq.
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+reference:
+  doi: 10.1186/s12864-023-09253-0
+  year: 2023
+  journal: BMC Genomics
+  first_author: Caride A
+  last_author: Lee JH
+  pmid: '37016279'
+  pmcid: PMC10074837
+  title: Titration-based normalization of antibody amount improves consistency of ChIP-seq experiments
+links: {}
+added: '2026-12-19'
+evidence: Here, we introduce a simple and quick method to quantify chromatin inputs and demonstrate its utility for normalizing
+  antibody amounts to the optimal titer in individual ChIP reactions.

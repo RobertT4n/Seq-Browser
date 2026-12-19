@@ -1,0 +1,21 @@
+name: scGAC
+full_name: single-cell Graph Attentional Clustering
+category: dry
+summary: Unsupervised graph attention network for clustering scRNA-seq cells into subpopulations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac099
+  year: 2022
+  journal: Bioinformatics
+  first_author: Cheng Y
+  last_author: Ma X
+  pmid: '35176138'
+  title: 'scGAC: a graph attentional architecture for clustering single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Results Here, we propose a novel unsupervised clustering method, scGAC (single-cell Graph Attentional Clustering),
+  for scRNA-seq data. scGAC firstly constructs a cell graph and refines it by network denoising.

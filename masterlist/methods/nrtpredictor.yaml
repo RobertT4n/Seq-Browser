@@ -1,0 +1,23 @@
+name: NRTPredictor
+category: dry
+summary: Ensemble-learning system that predicts rice root cell stage and mines biomarkers from scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1186/s13007-023-01092-0
+  year: 2023
+  journal: Plant Methods
+  first_author: Wang H
+  last_author: Fang W
+  pmid: '37925413'
+  pmcid: PMC10625708
+  title: 'NRTPredictor: identifying rice root cell state in single-cell RNA-seq via ensemble learning'
+links: {}
+added: '2026-12-19'
+evidence: Results To address this challenge, we present NRTPredictor, an ensemble-learning system, to predict rice root cell
+  stage and mine biomarkers through complete model interpretability.

@@ -1,0 +1,22 @@
+name: lmerSeq
+category: dry
+summary: R package that fits linear mixed-effects models to transformed RNA-seq counts for correlated designs such as longitudinal
+  sampling.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-05019-9
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Vestal BE
+  last_author: Moore CM
+  pmid: '36384492'
+  pmcid: PMC9670578
+  title: 'lmerSeq: an R package for analyzing transformed RNA-Seq data with linear mixed effects models'
+links: {}
+added: '2026-12-19'
+evidence: Results In a simulation study comparing lmerSeq and two existing methodologies that also work with transformed RNA-Seq
+  counts, we found that lmerSeq was comprehensively better in terms of nominal error rate control and statistical power.

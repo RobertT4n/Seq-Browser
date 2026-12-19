@@ -1,0 +1,22 @@
+name: DEGnext
+category: dry
+summary: Convolutional neural network with transfer learning that classifies differentially expressed genes from RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-021-04527-4
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Kakati T
+  last_author: Norden-Krichmar TM
+  pmid: '34991439'
+  pmcid: PMC8734099
+  title: 'DEGnext: classification of differentially expressed genes from RNA-seq data using a convolutional neural network
+    with transfer learning'
+links: {}
+added: '2026-12-19'
+evidence: Results We implemented a CNN model, DEGnext, to predict UR and DR genes from gene expression data obtained from
+  The Cancer Genome Atlas database.

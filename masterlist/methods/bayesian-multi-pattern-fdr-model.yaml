@@ -1,0 +1,23 @@
+name: Bayesian multi-pattern FDR model
+category: dry
+summary: Bayesian partition model that identifies genes with chosen expression patterns across conditions with group-specific
+  FDR control.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1515/sagmb-2022-0025
+  year: 2023
+  journal: Stat Appl Genet Mol Biol
+  first_author: Bian Y
+  last_author: Qiu J
+  pmid: '37082815'
+  title: A Bayesian model to identify multiple expression patterns with simultaneous FDR control for a multi-factor RNA-seq
+    experiment
+links: {}
+added: '2026-12-19'
+evidence: One common practice is to perform differential expression analysis for each condition separately and then take the
+  intersection of differentially expressed (DE) genes or non-DE genes under each condition to obtain genes that satisfy a
+  particular pattern.

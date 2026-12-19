@@ -1,0 +1,22 @@
+name: Cellcano
+category: dry
+summary: Two-round supervised learning cell type identification for scATAC-seq that reduces reference-target distribution
+  shift.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-37439-3
+  year: 2023
+  journal: Nat Commun
+  first_author: Ma W
+  last_author: Wu H
+  pmid: '37012226'
+  pmcid: PMC10070275
+  title: 'Cellcano: supervised cell type identification for single cell ATAC-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Here we develop Cellcano, a computational method based on a two-round supervised learning algorithm to identify
+  cell types from scATAC-seq data.

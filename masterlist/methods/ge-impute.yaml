@@ -1,0 +1,20 @@
+name: GE-Impute
+category: dry
+summary: Graph embedding neural network that learns a representation per cell and imputes dropout zeros in scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac313
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Wu X
+  last_author: Zhou Y
+  pmid: '35901457'
+  title: 'GE-Impute: graph embedding-based imputation for single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Here, we propose a novel approach, GE-Impute, to impute the dropout zeros in scRNA-seq data with graph embedding-based
+  neural network model.

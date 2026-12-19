@@ -1,0 +1,23 @@
+name: Peakhood
+category: dry
+summary: Assigns genomic or spliced transcript context and likely splice variant to each CLIP-seq peak region from read information
+  and annotation.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab755
+  year: 2022
+  journal: Bioinformatics
+  first_author: Uhl M
+  last_author: Backofen R
+  pmid: '34734974'
+  pmcid: PMC8796379
+  title: 'Peakhood: individual site context extraction for CLIP-seq peak regions'
+links: {}
+added: '2026-12-19'
+evidence: Results Here we present Peakhood, the first tool that utilizes CLIP-seq peak regions identified by peak callers,
+  in tandem with CLIP-seq read information and genomic annotations, to determine which context applies, individually for each
+  peak region.

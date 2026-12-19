@@ -1,0 +1,22 @@
+name: LncDC
+full_name: Long non-coding RNA detection
+category: dry
+summary: XGBoost classifier that separates lncRNAs from mRNAs using sequence, secondary-structure and translated-protein features.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-022-22082-7
+  year: 2022
+  journal: Sci Rep
+  first_author: Li M
+  last_author: Liang C
+  pmid: '36351980'
+  pmcid: PMC9646749
+  title: 'LncDC: a machine learning-based tool for long non-coding RNA detection from RNA-Seq data'
+links: {}
+added: '2026-12-19'
+evidence: Here, we present our tool LncDC (Long non-coding RNA detection) that is able to accurately predict lncRNAs with
+  an XGBoost model using features extracted from RNA sequences, secondary structures, and translated proteins.

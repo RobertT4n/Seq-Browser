@@ -1,0 +1,24 @@
+name: Kassandra
+category: dry
+summary: Decision-tree machine learning deconvolution of bulk RNA-seq trained on artificial transcriptomes to reconstruct
+  the tumor microenvironment.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1016/j.ccell.2022.07.006
+  year: 2022
+  journal: Cancer Cell
+  first_author: Zaitsev A
+  last_author: Bagaev A
+  pmid: '35944503'
+  title: Precise reconstruction of the TME using bulk RNA-seq and a machine learning algorithm trained on artificial transcriptomes
+links: {}
+added: '2026-12-19'
+evidence: We present the decision tree machine learning algorithm, Kassandra, trained on a broad collection of >9,400 tissue
+  and blood sorted cell RNA profiles incorporated into millions of artificial transcriptomes to accurately reconstruct the
+  tumor microenvironment (TME).

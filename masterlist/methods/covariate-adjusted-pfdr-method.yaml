@@ -1,0 +1,21 @@
+name: Covariate-adjusted pFDR method
+category: dry
+summary: Positive false discovery rate control for RNA-seq testing that uses a gene-specific covariate such as gene length.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad498
+  year: 2023
+  journal: Bioinformatics
+  first_author: Jeon H
+  last_author: Nettleton D
+  pmid: '37589589'
+  pmcid: PMC10460482
+  title: Adjusting for gene-specific covariates to improve RNA-seq analysis
+links: {}
+added: '2026-12-19'
+evidence: In this context, we propose a rejection rule that accounts for heterogeneity among tests by using two distinct types
+  of null probabilities.

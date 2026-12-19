@@ -1,0 +1,21 @@
+name: SSNMDI
+category: dry
+summary: Joint semi-supervised nonnegative matrix factorization and imputation model for clustering scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad149
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Qiu Y
+  last_author: Zou Q
+  pmid: '37122068'
+  title: 'SSNMDI: a novel joint learning model of semi-supervised non-negative matrix factorization and data imputation for
+    clustering of single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Herein, we propose a novel and accurate algorithm, SSNMDI, that utilizes a joint learning approach to simultaneously
+  perform imputation, dimensionality reduction and cell clustering in a non-negative matrix factorization (NMF) framework.

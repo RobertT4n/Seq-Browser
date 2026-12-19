@@ -1,0 +1,24 @@
+name: SSD RNA-Seq
+full_name: Solid-Support Directional RNA-Seq
+category: wet
+summary: Simple directional RNA-seq that reuses the oligonucleotides and PCR steps of the authors' CLIP-seq so both datasets
+  run through the same bioinformatic pipeline.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: protocol chapter and chemistry not stated in abstract and original paper may be earlier
+reference:
+  doi: 10.1007/978-1-0716-2380-0_15
+  year: 2022
+  journal: Methods Mol Biol
+  first_author: Shawky AM
+  last_author: Vourekas A
+  pmid: '35796968'
+  title: Solid-Support Directional (SSD) RNA-Seq as a Companion Method to CLIP-Seq
+links: {}
+added: '2026-12-19'
+evidence: CLIP-Seq is best used to reveal changes of the RNA cargo of an RBP and differences on binding patterns of the bound
+  RNAs in living cells in different genetic backgrounds or after experimental treatment, rather than simply identifying RNA
+  species.

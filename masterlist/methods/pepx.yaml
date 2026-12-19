@@ -1,0 +1,25 @@
+name: pepX
+full_name: Peptide eXpression annotator
+category: dry
+summary: Estimates tissue-specific source-antigen abundance for peptides from public RNA-seq data to support epitope prediction.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.3389/fgene.2023.1082168
+  year: 2023
+  journal: Front Genet
+  first_author: Frentzen A
+  last_author: Koşaloğlu-Yalçın Z
+  pmid: '36713080'
+  pmcid: PMC9878344
+  title: Estimating tissue-specific peptide abundance from public RNA-Seq data
+links: {}
+added: '2026-12-19'
+evidence: We have developed the Peptide eXpression annotator (pepX), which takes a peptide as input, identifies from which
+  proteins the peptide can be derived, and returns an estimate of the expression level of those source proteins from selected
+  public databases.

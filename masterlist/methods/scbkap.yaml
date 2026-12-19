@@ -1,0 +1,20 @@
+name: scBKAP
+category: dry
+summary: Bisecting K-means clustering pipeline on an autoencoder and a dimensionality-reduction model for scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbb.2022.3230098
+  year: 2023
+  journal: IEEE/ACM Trans Comput Biol Bioinform
+  first_author: Wang X
+  last_author: Yu B
+  pmid: '37015596'
+  title: 'scBKAP: A Clustering Model for Single-Cell RNA-Seq Data Based on Bisecting K-Means'
+links: {}
+added: '2026-12-19'
+evidence: Here, we propose a novel pipeline, scBKAP, the cornerstone of which is a single-cell bisecting K-means clustering
+  method based on an autoencoder network and a dimensionality reduction model MPDR.

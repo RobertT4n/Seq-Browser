@@ -1,0 +1,25 @@
+name: CSSQ
+full_name: ChIP-seq signal quantifier
+category: dry
+summary: Statistical pipeline that models ChIP-seq signal as a Gaussian mixture for differential binding analysis across datasets.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3389/fcell.2023.1167111
+  year: 2023
+  journal: Front Cell Dev Biol
+  first_author: Kumar A
+  last_author: Fan Y
+  pmid: '37305684'
+  pmcid: PMC10248417
+  title: 'CSSQ: a ChIP-seq signal quantifier pipeline'
+links: {}
+added: '2026-12-19'
+evidence: By employing innovative statistical approaches specially catered to ChIP-seq data distribution and sophisticated
+  simulations along with extensive benchmarking studies, we developed and validated CSSQ as a nimble statistical analysis
+  pipeline capable of differential binding analysis across ChIP-seq datasets with high confidence and sensitivity and low
+  false discovery rate with any defined regions.

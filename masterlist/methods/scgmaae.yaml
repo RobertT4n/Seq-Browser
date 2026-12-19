@@ -1,0 +1,22 @@
+name: scGMAAE
+category: dry
+summary: Gaussian mixture adversarial autoencoder for diversification analysis of scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac585
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Wang HY
+  last_author: Su YS
+  pmid: '36592058'
+  title: 'scGMAAE: Gaussian mixture adversarial autoencoders for diversification analysis of scRNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Here, we design and develop a depth generation model named Gaussian mixture adversarial autoencoders (scGMAAE),
+  assuming that the low-dimensional embedding of different types of cells follows different Gaussian distributions, integrating
+  Bayesian variational inference and adversarial training, as to give the interpretable latent representation of complex data
+  and discover the statistical distribut

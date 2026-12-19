@@ -1,0 +1,22 @@
+name: MAX (mutant-allele isoform expression)
+category: dry
+summary: Quantifies mutant-allele expression at isoform level from RNA-seq given a list of mutations by building mutant reference
+  transcripts.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqac052
+  year: 2022
+  journal: NAR Genom Bioinform
+  first_author: Deng W
+  last_author: Vu TN
+  pmid: '35855322'
+  pmcid: PMC9278039
+  title: Quantification of mutant-allele expression at isoform level in cancer from RNA-seq data
+links: {}
+added: '2026-12-19'
+evidence: We have developed and implemented a method, named MAX, for quantifying mutant-allele expression given a list of
+  mutations.

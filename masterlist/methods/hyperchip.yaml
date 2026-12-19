@@ -1,0 +1,22 @@
+name: HyperChIP
+category: dry
+summary: Statistical tool that ranks genomic regions by scaled variance to find hypervariable ChIP-seq or ATAC-seq signals
+  across samples.
+readouts:
+- protein-dna-binding
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-022-02627-9
+  year: 2022
+  journal: Genome Biol
+  first_author: Chen H
+  last_author: Shao Z
+  pmid: '35227282'
+  pmcid: PMC8883642
+  title: 'HyperChIP: identification of hypervariable signals across ChIP-seq or ATAC-seq samples'
+links: {}
+added: '2026-12-19'
+evidence: We present HyperChIP as the first complete statistical tool for the task.

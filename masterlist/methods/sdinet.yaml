@@ -1,0 +1,20 @@
+name: SDINet
+category: dry
+summary: Convolutional neural network that infers gene regulatory networks by fusing gene expression images with RNA-seq data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac008
+  year: 2022
+  journal: Bioinformatics
+  first_author: Li X
+  last_author: Guo F
+  pmid: '34999771'
+  title: Inferring gene regulatory network via fusing gene expression image and RNA-seq data
+links: {}
+added: '2026-12-19'
+evidence: Results First, we propose a new convolutional neural network (called SDINet), which can extract gene expression
+  information from images and identify the interaction between genes.

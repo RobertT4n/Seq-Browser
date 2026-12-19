@@ -1,0 +1,23 @@
+name: QDE-SVM
+full_name: quantum-inspired differential evolution wrapped with linear SVM
+category: dry
+summary: Wrapper feature selection that combines quantum-inspired differential evolution with a linear SVM to pick informative
+  genes for cell type identification.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0292961
+  year: 2023
+  journal: PLoS One
+  first_author: Ng GYL
+  last_author: Ong CS
+  pmid: '37856458'
+  pmcid: PMC10586655
+  title: On the use of QDE-SVM for gene feature selection and cell type classification from scRNA-seq data
+links: {}
+added: '2026-12-19'
+evidence: The linear SVM wrapped with QDE, namely QDE-SVM, was chosen by referring to the feature selection results from the
+  experiment.

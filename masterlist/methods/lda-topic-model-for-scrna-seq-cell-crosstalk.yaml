@@ -1,0 +1,22 @@
+name: LDA topic model for scRNA-seq cell crosstalk
+category: dry
+summary: Latent Dirichlet Allocation approach that detects genes changed by cell-cell interaction in scRNA-seq without ligand-receptor
+  databases.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1009975
+  year: 2022
+  journal: PLoS Comput Biol
+  first_author: Pancheva A
+  last_author: Otto TD
+  pmid: '35395014'
+  pmcid: PMC9064087
+  title: Using topic modeling to detect cellular crosstalk in scRNA-seq
+links: {}
+added: '2026-12-19'
+evidence: We introduce a new method based on Latent Dirichlet Allocation (LDA) for detecting genes that change as a result
+  of interaction.

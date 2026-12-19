@@ -1,0 +1,27 @@
+name: Epitope-tag sensor ChIP control
+category: wet
+summary: Co-expressing a non-genome-binding protein with the same epitope tag provides a sensor of non-specific ChIP enrichment
+  used to normalise experimental data.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+species:
+- microbe
+reference:
+  doi: 10.3390/ijms24119271
+  year: 2023
+  journal: Int J Mol Sci
+  first_author: Petrie MV
+  last_author: Aparicio OM
+  pmid: '37298223'
+  pmcid: PMC10252487
+  title: Broadly Applicable Control Approaches Improve Accuracy of ChIP-Seq Data
+links: {}
+added: '2026-12-19'
+evidence: We have developed a new approach to control for non-specific enrichment in ChIP that involves the expression of
+  a non-genome-binding protein targeted in the IP alongside the experimental target protein due to the sharing of epitope
+  tags.

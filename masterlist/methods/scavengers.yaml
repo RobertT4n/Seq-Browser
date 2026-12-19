@@ -1,0 +1,24 @@
+name: scAVENGERS
+full_name: scATAC-seq Variant-based EstimatioN for GEnotype ReSolving
+category: dry
+summary: Reference-free genotype demultiplexing of pooled scATAC-seq donors by calling individual-specific germline variants
+  with an optimised mixture model.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqac095
+  year: 2022
+  journal: NAR Genom Bioinform
+  first_author: Han S
+  last_author: Jung I
+  pmid: '36601579'
+  pmcid: PMC9803874
+  title: 'scAVENGERS: a genotype-based deconvolution of individuals in multiplexed single-cell ATAC-seq data without reference
+    genotypes'
+links: {}
+added: '2026-12-19'
+evidence: We propose a new software, scATAC-seq Variant-based EstimatioN for GEnotype ReSolving (scAVENGERS), which resolves
+  this issue by calling more individual-specific germline variants and using an optimized mixture model for the scATAC-seq.

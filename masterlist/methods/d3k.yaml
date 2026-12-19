@@ -1,0 +1,22 @@
+name: D3K
+full_name: Dissimilarity-Density-Dynamic Radius K-means
+category: dry
+summary: K-means variant for scRNA-seq with a dynamic radius and dissimilarity-density weighting to pick initial centres and
+  resist noise.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3389/fgene.2022.912711
+  year: 2022
+  journal: Front Genet
+  first_author: Liu G
+  last_author: Li C
+  pmid: '35846121'
+  pmcid: PMC9284269
+  title: 'D3K: The Dissimilarity-Density-Dynamic Radius K-means Clustering Algorithm for scRNA-Seq Data'
+links: {}
+added: '2026-12-19'
+evidence: The traditional K-means algorithm is not suitable for this type of data.

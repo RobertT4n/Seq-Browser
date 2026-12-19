@@ -1,0 +1,22 @@
+name: ChIP-AP
+category: dry
+summary: Integrated ChIP-seq pipeline that runs four independent peak callers from raw reads and merges the results into one
+  table with confidence thresholds.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbab537
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Suryatenggara J
+  last_author: Bassal MA
+  pmid: '34965583'
+  pmcid: PMC8769893
+  title: 'ChIP-AP: an integrated analysis pipeline for unbiased ChIP-seq analysis'
+links: {}
+added: '2026-12-19'
+evidence: We therefore developed ChIP-AP, an integrated ChIP-seq analysis pipeline utilizing four independent peak callers,
+  which seamlessly processes raw sequencing files to final result.

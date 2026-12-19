@@ -1,0 +1,23 @@
+name: CLIPreg
+category: dry
+summary: Package that integrates CLIP-seq, Ribo-seq and RNA-seq to build translational regulatory networks of RNA-binding
+  proteins and microRNAs.
+readouts:
+- rna-protein-interaction
+- translation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac363
+  year: 2022
+  journal: Bioinformatics
+  first_author: Kerouanton B
+  last_author: Rackham OJL
+  pmid: '35652722'
+  title: 'CLIPreg: constructing translational regulatory networks from CLIP-, Ribo- and RNA-seq'
+links: {}
+added: '2026-12-19'
+evidence: Results In order to address this, we have developed CLIPreg, a package that integrates RNA, Ribo and CLIP- sequencing
+  data in order to construct translational regulatory networks coordinated by RNA-binding proteins and micro-RNAs.

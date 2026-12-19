@@ -1,0 +1,22 @@
+name: scPML
+full_name: single-cell Pathway-based Multi-view Learning
+category: dry
+summary: Cell type annotation model that partitions gene features by signalling pathway into multiple views for scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-023-05634-z
+  year: 2023
+  journal: Commun Biol
+  first_author: Du ZH
+  last_author: Huang YA
+  pmid: '38097699'
+  pmcid: PMC10721875
+  title: 'scPML: pathway-based multi-view learning for cell type annotation from single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Here, we propose the scPML model, which utilizes various gene signaling pathway data to partition the genetic features
+  of cells, thus characterizing different interaction maps between cells.

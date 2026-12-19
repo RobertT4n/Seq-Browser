@@ -1,0 +1,22 @@
+name: Biomodelling.jl
+category: dry
+summary: Tool that generates synthetic scRNA-seq data with a known ground-truth regulatory network by multiscale modelling
+  of growing and dividing cells.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04778-9
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Lasri A
+  last_author: Sturrock M
+  pmid: '35715748'
+  pmcid: PMC9204969
+  title: Benchmarking imputation methods for network inference using a novel method of synthetic scRNA-seq data generation
+links: {}
+added: '2026-12-19'
+evidence: Here, we introduce Biomodelling.jl, a tool for generation of synthetic scRNA-seq data using multiscale modelling
+  of stochastic gene regulatory networks in growing and dividing cells.

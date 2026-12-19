@@ -1,0 +1,32 @@
+name: SLAM-Drop-seq
+full_name: SLAM-seq combined with Drop-seq
+category: wet
+summary: Combines RNA metabolic labeling and alkylation of modified nucleotides in methanol-fixed cells with droplet sequencing
+  to detect new and pre-existing mRNAs in single cells.
+readouts:
+- rna
+- nascent-rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- nucleotide-labeling
+- reverse-transcription
+species:
+- human
+variant_of:
+- slam-seq
+reference:
+  doi: 10.15252/msb.202211427
+  year: 2023
+  journal: Mol Syst Biol
+  first_author: Liu H
+  last_author: Rajewsky N
+  pmid: '38778223'
+  pmcid: PMC10568207
+  title: SLAM-Drop-seq reveals mRNA kinetic rates throughout the cell cycle
+links: {}
+added: '2026-12-19'
+evidence: Here, we present SLAM‐Drop‐seq, a method that combines RNA metabolic labeling and alkylation of modified nucleotides
+  in methanol‐fixed cells with droplet‐based sequencing to detect newly synthesized and preexisting mRNAs in single cells.

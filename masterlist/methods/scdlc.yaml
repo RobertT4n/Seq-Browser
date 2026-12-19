@@ -1,0 +1,21 @@
+name: scDLC
+category: dry
+summary: LSTM-based deep learning classifier for large-sample scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-022-08715-1
+  year: 2022
+  journal: BMC Genomics
+  first_author: Zhou Y
+  last_author: Tang N
+  pmid: '35831808'
+  pmcid: PMC9281153
+  title: 'scDLC: a deep learning framework to classify large sample single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Results We propose a deep learning classifier (scDLC) for large sample scRNA-seq data, based on the long short-term
+  memory recurrent neural networks (LSTMs).

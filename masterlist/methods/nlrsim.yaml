@@ -1,0 +1,22 @@
+name: NLRSIM
+full_name: non-negative low-rank similarity correction model
+category: dry
+summary: Non-negative low-rank subspace clustering with manifold similarity correction for cell type identification in scRNA-seq
+  data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbb.2023.3319375
+  year: 2023
+  journal: IEEE/ACM Trans Comput Biol Bioinform
+  first_author: Liu JX
+  last_author: Gao YL
+  pmid: '37751340'
+  title: Non-Negative Low-Rank Representation With Similarity Correction for Cell Type Identification in scRNA-Seq Data
+links: {}
+added: '2026-12-19'
+evidence: In this paper, we present a novel non-negative low-rank similarity correction model (NLRSIM) that leverages subspace
+  clustering to preserve the global structure among cells.

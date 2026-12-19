@@ -1,0 +1,22 @@
+name: SCENA (correlation imputation)
+full_name: Single-cell RNA-seq Correlation completion by ENsemble learning and Auxiliary information
+category: dry
+summary: Imputes scRNA-seq dropout zeros by ensemble learning on gene correlations with auxiliary information.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2021.0403
+  year: 2022
+  journal: J Comput Biol
+  first_author: Gan L
+  last_author: Allen GI
+  pmid: '35325552'
+  pmcid: PMC9125575
+  title: Correlation Imputation for Single-Cell RNA-seq
+links: {}
+added: '2026-12-19'
+evidence: To address these challenges, we propose Single-cell RNA-seq Correlation completion by ENsemble learning and Auxiliary
+  information (SCENA), a novel approach that imputes the correlation matrix of the data of interest instead of the data itself.

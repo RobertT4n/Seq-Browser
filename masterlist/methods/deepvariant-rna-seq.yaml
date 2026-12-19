@@ -1,0 +1,21 @@
+name: DeepVariant RNA-seq
+category: dry
+summary: Extension of DeepVariant trained to call germline variants from RNA-seq data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbad062
+  year: 2023
+  journal: Bioinform Adv
+  first_author: Cook DE
+  last_author: De La Vega FM
+  pmid: '37416509'
+  pmcid: PMC10320079
+  title: A deep-learning-based RNA-seq germline variant caller
+links: {}
+added: '2026-12-19'
+evidence: Our DeepVariant RNA-seq model produces highly accurate variant calls from RNA-sequencing data, and outperforms existing
+  approaches such as Platypus and GATK.

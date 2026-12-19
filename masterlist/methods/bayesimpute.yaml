@@ -1,0 +1,19 @@
+name: BayesImpute
+category: dry
+summary: Identifies likely dropouts and imputes them with the posterior mean of a per-gene Bayesian model in scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ymeth.2023.06.004
+  year: 2023
+  journal: Methods
+  first_author: Chen S
+  last_author: Li M
+  pmid: '37315825'
+  title: A posterior probability based Bayesian method for single-cell RNA-seq data imputation
+links: {}
+added: '2026-12-19'
+evidence: We propose BayesImpute to infer and impute dropouts from the scRNA-seq data.

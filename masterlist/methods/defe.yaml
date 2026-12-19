@@ -1,0 +1,22 @@
+name: DEFE
+full_name: Differential Expression Feature Extraction
+category: dry
+summary: Encodes each gene as a string of up, down or unchanged calls across comparisons to cluster co-expressed genes.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1007/978-1-0716-3159-1_11
+  year: 2023
+  journal: Methods Mol Biol
+  first_author: Pan Y
+  last_author: Foroud NA
+  pmid: '37249891'
+  title: 'Differential Expression Feature Extraction (DEFE): A Case Study in Wheat FHB RNA-Seq Data Analysis'
+links: {}
+added: '2026-12-19'
+evidence: We present in this chapter, a differential expression feature extraction (DEFE) method by using a string consisting
+  of three numerical values at each character to denote such behavior, i.e., 1 = up, 2 = down, and 0 = unchanged, which results
+  in up to 3 B differential expression patterns across all B comparisons.

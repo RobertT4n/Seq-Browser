@@ -1,0 +1,30 @@
+name: 5' RACE-Seq (template-switching nanopore)
+full_name: 5' rapid amplification of cDNA ends sequencing
+category: wet
+summary: Template-switching 5' RACE with hybrid DNA/RNA oligonucleotides coupled to targeted nanopore sequencing to define
+  mRNA 5' termini.
+readouts:
+- rna
+resolution:
+- bulk
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+- reverse-transcription
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1186/s12864-022-08386-y
+  year: 2022
+  journal: BMC Genomics
+  first_author: Adamopoulos PG
+  last_author: Scorilas A
+  pmid: '35219290'
+  pmcid: PMC8881849
+  title: A versatile 5' RACE-Seq methodology for the accurate identification of the 5' termini of mRNAs
+links: {}
+added: '2026-12-19'
+evidence: In the current study, we developed a 5' RACE-seq method by coupling a custom template-switching and 5' RACE assay
+  with targeted nanopore sequencing, to accurately unveil 5' termini of mRNA targets.

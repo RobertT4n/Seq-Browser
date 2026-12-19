@@ -1,0 +1,22 @@
+name: Isoform-level DE model without pre-specified isoform structure
+category: dry
+summary: Statistical model for isoform-level differential expression from RNA-seq that does not need isoform structures to
+  be specified in advance.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0266162
+  year: 2022
+  journal: PLoS One
+  first_author: Liu Y
+  last_author: Yang J
+  pmid: '35576204'
+  pmcid: PMC9109925
+  title: A model for isoform-level differential expression analysis using RNA-seq data without pre-specifying isoform structure
+links: {}
+added: '2026-12-19'
+evidence: To overcome these disadvantages, we developed an isoform-free (without need to pre-specify isoform structures) splicing-graph
+  based negative binomial (SGNB) model for differential expression analysis at isoform level.

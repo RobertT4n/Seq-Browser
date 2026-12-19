@@ -1,0 +1,22 @@
+name: vsRNAfinder
+category: dry
+summary: De novo caller of high-confidence virus-encoded small RNAs from small RNA-seq using peak calling and a Poisson model.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac496
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Cai Z
+  last_author: Peng Y
+  pmid: '36377755'
+  title: 'vsRNAfinder: a novel method for identifying high-confidence viral small RNAs from small RNA-Seq data'
+links: {}
+added: '2026-12-19'
+evidence: Herein, we presented vsRNAfinder, a de novo method for identifying high-confidence vsRNAs from small RNA-Seq (sRNA-Seq)
+  data based on peak calling and Poisson distribution and is publicly available at https://github.com/ZenaCai/vsRNAfinder.
+  vsRNAfinder outperformed two widely used methods namely miRDeep2 and ShortStack in identifying viral miRNAs with a significantly
+  improved sensitivity.

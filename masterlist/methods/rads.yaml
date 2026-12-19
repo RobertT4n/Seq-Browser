@@ -1,0 +1,26 @@
+name: RADs
+full_name: Reference-assisted deconvolution
+category: dry
+summary: Quadratic-programming semi-deconvolution that uses reference scRNA-seq to infer cell types and abundances in bulk
+  RNA-seq samples.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bioinformatics/btac262
+  year: 2022
+  journal: Bioinformatics
+  first_author: Lei H
+  last_author: Schwartz R
+  pmid: '35758822'
+  pmcid: PMC9235482
+  title: Semi-deconvolution of bulk and single-cell RNA-seq data with application to metastatic progression in breast cancer
+links: {}
+added: '2026-12-19'
+evidence: Results In this work, we develop a new method using reference scRNA-seq to interpret sample collections for which
+  only bulk RNA-seq is available for some samples, e.g. clonally resolving archived primary tissues using scRNA-seq from metastases.

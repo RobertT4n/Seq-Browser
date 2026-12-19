@@ -1,0 +1,22 @@
+name: scDSC
+full_name: single-cell Deep Structural Clustering
+category: dry
+summary: Deep clustering for scRNA-seq that combines a ZINB autoencoder with a graph neural network and a mutual-supervised
+  module.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac018
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Gan Y
+  last_author: Guan J
+  pmid: '35172334'
+  title: Deep structural clustering for single-cell RNA-seq data jointly through autoencoder and graph neural network
+links: {}
+added: '2026-12-19'
+evidence: Here, we propose a new deep structural clustering method for scRNA-seq data, named scDSC, which integrate the structural
+  information into deep clustering of single cells.

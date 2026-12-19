@@ -1,0 +1,20 @@
+name: SCDD (scRNA-seq imputation)
+category: dry
+summary: Two-stage diffusion and denoising imputation of scRNA-seq dropouts that avoids over-smoothing.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac398
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Liu J
+  last_author: Guo J
+  pmid: '36070866'
+  title: 'SCDD: a novel single-cell RNA-seq imputation method with diffusion and denoising'
+links: {}
+added: '2026-12-19'
+evidence: To solve this difficulty, we propose a novel two-stage diffusion-denoising method called SCDD for large-scale single-cell
+  RNA-seq imputation in this paper.

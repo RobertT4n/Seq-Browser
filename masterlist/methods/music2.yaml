@@ -1,0 +1,26 @@
+name: MuSiC2
+category: dry
+summary: Cell-type deconvolution of bulk RNA-seq from multi-condition samples that handles mismatched conditions between the
+  scRNA-seq reference and the bulk data.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+variant_of:
+- music
+reference:
+  doi: 10.1093/bib/bbac430
+  year: 2022
+  journal: Brief Bioinform
+  first_author: Fan J
+  last_author: Xiao R
+  pmid: '36208175'
+  pmcid: PMC9677503
+  title: 'MuSiC2: cell-type deconvolution for multi-condition bulk RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: To overcome this limitation, we propose an iterative estimation procedure, MuSiC2, which is an extension of MuSiC,
+  to perform deconvolution analysis of bulk RNA-seq data generated from samples with multiple clinical conditions where at
+  least one condition is different from that of the scRNA-seq reference.

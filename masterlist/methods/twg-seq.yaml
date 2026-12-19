@@ -1,0 +1,33 @@
+name: TWG-seq
+full_name: Targeted Whole Genome Sequencing
+category: wet
+summary: Two multiplex RT-PCR assays generate overlapping amplicons of cucumber green mottle mosaic virus that are sequenced
+  on Oxford Nanopore MinION to recover near-complete genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+- single-molecule
+scope: targeted
+chemistry:
+- amplicon-pcr
+- reverse-transcription
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.3390/plants11202716
+  year: 2022
+  journal: Plants (Basel)
+  first_author: Mackie J
+  last_author: Constable FE
+  pmid: '36297740'
+  pmcid: PMC9607580
+  title: Targeted Whole Genome Sequencing (TWG-Seq) of Cucumber Green Mottle Mosaic Virus Using Tiled Amplicon Multiplex PCR
+    and Nanopore Sequencing
+links: {}
+added: '2026-12-19'
+evidence: A targeted whole genome sequencing (TWG-Seq) approach for the detection of cucumber green mottle mosaic virus (CGMMV)
+  has been developed where overlapping amplicons generated using two multiplex RT-PCR assays are then sequenced using the
+  Oxford Nanopore MinION.

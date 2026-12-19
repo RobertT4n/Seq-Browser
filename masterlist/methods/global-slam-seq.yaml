@@ -1,0 +1,29 @@
+name: Global SLAM-seq
+full_name: Thiol-linked alkylation for metabolic sequencing of RNA adapted for global yeast mRNA decay
+category: wet
+summary: Adapts SLAM-seq with 4-thiouracil pulse-chase labeling in yeast to measure global mRNA half-lives and identify NMD
+  targets.
+readouts:
+- rna-degradation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+species:
+- microbe
+variant_of:
+- slam-seq
+reference:
+  doi: 10.1261/rna.079077.121
+  year: 2022
+  journal: RNA
+  first_author: Alalam H
+  last_author: Sunnerhagen P
+  pmid: '35296539'
+  pmcid: PMC9074897
+  title: Global SLAM-seq for accurate mRNA decay determination and identification of NMD targets
+links: {}
+added: '2026-12-19'
+evidence: Recently, metabolic RNA labeling emerged as an efficient and minimally invasive technique applied in mammalian cells.

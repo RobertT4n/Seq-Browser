@@ -1,0 +1,22 @@
+name: scCTClust
+category: dry
+summary: Deep canonical correlation clustering of CITE-seq data with adaptively weighted fusion of RNA and protein representations.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3389/fgene.2022.977968
+  year: 2022
+  journal: Front Genet
+  first_author: Yuan M
+  last_author: Deng M
+  pmid: '36072672'
+  pmcid: PMC9441595
+  title: Clustering CITE-seq data with a canonical correlation-based deep learning method
+links: {}
+added: '2026-12-19'
+evidence: To overcome these obstacles and find a combined representation well suited for clustering, we proposed scCTClust
+  for multiomics data, especially CITE-seq data, and clustering analysis.

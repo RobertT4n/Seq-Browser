@@ -1,0 +1,22 @@
+name: peaksat
+category: dry
+summary: R package that estimates target sequencing depth from ChIP-seq peak saturation analysis.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-023-09109-7
+  year: 2023
+  journal: BMC Genomics
+  first_author: Boyd JR
+  last_author: Frietze S
+  pmid: '36698077'
+  pmcid: PMC9878872
+  title: 'peaksat: an R package for ChIP-seq peak saturation analysis'
+links: {}
+added: '2026-12-19'
+evidence: Results We developed the peaksat R package to provide target read depth estimates for epigenomic experiments based
+  on the analysis of peak saturation curves.

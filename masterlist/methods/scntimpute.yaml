@@ -1,0 +1,20 @@
+name: scNTImpute
+category: dry
+summary: Neural topic model framework that infers cell similarity and imputes dropout values in scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giad098
+  year: 2022
+  journal: Gigascience
+  first_author: Qi Y
+  last_author: Liu L
+  pmid: '38000911'
+  pmcid: PMC10673642
+  title: Imputation method for single-cell RNA-seq data using neural topic model
+links: {}
+added: '2026-12-19'
+evidence: To effectively address this problem, we introduced scNTImpute, an imputation framework based on a neural topic model.

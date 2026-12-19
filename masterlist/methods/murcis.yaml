@@ -1,0 +1,32 @@
+name: MuRCiS
+full_name: multiplex randomized CRISPR interference sequencing
+category: wet
+summary: Randomized self-assembly of CRISPR arrays from oligonucleotide pairs read by PacBio long-read sequencing to screen
+  all pairwise combinations of bacterial virulence genes.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- long-read-sequencing
+species:
+- microbe
+perturbation:
+- crispr-interference
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.7554/elife.86903
+  year: 2023
+  journal: Elife
+  first_author: Ellis NA
+  last_author: Machner MP
+  pmid: '38095310'
+  pmcid: PMC10721215
+  title: A randomized multiplex CRISPRi-Seq approach for the identification of critical combinations of genes
+links: {}
+added: '2026-12-19'
+evidence: To rapidly interrogate the contributions of combinations of genes to a biological outcome, we have developed a mu
+  ltiplex, r andomized C RISPR i nterference s equencing (MuRCiS) approach.

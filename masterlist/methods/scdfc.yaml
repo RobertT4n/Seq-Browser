@@ -1,0 +1,21 @@
+name: scDFC
+full_name: single-cell Deep Fusion Clustering
+category: dry
+summary: Deep clustering that fuses an attribute feature module and a structure-attention module for scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad216
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Hu D
+  last_author: Liu X
+  pmid: '37280190'
+  title: 'scDFC: A deep fusion clustering method for single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: To this end, we propose a novel single-cell deep fusion clustering model, which contains two modules, i.e. an attributed
+  feature clustering module and a structure-attention feature clustering module.

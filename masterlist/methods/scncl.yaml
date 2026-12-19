@@ -1,0 +1,22 @@
+name: scNCL
+category: dry
+summary: Transfers cell labels from scRNA-seq to scATAC-seq data using neighborhood contrastive regularization.
+readouts:
+- chromatin-accessibility
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad505
+  year: 2023
+  journal: Bioinformatics
+  first_author: Yan X
+  last_author: Li M
+  pmid: '37584660'
+  pmcid: PMC10457667
+  title: 'scNCL: transferring labels from scRNA-seq to scATAC-seq data with neighborhood contrastive regularization'
+links: {}
+added: '2026-12-19'
+evidence: Results We propose a new transfer learning method, scNCL, which utilizes prior knowledge and contrastive learning
+  to tackle the problem of heterogeneous features.

@@ -1,0 +1,24 @@
+name: DRM
+full_name: Delta rank matrix
+category: dry
+summary: Transforms scRNA-seq gene expression into stable gene interaction edge values based on relative expression orderings
+  and a prior network.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac556
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Chen Y
+  last_author: Sun X
+  pmid: '36528803'
+  pmcid: PMC9851298
+  title: Improving the performance of single-cell RNA-seq data mining based on relative expression orderings
+links: {}
+added: '2026-12-19'
+evidence: Thus, we construct a new feature matrix called the delta rank matrix (DRM) from scRNA-seq data by integrating an
+  a priori gene interaction network, which transforms the unreliable gene expression value into a stable gene interaction/edge
+  value on a single-cell basis.

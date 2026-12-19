@@ -1,0 +1,21 @@
+name: NMFLRR
+category: dry
+summary: Clustering of scRNA-seq data by integrating nonnegative matrix factorization with low-rank representation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/jbhi.2021.3099127
+  year: 2022
+  journal: IEEE J Biomed Health Inform
+  first_author: Zhang W
+  last_author: Fan Z
+  pmid: '34310328'
+  title: 'NMFLRR: Clustering scRNA-Seq Data by Integrating Nonnegative Matrix Factorization With Low Rank Representation'
+links: {}
+added: '2026-12-19'
+evidence: However, the scRNA-seq profiles we obtained at present have high dimensionality, sparsity, and noise, which pose
+  challenges for existing clustering methods in grouping cells that belong to the same subpopulation based on transcriptomic
+  profiles.

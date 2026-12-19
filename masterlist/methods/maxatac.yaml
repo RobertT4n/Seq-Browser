@@ -1,0 +1,23 @@
+name: maxATAC
+category: dry
+summary: Deep neural network that predicts genome-scale transcription factor binding from ATAC-seq signal and sequence.
+readouts:
+- protein-dna-binding
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1010863
+  year: 2023
+  journal: PLoS Comput Biol
+  first_author: Cazares TA
+  last_author: Miraldi ER
+  pmid: '36719906'
+  pmcid: PMC9917285
+  title: 'maxATAC: Genome-scale transcription-factor binding prediction from ATAC-seq with deep neural networks'
+links: {}
+added: '2026-12-19'
+evidence: To enable community access to state-of-the-art TFBS prediction from ATAC-seq, we (1) curated an extensive benchmark
+  dataset (127 TFs) for ATAC-seq model training and (2) built "maxATAC", a suite of user-friendly, deep neural network models
+  for genome-wide TFBS prediction from ATAC-seq in any cell type.

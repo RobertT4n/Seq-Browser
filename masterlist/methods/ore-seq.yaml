@@ -1,0 +1,24 @@
+name: ORE-seq
+full_name: Occupancy by Restriction Enzyme accessibility sequencing
+category: wet
+summary: Exhaustive restriction enzyme digestion of chromatin followed by sequencing measures cut and uncut fractions to give
+  genome-wide absolute accessibility or occupancy.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- restriction-digest
+reference:
+  doi: 10.1007/978-1-0716-2899-7_9
+  year: 2023
+  journal: Methods Mol Biol
+  first_author: Oberbeckmann E
+  last_author: Korber P
+  pmid: '36807068'
+  title: 'ORE-Seq: Genome-Wide Absolute Occupancy Measurement by Restriction Enzyme Accessibilities'
+links: {}
+added: '2026-12-19'
+evidence: It allows to monitor both the cut and the uncut fraction and thereby the determination of accessibility or occupancy
+  (= 1 - accessibility) in absolute terms as the percentage of cut or uncut molecules, respectively, out of all molecules.

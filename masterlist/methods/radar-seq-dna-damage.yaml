@@ -1,0 +1,28 @@
+name: RADAR-seq (DNA damage)
+full_name: RAre DAmage and Repair sequencing
+category: wet
+summary: Replaces DNA damage sites with a patch of modified bases that are directly detected by long-read sequencing, allowing
+  quantitation of damage sites in any organism on a genome-wide scale.
+readouts:
+- dna-damage
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.1002/cpz1.595
+  year: 2022
+  journal: Curr Protoc
+  first_author: Zatopek KM
+  last_author: Gardner AF
+  pmid: '36374013'
+  title: Detection and Quantitation of DNA Damage on a Genome-wide Scale Using RADAR-seq
+links: {}
+added: '2026-12-19'
+evidence: Here, we present three protocols that enable detection of thymine dimers and ribonucleotides in bacterial and archaeal
+  genomes.

@@ -1,0 +1,22 @@
+name: scSemiAAE
+full_name: single-cell Semi-supervised Adversarial Autoencoder
+category: dry
+summary: Semi-supervised ZINB adversarial autoencoder clustering model that uses prior labels for scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-023-05339-4
+  year: 2023
+  journal: BMC Bioinformatics
+  first_author: Wang Z
+  last_author: Zheng C
+  pmid: '37237310'
+  pmcid: PMC10214737
+  title: 'scSemiAAE: a semi-supervised clustering model for single-cell RNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Results We propose scSemiAAE, a semi-supervised clustering model for scRNA sequence analysis using deep generative
+  neural networks.

@@ -1,0 +1,23 @@
+name: SIDA
+full_name: Supervised Integration using Domain Adaptation
+category: dry
+summary: Uses cell type annotations with domain adaptation to correct batch effects when integrating scRNA-seq datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-023-04668-7
+  year: 2023
+  journal: Commun Biol
+  first_author: Sun Y
+  last_author: Qiu P
+  pmid: '36928806'
+  pmcid: PMC10020569
+  title: Domain adaptation for supervised integration of scRNA-seq data
+links: {}
+added: '2026-12-19'
+evidence: Given the global efforts for building cell atlases and the increasing number of annotated scRNA-seq datasets accumulated,
+  we propose a supervised strategy for scRNA-seq data integration called SIDA (Supervised Integration using Domain Adaptation),
+  which uses the cell type annotations to guide the integration of diverse batches.

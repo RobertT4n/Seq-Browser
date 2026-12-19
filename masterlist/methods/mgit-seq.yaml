@@ -1,0 +1,30 @@
+name: MGIT-seq
+category: wet
+summary: Direct MinION sequencing of mycobacterial growth indicator tube cultures to identify nontuberculous mycobacteria
+  and predict macrolide and amikacin resistance.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+species:
+- microbe
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1128/jcm.01626-22
+  year: 2023
+  journal: J Clin Microbiol
+  first_author: Fukushima K
+  last_author: Kida H
+  pmid: '36946719'
+  pmcid: PMC10117113
+  title: 'MGIT-seq for the Identification of Nontuberculous Mycobacteria and Drug Resistance: a Prospective Study'
+links: {}
+added: '2026-12-19'
+evidence: We aimed to develop a simplified workflow consisting only of direct sequencing of mycobacterial growth indicator
+  tube cultures (MGIT-seq).

@@ -1,0 +1,25 @@
+name: Exotic
+full_name: Exogenous Sequences in Tumors and Immune Cells
+category: dry
+summary: Estimates microbe abundances in tumor RNA-seq data while removing contaminants and batch effects.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1158/2767-9764.crc-22-0435
+  year: 2023
+  journal: Cancer Res Commun
+  first_author: Hoyd R
+  last_author: Spakowicz DJ
+  pmid: '37850841'
+  pmcid: PMC10662017
+  title: 'Exogenous Sequences in Tumors and Immune Cells (Exotic): A Tool for Estimating the Microbe Abundances in Tumor RNA-seq
+    Data'
+links: {}
+added: '2026-12-19'
+evidence: We created a tool called {exotic} for "exogenous sequences in tumors and immune cells" to carefully identify the
+  tumor microbiome within RNA sequencing (RNA-seq) datasets.

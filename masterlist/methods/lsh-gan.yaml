@@ -1,0 +1,22 @@
+name: LSH-GAN
+category: dry
+summary: Generative adversarial network trained with locality sensitive hashing that generates realistic synthetic cells for
+  small-sample scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-022-03473-y
+  year: 2022
+  journal: Commun Biol
+  first_author: Lall S
+  last_author: Bandyopadhyay S
+  pmid: '35688990'
+  pmcid: PMC9187761
+  title: LSH-GAN enables in-silico generation of cells for small sample high dimensional scRNA-seq data
+links: {}
+added: '2026-12-19'
+evidence: Here, we present an improved version of generative adversarial network (GAN) called LSH-GAN to address this issue
+  by producing new realistic cell samples.

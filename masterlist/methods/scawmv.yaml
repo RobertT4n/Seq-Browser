@@ -1,0 +1,24 @@
+name: scAWMV
+category: dry
+summary: Adaptively weighted multi-view learning for parallel scRNA-seq and scATAC-seq data from the same cells.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac739
+  year: 2023
+  journal: Bioinformatics
+  first_author: Zeng P
+  last_author: Lin Z
+  pmid: '36383176'
+  pmcid: PMC9805575
+  title: 'scAWMV: an adaptively weighted multi-view learning framework for the integrative analysis of parallel scRNA-seq
+    and scATAC-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Results We propose an adaptively weighted multi-view learning (scAWMV) method for the integrative analysis of parallel
+  scRNA-seq and scATAC-seq data profiled from the same cell. scAWMV considers both the difference in importance across different
+  modalities in multi-omics data and the biological connection of the features in the scRNA-seq and scATAC-seq data.

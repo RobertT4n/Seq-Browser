@@ -1,0 +1,29 @@
+name: DISCOVER-Seq+ (DNA-PK inhibition)
+full_name: DISCOVER-Seq plus
+category: wet
+summary: Inhibiting DNA-PKcs accumulates MRE11 at Cas-cut sites so MRE11 ChIP-seq maps up to fivefold more CRISPR off-target
+  sites in cells and in vivo.
+readouts:
+- dna-damage
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+variant_of:
+- discover-seq
+reference:
+  doi: 10.1038/s41592-023-01840-z
+  year: 2023
+  journal: Nat Methods
+  first_author: Zou RS
+  last_author: Ha T
+  pmid: '37024653'
+  pmcid: PMC10172116
+  title: Improving the sensitivity of in vivo CRISPR off-target detection with DISCOVER-Seq
+links: {}
+added: '2026-12-19'
+evidence: We demonstrate that inhibition of DNA-dependent protein kinase catalytic subunit accumulates the repair protein
+  MRE11 at CRISPR-Cas-targeted sites, enabling high-sensitivity mapping of off-target sites to positions of MRE11 binding
+  using chromatin immunoprecipitation followed by sequencing.

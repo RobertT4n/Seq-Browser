@@ -1,0 +1,22 @@
+name: RNA-seq count noise cleaning
+category: dry
+summary: Models randomly distributed mRNA counts and removes noise reads to improve detection of differentially expressed
+  genes with low to moderate expression.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-05023-z
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Deyneko IV
+  last_author: Goldenkova-Pavlova IV
+  pmid: '36384457'
+  pmcid: PMC9670425
+  title: Modeling and cleaning RNA-seq data significantly improve detection of differentially expressed genes
+links: {}
+added: '2026-12-19'
+evidence: Results We have developed a method for cleaning RNA-seq data, which improves the detection of differentially expressed
+  genes and specifically genes with low to moderate transcription.

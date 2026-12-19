@@ -1,0 +1,20 @@
+name: scSSA
+category: dry
+summary: Semi-supervised autoencoder clustering method for scRNA-seq data that uses prior knowledge.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ymeth.2022.10.006
+  year: 2022
+  journal: Methods
+  first_author: Zhao JP
+  last_author: Zheng CH
+  pmid: '36377123'
+  title: 'scSSA: A clustering method for single cell RNA-seq data based on semi-supervised autoencoder'
+links: {}
+added: '2026-12-19'
+evidence: Results In this work, we propose scSSA, a clustering model based on semi-supervised autoencoder, fast independent
+  component analysis (FastICA) and Gaussian mixture clustering.

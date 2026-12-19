@@ -1,0 +1,22 @@
+name: Isoform deconvolution identifiability
+category: dry
+summary: Method that tests whether a gene structure and isoform concentrations are uniquely recoverable given read and fragment
+  length, used to choose RNA-seq fragment length.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab873
+  year: 2022
+  journal: Bioinformatics
+  first_author: Ferrer-Bonsoms JA
+  last_author: Rubio A
+  pmid: '34978563'
+  pmcid: PMC8896638
+  title: 'On the identifiability of the isoform deconvolution problem: application to select the proper fragment length in
+    an RNA-seq library'
+links: {}
+added: '2026-12-19'
+evidence: Here, we present a method to state the identifiability of this deconvolution problem.

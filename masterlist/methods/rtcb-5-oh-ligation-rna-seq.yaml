@@ -1,0 +1,24 @@
+name: RtcB 5-OH ligation RNA-seq
+category: wet
+summary: Thermostable RtcB ligase attaches adapters to RNAs with 5-prime hydroxyl ends to build RNA-seq libraries that capture
+  self-cleaving ribozyme fragments.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- reverse-transcription
+reference:
+  doi: 10.1515/hsz-2021-0408
+  year: 2022
+  journal: Biol Chem
+  first_author: Olzog VJ
+  last_author: Weinberg CE
+  pmid: '35025187'
+  title: Application of RtcB ligase to monitor self-cleaving ribozyme activity by RNA-seq
+links: {}
+added: '2026-12-19'
+evidence: Here, we develop an alternative strategy in which 5' OH RNAs are specifically ligated by RtcB ligase, which first
+  guanylates the 3' phosphate of the adapter and then ligates it directly to RNAs with 5' OH ends.

@@ -1,0 +1,22 @@
+name: DEGman
+category: dry
+summary: Detects differentially expressed genes in scRNA-seq by combining several expression distributions with Bhattacharyya
+  distance.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3390/biom12081130
+  year: 2022
+  journal: Biomolecules
+  first_author: Zhang S
+  last_author: Chen Y
+  pmid: '36009024'
+  pmcid: PMC9405875
+  title: Detecting Fear-Memory-Related Genes from Neuronal scRNA-seq Data by Diverse Distributions and Bhattacharyya Distance
+links: {}
+added: '2026-12-19'
+evidence: Here, we propose the use of a new method, DEGman, which utilizes several possible diverse distributions in combination
+  with Bhattacharyya distance.

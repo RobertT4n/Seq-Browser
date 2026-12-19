@@ -1,0 +1,23 @@
+name: VeloPro
+category: dry
+summary: Pipeline that integrates Ribo-seq with AlphaFold2 structure predictions to relate translation velocity to protein
+  structure features.
+readouts:
+- translation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1002/imt2.148
+  year: 2023
+  journal: Imeta
+  first_author: Bian B
+  last_author: Saito Y
+  pmid: '38868219'
+  title: 'VeloPro: A pipeline integrating Ribo-seq and AlphaFold deciphers association patterns between translation velocity
+    and protein structure features'
+links: {}
+added: '2026-12-19'
+evidence: VeloPro integrates Ribo-seq data and AlphaFold2-predicted 3D protein structure information for characterization
+  of the association patterns between translation velocity and many protein structure features in prokaryotic and eukaryotic
+  organisms across different taxonomical clades such as bacteria, fungi, protozoa, nematode, plants, insect, and mammals.

@@ -1,0 +1,22 @@
+name: scNAME
+full_name: single-cell Neighborhood contrastive clustering with Ancillary Mask Estimation
+category: dry
+summary: Contrastive clustering algorithm for scRNA-seq with neighborhood contrast and mask estimation, aimed at rare cell
+  types.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac011
+  year: 2022
+  journal: Bioinformatics
+  first_author: Wan H
+  last_author: Deng M
+  pmid: '34999761'
+  title: 'scNAME: neighborhood contrastive clustering with ancillary mask estimation for scRNA-seq data'
+links: {}
+added: '2026-12-19'
+evidence: Results Here, we propose a novel scRNA-seq clustering algorithm called scNAME which incorporates a mask estimation
+  task for gene pertinence mining and a neighborhood contrastive learning framework for cell intrinsic structure exploitation.

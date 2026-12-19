@@ -1,0 +1,21 @@
+name: scCDG
+full_name: single-cell Clustering based on DAE and GCN
+category: dry
+summary: Clustering for scRNA-seq that couples a denoising autoencoder with a graph convolution autoencoder.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/tcbb.2021.3126641
+  year: 2022
+  journal: IEEE/ACM Trans Comput Biol Bioinform
+  first_author: Wang HY
+  last_author: Zheng CH
+  pmid: '34752401'
+  title: 'scCDG: A Method Based on DAE and GCN for scRNA-Seq Data Analysis'
+links: {}
+added: '2026-12-19'
+evidence: To address this challenge, in this paper, we introduced a novel method named single-cell clustering based on denoising
+  autoencoder and graph convolution network (scCDG), which consists of two core models.

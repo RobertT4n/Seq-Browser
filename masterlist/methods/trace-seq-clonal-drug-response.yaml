@@ -1,0 +1,29 @@
+name: TraCe-seq (clonal drug response)
+full_name: Tracking differential clonal response by scRNA-seq
+category: wet
+summary: Expressed barcodes plus scRNA-seq capture the origin, fate and early adaptive transcriptional programs of clones
+  in response to different treatments.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry_unknown: chemistry not stated in abstract and homonym of existing TRACE-seq entries
+partition_unknown: not stated in the abstract
+species:
+- human
+perturbation:
+- chemical-perturbation
+reference:
+  doi: 10.1038/s41587-021-01005-3
+  year: 2022
+  journal: Nat Biotechnol
+  first_author: Chang MT
+  last_author: Ye X
+  pmid: '34531539'
+  title: Identifying transcriptional programs underlying cancer drug response with TraCe-seq
+links: {}
+added: '2026-12-19'
+evidence: Here, by conducting clonal fitness mapping and transcriptional characterization using expressed barcodes and single-cell
+  RNA sequencing (scRNA-seq), we have developed tracking differential clonal response by scRNA-seq (TraCe-seq).

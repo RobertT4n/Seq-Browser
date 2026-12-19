@@ -1,0 +1,23 @@
+name: AutoCAT
+category: dry
+summary: Predicts cancer-associated T-cell receptors from targeted TCR-seq data.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.1093/bioinformatics/btab661
+  year: 2022
+  journal: Bioinformatics
+  first_author: Wong C
+  last_author: Li B
+  pmid: '34529039'
+  pmcid: PMC10060699
+  title: 'AutoCAT: automated cancer-associated TCRs discovery from TCR-seq data'
+links: {}
+added: '2026-12-19'
+evidence: We previously developed DeepCAT to demonstrate that T cells serve as a biomarker of immune response in cancer patients
+  and can be utilized as a diagnostic tool to differentiate healthy and cancer patient samples.

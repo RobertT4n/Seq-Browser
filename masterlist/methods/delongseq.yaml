@@ -1,0 +1,23 @@
+name: DELongSeq
+category: dry
+summary: Detects differential isoform expression from long-read RNA-seq data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+reference:
+  doi: 10.1093/nargab/lqad019
+  year: 2023
+  journal: NAR Genom Bioinform
+  first_author: Hu Y
+  last_author: Wang K
+  pmid: '36879902'
+  pmcid: PMC9985341
+  title: DELongSeq for efficient detection of differential isoform expression from long-read RNA-seq data
+links: {}
+added: '2026-12-19'
+evidence: Instead of read count, we present DELongSeq, which employs information matrix of EM algorithm to quantify uncertainty
+  of isoform expression estimates to improve estimation efficiency.

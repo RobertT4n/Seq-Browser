@@ -1,0 +1,27 @@
+name: S1-END-seq
+full_name: S1 nuclease END-seq
+category: wet
+summary: S1 nuclease converts single-stranded DNA regions into double-strand breaks that are captured by END-seq to map cruciform
+  and triplex DNA structures genome-wide.
+readouts:
+- dna-secondary-structure
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not in vocabulary (S1 nuclease plus END-seq capture) and abstract says utilized so check it is
+  first description
+species:
+- human
+reference:
+  doi: 10.1016/j.molcel.2022.08.007
+  year: 2022
+  journal: Mol Cell
+  first_author: Matos-Rodrigues G
+  last_author: Nussenzweig A
+  pmid: '36075220'
+  pmcid: PMC9547894
+  title: S1-END-seq reveals DNA secondary structures in human cells
+links: {}
+added: '2026-12-19'
+evidence: To determine whether there are stable regions of ssDNA in the human genome, we utilized S1-END-seq to convert ssDNA
+  regions to DNA double-strand breaks, which were then processed for high-throughput sequencing.

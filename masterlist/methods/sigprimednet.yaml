@@ -1,0 +1,23 @@
+name: SigPrimedNet
+full_name: Signaling-informed neural network
+category: dry
+summary: Neural network that uses signalling pathway priors to annotate known and unknown cell types in scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.3390/biology12040579
+  year: 2023
+  journal: Biology (Basel)
+  first_author: Gundogdu P
+  last_author: Loucera C
+  pmid: '37106779'
+  pmcid: PMC10135788
+  title: 'SigPrimedNet: A Signaling-Informed Neural Network for scRNA-seq Annotation of Known and Unknown Cell Types'
+links: {}
+added: '2026-12-19'
+evidence: Here, we introduce SigPrimedNet an artificial neural network approach that leverages (i) efficient training by means
+  of a sparsity-inducing signaling circuits-informed layer, (ii) feature representation learning through supervised training,
+  and (iii) unknown cell-type identification by fitting an anomaly detection method on the learned representation.

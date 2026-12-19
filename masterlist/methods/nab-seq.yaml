@@ -1,0 +1,34 @@
+name: NAb-seq
+full_name: Nanopore Antibody sequencing
+category: wet
+summary: Three-day species-independent protocol that sequences antibody heavy and light chain genes from hybridoma cell lines
+  and single B cells by Oxford Nanopore long reads.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+- single-cell
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+- reverse-transcription
+partition_unknown: not stated in the abstract
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1080/19420862.2022.2106621
+  year: 2022
+  journal: MAbs
+  first_author: Subas Satish HP
+  last_author: Kluck RM
+  pmid: '35965451'
+  pmcid: PMC9377246
+  title: 'NAb-seq: an accurate, rapid, and cost-effective method for antibody long-read sequencing in hybridoma cell lines
+    and single B cells'
+links: {}
+added: '2026-12-19'
+evidence: 'Here, we leveraged recent improvements in long-read Oxford Nanopore Technologies (ONT) sequencing to develop Nanopore
+  Antibody sequencing (NAb-seq): a three-day, species-independent, and cost-effective workflow to characterize paired full-length
+  immunoglobulin light- and heavy-chain genes from hybridoma cell lines.'

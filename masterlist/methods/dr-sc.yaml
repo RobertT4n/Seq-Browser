@@ -1,0 +1,23 @@
+name: DR-SC
+full_name: Dimension-Reduction Spatial-Clustering
+category: dry
+summary: Jointly performs dimension reduction and clustering for scRNA-seq and spatial transcriptomics within one model.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac219
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Liu W
+  last_author: Liu J
+  pmid: '35349708'
+  pmcid: PMC9262606
+  title: Joint dimension reduction and clustering analysis of single-cell RNA-seq and spatial transcriptomics data
+links: {}
+added: '2026-12-19'
+evidence: We therefore developed a computation method, Dimension-Reduction Spatial-Clustering (DR-SC), that can simultaneously
+  perform dimension reduction and (spatial) clustering within a unified framework.

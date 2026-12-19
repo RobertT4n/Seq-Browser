@@ -1,0 +1,22 @@
+name: SCAD
+category: dry
+summary: Transfer learning model that infers single-cell drug sensitivity using bulk RNA-seq drug response data.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/advs.202204113
+  year: 2023
+  journal: Adv Sci (Weinh)
+  first_author: Zheng Z
+  last_author: Wong KC
+  pmid: '36762572'
+  pmcid: PMC10104628
+  title: Enabling Single-Cell Drug Response Annotations from Bulk RNA-Seq Using SCAD
+links: {}
+added: '2026-12-19'
+evidence: The inference of drug sensitivities for individual cells can provide new insights to understand the mechanism of
+  anti-cancer response heterogeneity and drug resistance at the cellular resolution.

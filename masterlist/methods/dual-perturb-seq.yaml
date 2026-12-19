@@ -1,0 +1,30 @@
+name: dual perturb-seq
+category: wet
+summary: Pooled CRISPR knockout screen read out by dual host and microbe single-cell RNA-seq to identify pathogen effectors
+  that alter host transcription.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+chemistry_unknown: chemistry not stated in abstract
+partition_unknown: not stated in the abstract
+species:
+- human
+- microbe
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1016/j.chom.2023.09.003
+  year: 2023
+  journal: Cell Host Microbe
+  first_author: Butterworth S
+  last_author: Treeck M
+  pmid: '37827122'
+  pmcid: PMC12033024
+  title: High-throughput identification of Toxoplasma gondii effector proteins that target host cell transcription
+links: {}
+added: '2026-12-19'
+evidence: We combine pooled CRISPR knockout screening with dual host-microbe single-cell RNA sequencing, a method we term
+  dual perturb-seq, to identify the molecular mediators of these transcriptional interactions.
