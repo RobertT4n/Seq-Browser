@@ -1,6 +1,6 @@
 # Seq-Browser masterlist
 
-Sequencing-based assays, one row per method. Updated 2026-12-19. 3263 wet-lab methods, 10557 computational (under construction).
+Sequencing-based assays, one row per method. Updated 2026-12-19. 3263 wet-lab methods, 10556 computational (under construction).
 
 **For LLMs / tools:** this file is the complete database. Columns use a fixed vocabulary (see `taxonomy.yaml`). `Variant of` gives the parent method's id (lowercase-hyphenated name). Machine-readable copies: `docs/methods.json`, `docs/methods.csv`. Raw URL: https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md
 
@@ -12570,7 +12570,6 @@ Sequencing-based assays, one row per method. Updated 2026-12-19. 3263 wet-lab me
 | **SIGMA** `SBD4240` |  | rna | single-cell |  | genome-wide |  |  | Mircea M 2022, Genome Biology, [doi:10.1186/s13059-021-02590-x](https://doi.org/10.1186/s13059-021-02590-x) | 18 | Measures clusterability in single-cell transcriptomics data to identify cell clusters with non-random substructure. |
 | **SIGMA (signalling cascades)** `SBD9465` |  | rna; protein | bulk |  | genome-wide |  |  | Liaskos D 2026, bioRxiv, [doi:10.64898/2026.06.19.733348](https://doi.org/10.64898/2026.06.19.733348) |  | Converts prior knowledge into causally interpretable receptor-to-transcription factor signalling cascades. |
 | **Sigmap** `SBD0615` |  | genome-sequence | bulk |  | targeted |  |  | Zhang H 2021, Bioinformatics, [doi:10.1093/bioinformatics/btab264](https://doi.org/10.1093/bioinformatics/btab264) | 78 | Streaming mapper that maps nanopore raw signal to reference genomes via k-d tree indexing, for real-time selective sequencing. |
-| **SigMatch** `SBD6110` |  | rna | bulk |  | genome-wide |  |  | Samart K 2026, bioRxiv, [doi:10.64898/2026.11.17.766813](https://doi.org/10.64898/2026.11.17.766813) |  | Systematic tool for matching transcriptomic disease signatures that shows how sample tissue shapes disease relationships. |
 | **Sigmoni** `SBD0998` |  | genome-sequence | bulk |  | genome-wide |  |  | Shivakumar VS 2024, Bioinformatics, [doi:10.1093/bioinformatics/btae213](https://doi.org/10.1093/bioinformatics/btae213) | 28 | Compressed r-index classifier that assigns nanopore raw signal to pangenome references after quantizing it into picoamp ranges. |
 | **Signac** `SBD0616` |  | chromatin-accessibility; rna | single-cell |  | genome-wide |  |  | Stuart T 2021, Nat Methods, [doi:10.1038/s41592-021-01282-5](https://doi.org/10.1038/s41592-021-01282-5) | 2101 | Toolkit for end-to-end analysis of single-cell chromatin data, including peak calling, quantification, integration and motif analysis. |
 | **SignacX** `SBD10052` |  | rna | single-cell |  | genome-wide |  |  | Chamberlain M 2021, bioRxiv, [doi:10.1101/2021.02.01.429207](https://doi.org/10.1101/2021.02.01.429207) | 8 | Neural network classifier that annotates cell types across tissues, diseases and technologies for standardized single-cell readouts. |
