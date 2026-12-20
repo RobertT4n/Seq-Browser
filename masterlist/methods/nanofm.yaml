@@ -3,6 +3,7 @@ category: dry
 summary: Deep learning method that predicts RNA m6A modifications from nanopore signals and RNA structural model embeddings.
 readouts:
 - rna-modification
+- rna-m6a
 resolution:
 - bulk
 scope: genome-wide
@@ -17,3 +18,5 @@ reference:
 links: {}
 added: '2026-11-21'
 evidence: NanoFM fuses foundation model embeddings with raw nanopore signal features for transcriptome-wide methylation prediction.
+platform:
+- nanopore

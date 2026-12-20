@@ -4,6 +4,7 @@ summary: Ensemble machine-learning framework that detects N6-methyladenosine sit
   and non-signal features, applied to build a wheat m6A atlas.
 readouts:
 - rna-modification
+- rna-m6a
 resolution:
 - bulk
 scope: genome-wide
@@ -19,3 +20,6 @@ links: {}
 added: '2026-11-09'
 evidence: Here, we present CatMOD, an ensemble machine learning framework for accurate m6A detection in plant DRS data that
   integrates complementary ionic current signal and non-signal features.
+platform:
+- nanopore
+- long-read

@@ -6,6 +6,7 @@ summary: XGBoost and random-forest ensemble that calls m6A sites and estimates m
   direct RNA reads.
 readouts:
 - rna-modification
+- rna-m6a
 resolution:
 - bulk
 scope: genome-wide
@@ -23,3 +24,5 @@ added: '2026-11-13'
 evidence: Here, we present Nanopore-m<sup>6</sup>A-Finder (NP-mFinder), a reference-free m<sup>6</sup>A prediction computational
   framework that employs the XGBoost model in the mRNA exonic region and a hard-voting ensemble of XGBoost and random forest
   models in the poly(A) region.
+platform:
+- nanopore

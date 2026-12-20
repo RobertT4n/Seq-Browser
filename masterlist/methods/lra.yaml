@@ -21,3 +21,5 @@ added: '2026-11-13'
 evidence: Because previous implementations of SDP used a linear-cost gap function that does not accurately model variation,
   and implementations of alignment that have a convex gap penalty are either inefficient or use heuristics, we developed a
   method, lra, that uses SDP with a convex-cost gap penalty.
+platform:
+- long-read
