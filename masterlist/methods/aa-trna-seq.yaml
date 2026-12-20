@@ -1,0 +1,23 @@
+name: aa-tRNA-seq
+category: wet
+summary: Direct nanopore sequencing assay that chemically ligates an adaptor oligonucleotide across the attached amino acid
+  of intact charged tRNAs and uses machine learning to resolve sequence, modifications, and aminoacylation
+readouts:
+- rna
+- rna-modification
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-025-62545-9
+links: {}
+added: '2026-12-20'
+evidence: To address these challenges, we introduce "aa-tRNA-seq", an integrated method that uses chemical ligation to sandwich
+  the amino acid of a charged tRNA in between the body of the tRNA and an adaptor oligonucleotide, followed by high throughput
+  nanopore sequencing.

@@ -1,0 +1,21 @@
+name: G-MAT
+category: wet
+summary: GpC methylation-assisted tracing assay resolving the base-pair interplay between endogenous DNA methylation and CTCF
+  chromatin binding.
+readouts:
+- dna-methylation
+- dna-5mc
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
+  and need a check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1016/j.molcel.2026.05.010
+links: {}
+added: '2026-12-20'
+evidence: In this study, we develop a GpC methylation-assisted tracing (G-MAT) approach to investigate the interplay between
+  DNA methylation and CTCF binding at a base-pair resolution, which reveals that CTCF-chromatin interaction frequently coincides
+  with methylated DNA, which is likely mediated by the nucleosome remodeling and deacetylase (NuRD) complex.

@@ -1,0 +1,20 @@
+name: PBAT-mediated TMS
+category: wet
+summary: Low-input targeted methylome sequencing protocol that applies post-bisulfite adaptor tagging after bisulfite treatment
+  to reduce template loss and PCR cycles.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1093/dnares/dsu034
+links: {}
+added: '2026-12-20'
+evidence: Here we report a method to overcome this limitation by using post-bisulfite adaptor tagging (PBAT), in which adaptor
+  tagging is conducted after bisulfite treatment to circumvent bisulfite-induced loss of intact sequencing templates, thereby
+  enabling TMS of a 100-fold smaller amount of input DNA with far fewer cycles of polymerase chain reaction than in the current
+  protocol.

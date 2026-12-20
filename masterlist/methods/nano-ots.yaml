@@ -1,0 +1,21 @@
+name: Nano-OTS
+category: wet
+summary: Amplification-free long-read sequencing protocol for detecting genome-wide CRISPR-Cas9 off-target cleavage sites
+  from in vitro gRNA-driven Cas9 digestion of genomic DNA.
+readouts:
+- dna-damage
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1186/s13059-020-02206-w
+links: {}
+added: '2026-12-20'
+evidence: Here, we present SMRT-OTS and Nano-OTS, two novel, amplification-free, long-read sequencing protocols for detection
+  of gRNA-driven digestion of genomic DNA by Cas9 in vitro.

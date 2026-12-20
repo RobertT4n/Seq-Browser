@@ -1,0 +1,18 @@
+name: SynCRS
+category: wet
+summary: Synthetic circular RNA spike-in control set added to purified RNA before exonuclease digestion and library preparation
+  to quantitatively normalize circRNA sequencing across samples and workflows.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
+  and need a check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1038/s41596-024-01053-4
+links: {}
+added: '2026-12-20'
+evidence: Here we describe a set of synthetic circRNA spike-ins-termed 'SynCRS'-that can be added directly to purified RNA
+  samples before exonuclease digestion and library preparation.

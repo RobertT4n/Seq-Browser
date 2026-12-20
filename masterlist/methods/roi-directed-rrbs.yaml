@@ -1,0 +1,19 @@
+name: ROI-directed RRBS
+category: wet
+summary: ROI-directed RRBS combines in silico restriction enzyme selection with MseI and CviQI digestion and bisulfite sequencing
+  to enrich promoters and gene bodies for single-base DNA methylation profiling in large genomes.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- restriction-digest
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1186/s13072-017-0148-y
+links: {}
+added: '2026-12-20'
+evidence: Results We developed a pipeline for selecting restriction enzymes in silico and experimentally showed that, in the
+  maize genome, MseI- and CviQI-digested fragments are precisely enriched in promoters and gene bodies, respectively.

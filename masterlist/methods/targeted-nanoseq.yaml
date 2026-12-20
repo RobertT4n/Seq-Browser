@@ -1,0 +1,19 @@
+name: targeted NanoSeq
+category: wet
+summary: targeted NanoSeq adapts duplex nanorate sequencing with error rates below 5 per billion base pairs for whole-exome
+  and targeted gene sequencing to detect somatic mutations and driver clones in polyclonal tissues with sin
+readouts:
+- genome-sequence
+resolution:
+- bulk
+- single-molecule
+scope: targeted
+chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
+  and need a check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1101/2024.10.30.24316422
+links: {}
+added: '2026-12-20'
+evidence: Here, we introduce a new version of nanorate sequencing (NanoSeq) 11 , a duplex sequencing method with error rates
+  <5 errors per billion base pairs, which is compatible with whole-exome and targeted gene sequencing.

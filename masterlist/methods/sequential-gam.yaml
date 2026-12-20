@@ -1,0 +1,20 @@
+name: Sequential-GAM
+category: wet
+summary: Sequential-GAM captures contiguous thin nuclear sections to reconstruct single-cell genome-wide hierarchical 3D chromatin
+  geometry and subnuclear radial positions of chromosomes, compartments, and genes.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+- subcellular
+scope: genome-wide
+chemistry:
+- cryosectioning
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1101/2024.03.27.586762
+links: {}
+added: '2026-12-20'
+evidence: Here we developed Sequential-GAM (Sequential Genome Architecture Mapping) to construct the hierarchical geometric
+  structure and estimated the radial position of chromosomes, compartments, subcompartments, and genes in single cells by
+  capturing contiguous thin sections of the nucleus.

@@ -1,0 +1,20 @@
+name: BirthSeq
+category: wet
+summary: Experimental method combining in vivo cell birth-date labeling and FACS isolation with single-cell RNA sequencing
+  and spatially resolved transcriptomics to profile vertebrate cells by developmental age.
+readouts:
+- rna
+- lineage
+- spatial-position
+resolution:
+- single-cell
+- spatial
+scope: genome-wide
+chemistry:
+- facs-sorting
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1101/2023.10.10.559090
+links: {}
+added: '2026-12-20'
+evidence: We introduce BirthSeq , a new method for isolating and analyzing cells based on their birth date.

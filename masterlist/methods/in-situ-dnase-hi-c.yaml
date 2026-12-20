@@ -1,0 +1,18 @@
+name: in situ DNase Hi-C
+category: wet
+summary: Restriction-enzyme-free Hi-C protocol using chemical cross-linking, DNase I digestion, biotinylated bridge-adaptor
+  proximity ligation, and streptavidin enrichment to map 3D genome architecture genome-wide.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- dnase-digestion
+- proximity-ligation
+reference:
+  doi: 10.1038/nprot.2016.126
+links: {}
+added: '2026-12-20'
+evidence: We recently demonstrated that the inactive murine X chromosome adopts a bipartite structure using a novel 3C protocol,
+  termed in situ DNase Hi-C.

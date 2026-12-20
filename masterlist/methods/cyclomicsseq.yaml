@@ -1,0 +1,21 @@
+name: CyclomicsSeq
+category: wet
+summary: Targeted Oxford Nanopore consensus sequencing assay of concatenated copies of individual DNA molecules that increases
+  base-calling accuracy ~60-fold to detect circulating tumor DNA mutations down to 0.02% frequency.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/s41525-021-00272-y
+links: {}
+added: '2026-12-20'
+evidence: Here, we describe a new technique, CyclomicsSeq, which is based on Oxford Nanopore sequencing of concatenated copies
+  of a single DNA molecule.

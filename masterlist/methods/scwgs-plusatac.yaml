@@ -1,0 +1,19 @@
+name: scWGS+ATAC
+category: wet
+summary: High-throughput single-cell assay combining sequential indexed transposase tagmentation and nucleosome disruption
+  on the 10x Genomics ATAC-seq workflow to jointly profile chromatin accessibility and whole-genome copy num
+readouts:
+- genome-sequence
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+- droplet-microfluidics
+reference:
+  doi: 10.1016/j.crmeth.2023.100625
+links: {}
+added: '2026-12-20'
+evidence: We present a technique that leverages nucleosome disruption methodologies with the widely adopted 10× Genomics ATAC-seq
+  workflow to produce scWGS profiles for high-throughput copy-number analysis without new equipment or custom reagents.

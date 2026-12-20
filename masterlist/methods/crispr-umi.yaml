@@ -1,0 +1,19 @@
+name: CRISPR-UMI
+category: wet
+summary: CRISPR-UMI incorporates unique molecular identifiers into pooled CRISPR-Cas9 sgRNA libraries to trace single-cell
+  clonal lineages and resolve cellular and editing heterogeneity in functional screens.
+readouts:
+- functional-screen
+- lineage
+resolution:
+- bulk
+- single-cell
+scope: targeted
+chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
+  and need a check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1038/nmeth.4466
+links: {}
+added: '2026-12-20'
+evidence: Here we present CRISPR-UMI, a single-cell lineage-tracing methodology for pooled screening to account for cell heterogeneity.

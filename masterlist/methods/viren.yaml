@@ -1,0 +1,23 @@
+name: ViREn
+category: wet
+summary: Two-step viral genomic RNA purification method that improves dengue virus gRNA purity for single-base m5C mapping
+  validated by bisulfite and Nanopore direct RNA sequencing.
+readouts:
+- rna
+- rna-modification
+- rna-m5c
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- bisulfite-or-enzymatic-conversion
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1093/nar/gkag003
+links: {}
+added: '2026-12-20'
+evidence: Here, we report a two-step method, ViREn, for the enrichment of the genomic RNA (gRNA) of dengue virus (DENV), a
+  positive-sense single-stranded RNA virus.

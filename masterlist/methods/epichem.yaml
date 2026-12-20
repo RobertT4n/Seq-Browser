@@ -1,0 +1,19 @@
+name: EpiChem
+category: wet
+summary: EpiChem is an in situ single-cell multimodal assay that jointly maps small-molecule drug-chromatin binding alongside
+  histone modifications, chromatin accessibility, or chromatin-associated target proteins.
+readouts:
+- chromatin-accessibility
+- histone-modification
+- protein-dna-binding
+resolution:
+- single-cell
+scope: genome-wide
+chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
+  and need a check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1038/s41592-024-02360-0
+links: {}
+added: '2026-12-20'
+evidence: Here we present EpiChem for in situ single-cell joint mapping of small molecules and multimodal epigenomic landscape.

@@ -1,0 +1,19 @@
+name: Methyl-Spec-seq
+category: wet
+summary: Methyl-Spec-seq quantitatively measures the effects of CpG methylation on transcription factor-DNA binding affinity
+  across hundreds to thousands of binding-site variants in parallel.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: targeted
+chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
+  and need a check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1126/sciadv.aao1799
+links: {}
+added: '2026-12-20'
+evidence: We describe Methyl-Spec-seq, an easy-to-use method that measures the effects of CpG methylation (mCPG) on binding
+  affinity for hundreds to thousands of variants in parallel, allowing one to quantitatively assess the effects at every position
+  in a binding site.

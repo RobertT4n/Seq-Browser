@@ -1,0 +1,21 @@
+name: RNA timestamps
+category: wet
+summary: Molecular recording assay that tags reporter RNAs with MS2 motifs to recruit MS2-fused ADAR2, accumulating time-dependent
+  A-to-I edits in RNA-seq data to infer single-molecule RNA age and past transcriptional timing acro
+readouts:
+- rna
+- rna-modification
+- rna-a-to-i
+resolution:
+- single-cell
+- single-molecule
+scope: targeted
+chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
+  and need a check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1038/s41587-020-0704-z
+links: {}
+added: '2026-12-20'
+evidence: Here we present RNA timestamps, a method for inferring the age of individual RNAs in RNA-seq data by exploiting
+  RNA editing.

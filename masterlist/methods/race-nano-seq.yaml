@@ -1,0 +1,22 @@
+name: RACE-Nano-Seq
+category: wet
+summary: Targeted long-read transcriptomics protocol combining rapid amplification of cDNA ends and anchor-primed inverse
+  PCR with Nanopore sequencing to resolve low-abundance transcript isoforms at a genomic locus.
+readouts:
+- rna
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.21769/bioprotoc.5374
+links: {}
+added: '2026-12-20'
+evidence: To address these challenges, we introduce a targeted RNA enrichment strategy, rapid amplification of cDNA ends coupled
+  with Nanopore sequencing (RACE-Nano-Seq).

@@ -1,0 +1,21 @@
+name: UMIC-seq
+category: wet
+summary: Experimental workflow that attaches unique molecular identifiers to amplicon pools of highly similar gene variants
+  prior to Oxford Nanopore sequencing to enable clustering and accurate long-read consensus calling.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.21203/rs.3.pex-1177/v1
+links: {}
+added: '2026-12-20'
+evidence: Abstract Here we present a straightforward unique molecular identifier (UMI)-linked nanopore consensus sequencing
+  workflow (UMIC-seq), resulting in cost-effective and accurate long-read sequencing of amplicons.

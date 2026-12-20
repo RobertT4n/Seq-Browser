@@ -1,0 +1,21 @@
+name: CUT&Tag2for1
+category: wet
+summary: Modified single-cell CUT&Tag protocol combining Pol2 Ser5p and H3K27me3 antibodies in one reaction with computational
+  signal deconvolution to simultaneously map active and repressive regulatory elements.
+readouts:
+- histone-modification
+- protein-dna-binding
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- antibody-tethered-enzyme
+- tn5
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1186/s13059-022-02642-w
+links: {}
+added: '2026-12-20'
+evidence: We describe a modified CUT&Tag protocol using a mixture of an antibody to the initiation form of RNA polymerase
+  II (Pol2 Serine-5 phosphate) and an antibody to repressive Polycomb domains (H3K27me3) followed by computational signal
+  deconvolution to produce high-resolution maps of both the active and repressive regulomes in single cells.
