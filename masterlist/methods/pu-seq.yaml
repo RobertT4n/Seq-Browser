@@ -1,0 +1,29 @@
+name: Pu-seq
+full_name: polymerase usage sequencing
+category: wet
+summary: Maps genome-wide replicative DNA polymerase usage in Schizosaccharomyces pombe to determine replication origin locations,
+  efficiencies, and indirect replication timing.
+readouts:
+- replication-dynamics
+- replication-timing
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: found through a pasted list of missing methods, tags drafted by Gemini from the abstract only and need
+  a check
+partition_unknown: not stated in the abstract
+species:
+- microbe
+reference:
+  doi: 10.1038/nsmb.2962
+  year: 2015
+  journal: Nat Struct Mol Biol
+  first_author: Daigaku Y
+  last_author: Carr AM
+  pmid: '25664722'
+  pmcid: PMC4789492
+  title: A global profile of replicative polymerase usage
+links: {}
+added: '2026-12-19'
+evidence: Using Schizosaccharomyces pombe, we have developed a polymerase usage sequencing (Pu-seq) strategy to map polymerase
+  usage genome wide.

@@ -1,0 +1,27 @@
+name: DRIP-seq
+category: wet
+summary: Uses genomics methodologies in human cells to detect cotranscriptional R-loop structures formed at GC-skewed unmethylated
+  CpG island promoters.
+readouts:
+- r-loop
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: found through a pasted list of missing methods, tags drafted by Gemini from the abstract only and need
+  a check and method name DRIP-seq not in title or abstract
+partition_unknown: not stated in the abstract
+species:
+- human
+reference:
+  doi: 10.1016/j.molcel.2012.01.017
+  year: 2012
+  journal: Mol Cell
+  first_author: Ginno PA
+  last_author: Chédin F
+  pmid: '22387027'
+  pmcid: PMC3319272
+  title: R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters
+links: {}
+added: '2026-12-19'
+evidence: Here, we report that methylation-resistant CGI promoters are characterized by significant strand asymmetry in the
+  distribution of guanines and cytosines (GC skew) immediately downstream from their transcription start sites.

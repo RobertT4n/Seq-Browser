@@ -1,0 +1,30 @@
+name: NanoForkSpeed
+category: wet
+summary: Maps and quantifies individual DNA replication fork velocities genome-wide by detecting bromodeoxyuridine pulse-labeled
+  tracks using nanopore sequencing.
+readouts:
+- replication-dynamics
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- long-read-sequencing
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1038/s41467-022-31012-0
+  year: 2022
+  journal: Nat Commun
+  first_author: Theulot B
+  last_author: Le Tallec B
+  pmid: '35676270'
+  pmcid: PMC9177527
+  title: Genome-wide mapping of individual replication fork velocities using nanopore sequencing
+links: {}
+added: '2026-12-19'
+evidence: Here we present NanoForkSpeed, a nanopore sequencing-based method to map and extract the velocity of individual
+  forks detected as tracks of the thymidine analogue bromodeoxyuridine incorporated during a brief pulse-labelling of asynchronously
+  growing cells.

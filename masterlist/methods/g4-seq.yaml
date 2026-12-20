@@ -1,0 +1,24 @@
+name: G4-seq
+category: wet
+summary: Detects canonical and noncanonical DNA G-quadruplex secondary structures at high resolution across the human genome.
+readouts:
+- dna-secondary-structure
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: found through a pasted list of missing methods, tags drafted by Gemini from the abstract only and need
+  a check and method name G4-seq not in title or abstract
+partition_unknown: not stated in the abstract
+species:
+- human
+reference:
+  doi: 10.1038/nbt.3295
+  year: 2015
+  journal: Nat Biotechnol
+  first_author: Chambers VS
+  last_author: Balasubramanian S
+  pmid: '26192317'
+  title: High-throughput sequencing of DNA G-quadruplex structures in the human genome
+links: {}
+added: '2026-12-19'
+evidence: Here we present a high-resolution sequencing-based method to detect G4s in the human genome.

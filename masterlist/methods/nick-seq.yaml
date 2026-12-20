@@ -1,0 +1,27 @@
+name: Nick-seq
+category: wet
+summary: Maps DNA modifications and damage at single-nucleotide resolution by converting marks to strand breaks and sequencing
+  complementary nick-translation and terminal transferase tailing libraries.
+readouts:
+- dna-damage
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- chemical-cleavage
+- lesion-excision
+species:
+- microbe
+reference:
+  doi: 10.1093/nar/gkaa473
+  year: 2020
+  journal: Nucleic Acids Res
+  first_author: Cao B
+  last_author: Dedon PC
+  pmid: '32484547'
+  pmcid: PMC7337925
+  title: Nick-seq for single-nucleotide resolution genomic maps of DNA modifications and damage
+links: {}
+added: '2026-12-19'
+evidence: Here we present Nick-seq for quantitative, sensitive, and accurate mapping of DNA modifications at single-nucleotide
+  resolution across genomes.

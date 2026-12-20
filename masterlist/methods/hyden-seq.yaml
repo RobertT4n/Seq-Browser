@@ -1,0 +1,27 @@
+name: HydEn-seq
+full_name: hydrolytic end sequencing
+category: wet
+summary: Maps genome-wide 5' DNA ends at incorporated ribonucleotides via hydrolytic end sequencing to track DNA polymerase
+  strand usage, replication origins, and termination zones.
+readouts:
+- replication-dynamics
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- chemical-cleavage
+species:
+- microbe
+reference:
+  doi: 10.1038/nsmb.2957
+  year: 2015
+  journal: Nat Struct Mol Biol
+  first_author: Clausen AR
+  last_author: Kunkel TA
+  pmid: '25622295'
+  pmcid: PMC4351163
+  title: Tracking replication enzymology in vivo by genome-wide mapping of ribonucleotide incorporation
+links: {}
+added: '2026-12-19'
+evidence: Here we map genome-wide distribution of these ribonucleotides as markers of replication enzymology in budding yeast,
+  using a new 5' DNA end-mapping method, hydrolytic end sequencing (HydEn-seq).
