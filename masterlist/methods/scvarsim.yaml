@@ -1,0 +1,21 @@
+name: scVarSim
+category: dry
+summary: Data-driven simulator that generates scRNA-seq reads with single-cell ground truth at nucleotide resolution.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.15.774305
+  year: 2026
+  journal: bioRxiv
+  first_author: Wang W
+  last_author: Xiao X
+  title: scVarSim enables nucleotide-resolution simulation of single-cell transcriptomes
+links: {}
+added: '2026-12-21'
+evidence: Here we present scVarSim, a data-driven simulator that generates realistic scRNA-seq reads with single-cell ground
+  truth for germline variants, somatic mutations and RNA editing events. scVarSim models haplotypes, allele-specific expression,
+  transcript splicing, clonal phylogenies and cell-population-specific RNA editing while preserving empirical read coverage
+  and sequencing-error profiles.

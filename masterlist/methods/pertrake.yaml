@@ -1,0 +1,20 @@
+name: PertRake
+category: dry
+summary: Calibrated Poisson raking approach that decouples prediction through an explicit population target for single-cell
+  perturbation prediction.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.13.773759
+  year: 2026
+  journal: bioRxiv
+  first_author: Jiang X
+  last_author: Chen M
+  title: 'PertRake: Calibrated Poisson raking enables efficient single-cell perturbation prediction'
+links: {}
+added: '2026-12-21'
+evidence: 'Here we present PertRake, which decouples prediction through an explicit population target: a neural anchor predicts
+  treated gene proportions, while a variational autoencoder maps matched control cells onto smooth positive baselines.'

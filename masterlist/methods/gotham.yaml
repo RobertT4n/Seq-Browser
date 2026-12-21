@@ -1,0 +1,26 @@
+name: GoTHaM
+full_name: Genotyping of Targeted Hotspots and Messenger RNA
+category: wet
+summary: Single-cell method that couples targeted amplification of genomic hotspot loci with whole-transcriptome capture to
+  link somatic clone genotype to expression.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- amplicon-pcr
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.64898/2026.12.11.773354
+  year: 2026
+  journal: bioRxiv
+  first_author: Pelt J
+  last_author: Landau DA
+  title: Scalable genotype-phenotype mapping of somatic clones in hundreds of thousands of single cells
+links: {}
+added: '2026-12-21'
+evidence: Here, we present GoTHaM (Genotyping of Targeted Hotspots and Messenger RNA), which couples targeted amplification
+  of genomic loci with whole-transcriptome capture inside semipermeable capsules and barcodes both through iterative in-capsule
+  PCR-based combinatorial indexing.

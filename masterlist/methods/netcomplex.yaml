@@ -1,0 +1,21 @@
+name: NetComplex
+category: dry
+summary: Sample-specific protein-complex scoring framework that rank-normalizes expression within each sample.
+readouts:
+- rna
+- protein
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.15.773794
+  year: 2026
+  journal: bioRxiv
+  first_author: Chen Z
+  last_author: Frishman D
+  title: 'NetComplex: estimating protein complex expression across transcriptomic and proteomic data'
+links: {}
+added: '2026-12-21'
+evidence: 'Methods: We developed NetComplex, a sample-specific protein-complex scoring framework that rank-normalizes gene
+  expression within each sample, propagates the signal over a reference PPI network using random walk with restart, and summarizes
+  propagated scores across complex members.'

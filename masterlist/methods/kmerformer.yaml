@@ -1,0 +1,20 @@
+name: KmerFormer
+category: dry
+summary: Transformer trained from scratch for genus-level classification of short metagenomic reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.18.775114
+  year: 2026
+  journal: bioRxiv
+  first_author: Yang M
+  last_author: Liu JT
+  title: 'KmerFormer: k-mer Transformers for Short-Read Metagenomic Taxonomic Classification and Systematic Comparison with
+    Genomic Foundation Models'
+links: {}
+added: '2026-12-21'
+evidence: We introduce KmerFormer, a transformer trained from scratch for genus-level short-read classification that extends
+  MetaTransformer with up to 29 pre-norm layers, a two-layer classification head and reverse-complement augmentation.

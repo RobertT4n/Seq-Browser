@@ -1,0 +1,21 @@
+name: HEISN
+full_name: Hierarchical Extracellular-Intracellular Signaling Network
+category: dry
+summary: Hierarchical graph model that infers spatially varying intercellular and intracellular signaling.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.11.773346
+  year: 2026
+  journal: bioRxiv
+  first_author: Li Y
+  last_author: Wang H
+  title: Inferring spatially varying intercellular and intracellular signaling via hierarchical graph neural networks
+links: {}
+added: '2026-12-21'
+evidence: Here, we introduce HEISN (Hierarchical Extracellular-Intracellular Signaling Network), enabling jointly inferring
+  single-cell or spot-level cell-cell communication (CCC) and gene regulatory networks (GRNs) from spatial transcriptomics
+  data.

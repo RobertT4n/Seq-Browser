@@ -1,0 +1,20 @@
+name: empiROAR
+category: dry
+summary: Open-source toolkit for end-to-end genetic analyses at biobank scale.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.11.773385
+  year: 2026
+  journal: bioRxiv
+  first_author: Jakubosky D
+  last_author: Gottesman O
+  title: 'empiROAR: a next-generation toolkit for biobank-scale genetic studies'
+links: {}
+added: '2026-12-21'
+evidence: We introduce empiROAR, an open-source toolkit for end-to-end genetic analyses spanning genotype quality control,
+  whole-genome regression, association testing, meta-analysis and fine-mapping. empiROAR's unified architecture leverages
+  ROAR, a highly compressed format encoding genotypes as Roaring bitmaps, optimized for cloud streaming and sparse operations.

@@ -1,0 +1,23 @@
+name: NanoFlux
+category: dry
+summary: Ensemble model that classifies common brain tumors from nanopore-sequenced cell-free DNA methylation in cerebrospinal
+  fluid.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- nanopore
+reference:
+  doi: 10.64898/2026.12.14.26370349
+  year: 2026
+  journal: medRxiv
+  first_author: Freese J
+  last_author: Bockmayr M
+  title: Advancing methylation-based brain tumor classification through Nanopore sequencing data of cerebrospinal fluid-derived
+    cell-free DNA
+links: {}
+added: '2026-12-21'
+evidence: We developed NanoFlux, an ensemble model specifically designed to classify common brain tumors using Nanopore-sequenced
+  cfDNA isolated from CSF.

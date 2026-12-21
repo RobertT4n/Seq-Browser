@@ -1,0 +1,22 @@
+name: IRshape
+category: dry
+summary: Intron retention quantifier that models positional coverage decomposition from per-base coverage and splice junction
+  counts.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqag158
+  year: 2026
+  journal: NAR Genom Bioinform
+  first_author: Ritchie W
+  last_author: Ritchie W
+  pmid: '43195398'
+  pmcid: PMC13870709
+  title: Splicing-factor activity predicts context-dependent intron retention across human tissues
+links: {}
+added: '2026-12-21'
+evidence: We present IRshape, an IR quantifier that models the positional coverage decomposition on per-base coverage and
+  splice-junction counts alone, without the need for read-level access.

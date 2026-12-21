@@ -1,0 +1,21 @@
+name: egNexus
+category: dry
+summary: Model trained on perturbation data that predicts enhancer to gene links in human endoderm development.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.07.772082
+  year: 2026
+  journal: bioRxiv
+  first_author: Luo R
+  last_author: Huangfu D
+  title: A genome-scale cis -regulatory atlas of human endoderm development
+links: {}
+added: '2026-12-21'
+evidence: We developed egNexus, trained on these perturbation data, which predicted more than 20,000 cis-E2G links and outperformed
+  scE2G and AlphaGenome, particularly for distal interactions, highlighting the importance of context-matched training data,
+  particularly perturbation data.

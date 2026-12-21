@@ -1,0 +1,20 @@
+name: scAIR
+category: dry
+summary: Transformer-based, batch-invariant representation learning for single-cell atlas integration.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.17.773713
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu G
+  last_author: Liu JT
+  title: Single-Cell Atlas Integration through Batch-Invariant Representation Learning
+links: {}
+added: '2026-12-21'
+evidence: 'We developed scAIR, a multi-objective Transformer-based integration framework. scAIR supports two encoder architectures:
+  a lightweight simple Transformer and a pretrained scGPT encoder. scAIR outperformed the compared supervised methods in overall
+  integration score on three benchmark datasets.'

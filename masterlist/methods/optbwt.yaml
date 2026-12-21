@@ -1,0 +1,22 @@
+name: optBWT
+category: dry
+summary: Constructs a Burrows-Wheeler transform with the minimum number of runs for very large string collections.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag946
+  year: 2026
+  journal: Bioinformatics
+  first_author: Cenzato D
+  last_author: Rosone G
+  pmid: '43207336'
+  title: Computing the optimal BWT and r-index of very large string collections
+links: {}
+added: '2026-12-21'
+evidence: Results We present the first tool that constructs a Burrows-Wheeler Transform with guaranteed minimum number of
+  runs (optBWT), by combining i) an algorithm that builds the BWT from a string collection (either SAIS-based [Boucher et
+  al., SPIRE 2021] or BCR [Bauer et al., TCS 2013]); ii) the SAP-array data structure introduced by Cox et al. [Bioinformatics,
+  2012]; and iii) the algorithm by Bentley e

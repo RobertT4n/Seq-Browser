@@ -1,0 +1,21 @@
+name: AdaPro
+category: dry
+summary: Adaptive consensus learning framework that predicts protein levels from transcriptome-only single-cell data.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.281694.125
+  year: 2026
+  journal: Genome Res
+  first_author: Li B
+  last_author: Zhang XF
+  pmid: '43199257'
+  title: Extending proteomic accessibility to transcriptome-only single-cell data through adaptive consensus learning
+links: {}
+added: '2026-12-21'
+evidence: Here, we present AdaPro, an adaptive consensus learning framework that reformulates RNA-protein prediction as an
+  optimization problem rather than a static ensemble task.

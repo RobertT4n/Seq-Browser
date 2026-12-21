@@ -1,0 +1,25 @@
+name: SAP
+category: wet
+summary: SAP (spike adjustment procedure) adds a pre-immunoprecipitation experimental step to normalize genome-wide ChIP-seq
+  protein and histone occupancy measurements.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+reference:
+  doi: 10.1101/gr.168260.113
+  year: 2014
+  journal: Genome Res
+  first_author: Bonhoure N
+  last_author: CycliX Consortium
+  pmid: '24709819'
+  pmcid: PMC4079971
+  title: 'Quantifying ChIP-seq data: a spiking method providing an internal reference for sample-to-sample normalization'
+links: {}
+added: '2026-12-21'
+evidence: We describe a spike adjustment procedure (SAP) that, unlike commonly used normalization methods intervening at the
+  analysis stage, entails an experimental step prior to immunoprecipitation.

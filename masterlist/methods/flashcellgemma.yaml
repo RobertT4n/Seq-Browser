@@ -1,0 +1,21 @@
+name: FlashCellGemma
+category: dry
+summary: Training-free inference, decoding and uncertainty framework for autoregressive virtual-cell models.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.06.771728
+  year: 2026
+  journal: bioRxiv
+  first_author: Rocha-Gomes J
+  last_author: Rocha-Gomes J
+  title: 'FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models'
+links: {}
+added: '2026-12-21'
+evidence: We introduce FlashCellGemma, a training-free inference, decoding, and uncertainty framework evaluated across 200
+  training-disjoint conditions (72 calibration and 128 test conditions paired against full 10-rollout generation = 1,280 sequences),
+  separating 84 strictly unseen zero-shot active perturbations across Tahoe A549, Replogle K562/RPE1, and Norman CRISPRa from
+  12 in-corpus SciPlex 3 assay-ref
