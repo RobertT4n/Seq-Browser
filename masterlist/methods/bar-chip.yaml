@@ -1,0 +1,25 @@
+name: Bar-ChIP
+category: wet
+summary: ChIP-seq in which barcodes are ligated directly to chromatin fragments so many samples can be processed together.
+readouts:
+- histone-modification
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- adapter-ligation
+reference:
+  doi: 10.15252/msb.20145776
+  year: 2015
+  journal: Mol Syst Biol
+  first_author: Chabbert CD
+  last_author: Steinmetz LM
+  pmid: '25583149'
+  pmcid: PMC4332152
+  title: A high-throughput ChIP-Seq for large-scale chromatin studies
+links: {}
+added: '2026-12-21'
+evidence: We present a modified approach of chromatin immuno-precipitation followed by sequencing (ChIP-Seq), which relies
+  on the direct ligation of molecular barcodes to chromatin fragments, thereby permitting experimental scale-up.
