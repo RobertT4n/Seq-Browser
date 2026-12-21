@@ -1,0 +1,21 @@
+name: Replicon-seq
+category: wet
+summary: Maps the positions of individual replisomes by excising full-length replicons with controlled nuclease cleavage at
+  replication forks and sequencing them with nanopore long reads.
+readouts:
+- replication-dynamics
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- chemical-cleavage
+species:
+- microbe
+platform:
+- nanopore
+reference:
+  doi: 10.1016/j.molcel.2022.02.010
+links: {}
+added: '2026-12-20'
+evidence: We have developed a method called Replicon-seq that entails the excision of full-length replicons by controlled
+  nuclease cleavage at replication forks.

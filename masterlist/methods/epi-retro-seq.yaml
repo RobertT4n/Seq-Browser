@@ -1,0 +1,24 @@
+name: Epi-Retro-Seq
+category: wet
+summary: Links neuronal epigenomes to long-distance projections by retrograde labelling followed by single-nucleus DNA methylation
+  sequencing of the labelled neurons.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+species:
+- mouse
+variant_of:
+- snmc-seq2
+reference:
+  doi: 10.1038/s41586-021-03223-w
+  related_doi: 10.1038/s41586-023-06823-w
+links: {}
+added: '2026-12-20'
+evidence: Although recent advances in single-cell genomics have led to high-resolution molecular characterization of cell
+  type diversity in the brain1, neuronal cell types are often studied out of the context of their anatomical properties.
+partition_unknown: not stated in the abstract

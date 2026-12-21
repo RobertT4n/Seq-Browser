@@ -1,0 +1,24 @@
+name: snmC-seq3
+category: wet
+summary: Third version of single-nucleus methylcytosine sequencing, used to profile DNA methylomes of single nuclei across
+  the whole mouse brain.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+partition_unknown: not stated in the abstract
+species:
+- mouse
+variant_of:
+- snmc-seq2
+reference:
+  doi: 10.1038/s41586-023-06805-y
+links: {}
+added: '2026-12-20'
+evidence: Here we used single-nucleus methylome sequencing (snmC-seq3) and multi-omic sequencing (snm3C-seq)1 technologies
+  to generate 301,626 methylomes and 176,003 chromatin conformation-methylome joint profiles from 117 dissected regions throughout
+  the adult mouse brain.
