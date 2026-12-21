@@ -1,0 +1,24 @@
+name: BruUV-seq
+category: wet
+summary: BruUV-seq is a nascent RNA sequencing assay that uses UV-induced transcription-blocking DNA lesions prior to bromouridine
+  labeling to map transcription start sites and active enhancer RNAs.
+readouts:
+- nascent-rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+reference:
+  doi: 10.1038/srep17978
+  year: 2015
+  journal: Sci Rep
+  first_author: Magnuson B
+  last_author: Ljungman M
+  pmid: '26656874'
+  pmcid: PMC4675984
+  title: Identifying transcription start sites and active enhancer elements using BruUV-seq
+links: {}
+added: '2026-12-21'
+evidence: BruUV-seq utilizes UV light to introduce transcription-blocking DNA lesions randomly in the genome prior to bromouridine-labeling
+  and deep sequencing of nascent RNA.

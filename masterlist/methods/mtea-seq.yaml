@@ -1,0 +1,27 @@
+name: mTEA-seq
+category: wet
+summary: Sample-multiplexed single-cell multiomic protocol simultaneously profiling transcriptome, surface epitopes, and chromatin
+  accessibility.
+readouts:
+- rna
+- chromatin-accessibility
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.64898/2026.03.27.714744
+  year: 2026
+  journal: bioRxiv
+  first_author: Ding J
+  last_author: Cusanovich DA
+  title: Profiling Peripheral Blood with an Optimized, Multiplexed, Single-cell Multiome Approach Supports an Insulin-driven
+    Asthma Subtype
+links: {}
+added: '2026-12-21'
+evidence: To this end, we have adapted and optimized a previous multiomic protocol, “Transcriptome, Epitope, and ATAC sequencing”
+  (TEA-seq) through experimentation and simulation to incorporate sample multiplexing, thus resulting in our “multiplexed
+  TEA-seq” (mTEA-seq) protocol.

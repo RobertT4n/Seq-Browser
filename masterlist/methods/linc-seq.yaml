@@ -1,0 +1,25 @@
+name: LINC-seq
+category: wet
+summary: Single-cell clonal expansion platform inside semi-permeable capsules that functionally pairs co-encoded TCR and peptide-MHC
+  libraries via activation sorting and linked PCR.
+readouts:
+- immune-repertoire
+- receptor-ligand
+- functional-screen
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- amplicon-pcr
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.64898/2026.08.18.745550
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu LD
+  last_author: Garcia KC
+  title: Functional Pairing of TCR-peptide-MHC Interactomes by Single-cell Clonal Expansion
+links: {}
+added: '2026-12-21'
+evidence: This platform, LINC-seq, recovered known cognate pairs from pooled libraries at up to 95% accuracy and performed
+  simultaneous, library-on-library deep mutational scanning of both partners.
