@@ -1,0 +1,25 @@
+name: scLIS-seq
+category: wet
+summary: Plate-based single-cell long-read RNA sequencing workflow enabling sensitive gene expression profiling and full-length
+  transcript isoform detection.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.21203/rs.3.rs-6217988/v1
+  year: 2025
+  journal: Research Square
+  first_author: Deserranno K
+  last_author: Nieuwerburgh FV
+  title: Plate-based long-read single cell gene- and isoform transcriptome profiling using scLIS-seq
+links: {}
+added: '2026-12-21'
+evidence: Here, we propose single cell long-read isoform sequencing (scLIS-seq), and highlight its performance on Jurkat and
+  HEK293T cells in direct comparison to Smart-seq3xpress (SS3X). scLIS-seq demonstrates sensitive gene and transcript detection
+  with high correlation compared to SS3X and detects at least 10 isoforms of over 2600 genes, while 17.1–21.6% of the reads
+  supported novel isoforms.

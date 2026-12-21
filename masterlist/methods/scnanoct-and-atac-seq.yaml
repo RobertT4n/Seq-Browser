@@ -1,0 +1,27 @@
+name: scNanoCT&ATAC-seq
+category: wet
+summary: Nanopore-based single-cell CUT&Tag and ATAC assay jointly profiling genome mutations, multiple histone modifications,
+  and chromatin accessibility.
+readouts:
+- genome-sequence
+- histone-modification
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.21203/rs.3.rs-8125184/v1
+  year: 2026
+  journal: Research Square
+  first_author: Fan X
+  last_author: Zuo Z
+  title: Parallel profiling of genome mutations and multiple chromatin modalities in single cells by scNanoCT&ATAC-seq
+links: {}
+added: '2026-12-21'
+evidence: Here, we developed Nanopore sequencing based single-cell CUT&Tag and ATAC co-profiling (scNanoCT&ATAC-seq), which
+  allows for the simultaneous mapping of genome mutations, histone modifications and chromatin accessibility within the same
+  individual cells. scNanoCT&ATAC-seq achieves comparable sensitivity and fragment yield per cell as previous single-modal
+  methods.

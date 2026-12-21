@@ -1,0 +1,23 @@
+name: CPTv2-seq
+category: wet
+summary: Single-tube on-bead barcoded Tn5 tagmentation partitions long DNA molecules into linked-read libraries for haplotype-resolved
+  whole-genome sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: Gemini-drafted pack, name and quote re-checked against the abstract, tags and origin status need a check
+reference:
+  doi: 10.1038/nbt.3897
+  year: 2017
+  journal: Nat Biotechnol
+  first_author: Zhang F
+  last_author: Steemers FJ
+  pmid: '28650462'
+  title: Haplotype phasing of whole human genomes using bead-based barcode partitioning in a single tube
+links: {}
+added: '2026-12-21'
+evidence: The key to the method that we call "contiguity preserving transposition" sequencing on beads (CPTv2-seq) is transposon-mediated
+  transfer of homogenous populations of barcodes from beads to individual long DNA molecules that get fragmented at the same
+  time (tagmentation).

@@ -1,0 +1,25 @@
+name: reChIP-seq
+category: wet
+summary: Sequential chromatin immunoprecipitation and sequencing method with normR analysis to map co-localizing histone modifications
+  and DNA-associated proteins.
+readouts:
+- histone-modification
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+reference:
+  doi: 10.1038/ncomms12514
+  year: 2016
+  journal: Nat Commun
+  first_author: Kinkley S
+  last_author: Chung HR
+  pmid: '27530917'
+  pmcid: PMC4992058
+  title: reChIP-seq reveals widespread bivalency of H3K4me3 and H3K27me3 in CD4(+) memory T cells
+links: {}
+added: '2026-12-21'
+evidence: Here we describe a novel reChIP-seq approach and tailored bioinformatic analysis tool, normR that allows for the
+  sequential enrichment and detection of co-localizing DNA-associated proteins in an unbiased and genome-wide manner.

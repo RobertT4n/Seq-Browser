@@ -1,0 +1,25 @@
+name: SLR-RNA-seq
+category: wet
+summary: Reconstructs full-length RNA isoforms and phased splicing by amplifying, fragmenting, and short-read sequencing small
+  pools of full-length cDNAs.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+reference:
+  doi: 10.1038/nbt.3242
+  year: 2015
+  journal: Nat Biotechnol
+  first_author: Tilgner H
+  last_author: Snyder MP
+  pmid: '25985263'
+  pmcid: PMC4832928
+  title: Comprehensive transcriptome analysis using synthetic long-read sequencing reveals molecular co-association of distant
+    splicing events
+links: {}
+added: '2026-12-21'
+evidence: Here we introduce an RNA sequencing method, synthetic long-read RNA sequencing (SLR-RNA-seq), in which small pools
+  (≤1,000 molecules/pool, ≤1 molecule/gene for most genes) of full-length cDNAs are amplified, fragmented and short-read-sequenced.

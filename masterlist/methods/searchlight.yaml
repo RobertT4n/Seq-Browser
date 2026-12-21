@@ -1,0 +1,28 @@
+name: SEARCHLIGHT
+category: wet
+summary: Modular 10x 5' single-cell workflow using virus-specific cDNA priming, hybrid capture, and long-read sequencing to
+  link viral genomes and host RNA.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- reverse-transcription
+- long-read-sequencing
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1002/cpz1.70513
+  year: 2026
+  journal: Curr Protoc
+  first_author: Dábilla N
+  last_author: Dolan PT
+  pmid: '43012098'
+  pmcid: PMC13752799
+  title: 'SEARCHLIGHT: A Modular Workflow for High-Resolution Viral Single-cell Genomics'
+links: {}
+added: '2026-12-21'
+evidence: We developed SEARCHLIGHT (scRNA-seq-enabled acquisition of mRNA and consensus haplotypes linking individual genotypes
+  and host transcriptomes), a modular workflow that improves recovery of viral cDNA from standard 10× Genomics 5' single-cell
+  libraries, preserving barcodes for cell-level genome reconstruction.
