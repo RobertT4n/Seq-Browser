@@ -1,5 +1,5 @@
 name: scSPLAT
-full_name: "Single-cell splinted ligation adapter tagging"
+full_name: Single-cell splinted ligation adapter tagging
 category: wet
 summary: Plate-based, pooled single-cell whole-genome bisulfite library preparation using splinted ligation adapter tagging.
 readouts:
@@ -11,6 +11,7 @@ scope: genome-wide
 chemistry:
 - bisulfite-or-enzymatic-conversion
 - plate-based
+- adapter-ligation
 builds_on:
 - wgbs
 - scbs-seq

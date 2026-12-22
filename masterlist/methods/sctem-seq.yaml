@@ -1,5 +1,5 @@
 name: scTEM-seq
-full_name: "Single-cell transposable element methylation sequencing"
+full_name: Single-cell transposable element methylation sequencing
 category: wet
 summary: Single-cell amplicon bisulfite sequencing of SINE Alu elements to estimate global methylation, paired with the transcriptome
   of the same cell.
@@ -15,6 +15,7 @@ chemistry:
 - reverse-transcription
 - plate-based
 - facs-sorting
+- amplicon-pcr
 builds_on:
 - scbs-seq
 - single-cell-rna-seq

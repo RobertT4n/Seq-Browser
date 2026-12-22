@@ -9,7 +9,6 @@ resolution:
 - bulk
 - single-cell
 scope: genome-wide
-chemistry_unknown: chemistry not in vocabulary (enzymatic deamination), homonym of existing TAS-seq (scRNA-seq amplification)
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1016/j.crmeth.2025.101087
@@ -24,3 +23,5 @@ links: {}
 added: '2026-12-18'
 evidence: To study these dynamics, we developed TAS sequencing (TAS-seq), which expresses the deaminase TadA-8e in specific
   subcellular compartments to modify single-stranded adenosines, particularly within hairpin loops.
+chemistry:
+- bisulfite-or-enzymatic-conversion
