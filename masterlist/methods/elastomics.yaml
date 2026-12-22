@@ -7,9 +7,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
-  and need a check
-partition_unknown: not stated in the abstract
 reference:
   doi: 10.1038/s41467-024-48088-5
   year: 2024
@@ -24,3 +21,5 @@ added: '2026-12-20'
 evidence: Here, we describe an electroporation-based lipid-bilayer assay for cell surface tension and transcriptomics (ELASTomics),
   a method in which oligonucleotide-labelled macromolecules are imported into cells via nanopore electroporation to assess
   the mechanical state of the cell surface and are enumerated by sequencing.
+chemistry:
+- droplet-microfluidics

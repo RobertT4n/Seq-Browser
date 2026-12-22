@@ -9,9 +9,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
-  and need a check
-partition_unknown: not stated in the abstract
 reference:
   doi: 10.1038/s41592-024-02360-0
   year: 2024
@@ -24,3 +21,5 @@ reference:
 links: {}
 added: '2026-12-20'
 evidence: Here we present EpiChem for in situ single-cell joint mapping of small molecules and multimodal epigenomic landscape.
+chemistry:
+- combinatorial-indexing
