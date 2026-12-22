@@ -1,10 +1,6 @@
 # Seq-Browser masterlist
 
-<<<<<<< HEAD
-Sequencing-based assays, one row per method. Updated 2026-12-22. 3754 wet-lab methods, 10598 computational (under construction).
-=======
 Sequencing-based assays, one row per method. Updated 2026-12-22. 3772 wet-lab methods, 10598 computational (under construction).
->>>>>>> 706f4ee7 (Add 18 methods incl. five disambiguated homonyms, add chemistry tags to 43 entries)
 
 **For LLMs / tools:** this file is the complete database. Columns use a fixed vocabulary (see `taxonomy.yaml`). `Variant of` gives the parent method's id (lowercase-hyphenated name). Machine-readable copies: `docs/methods.json`, `docs/methods.csv`. Raw URL: https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md
 
