@@ -7,8 +7,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
-  and need a check
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1038/s41596-024-01126-4
@@ -23,3 +21,5 @@ added: '2026-12-20'
 evidence: Previously, we developed BEHAV3D, a three-dimensional live imaging platform of patient-derived tumor organoid (PDO)
   and engineered T cell cocultures, that analyzes T cells' dynamics to gain crucial insights into their behavior during tumor
   targeting.
+chemistry:
+- facs-sorting
