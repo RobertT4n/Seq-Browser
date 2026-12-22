@@ -1,0 +1,25 @@
+name: nanoNET-seq
+category: wet
+summary: nanoNET-seq combines NET-seq with long-read sequencing to enable stringent bioinformatic removal of reads mapping
+  uniquely to mature rRNA.
+readouts:
+- nascent-rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+reference:
+  doi: 10.1016/j.jbc.2026.113804
+  year: 2026
+  journal: J Biol Chem
+  first_author: Mendes Felgueira CA
+  last_author: Schneider DA
+  pmid: '43098363'
+  title: NanoNET-seq reveals a pausing hallmark of elongation defective RNA polymerase I
+links: {}
+added: '2026-12-22'
+evidence: Here, we overcome this limitation by combining NET-seq with long-read sequencing, developing nanoNET-seq, which
+  enables stringent bioinformatic removal of reads mapping uniquely to mature rRNA.
+builds_on:
+- net-seq

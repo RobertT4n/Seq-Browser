@@ -1,0 +1,30 @@
+name: ATAC-STARR-seq
+category: wet
+summary: Combines ATAC-seq accessible-chromatin capture with STARR-seq reporter assays to measure activator and silencer activity
+  of accessible regions genome-wide.
+readouts:
+- functional-screen
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: Gemini-drafted pack, name and quote re-checked against the abstract or full text, tags and origin status
+  need a check
+reference:
+  doi: 10.1101/gr.276766.122
+  year: 2022
+  journal: Genome Res
+  first_author: Hansen TJ
+  last_author: Hodges E
+  pmid: '35858748'
+  pmcid: PMC9435738
+  title: ATAC-STARR-seq reveals transcription factor-bound activators and silencers within chromatin-accessible regions of
+    the human genome
+links: {}
+added: '2026-12-22'
+evidence: Most gene regulatory activity occurs within accessible chromatin, and recently described methods have combined assays
+  that capture these regions-such as assay for transposase-accessible chromatin using sequencing (ATAC-seq)-with self-transcribing
+  active regulatory region sequencing (STARR-seq) to selectively assay the regulatory potential of accessible DNA (ATAC-STARR-seq).
+builds_on:
+- starr-seq
+- atac-seq
