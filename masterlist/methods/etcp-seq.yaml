@@ -1,0 +1,27 @@
+name: eTCP-seq
+full_name: enhanced translation complex profile sequencing
+category: wet
+summary: Enhanced translation complex profile sequencing (eTCP-seq) uses rapid in vivo crosslinking to identify co-localized
+  ribosomal complexes on mRNA.
+readouts:
+- translation
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: Gemini-drafted pack, name and quote re-checked against the abstract or full text, tags and origin status
+  need a check
+reference:
+  doi: 10.1093/nar/gkae365
+  year: 2024
+  journal: Nucleic Acids Res
+  first_author: Horvath A
+  last_author: Shirokikh NE
+  pmid: '38721779'
+  pmcid: PMC11260467
+  title: Comprehensive translational profiling and STE AI uncover rapid control of protein biosynthesis during cell stress
+links: {}
+added: '2026-12-22'
+evidence: Here, we computationally model new types of co-localized ribosomal complexes on mRNA and identify them using enhanced
+  translation complex profile sequencing (eTCP-seq) based on rapid in vivo crosslinking.
+builds_on:
+- tcp-seq

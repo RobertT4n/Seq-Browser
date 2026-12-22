@@ -10,8 +10,6 @@ resolution:
 scope: genome-wide
 perturbation:
 - transposon-insertion
-chemistry_unknown: transposon/exonuclease deletion-library construction and barcoding not covered by a taxonomy chemistry
-  tag
 reference:
   doi: 10.1128/mbio.01724-20
   year: 2021
@@ -25,3 +23,5 @@ links: {}
 added: '2026-11-14'
 evidence: Here, we introduce a method to comprehensively map viral cis and trans elements at single-nucleotide resolution
   by high-throughput random deletion.
+chemistry:
+- reverse-transcription

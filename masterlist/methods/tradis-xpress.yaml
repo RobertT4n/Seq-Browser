@@ -7,8 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
-  and need a check
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1101/gr.254391.119
@@ -23,3 +21,5 @@ links: {}
 added: '2026-12-20'
 evidence: To overcome this limitation, we developed a new version of "TraDIS" (transposon directed insertion-site sequencing)
   that we term "TraDIS-Xpress" that combines an inducible promoter into the transposon cassette.
+chemistry:
+- tn5

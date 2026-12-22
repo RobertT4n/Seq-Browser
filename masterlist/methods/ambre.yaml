@@ -1,0 +1,26 @@
+name: AmBre
+full_name: Amplification of Breakpoints
+category: wet
+summary: Targets SV breakpoints in heterogeneous tumor and germline DNA using PCR amplification followed by Pacific Biosciences
+  RS sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+reference:
+  doi: 10.1101/gr.161497.113
+  year: 2014
+  journal: Genome Res
+  first_author: Patel A
+  last_author: Bafna V
+  pmid: '24307551'
+  pmcid: PMC3912422
+  title: Amplification and thrifty single-molecule sequencing of recurrent somatic structural variations
+links: {}
+added: '2026-12-22'
+evidence: We propose AmBre (Amplification of Breakpoints), a method to target SV breakpoints occurring in samples composed
+  of heterogeneous tumor and germline DNA.

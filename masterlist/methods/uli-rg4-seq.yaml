@@ -10,7 +10,9 @@ scope: genome-wide
 species: []
 validated_system:
 - primary-cells
-chemistry: []
+chemistry:
+- tn5
+- mnase
 input_sample:
 - low-input
 reference:
@@ -24,4 +26,3 @@ reference:
   title: Ultra-low-input rG4-seq reveals the RNA G-quadruplex regulome in gene expression and genome integrity
 added: '2026-11-15'
 evidence: ULI-rG4-seq detects RNA G-quadruplexes at approximately 140 bp resolution in samples as small as 100 oocytes.
-chemistry_unknown: chemistry tags not assigned from the abstract (Codex draft); needs review
