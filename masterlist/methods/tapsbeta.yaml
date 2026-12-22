@@ -1,0 +1,30 @@
+name: TAPSbeta
+category: wet
+summary: TAPS variant for subtraction-free whole-genome sequencing of 5-methylcytosine (5mC) at base resolution.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: Gemini-drafted pack, name and quote re-checked against the abstract or full text, tags and origin status
+  need a check
+variant_of:
+- taps
+reference:
+  doi: 10.1038/s41467-021-20920-2
+  year: 2021
+  journal: Nat Commun
+  first_author: Liu Y
+  last_author: Song CX
+  pmid: '33504799'
+  pmcid: PMC7840749
+  title: Subtraction-free and bisulfite-free specific sequencing of 5-methylcytosine and its oxidized derivatives at base
+    resolution
+links: {}
+added: '2026-12-21'
+evidence: Here we demonstrate that two sister methods, TAPSβ and chemical-assisted pyridine borane sequencing (CAPS), can
+  be effectively used for subtraction-free and specific whole-genome sequencing of 5mC and 5hmC, respectively.
+shared_doi: Same paper introduces both TAPSbeta and CAPS
+aliases:
+- TAPSβ

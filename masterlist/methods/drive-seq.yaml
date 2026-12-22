@@ -1,0 +1,27 @@
+name: DRIVE-seq
+full_name: DNA:RNA in vitro enrichment sequencing
+category: wet
+summary: DNA:RNA in vitro enrichment uses a catalytically dead RNase H1 pulldown followed by sequencing to map R-loops.
+readouts:
+- r-loop
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: Gemini-drafted pack, name and quote re-checked against the abstract or full text, tags and origin status
+  need a check
+aliases:
+- DRIVE
+reference:
+  doi: 10.1016/j.molcel.2012.01.017
+  year: 2012
+  journal: Mol Cell
+  first_author: Ginno PA
+  last_author: Chédin F
+  pmid: '22387027'
+  pmcid: PMC3319272
+  title: R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters
+links: {}
+shared_doi: Same paper introduces both DRIP-seq and DRIVE-seq
+added: '2026-12-21'
+evidence: The second method, which we termed DRIVE (DNA:RNA in vitro Enrichment), makes use of a catalytically-deficient,
+  but binding-competent, human RNASEH1 mutant protein in affinity pulldown assays (full text, PMC3319272).

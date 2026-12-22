@@ -1,0 +1,26 @@
+name: PBOX-sRNA-seq
+category: wet
+summary: PBOX-sRNA-seq combines sequential PBA-PAGE and NaIO4 oxidation before sRNA library construction and sequencing to
+  capture 3' 2'-O-methylated small RNAs.
+readouts:
+- rna
+- rna-modification
+- rna-2ome
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: Gemini-drafted pack, name and quote re-checked against the abstract or full text, tags and origin status
+  need a check
+reference:
+  doi: 10.1093/nar/gkae537
+  year: 2024
+  journal: Nucleic Acids Res
+  first_author: Chen S
+  last_author: Ren G
+  pmid: '38908023'
+  pmcid: PMC11317152
+  title: PBOX-sRNA-seq uncovers novel features of miRNA modification and identifies selected 5'-tRNA fragments bearing 2'-O-modification
+links: {}
+added: '2026-12-21'
+evidence: Given that all types of plant canonical small RNAs possess the 3' end 2'-O-methylation modification, a new small
+  RNA sequencing (sRNA-seq) method, designated as PBOX-sRNA-seq, has been developed specifically to capture this modification.

@@ -13,16 +13,20 @@ chemistry:
 species:
 - plant
 reference:
-  doi: 10.1016/j.ab.2022.115001
-  year: 2023
-  journal: Anal Biochem
-  first_author: Magbanua ZV
-  last_author: Peterson DG
-  pmid: '36481242'
-  title: Innovations in double digest restriction-site associated DNA sequencing (ddRAD-Seq) method for more efficient SNP
-    identification
+  doi: 10.1371/journal.pone.0037135
+  year: 2012
+  journal: PLoS One
+  first_author: Peterson BK
+  last_author: Hoekstra HE
+  pmid: '22675423'
+  pmcid: PMC3365034
+  title: 'Double digest RADseq: an inexpensive method for de novo SNP discovery and genotyping in model and non-model species'
+  related_doi: 10.1016/j.ab.2022.115001
   preprint_doi: 10.1101/2022.09.06.506835
 links: {}
+notes: The earlier citation was the 2023 Anal Biochem paper on ddRAD improvements kept as related_doi; preprint_doi is that 2023 paper's bioRxiv preprint, kept so the ledger links it.
 added: '2026-11-21'
 evidence: The protocol identifies SNPs from optimally sized restriction fragments and was compared with whole-genome resequencing
   in two Gossypium species.
+aliases:
+- ddRADseq
