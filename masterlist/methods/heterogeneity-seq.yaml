@@ -1,0 +1,23 @@
+name: Heterogeneity-seq
+category: wet
+summary: Combines scRNA-seq, metabolic RNA labeling and double machine learning to link a cell's initial state to its response
+  to a stimulus.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry_unknown: Recovered-list candidate, name and quote re-checked against the abstract, tags and origin status need a
+  check
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1101/2024.10.28.620481
+  year: 2024
+  journal: bioRxiv
+  first_author: Berg K
+  last_author: Erhard F
+  title: Identifying Modulators of Cellular Responses by Heterogeneity-sequencing
+links: {}
+added: '2026-12-23'
+evidence: We developed Heterogeneity-seq, which combines single-cell RNA-seq with metabolic RNA labeling (scSLAM-seq) and
+  double machine learning to overcome this limitation.

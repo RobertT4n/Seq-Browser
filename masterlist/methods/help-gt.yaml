@@ -1,0 +1,27 @@
+name: HELP-GT
+full_name: HpaII tiny fragment enrichment by ligation-mediated PCR with beta-glucosyltransferase
+category: wet
+summary: Beta-glucosyltransferase glycosylation of 5-hmC protects CCGG sites from MspI digestion, so paired HELP assays map
+  genome-wide hydroxymethylation.
+readouts:
+- dna-5hmc
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- restriction-digest
+reference:
+  doi: 10.1093/nar/gkt601
+  year: 2013
+  journal: Nucleic Acids Res
+  first_author: Bhattacharyya S
+  last_author: Verma A
+  pmid: '23861445'
+  pmcid: PMC3763560
+  title: Genome-wide hydroxymethylation tested using the HELP-GT assay shows redistribution in cancer
+links: {}
+added: '2026-12-23'
+evidence: The resulting HpaII tiny fragment Enrichment by Ligation-mediated PCR with β-GT (HELP-GT) assay identified 5-hmC
+  loci that were validated at global level by liquid chromatography-mass spectrometry (LC-MS) and the locus-specific level
+  by quantitative reverse transcriptase polymerase chain reaction of 5-hmC pull-down DNA.
