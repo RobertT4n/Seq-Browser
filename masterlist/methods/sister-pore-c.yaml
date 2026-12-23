@@ -1,0 +1,30 @@
+name: sister-pore-C
+full_name: sister-chromatid Pore-C
+category: wet
+summary: High-resolution method mapping intra- and intermolecular interactions in replicated chromosomes, resolving sister
+  chromatid linkages with long-read Pore-C.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- proximity-ligation
+- long-read-sequencing
+reference:
+  doi: 10.1126/science.adw0566
+  year: 2025
+  journal: Science
+  first_author: Teloni F
+  last_author: Gerlich DW
+  pmid: '41343653'
+  title: Cohesin guides homology search during DNA repair using loops and sister chromatid linkages
+links: {}
+added: '2026-12-22'
+evidence: Here, we introduce sister-pore-C, a high-resolution method to map intra- and intermolecular interactions in replicated
+  chromosomes.
+builds_on:
+- pore-c
+aliases:
+- SisterPore-C

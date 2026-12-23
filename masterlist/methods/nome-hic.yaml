@@ -1,27 +1,37 @@
 name: NOMe-HiC
-full_name: single-cell m6A sequencing
+full_name: nucleosome occupancy and methylome Hi-C
 category: wet
-summary: Simultaneously profiles the m6A methylome and transcriptome in single oocytes and embryonic blastomeres.
+summary: Simultaneously captures genetic variants, DNA methylation, chromatin accessibility (GpC methyltransferase footprints)
+  and chromosome conformation from the same DNA molecule, together with the transcriptome, in a single assay.
 readouts:
-- rna-modification
-- rna
+- 3d-genome
+- chromatin-accessibility
+- dna-methylation
+- genome-sequence
 resolution:
-- single-cell
+- bulk
+- single-molecule
 scope: genome-wide
 chemistry:
-- reverse-transcription
-partition_unknown: not stated in the abstract
-validated_system:
-- primary-cells
+- proximity-ligation
+- bisulfite-or-enzymatic-conversion
 reference:
-  doi: 10.1101/2022.03.29.486102
-  year: 2022
-  journal: bioRxiv
-  first_author: Fu
-  last_author: Y
-  title: 'GTAGMe-seq: joint profiling of genetic variants, DNA methylation, GpC methyltransferase footprints, and 3D genome
-    in the same DNA molecules'
+  doi: 10.1186/s13059-023-02889-x
+  year: 2023
+  journal: Genome Biol
+  first_author: Fu H
+  last_author: Liu Y
+  title: 'NOMe-HiC: joint profiling of genetic variant, DNA methylation, chromatin accessibility, and 3D genome in the same
+    DNA molecule.'
+  preprint_doi: 10.1101/2022.03.29.486102
+  pmid: '36927507'
+  pmcid: PMC10018866
 links: {}
 added: '2026-11-21'
-evidence: scm6A-seq simultaneously profiles the m6A methylome and transcriptome in single oocytes and cleavage-stage blastomeres.
-rejected: Entry name and summary do not match the paper abstract (m6A single-cell vs NOMe-HiC); needs manual review (audit 2026-11-23)
+evidence: We describe a method, NOMe-HiC, which simultaneously captures single-nucleotide polymorphisms, DNA methylation,
+  chromatin accessibility (GpC methyltransferase footprints), and chromosome conformation changes from the same DNA molecule,
+  together with the transcriptome, in a single assay.
+aliases:
+- GTAGMe-seq
+builds_on:
+- hi-c
