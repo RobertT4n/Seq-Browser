@@ -1,0 +1,27 @@
+name: ssDNA-seq (TGIRT)
+full_name: TGIRT single-stranded DNA sequencing
+category: wet
+summary: Constructs single-stranded DNA sequencing libraries directly from fragmented plasma cfDNA using thermostable group
+  II intron reverse transcriptase (TGIRT) template switching.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- adapter-ligation
+reference:
+  doi: 10.1038/s41598-017-09064-w
+  year: 2017
+  journal: Sci Rep
+  first_author: Wu DC
+  last_author: Lambowitz AM
+  pmid: '28827600'
+  pmcid: PMC5566474
+  title: Facile single-stranded DNA sequencing of human plasma DNA via thermostable group II intron reverse transcriptase
+    template switching
+links: {}
+added: '2026-12-23'
+evidence: Here, we developed a facile ssDNA-seq method, which exploits a novel template-switching activity of thermostable
+  group II intron reverse transcriptases (TGIRTs) for DNA-seq library construction.
