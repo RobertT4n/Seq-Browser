@@ -1,0 +1,28 @@
+name: m1A-seq
+full_name: N1-methyladenosine sequencing
+category: wet
+summary: Antibody-based MeRIP-seq adaptation for transcriptome-wide localization of m1A sites in mRNA, coupled to a Dimroth-rearrangement
+  chemical method for higher resolution.
+readouts:
+- rna-m1a
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+builds_on:
+- merip-seq
+reference:
+  doi: 10.1038/nature16998
+  year: 2016
+  journal: Nature
+  first_author: Dominissini D
+  last_author: He C
+  pmid: '26863196'
+  pmcid: PMC4842015
+  title: The dynamic N(1)-methyladenosine methylome in eukaryotic messenger RNA
+links: {}
+added: '2026-12-23'
+evidence: We adapted an antibody-based approach, methylated RNA immunoprecipitation sequencing (MeRIP-seq), termed here m
+  1 A-seq, for transcriptome-wide localization of m 1 A sites and coupled it to an orthogonal chemical method based on Dimroth
+  rearrangement to obtain high-resolution m 1 A maps.

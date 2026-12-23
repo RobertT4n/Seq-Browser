@@ -1,6 +1,6 @@
 # Seq-Browser masterlist
 
-Sequencing-based assays, one row per method. Updated 2026-12-23. 3829 wet-lab methods, 10598 computational (under construction).
+Sequencing-based assays, one row per method. Updated 2026-12-23. 3830 wet-lab methods, 10598 computational (under construction).
 
 **For LLMs / tools:** this file is the complete database. Columns use a fixed vocabulary (see `taxonomy.yaml`). `Variant of` gives the parent method's id (lowercase-hyphenated name). Machine-readable copies: `docs/methods.json`, `docs/methods.csv`. Raw URL: https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md
 
@@ -1680,6 +1680,7 @@ Sequencing-based assays, one row per method. Updated 2026-12-23. 3829 wet-lab me
 | **M-15** `SBW1859` |  | microbial-composition; genome-sequence | bulk |  | genome-wide |  (unknown) |  | Sajib MSI 2024, medRxiv, [doi:10.1101/2024.10.09.24315014](https://doi.org/10.1101/2024.10.09.24315014) |  | A rapid host DNA depletion workflow prepares bloodstream infection samples for metagenomic sequencing and pathogen detection. |
 | **M-CREATE** (Multiplexed-CREATE) `SBW2210` |  | functional-screen | bulk |  | targeted |  (unknown) |  | Ravindra Kumar S 2020, Nature Methods, [doi:10.1038/s41592-020-0799-7](https://doi.org/10.1038/s41592-020-0799-7) | 211 | Multiplexed positive and negative selection with sequencing identifies AAV capsid variants targeting distinct cell types. |
 | **m1A-ID-seq** `SBW2500` |  | rna-modification; rna-m1a | bulk |  | genome-wide | antibody-pull-down; reverse-transcription |  | Li X 2016, Nature Chemical Biology, [doi:10.1038/nchembio.2040](https://doi.org/10.1038/nchembio.2040) | 661 | m1A-ID-seq profiles m1A across transcripts using immunoprecipitation and reverse-transcription stalling. |
+| **m1A-seq** (N1-methyladenosine sequencing) `SBW3845` |  | rna-m1a | bulk |  | genome-wide | antibody-pull-down | builds on merip-seq | Dominissini D 2016, Nature, [doi:10.1038/nature16998](https://doi.org/10.1038/nature16998) |  | Antibody-based MeRIP-seq adaptation for transcriptome-wide localization of m1A sites in mRNA, coupled to a Dimroth-rearrangement chemical method for higher resolution. |
 | **M2C-seq** `SBW0510` |  | chromatin-accessibility; rna | single-cell |  | genome-wide | tn5; reverse-transcription; plate-based; facs-sorting | builds on malbac-dt | Wu H 2022, Proc Natl Acad Sci U S A, [doi:10.1073/pnas.2206450119](https://doi.org/10.1073/pnas.2206450119) | 16 | Coassay that pairs METATAC scATAC-seq with MALBAC-DT transcriptomics in the same single cells. |
 | **M3-seq** (Massively-parallel multiplexed microbial sequencing) `SBW0601` |  | rna | single-cell |  | genome-wide | combinatorial-indexing; plate-based; reverse-transcription | builds on sci-rna-seq | Wang B 2023, Nat Microbiol, [doi:10.1038/s41564-023-01462-3](https://doi.org/10.1038/s41564-023-01462-3) | 102 | Single-cell RNA-seq for bacteria that combines in situ reverse transcription with combinatorial plate indexing and post hoc rRNA depletion. |
 | **m3C-IP-seq** (m3C immunoprecipitation and sequencing) `SBW2693` |  | rna-modification; rna-m3c | bulk |  | genome-wide | antibody-pull-down; reverse-transcription |  | Gao Y 2025, Nucleic Acids Res, [doi:10.1093/nar/gkaf153](https://doi.org/10.1093/nar/gkaf153) | 6 | Antibody enrichment of m3C-containing RNA to map N3-methylcytidine in tRNAs, mRNAs and lncRNAs at single-nucleotide resolution. |
@@ -4146,6 +4147,7 @@ Sequencing-based assays, one row per method. Updated 2026-12-23. 3829 wet-lab me
 - split-seq -> lr-split-seq (variant)
 - taps -> lrtaps (variant)
 - mpra -> ls-mpra (variant)
+- merip-seq -> m1a-seq (builds on)
 - malbac-dt -> m2c-seq (builds on)
 - sci-rna-seq -> m3-seq (builds on)
 - dbit-seq -> m6a-artr-dbit (builds on)
