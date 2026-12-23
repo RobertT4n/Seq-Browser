@@ -1,0 +1,28 @@
+name: CtoT-SMF
+full_name: C-to-U/T strand-specific single-molecule footprinting
+category: wet
+summary: Uses sequence-context-independent, methylation-insensitive dsDNA deaminases (CseDa01/LbDa02) to convert accessible
+  cytosines to uracils for strand-specific single-molecule TF footprinting.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1101/gr.282639.126
+  year: 2026
+  journal: Genome Res
+  first_author: Marinov GK
+  last_author: Greenleaf W
+  pmid: '43223669'
+  title: The human transcription factor occupancy landscape viewed using high-resolution in situ base-conversion strand-specific
+    single-molecule chromatin accessibility mapping
+links: {}
+added: '2026-12-23'
+evidence: We present a deaminase-based high-resolution strand-specific single molecule footprinting approach that uses highly
+  active sequence context-independent endogenous methylation-insensitive double-strand DNA (dsDNA) deaminases (such as CseDa01
+  and LbDa02, as C→U/T-ssSMF, or CtoT-SMF), which convert accessible cytosines into uracils (which are converted to thymine
+  after PCR amplification).

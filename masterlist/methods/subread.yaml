@@ -1,0 +1,23 @@
+name: Subread
+full_name: Subread aligner
+category: dry
+summary: 'Subread: sequence alignment tool.'
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkt214
+  year: 2013
+  journal: Nucleic Acids Res
+  first_author: Liao Y
+  last_author: Shi W
+  pmid: '23558742'
+  pmcid: PMC3664803
+  title: 'The Subread aligner: fast, accurate and scalable read mapping by seed-and-vote'
+links: {}
+added: '2026-12-23'
+evidence: It is sensitive because no individual subread is required to map exactly, nor are individual subreads constrained
+  to map close by other subreads.

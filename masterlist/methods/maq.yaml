@@ -1,0 +1,22 @@
+name: MAQ
+full_name: Mapping and assembly with qualities
+category: dry
+summary: 'MAQ: sequence alignment tool.'
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.078212.108
+  year: 2008
+  journal: Genome Res
+  first_author: Li H
+  last_author: Durbin R
+  pmid: '18714091'
+  pmcid: PMC2577856
+  title: Mapping short DNA sequencing reads and calling variants using mapping quality scores
+links: {}
+added: '2026-12-23'
+evidence: We describe the software MAQ that can build assemblies by mapping shotgun short reads to a reference genome, using
+  quality scores to derive genotype calls of the consensus sequence of a diploid genome, e.g., from a human sample.

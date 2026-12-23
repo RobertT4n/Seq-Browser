@@ -1,0 +1,22 @@
+name: SAMtools
+full_name: Sequence Alignment/Map tools
+category: dry
+summary: 'SAMtools: sequence alignment tool.'
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btp352
+  year: 2009
+  journal: Bioinformatics
+  first_author: Li H
+  last_author: 1000 Genome Project Data Processing Subgroup
+  pmid: '19505943'
+  pmcid: PMC2723002
+  title: The Sequence Alignment/Map format and SAMtools
+links: {}
+added: '2026-12-23'
+evidence: SAMtools implements various utilities for post-processing alignments in the SAM format, such as indexing, variant
+  caller and alignment viewer, and thus provides universal tools for processing read alignments.

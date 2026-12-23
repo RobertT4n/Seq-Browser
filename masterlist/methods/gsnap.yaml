@@ -1,0 +1,23 @@
+name: GSNAP
+full_name: Genomic short-read nucleotide alignment program
+category: dry
+summary: 'GSNAP: sequence alignment tool.'
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btq057
+  year: 2010
+  journal: Bioinformatics
+  first_author: Wu TD
+  last_author: Nacu S
+  pmid: '20147302'
+  pmcid: PMC2844994
+  title: Fast and SNP-tolerant detection of complex variants and splicing in short reads
+links: {}
+added: '2026-12-23'
+evidence: Our methods are implemented in GSNAP (Genomic Short-read Nucleotide Alignment Program), which can align both single-
+  and paired-end reads as short as 14 nt and of arbitrarily long length.

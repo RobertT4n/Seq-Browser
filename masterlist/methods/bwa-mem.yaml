@@ -1,0 +1,19 @@
+name: BWA-MEM
+full_name: Burrows-Wheeler Aligner maximal exact matches
+category: dry
+summary: 'BWA-MEM: sequence alignment tool for reads and long query sequences.'
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.48550/arxiv.1303.3997
+  year: 2013
+  journal: arXiv
+  first_author: Li H
+  title: Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM
+links: {}
+added: '2026-12-23'
+evidence: BWA-MEM is a new alignment algorithm for aligning sequence reads or long query sequences against a large reference
+  genome such as human.

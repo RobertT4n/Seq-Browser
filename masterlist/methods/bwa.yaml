@@ -1,0 +1,23 @@
+name: BWA
+full_name: Burrows-Wheeler Aligner
+category: dry
+summary: 'BWA: sequence alignment tool.'
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btp324
+  year: 2009
+  journal: Bioinformatics
+  first_author: Li H
+  last_author: Durbin R
+  pmid: '19451168'
+  pmcid: PMC2705234
+  title: Fast and accurate short read alignment with Burrows-Wheeler transform
+links: {}
+added: '2026-12-23'
+evidence: Results We implemented Burrows-Wheeler Alignment tool (BWA), a new read alignment package that is based on backward
+  search with Burrows-Wheeler Transform (BWT), to efficiently align short sequencing reads against a large reference sequence
+  such as the human genome, allowing mismatches and gaps.
