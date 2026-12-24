@@ -1,0 +1,26 @@
+name: DRB/TTchem-seq
+full_name: DRB-synchronized chemical transient transcriptome sequencing
+category: wet
+summary: Combines reversible CDK9 inhibition (DRB) with 4sU chemical metabolic labeling and sequencing to measure RNA polymerase
+  II elongation rates genome-wide.
+readouts:
+- nascent-rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- reverse-transcription
+reference:
+  doi: 10.1038/s41596-019-0262-3
+  year: 2020
+  journal: Nat Protoc
+  first_author: Gregersen LH
+  last_author: Svejstrup JQ
+  pmid: '31915390'
+  title: Using TT chem -seq for profiling nascent transcription and measuring transcript elongation
+links: {}
+added: '2026-12-24'
+evidence: We describe how TT chem -seq can be used in combination with transient inhibition of early elongation using the
+  reversible CDK9 inhibitor, 5,6-dichlorobenzimidazole 1-β-D-ribofuranoside (DRB), to measure RNA polymerase II (RNAPII) elongation
+  rates in vivo, a technique we call DRB/TT chem -seq.
