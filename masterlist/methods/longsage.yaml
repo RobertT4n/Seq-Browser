@@ -1,0 +1,25 @@
+name: LongSAGE
+full_name: Long serial analysis of gene expression
+category: wet
+summary: Generates 21-bp cDNA sequence tags to unambiguously map expressed transcripts and annotate novel exons across the
+  genome.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- restriction-digest
+- reverse-transcription
+reference:
+  doi: 10.1038/nbt0502-508
+  year: 2002
+  journal: Nat Biotechnol
+  first_author: Saha S
+  last_author: Velculescu VE
+  pmid: '11981567'
+  title: Using the transcriptome to annotate the genome
+links: {}
+added: '2026-12-23'
+evidence: We describe here the development of such a method--called long serial analysis of gene expression (LongSAGE), an
+  adaption of the original SAGE approach--that can be used to rapidly identify novel genes and exons.
