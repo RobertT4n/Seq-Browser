@@ -1,0 +1,27 @@
+name: BDA (blocker displacement amplification)
+full_name: Blocker displacement amplification
+category: wet
+summary: Temperature-robust PCR that selectively amplifies sequence variants including SNVs within a roughly 20-nucleotide
+  window by about 1000-fold over wild-type for rare variant enrichment before sequencing. Not the BDA bioinformatics tool
+  that shares the name.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1038/s41551-017-0126-5
+  year: 2017
+  journal: Nat Biomed Eng
+  first_author: Wu LR
+  last_author: Zhang DY
+  pmid: '29805844'
+  pmcid: PMC5969535
+  title: Multiplexed enrichment of rare DNA variants via sequence-selective and temperature-robust amplification
+links: {}
+added: '2026-12-24'
+evidence: Here, we report a temperature-robust polymerase-chain-reaction method, which we term blocker displacement amplification
+  (BDA), that selectively amplifies all sequence variants, including single-nucleotide variants (SNVs), within a roughly 20-nucleotide
+  window by 1,000-fold over wild-type sequences.

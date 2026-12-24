@@ -1,0 +1,27 @@
+name: SMRT methylation sequencing
+full_name: Direct detection of DNA methylation during single-molecule real-time sequencing
+category: wet
+summary: Detects DNA methylation directly from polymerase kinetics during single-molecule real-time (SMRT) sequencing without
+  bisulfite conversion.
+readouts:
+- dna-methylation
+- dna-6ma
+- dna-5mc
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+reference:
+  doi: 10.1038/nmeth.1459
+  year: 2010
+  journal: Nat Methods
+  first_author: Flusberg BA
+  last_author: Turner SW
+  pmid: '20453866'
+  pmcid: PMC2879396
+  title: Direct detection of DNA methylation during single-molecule, real-time sequencing
+links: {}
+added: '2026-12-24'
+evidence: We describe the direct detection of DNA methylation, without bisulfite conversion, through single-molecule, real-time
+  (SMRT) sequencing.

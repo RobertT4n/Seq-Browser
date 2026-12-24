@@ -1,0 +1,25 @@
+name: Circle sequencing (error-corrected DNA)
+full_name: Circle sequencing
+category: wet
+summary: Library preparation by DNA circularization and rolling-circle amplification so that sequencing errors can be computationally
+  corrected from repeated copies of the same molecule. Not the CIRCLE-seq off-target assay.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+reference:
+  doi: 10.1073/pnas.1319590110
+  year: 2013
+  journal: Proc Natl Acad Sci U S A
+  first_author: Lou DI
+  last_author: Sawyer SL
+  pmid: '24243955'
+  pmcid: PMC3856802
+  title: High-throughput DNA sequencing errors are reduced by orders of magnitude using circle sequencing
+links: {}
+added: '2026-12-24'
+evidence: We have developed a unique library preparation strategy, "circle sequencing," which allows for robust downstream
+  computational correction of these errors.

@@ -1,0 +1,28 @@
+name: scM&T-seq
+full_name: Parallel single-cell methylome and transcriptome sequencing
+category: wet
+summary: Parallel genome-wide single-cell methylome and transcriptome sequencing from the same cell, linking transcriptional
+  and epigenetic variation. Not the scMT-seq method of Hu and colleagues that shares a similar name.
+readouts:
+- dna-methylation
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+- oligo-capture
+reference:
+  doi: 10.1038/nmeth.3728
+  year: 2016
+  journal: Nat Methods
+  first_author: Angermueller C
+  last_author: Reik W
+  pmid: '26752769'
+  pmcid: PMC4770512
+  title: Parallel single-cell sequencing links transcriptional and epigenetic heterogeneity
+links: {}
+added: '2026-12-24'
+evidence: We report scM&T-seq, a method for parallel single-cell genome-wide methylome and transcriptome sequencing that allows
+  for the discovery of associations between transcriptional and epigenetic variation.
+partition_unknown: not stated in the abstract

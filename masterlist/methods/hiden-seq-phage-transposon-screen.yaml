@@ -1,0 +1,31 @@
+name: HIDEN-SEQ (phage transposon screen)
+category: wet
+summary: Transposon-insertion sequencing for phages linking viral genes to selectable phenotypes. Not the HiDenSeq DNA-barcoded
+  Luria-Delbruck microbial adaptation assay (Husain/Murugan 2026) that shares the name.
+readouts:
+- functional-screen
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+- adapter-ligation
+species:
+- microbe
+perturbation:
+- transposon-insertion
+reference:
+  doi: 10.1038/s41564-026-02455-8
+  year: 2026
+  journal: Nat Microbiol
+  first_author: Humolli D
+  last_author: Harms A
+  pmid: '42791354'
+  pmcid: PMC13716836
+  title: Systematic mapping of bacteriophage gene essentiality with HIDEN-SEQ
+  preprint_doi: 10.1101/2025.11.20.689424
+links: {}
+added: '2026-12-11'
+evidence: Here we present HIDEN-SEQ, a transposon-insertion sequencing method for phages that systematically links viral genes
+  to selectable phenotypes.
