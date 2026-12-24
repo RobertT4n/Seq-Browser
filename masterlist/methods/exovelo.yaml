@@ -1,0 +1,21 @@
+name: Exovelo
+full_name: Exovelo
+category: dry
+summary: Introduces Exovelo, a parameter-fitting-free velocity estimation method for single-cell mRNA sequencing data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.07.02.662720
+  year: 2025
+  journal: bioRxiv
+  first_author: Kolb YJ
+  last_author: Haghverdi L
+  title: 'Exovelo: Cell States Velocity Estimation Without Parameter Fitting'
+links: {}
+added: '2026-12-24'
+evidence: Here we introduce Exovelo, a velocity estimation method without the conventional gene-wise parameter fitting step
+  that actually allows de novo learning about the single-cell dynamics of cell differentiation beyond geometrically inferred
+  pseudotime methods.

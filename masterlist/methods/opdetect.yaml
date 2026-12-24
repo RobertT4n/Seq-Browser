@@ -1,0 +1,23 @@
+name: OpDetect
+full_name: OpDetect
+category: dry
+summary: Introduces OpDetect, a deep learning classifier for operon detection directly from RNA-seq reads.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0329355
+  year: 2025
+  journal: PLoS One
+  first_author: Karaji R
+  last_author: Peña-Castillo L
+  pmid: '40748965'
+  pmcid: PMC12316264
+  title: 'OpDetect: A convolutional and recurrent neural network classifier for precise and sensitive operon detection from
+    RNA-seq data'
+links: {}
+added: '2026-12-24'
+evidence: Here, we introduce a general method, OpDetect, that directly utilizes RNA-sequencing (RNA-seq) reads as a signal
+  over nucleotide bases in the genome.

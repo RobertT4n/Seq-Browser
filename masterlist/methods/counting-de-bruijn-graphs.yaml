@@ -1,0 +1,22 @@
+name: counting de Bruijn graphs
+full_name: counting de Bruijn graphs
+category: dry
+summary: Proposes counting de Bruijn graphs, a lossless indexing method for RNA-seq and long-read data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.276607.122
+  year: 2022
+  journal: Genome Res
+  first_author: Karasikov M
+  last_author: Kahles A
+  pmid: '35609994'
+  pmcid: PMC9528980
+  title: Lossless indexing with counting de Bruijn graphs
+links: {}
+added: '2026-12-24'
+evidence: In this work, we propose counting de Bruijn graphs , a notion generalizing annotated de Bruijn graphs by supplementing
+  each node-label relation with one or many attributes (e.g., a k -mer count or its positions).

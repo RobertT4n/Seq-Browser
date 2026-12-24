@@ -1,0 +1,22 @@
+name: FlowSig
+full_name: FlowSig
+category: dry
+summary: Introduces FlowSig, a causal modeling method inferring intercellular flows from scRNA-seq and ST.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-024-02380-w
+  year: 2024
+  journal: Nat Methods
+  first_author: Almet AA
+  last_author: Nie Q
+  pmid: '39187683'
+  pmcid: PMC11466815
+  title: Inferring pattern-driving intercellular flows from single-cell and spatial transcriptomics
+links: {}
+added: '2026-12-24'
+evidence: We present FlowSig, a method that infers communication-driven intercellular flows from scRNA-seq or ST data using
+  graphical causal modeling and conditional independence.

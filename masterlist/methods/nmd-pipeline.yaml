@@ -1,0 +1,20 @@
+name: NMD pipeline
+full_name: NMD pipeline
+category: dry
+summary: Introduces NMD pipeline for computing splicing-induced PTCs and predicting NMD from RNA-seq data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.03.31.25324958
+  year: 2025
+  journal: medRxiv
+  first_author: Shin J
+  last_author: Monaghan SF
+  title: Predicting Nonsense-mediated mRNA Decay from Splicing Events in Sepsis using RNA-Sequencing Data
+links: {}
+added: '2026-12-24'
+evidence: Here we introduce NMD pipeline that computes how splicing events introduce premature termination codons to mRNA
+  transcripts via frameshift, then predicts the rate of PTC-dependent NMD.

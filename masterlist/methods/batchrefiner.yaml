@@ -1,0 +1,21 @@
+name: BatchRefiner
+full_name: BatchRefiner
+category: dry
+summary: Introduces BatchRefiner post-processing tool for ensemble batch integration of scRNA-seq and scATAC-seq embeddings.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.21.746347
+  year: 2026
+  journal: bioRxiv
+  first_author: Schäffer DE
+  last_author: Berger B
+  title: 'BatchRefiner: fast, significant improvement in batch integration of single-cell embeddings with ensemble refinement'
+links: {}
+added: '2026-12-24'
+evidence: Here, we introduce ensemble refinement for scRNA-seq and scATAC-seq embeddings, inspired by ensemble methods from
+  statistical machine learning, and implement BatchRefiner, a fast post-processing tool to enhance batch integration.

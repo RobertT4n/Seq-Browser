@@ -1,0 +1,22 @@
+name: BERT-TFBS
+full_name: BERT-TFBS
+category: dry
+summary: Proposes BERT-TFBS deep-learning model predicting DNA TFBSs using ENCODE ChIP-seq datasets
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbae195
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Wang K
+  last_author: Wang X
+  pmid: '38701417'
+  pmcid: PMC11066948
+  title: 'BERT-TFBS: a novel BERT-based model for predicting transcription factor binding sites by transfer learning'
+links: {}
+added: '2026-12-24'
+evidence: This paper proposes a bidirectional encoder representations from transformers (BERT)-based model, called BERT-TFBS,
+  to predict TFBSs solely based on DNA sequences.

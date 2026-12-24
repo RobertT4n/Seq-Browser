@@ -1,0 +1,23 @@
+name: SIDEREF
+full_name: SIDEREF
+category: dry
+summary: Introduces SIDEREF, a modified distance measure for scRNA-seq global cell type relationship analysis
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2021.0652
+  year: 2022
+  journal: J Comput Biol
+  first_author: Mcloughlin A
+  last_author: Huang H
+  pmid: '35793527'
+  pmcid: PMC9419948
+  title: Shared Differential Expression-Based Distance Reflects Global Cell Type Relationships in Single-Cell RNA Sequencing
+    Data
+links: {}
+added: '2026-12-24'
+evidence: We call the modified distance measure "SIDEREF." We explore spectral dimension reduction of the SIDEREF distance
+  matrix as a means of noise filtering, similar to principal components analysis applied directly to expression data.

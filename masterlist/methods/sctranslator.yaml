@@ -1,0 +1,22 @@
+name: scTranslator
+full_name: scTranslator
+category: dry
+summary: Introduces scTranslator, a generative model inferring single-cell proteomes from transcriptomics sequencing.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41551-025-01528-z
+  year: 2026
+  journal: Nat Biomed Eng
+  first_author: Liu L
+  last_author: Yao J
+  pmid: '41193888'
+  title: A pre-trained large generative model for translating single-cell transcriptomes to proteomes
+links: {}
+added: '2026-12-24'
+evidence: Inspired by the translation procedure in both natural language processing and the genetic central dogma, we propose
+  a pre-trained, large generative model named single-cell translator (scTranslator). scTranslator can generate multi-omics
+  data by inferring the missing single-cell proteome based on the transcriptome.

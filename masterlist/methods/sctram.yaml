@@ -1,0 +1,21 @@
+name: scTRAM
+full_name: scTRAM
+category: dry
+summary: Presents scTRAM, a named benchmarking framework and metric suite for single-cell trajectory embeddings.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.06.23.661141
+  year: 2025
+  journal: bioRxiv
+  first_author: Inecik K
+  last_author: Theis FJ
+  title: 'Beyond Visual Inspection: Principled Benchmarking of Single-Cell Trajectory Representations with scTRAM'
+links: {}
+added: '2026-12-24'
+evidence: To address this gap, we present scTRAM—single-cell trajectory representation metrics—a principled benchmarking framework
+  that quantitatively evaluates how well single-cell embeddings retain ground-truth trajectories across complementary failure
+  modes, from local neighborhood scrambling to global branch mis-ordering.

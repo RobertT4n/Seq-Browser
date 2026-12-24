@@ -1,0 +1,22 @@
+name: RefHiC
+full_name: RefHiC
+category: dry
+summary: Presents RefHiC, a deep learning framework annotating TADs and loops from Hi-C sequencing data.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-35231-3
+  year: 2022
+  journal: Nat Commun
+  first_author: Zhang Y
+  last_author: Blanchette M
+  pmid: '36460680'
+  pmcid: PMC9718747
+  title: Reference panel guided topological structure annotation of Hi-C data
+links: {}
+added: '2026-12-24'
+evidence: Here, we present RefHiC, an attention-based deep learning framework that uses a reference panel of Hi-C datasets
+  to facilitate topological structure annotation from a given study sample.

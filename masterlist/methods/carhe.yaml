@@ -1,0 +1,21 @@
+name: CarHE
+full_name: CarHE
+category: dry
+summary: Introduces CarHE, a contrastive learning method aligning histology images with spatial transcriptomics data.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.06.15.659438
+  year: 2025
+  journal: bioRxiv
+  first_author: Zou J
+  last_author: Chen L
+  title: Predicting Spatial Transcriptomics from H&E Image by Pretrained Contrastive Alignment Learning
+links: {}
+added: '2026-12-24'
+evidence: Here we introduce CarHE (Contrastive Alignment of gene expRession for hematoxylin and eosin image), a method that
+  overcomes these limitations by accurately predicting high-dimensional ST data (over 10,000 genes) solely from readily available
+  H&E (Hematoxylin and Eosin) stained images.

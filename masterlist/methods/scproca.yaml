@@ -1,0 +1,24 @@
+name: scProca
+full_name: scProca
+category: dry
+summary: Introduces scProca cross-attention deep generative model for single-cell transcriptomics and proteomics integration.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1109/jbhi.2025.3615771
+  year: 2026
+  journal: IEEE J Biomed Health Inform
+  first_author: Xiong J
+  last_author: Wan L
+  pmid: '41021958'
+  title: 'scProca: A Cross-Attention-Enhanced Deep Generative Model for Single-Cell Transcriptomics and Proteomics Integration
+    and Imputation'
+links: {}
+added: '2026-12-24'
+evidence: We introduce scProca, a deep generative model that incorporates inter-cellular relationships via cross-attention
+  mechanisms to handle heterogeneous inputs, whether from RNA-seq or co-profiling datasets. scProca achieves state-of-the-art
+  integration and imputation, remains robust under high protein sparsity, generalizes across species and tissues, scales to
+  large datasets, and is compatible with ex

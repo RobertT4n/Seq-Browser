@@ -1,0 +1,23 @@
+name: LMSRGC
+full_name: LMSRGC
+category: dry
+summary: Introduces LMSRGC, a parallel reference-based algorithm compressing FASTA genome sequencing data.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-023-05500-z
+  year: 2023
+  journal: BMC Bioinformatics
+  first_author: Lu Z
+  last_author: Wang R
+  pmid: '37777730'
+  pmcid: PMC10544193
+  title: Reference-based genome compression using the longest matched substrings with parallelization consideration
+links: {}
+added: '2026-12-24'
+evidence: Results We proposed an algorithm (LMSRGC) based on reference genome sequences, which uses the suffix array (SA)
+  and the longest common prefix (LCP) array to find the longest matched substrings (LMS) for the compression of genome data
+  in FASTA format.

@@ -1,0 +1,23 @@
+name: VariantTransformer
+full_name: VariantTransformer
+category: dry
+summary: Introduces VariantTransformer, a Transformer-based framework refining genetic variants directly from VCF files.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3389/fbinf.2025.1694924
+  year: 2025
+  journal: Front Bioinform
+  first_author: Abdelwahab O
+  last_author: Torkamaneh D
+  pmid: '41561439'
+  pmcid: PMC12813134
+  title: A Transformers-based framework for refinement of genetic variants
+links: {}
+added: '2026-12-24'
+evidence: Here, we present a Transformers-based framework for genetic variant refinement that leverages self-attention to
+  model dependencies among variant features and directly processes VCF files, enabling seamless integration with standard
+  pipelines such as BCFTools and GATK4.

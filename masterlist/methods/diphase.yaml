@@ -1,0 +1,22 @@
+name: Diphase
+full_name: Diphase
+category: dry
+summary: Introduces Diphase, a nanopore genome assembly phasing tool using heterozygous variants and Hi-C.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btae712
+  year: 2024
+  journal: Bioinformatics
+  first_author: Zhang J
+  last_author: Wang J
+  pmid: '39602797'
+  pmcid: PMC11663803
+  title: Phasing nanopore genome assembly by integrating heterozygous variations and Hi-C data
+links: {}
+added: '2026-12-24'
+evidence: Here, we introduce Diphase, a novel phasing tool that harnesses heterozygous variations to accurately identify the
+  informative Hi-C alignments for phasing and to extend primary/alternate assemblies.

@@ -1,0 +1,23 @@
+name: DeepTSS
+full_name: DeepTSS
+category: dry
+summary: Introduces DeepTSS, a deep learning computational method for identifying transcription start sites from CAGE data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-022-04945-y
+  year: 2022
+  journal: BMC Bioinformatics
+  first_author: Grigoriadis D
+  last_author: Hatzigeorgiou AG
+  pmid: '36510136'
+  pmcid: PMC9743497
+  title: 'DeepTSS: multi-branch convolutional neural network for transcription start site identification from CAGE data'
+links: {}
+added: '2026-12-24'
+evidence: In this study, we present DeepTSS, a novel computational method for processing CAGE samples, that combines genomic
+  signal processing (GSP), structural DNA features, evolutionary conservation evidence and raw DNA sequence with Deep Learning
+  (DL) to provide single-nucleotide TSS predictions with unprecedented levels of performance.

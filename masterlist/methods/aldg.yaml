@@ -1,0 +1,23 @@
+name: aLDG
+full_name: aLDG
+category: dry
+summary: Introduces aLDG, a novel statistical dependence measure for scRNA-seq gene co-expression and trajectory analysis.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/biomtc/ujae001
+  year: 2024
+  journal: Biometrics
+  first_author: Tian J
+  last_author: Roeder K
+  pmid: '38465983'
+  pmcid: PMC10926266
+  title: From local to global gene co-expression estimation using single-cell RNA-seq data
+links: {}
+added: '2026-12-24'
+evidence: We first show that averaging the cell-specific gene relationship over a population gives a novel univariate dependence
+  measure, the averaged Local Density Gap (aLDG), that accumulates local dependence and can detect any nonlinear, nonmonotone
+  relationship.

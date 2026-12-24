@@ -1,0 +1,22 @@
+name: TrieDedup
+full_name: TrieDedup
+category: dry
+summary: Introduces TrieDedup trie-based deduplication algorithm handling ambiguous bases in high-throughput sequencing reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-024-05775-w
+  year: 2024
+  journal: BMC Bioinformatics
+  first_author: Hu J
+  last_author: Ye AY
+  pmid: '38637756'
+  pmcid: PMC11025179
+  title: 'TrieDedup: a fast trie-based deduplication algorithm to handle ambiguous bases in high-throughput sequencing'
+links: {}
+added: '2026-12-24'
+evidence: Results Here we proposed and implemented TrieDedup, which uses the trie (prefix tree) data structure to compare
+  and store sequences.

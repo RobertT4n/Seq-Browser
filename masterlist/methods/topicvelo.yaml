@@ -1,0 +1,24 @@
+name: TopicVelo
+full_name: TopicVelo
+category: dry
+summary: Introduces TopicVelo, a topic-model RNA velocity method for scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1073/pnas.2306901121
+  year: 2024
+  journal: Proc Natl Acad Sci U S A
+  first_author: Gao CF
+  last_author: Riesenfeld SJ
+  pmid: '38669186'
+  pmcid: PMC11067469
+  title: Dissection and integration of bursty transcriptional dynamics for complex systems
+  preprint_doi: 10.1101/2023.06.13.544828
+links: {}
+added: '2026-12-24'
+evidence: We developed a novel approach, TopicVelo , that disentangles simultaneous, yet distinct, dynamics by using a probabilistic
+  topic model, a highly interpretable form of latent space factorization, to infer cells and genes associated with individual
+  processes, thereby capturing cellular pluripotency or multifaceted functionality.

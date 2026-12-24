@@ -1,0 +1,23 @@
+name: FRASER 2.0
+full_name: FRASER 2.0
+category: dry
+summary: Introduces FRASER 2.0, an improved RNA-seq aberrant splicing detection algorithm using the intron Jaccard index.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ajhg.2023.10.014
+  year: 2023
+  journal: Am J Hum Genet
+  first_author: Scheller IF
+  last_author: Gagneur J
+  pmid: '38006880'
+  pmcid: PMC10716352
+  title: Improved detection of aberrant splicing with FRASER 2.0 and the intron Jaccard index
+links: {}
+added: '2026-12-24'
+evidence: On 16,213 GTEx samples, our improved algorithm, FRASER 2.0, called typically 10 times fewer splicing outliers while
+  increasing the proportion of candidate rare-splice-disrupting variants by 10-fold and substantially decreasing the effect
+  of sequencing depth on the number of reported outliers.

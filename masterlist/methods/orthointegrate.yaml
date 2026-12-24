@@ -1,0 +1,24 @@
+name: OrthoIntegrate
+full_name: OrthoIntegrate
+category: dry
+summary: Implements OrthoIntegrate, a cross-species scRNA-seq integration pipeline compatible with Seurat.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giae011
+  year: 2024
+  journal: Gigascience
+  first_author: Jurado MR
+  last_author: John D
+  pmid: '38573186'
+  pmcid: PMC10993718
+  title: Improved integration of single-cell transcriptome data demonstrates common and unique signatures of heart failure
+    in mice and humans
+links: {}
+added: '2026-12-24'
+evidence: Results To compare the transcriptional signatures at single-cell resolution, we implemented an integration pipeline
+  called OrthoIntegrate, which uniquely assigns orthologs and therewith merges single-cell RNA sequencing (scRNA-seq) RNA
+  of different species.

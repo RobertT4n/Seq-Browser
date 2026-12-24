@@ -1,0 +1,25 @@
+name: scDCT
+full_name: scDCT
+category: dry
+summary: Proposes scDCT diffusion framework for cross-modality translation across scRNA-seq, scATAC-seq, and protein data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbaf400
+  year: 2025
+  journal: Brief Bioinform
+  first_author: Zhou J
+  last_author: Yu Z
+  pmid: '40794946'
+  pmcid: PMC12342157
+  title: 'scDCT: a conditional diffusion-based deep learning model for high-fidelity single-cell cross-modality translation'
+links: {}
+added: '2026-12-24'
+evidence: 'We propose single-cell Diffusion models for Cross-modality Translation (scDCT), a probabilistic framework for bidirectional
+  cross-modality translation in single-cell data, including single-cell RNA sequencing, single-cell assay for transposase-accessible
+  chromatin sequencing, and protein expression. scDCT integrates modality-specific autoencoders with conditional denoising
+  diffusion probabilistic '

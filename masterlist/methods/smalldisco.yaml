@@ -1,0 +1,25 @@
+name: smalldisco
+full_name: smalldisco
+category: dry
+summary: Introduces smalldisco, a command-line tool for siRNA discovery, annotation, and 3' tail quantification from small
+  RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/g3journal/jkad092
+  year: 2023
+  journal: G3 (Bethesda)
+  first_author: Caldas IV
+  last_author: Maine EM
+  pmid: '37094819'
+  pmcid: PMC10234390
+  title: smalldisco, a pipeline for siRNA discovery and 3' tail identification
+links: {}
+added: '2026-12-24'
+evidence: We present smalldisco, a command-line tool for small interfering RNA discovery and annotation from small RNA-seq
+  datasets. smalldisco can distinguish short reads that map antisense to an annotated genomic feature (e.g. exons or mRNAs),
+  annotate these siRNAs, and quantify their abundance. smalldisco also uses the program Tailor to quantify 3' nontemplated
+  nucleotides of siRNAs or any small RNA spec

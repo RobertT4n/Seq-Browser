@@ -1,0 +1,25 @@
+name: scCM
+full_name: scCM
+category: dry
+summary: Introduces scCM, a self-supervised contrastive learning method for integrating large-scale CNS scRNA-seq data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-024-06813-2
+  year: 2024
+  journal: Commun Biol
+  first_author: Fang Y
+  last_author: Wang R
+  pmid: '39251817'
+  pmcid: PMC11383967
+  title: Integrating large-scale single-cell RNA sequencing in central nervous system disease using self-supervised contrastive
+    learning
+links: {}
+added: '2026-12-24'
+evidence: In this study, we introduce a self-supervised contrastive learning method, called scCM, for integrating large-scale
+  CNS scRNA-seq data. scCM brings functionally related cells close together while simultaneously pushing apart dissimilar
+  cells by comparing the variations of gene expression, effectively revealing the heterogeneous relationships within the CNS
+  cell types/subtypes.

@@ -1,0 +1,23 @@
+name: CCPLS
+full_name: CCPLS
+category: dry
+summary: Introduces CCPLS PLS-regression framework for cell-cell communication analysis in spatial transcriptomics
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac599
+  year: 2022
+  journal: Bioinformatics
+  first_author: Tsuchiya T
+  last_author: Ozaki H
+  pmid: '36063454'
+  pmcid: PMC9620831
+  title: CCPLS reveals cell-type-specific spatial dependence of transcriptomes in single cells
+links: {}
+added: '2026-12-24'
+evidence: Results Here, we propose CCPLS (Cell-Cell communications analysis by Partial Least Square regression modeling),
+  which is a statistical framework for identifying cell-cell communications as the effects of multiple neighboring cell types
+  on cell-to-cell expression variability of HVGs, based on the spatial transcriptome data.

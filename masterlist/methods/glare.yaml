@@ -1,0 +1,21 @@
+name: GLARE
+full_name: GLARE
+category: dry
+summary: Introduces GLARE, a fine-tuned genomic language model for automated transposable element superfamily classification.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.10.06.757139
+  year: 2026
+  journal: bioRxiv
+  first_author: Haas N
+  last_author: Brůna T
+  title: 'GLARE: Genomic Language model for Automated Repetitive Element classification'
+links: {}
+added: '2026-12-24'
+evidence: We introduce GLARE ( G enomic L anguage model for A utomated R epetitive E lement classification), a TE classifier
+  built by fine-tuning a genomic language model on harmonized PanTEon and Repbase reference data to predict TE superfamily
+  across 32 superfamilies in 11 orders.

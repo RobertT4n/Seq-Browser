@@ -1,0 +1,22 @@
+name: CMDdemux
+full_name: CMDdemux
+category: dry
+summary: Develops CMDdemux, a single-cell demultiplexing method combining hashtag and mRNA data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkag360
+  year: 2026
+  journal: Nucleic Acids Res
+  first_author: Wang J
+  last_author: Speed TP
+  pmid: '42033230'
+  pmcid: PMC13109729
+  title: 'CMDdemux: an efficient single cell demultiplexing method'
+links: {}
+added: '2026-12-24'
+evidence: 'To address this, we developed CMDdemux, a method comprising three key steps: within-cell centred log-ratio (CLR)
+  normalization of hashtag count data, K-medoids clustering, and classification of cells based on Mahalanobis distance.'

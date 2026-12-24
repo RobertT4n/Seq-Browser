@@ -1,0 +1,21 @@
+name: TFBert
+full_name: TFBert
+category: dry
+summary: Introduces TFBert, a task-specifically pre-trained BERT model predicting DNA-protein binding from ChIP-seq data.
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1007/s12539-022-00537-9
+  year: 2023
+  journal: Interdiscip Sci
+  first_author: Luo H
+  last_author: Luo L
+  pmid: '36136096'
+  title: Improving language model of human genome for DNA-protein binding prediction based on task-specific pre-training
+links: {}
+added: '2026-12-24'
+evidence: In this study, we leverage a task-specific pre-training strategy on BERT using large-scale multi-source DNA-protein
+  binding data and present TFBert.

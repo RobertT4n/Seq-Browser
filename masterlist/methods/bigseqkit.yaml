@@ -1,0 +1,22 @@
+name: BigSeqKit
+full_name: BigSeqKit
+category: dry
+summary: Introduces BigSeqKit, a parallel HPC/Big Data toolkit for processing FASTA/FASTQ files.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giad062
+  year: 2022
+  journal: Gigascience
+  first_author: Piñeiro C
+  last_author: Pichel JC
+  pmid: '37522758'
+  pmcid: PMC10388699
+  title: 'BigSeqKit: a parallel Big Data toolkit to process FASTA and FASTQ files at scale'
+links: {}
+added: '2026-12-24'
+evidence: Results Our approach, BigSeqKit, takes advantage of a high-performance computing-Big Data framework to parallelize
+  and optimize the commands included in seqkit with the aim of speeding up the manipulation of FASTA/FASTQ files.

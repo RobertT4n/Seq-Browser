@@ -1,0 +1,22 @@
+name: OCRFinder
+full_name: OCRFinder
+category: dry
+summary: Introduces OCRFinder, a noise-tolerant ML method estimating open chromatin regions from cfDNA-seq/ATAC-seq.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.3389/fgene.2023.1184744
+  year: 2023
+  journal: Front Genet
+  first_author: Ren J
+  last_author: Wang J
+  pmid: '37323658'
+  pmcid: PMC10267440
+  title: 'OCRFinder: a noise-tolerance machine learning method for accurately estimating open chromatin regions'
+links: {}
+added: '2026-12-24'
+evidence: The proposed approach, named OCRFinder, incorporates the ideas of ensemble learning framework and semi-supervised
+  strategy to avoid potential overfitting of noisy labels, which are the false positives on OCRs and non-OCRs.

@@ -1,0 +1,22 @@
+name: RaMA
+full_name: RaMA
+category: dry
+summary: Introduces RaMA, a fast pairwise sequence aligner for centromeric tandem repeats
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.279763.124
+  year: 2025
+  journal: Genome Res
+  first_author: Zhang P
+  last_author: Wang Y
+  pmid: '39939176'
+  pmcid: PMC12047532
+  title: Fast sequence alignment for centromeres with RaMA
+links: {}
+added: '2026-12-24'
+evidence: Inspired by UniAligner, we developed a rare match aligner (RaMA), using rare matches as anchors and two-piece affine
+  gap cost to generate complete pairwise alignment that better captures genetic evolution.

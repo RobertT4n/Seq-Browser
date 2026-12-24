@@ -1,0 +1,22 @@
+name: EventPointer 3.0
+full_name: EventPointer 3.0
+category: dry
+summary: Introduces EventPointer 3.0 with novel bootstrap-based splicing method and protein-domain module for RNA-seq
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqac067
+  year: 2022
+  journal: NAR Genom Bioinform
+  first_author: Ferrer-Bonsoms JA
+  last_author: Rubio A
+  pmid: '36128425'
+  pmcid: PMC9477077
+  title: 'EventPointer 3.0: flexible and accurate splicing analysis that includes studying the differential usage of protein-domains'
+links: {}
+added: '2026-12-24'
+evidence: We have included in EventPointer (EP), a Bioconductor package, a novel statistical method that can use the bootstrap
+  of the pseudoaligners.

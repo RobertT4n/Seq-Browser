@@ -1,0 +1,23 @@
+name: OntoVAE
+full_name: OntoVAE
+category: dry
+summary: Introduces OntoVAE, an ontology-guided VAE Python package for bulk and single-cell transcriptomics.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad387
+  year: 2023
+  journal: Bioinformatics
+  first_author: Doncevic D
+  last_author: Herrmann C
+  pmid: '37326971'
+  pmcid: PMC10301695
+  title: Biologically informed variational autoencoders allow predictive modeling of genetic and drug-induced perturbations
+links: {}
+added: '2026-12-24'
+evidence: Results To shed light on the inner workings of VAE and enable direct interpretability of the model through its structure,
+  we designed a novel VAE, OntoVAE (Ontology guided VAE) that can incorporate any ontology in its latent space and decoder
+  part and, thus, provide pathway or phenotype activities for the ontology terms.

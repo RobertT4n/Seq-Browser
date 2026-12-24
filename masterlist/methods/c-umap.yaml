@@ -1,0 +1,20 @@
+name: c-UMAP
+full_name: c-UMAP
+category: dry
+summary: Introduces c-TSNE and c-UMAP dimensionality-reduction implementations for scRNA-seq raw counts
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.09.29.755455
+  year: 2026
+  journal: bioRxiv
+  first_author: Han H
+  last_author: Cao H
+  title: 'Explainable t-SNE for Single-Cell RNA-seq Data Analysis: A Cell-Driven Information Fusion Framework'
+links: {}
+added: '2026-12-24'
+evidence: 'The framework comprises two complementary implementations: c-TSNE for low-to-moderate sparsity ( < 80%), which
+  consistently outperforms Euclidean baselines across six benchmarks, and c-UMAP for high-sparsity regimes.'

@@ -1,0 +1,22 @@
+name: cgDist
+full_name: cgDist
+category: dry
+summary: Introduces cgDist, a bacterial genomics algorithm computing nucleotide-level distances from cgMLST allelic profiles.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqag090
+  year: 2026
+  journal: NAR Genom Bioinform
+  first_author: de Ruvo A
+  last_author: Di Pasquale A
+  pmid: '42688442'
+  pmcid: PMC13535247
+  title: 'cgDist: Nucleotide-level distance calculation from cgMLST allelic profiles'
+links: {}
+added: '2026-12-24'
+evidence: We present cgDist, an algorithm that calculates nucleotide-level distances directly from cgMLST allelic profiles,
+  providing finer resolution than allele-count distances by leveraging within-allele nucleotide variation.

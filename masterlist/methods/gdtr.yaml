@@ -1,0 +1,20 @@
+name: GDTR
+full_name: GDTR
+category: dry
+summary: Introduces GDTR layer-wise interpretability method for nucleotide tokens in genomic foundation models
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.07.14.738370
+  year: 2026
+  journal: bioRxiv
+  first_author: Cho Y
+  last_author: Kim S
+  title: 'GDTR: Layer-wise Settling Depth Reveals Biological Grammar in Genomic Foundation Models'
+links: {}
+added: '2026-12-24'
+evidence: 'We introduce GDTR ( Genomic Deep-Thinking Ratio ), a training-free residual-stream lens that assigns each nucleotide
+  token a settling depth c ( t ): the first layer at which its representation stabilises against the post-final-norm reference.'

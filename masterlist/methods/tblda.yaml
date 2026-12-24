@@ -1,0 +1,22 @@
+name: TBLDA
+full_name: TBLDA
+category: dry
+summary: Introduces TBLDA, a topic modeling framework for multi-tissue RNA-seq eQTL identification.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.26508/lsa.202101297
+  year: 2022
+  journal: Life Sci Alliance
+  first_author: Gewirtz AD
+  last_author: Engelhardt BE
+  pmid: '35977827'
+  pmcid: PMC9387650
+  title: Telescoping bimodal latent Dirichlet allocation to identify expression QTLs across tissues
+links: {}
+added: '2026-12-24'
+evidence: Here, we build a telescoping bimodal latent Dirichlet allocation (TBLDA) framework to learn shared topics across
+  gene expression and genotype data that allows multiple RNA sequencing samples to correspond to a single individual's genotype.

@@ -1,0 +1,21 @@
+name: frac-kmc
+full_name: frac-kmc
+category: dry
+summary: Introduces frac-kmc fast FracMinHash k-mer sketch generator for genomic and metagenomic cosine similarity.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2024.05.24.595805
+  year: 2024
+  journal: bioRxiv
+  first_author: Hera MR
+  last_author: Koslicki D
+  title: 'Cosine Similarity Estimation Using FracMinHash: Theoretical Analysis, Safety Conditions, and Implementation'
+links: {}
+added: '2026-12-24'
+evidence: Practical contributions We also present frac-kmc , a fast and efficient FracMinHash sketch generator program. frac-kmc
+  is the fastest known FracMinHash sketch generator, delivering accurate and precise results for cosine similarity estimation
+  on real data.

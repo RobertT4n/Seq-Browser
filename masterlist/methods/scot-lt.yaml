@@ -1,0 +1,25 @@
+name: scOT-LT
+full_name: scOT-LT
+category: dry
+summary: Presents scOT-LT, a semi-supervised unbalanced optimal transport framework integrating scRNA-seq and scATAC-seq data.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbag334
+  year: 2026
+  journal: Brief Bioinform
+  first_author: Ren J
+  last_author: Liu Y
+  pmid: '42372296'
+  pmcid: PMC13313528
+  title: Optimal transport for label transfer in single-cell multi-omics integration
+links: {}
+added: '2026-12-24'
+evidence: Here, we present single-cell Optimal Transport-based Label Transfer (scOT-LT), a semi-supervised label-transfer
+  framework that aligns single-cell RNA sequencing (scRNA-seq) and scATAC-seq data using label-aware unbalanced optimal transport,
+  which tolerates compositional mismatch while favoring label-consistent correspondences. scOT-LT learns a shared embedding
+  through unbalanced optimal transport-

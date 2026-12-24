@@ -1,0 +1,21 @@
+name: FrameRate
+full_name: FrameRate
+category: dry
+summary: Introduces FrameRate, a machine learning model predicting coding frames directly from unassembled metagenomic reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.09.16.508314
+  year: 2022
+  journal: bioRxiv
+  first_author: Liu-Wei W
+  last_author: Dimonaco NJ
+  title: 'FrameRate: learning the coding potential of unassembled metagenomic reads'
+links: {}
+added: '2026-12-24'
+evidence: Named ‘FrameRate’, this model can predict the coding frame(s) from unassembled DNA sequencing reads directly, thus
+  greatly reducing the computational resources required for genome assembly and similarity-based inference to pre-computed
+  databases.

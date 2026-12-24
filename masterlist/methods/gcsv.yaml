@@ -1,0 +1,20 @@
+name: gcSV
+full_name: gcSV
+category: dry
+summary: Proposes gcSV, a read-length agnostic structural variant caller for short, long, and hybrid reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.02.10.637589
+  year: 2025
+  journal: bioRxiv
+  first_author: Li G
+  last_author: Wang Y
+  title: 'gcSV: a unified framework for comprehensive structural variant detection'
+links: {}
+added: '2026-12-24'
+evidence: Herein, we propose gcSV, a read-length agnostic alignment-based approach to well-handle the issues of genome repeats,
+  SV breakpoints and read alignments/assemblies for comprehensive, cost-effective and versatile SV calling.

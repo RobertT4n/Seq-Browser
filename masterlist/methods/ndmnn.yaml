@@ -1,0 +1,21 @@
+name: NDMNN
+full_name: NDMNN
+category: dry
+summary: Introduces NDMNN, a deep residual network MNN method for scRNA-seq batch correction.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1142/s021972002450015x
+  year: 2024
+  journal: J Bioinform Comput Biol
+  first_author: Ma Y
+  last_author: Pei Y
+  pmid: '39036845'
+  title: 'NDMNN: A novel deep residual network based MNN method to remove batch effects from scRNA-seq data'
+links: {}
+added: '2026-12-24'
+evidence: Subsequently, we combined the NDnetwork model with the MNN method to correct batch effects in scRNA-seq data, and
+  named it the NDMNN method.

@@ -1,0 +1,23 @@
+name: TreeTerminus
+full_name: TreeTerminus
+category: dry
+summary: Introduces TreeTerminus, a method grouping RNA-seq transcripts into trees to reduce inferential uncertainty.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.isci.2023.106961
+  year: 2023
+  journal: iScience
+  first_author: Singh NP
+  last_author: Patro R
+  pmid: '37378336'
+  pmcid: PMC10291472
+  title: TreeTerminus -creating transcript trees using inferential replicate counts
+  preprint_doi: 10.1101/2022.11.01.514769
+links: {}
+added: '2026-12-24'
+evidence: We introduce TreeTerminus , a data-driven approach for grouping transcripts into a tree structure where leaves represent
+  individual transcripts and internal nodes represent an aggregation of a transcript set.

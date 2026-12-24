@@ -1,0 +1,23 @@
+name: AAMB
+full_name: AAMB
+category: dry
+summary: Introduces AAMB, a deep learning adversarial autoencoder method for metagenomic binning.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-023-05452-3
+  year: 2023
+  journal: Commun Biol
+  first_author: Líndez PP
+  last_author: Rasmussen S
+  pmid: '37865678'
+  pmcid: PMC10590447
+  title: Adversarial and variational autoencoders improve metagenomic binning
+links: {}
+added: '2026-12-24'
+evidence: Here we present Adversarial Autoencoders for Metagenomics Binning (AAMB), an ensemble deep learning approach that
+  integrates sequence co-abundances and tetranucleotide frequencies into a common denoised space that enables precise clustering
+  of sequences into microbial genomes.

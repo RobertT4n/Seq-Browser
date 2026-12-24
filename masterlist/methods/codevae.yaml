@@ -1,0 +1,23 @@
+name: CODEVAE
+full_name: CODEVAE
+category: dry
+summary: Presents CODEVAE, a deep generative ODE-VAE framework modeling continuous cellular differentiation from scRNA-seq
+  data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.compbiomed.2025.111115
+  year: 2025
+  journal: Comput Biol Med
+  first_author: Fu Z
+  last_author: Chen C
+  pmid: '41046682'
+  title: Correlated latent space learning for structural differentiation modeling in single cell RNA data
+links: {}
+added: '2026-12-24'
+evidence: We present CODEVAE (Correlated Ordinary Differential Equation Variational Autoencoder), a deep generative framework
+  that integrates ordinary differential equation constraints with correlation-aware latent representations to preserve geometric
+  continuity and biologically coupled variation.

@@ -1,0 +1,21 @@
+name: scCrab
+full_name: scCrab
+category: dry
+summary: Proposes scCrab, a reference-guided Bayesian neural network method for scRNA-seq cancer cell identification.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1007/s12539-024-00655-6
+  year: 2025
+  journal: Interdiscip Sci
+  first_author: Hua H
+  last_author: Chen S
+  pmid: '39348073'
+  title: 'scCrab: A Reference-Guided Cancer Cell Identification Method based on Bayesian Neural Networks'
+links: {}
+added: '2026-12-24'
+evidence: Here, we propose scCrab, a reference-guided automatic cancer cell identification method, which performs ensemble
+  learning based on a Bayesian neural network (BNN) with multi-head self-attention mechanisms and a linear regression model.

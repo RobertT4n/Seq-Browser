@@ -1,0 +1,22 @@
+name: X-scPAE
+full_name: X-scPAE
+category: dry
+summary: Introduces X-scPAE, an explainable deep learning model for single-cell transcriptomic lineage prediction.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.compbiomed.2025.109787
+  year: 2025
+  journal: Comput Biol Med
+  first_author: Liao K
+  last_author: Li H
+  pmid: '39946788'
+  title: 'X-scPAE: An explainable deep learning model for embryonic lineage allocation prediction based on single-cell transcriptomics
+    revealing key genes in embryonic cell development'
+links: {}
+added: '2026-12-24'
+evidence: This paper introduces an explainable PCA-based deep learning attention autoencoder model, X-scPAE (eXplained Single
+  Cell PCA - Attention Auto Encoder), which is built on the Counterfactual Gradient Attribution (CGA) algorithm.

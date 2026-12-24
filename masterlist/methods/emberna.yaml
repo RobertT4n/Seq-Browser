@@ -1,0 +1,22 @@
+name: embeRNA
+full_name: embeRNA
+category: dry
+summary: Introduces embeRNA neural network predicting microbiome functions from 16S rRNA amplicon sequencing
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.16.718937
+  year: 2026
+  journal: bioRxiv
+  first_author: Liu J
+  last_author: Bromberg Y
+  title: 16S rRNA sequence captures microbial functional potential
+links: {}
+added: '2026-12-24'
+evidence: Building on these relationships, we developed embeRNA, a neural network framework that predicts functions directly
+  from 16S rRNA k-mer embeddings without requiring taxonomy assignment or phylogenetic placement. embeRNA outputs per-function
+  probability scores, enabling users to tune decision thresholds to balance precision and recall or account for community
+  novelty.

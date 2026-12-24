@@ -1,0 +1,21 @@
+name: mm2-ivh
+full_name: mm2-ivh
+category: dry
+summary: Introduces mm2-ivh, a minimap2 fork using interval hashing for repeat overlap detection and assembly.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf648
+  year: 2026
+  journal: Bioinformatics
+  first_author: Suzuki H
+  last_author: Shiraishi Y
+  pmid: '41335462'
+  pmcid: PMC12766915
+  title: 'mm2-ivh: simple and precise overlap detection in alpha satellite HORs with interval hashing'
+links: {}
+added: '2026-12-24'
+evidence: We implement this algorithm as a fork of minimap2, named mm2-ivh.

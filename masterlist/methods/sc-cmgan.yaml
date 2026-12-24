@@ -1,0 +1,22 @@
+name: sc-CMGAN
+full_name: sc-CMGAN
+category: dry
+summary: Introduces sc-CMGAN, a generative method augmenting scRNA-seq data for bulk deconvolution.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-024-54798-z
+  year: 2024
+  journal: Sci Rep
+  first_author: Nishikawa T
+  last_author: Amau M
+  pmid: '38378978'
+  pmcid: PMC10879528
+  title: New generative methods for single-cell transcriptome data in bulk RNA sequence deconvolution
+links: {}
+added: '2026-12-24'
+evidence: In our study, we investigated whether a new data generative method named sc-CMGAN and benchmarking generative methods
+  (Copula, CTGAN and TVAE) could solve these issues and improve the bulk deconvolutions.

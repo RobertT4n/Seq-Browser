@@ -1,0 +1,21 @@
+name: CloneMLP-NPE
+full_name: CloneMLP-NPE
+category: dry
+summary: Introduces CloneMLP-NPE, a neural posterior estimation deep learning model for scSeq CNA genotypes
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.04.10.717795
+  year: 2026
+  journal: bioRxiv
+  first_author: KafiKang M
+  last_author: Skums P
+  title: Reconstructing intra-tumor fitness landscapes from scSeq CNA genotypes via simulation-based Bayesian inference and
+    Deep Learning
+links: {}
+added: '2026-12-24'
+evidence: Our primary model, CloneMLP-NPE, learns representations of whole-tumor CNA genotypes using a multilayer perceptron
+  (MLP)-based encoder.

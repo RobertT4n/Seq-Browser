@@ -1,0 +1,22 @@
+name: GCOD
+full_name: GCOD
+category: dry
+summary: Implements GCOD software detecting oligogenic risk gene combinations from exome sequencing
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.281141.125
+  year: 2026
+  journal: Genome Res
+  first_author: Pittman M
+  last_author: Pollard KS
+  pmid: '41386981'
+  pmcid: PMC12863180
+  title: The oligogenic inheritance test GCOD detects risk genes and their interactions in congenital heart defects
+links: {}
+added: '2026-12-24'
+evidence: We implement this approach in software called Gene Combinations in Oligogenic Disease (GCOD) and apply it to a cohort
+  of 3377 CHD trios with exome sequencing.

@@ -1,0 +1,22 @@
+name: HiCDiff
+full_name: HiCDiff
+category: dry
+summary: Introduces HiCDiff, a generative diffusion model for denoising single-cell and bulk Hi-C data.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbae279
+  year: 2024
+  journal: Brief Bioinform
+  first_author: Wang Y
+  last_author: Cheng J
+  pmid: '38856167'
+  pmcid: PMC11163381
+  title: 'HiCDiff: single-cell Hi-C data denoising with diffusion models'
+links: {}
+added: '2026-12-24'
+evidence: Here, we developed the first generative diffusion models (HiCDiff) to denoise single-cell Hi-C data in the form
+  of chromosomal contact matrices.

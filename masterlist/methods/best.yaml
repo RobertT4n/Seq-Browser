@@ -1,0 +1,21 @@
+name: best
+full_name: best
+category: dry
+summary: Introduces best, an open-source CLI tool for quantifying errors in aligned sequencing reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/2022.12.22.521488
+  year: 2022
+  journal: bioRxiv
+  first_author: Liu D
+  last_author: Cook DE
+  title: 'Best: A Tool for Characterizing Sequencing Errors'
+links: {}
+added: '2026-12-24'
+evidence: We propose a new tool, best (Bam Error Stats Tool), for efficiently quantifying and summarizing error types in sequenced
+  reads. best ingests reads aligned to a high-quality reference assembly and produces per-read metrics, summary statistics,
+  and stratified metrics across genomic intervals.

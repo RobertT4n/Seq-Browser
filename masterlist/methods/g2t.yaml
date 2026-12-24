@@ -1,0 +1,20 @@
+name: G2T
+full_name: G2T
+category: dry
+summary: Presents G2T, a generative deep learning model reconstructing spatial tissue geometry from scRNA-seq expression.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.08.25.746917
+  year: 2026
+  journal: bioRxiv
+  first_author: Birk S
+  last_author: Lotfollahi M
+  title: 'G2T: Tissue Reconstruction from Gene Expression via Embedding-Distance Flow Matching'
+links: {}
+added: '2026-12-24'
+evidence: We present G2T (Gene-to-Tissue), a generative deep learning model that reassembles a tissue from gene expression
+  — its only observed input — by predicting the matrix of pairwise distances between cells in a learned embedding space.

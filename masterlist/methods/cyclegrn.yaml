@@ -1,0 +1,20 @@
+name: CycleGRN
+full_name: CycleGRN
+category: dry
+summary: Proposes CycleGRN framework inferring gene regulatory networks from cyclic dynamics in scRNA-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/2025.11.12.688126
+  year: 2025
+  journal: bioRxiv
+  first_author: Zhao W
+  last_author: Stein-O’Brien G
+  title: 'CycleGRN: Inferring Gene Regulatory Networks from Cyclic Flow Dynamics in Single-Cell RNA-seq'
+links: {}
+added: '2026-12-24'
+evidence: We propose CycleGRN , a novel framework that treats cell cycle gene expression observations as an invariant measure
+  of a stochastic differential equation and learns from data a dynamical system that fits cycling biological processes.

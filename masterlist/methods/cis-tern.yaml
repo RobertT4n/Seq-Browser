@@ -1,0 +1,24 @@
+name: Cis-TERN
+full_name: Cis-TERN
+category: dry
+summary: Introduces Cis-TERN graph-based method integrating scRNA-seq and scATAC-seq for cellular pseudotime inference.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbag313
+  year: 2026
+  journal: Bioinform Adv
+  first_author: Gokhale A
+  last_author: Przytycki PF
+  pmid: '42965063'
+  pmcid: PMC13721134
+  title: 'Cis-TERN: a graph-based method to integrate single-cell chromatin accessibility with gene expression data to infer
+    the pseudotime ordering of cells'
+links: {}
+added: '2026-12-24'
+evidence: Results Here, we introduce Cis-TERN (Cis-Temporally Encoded Regulation Network), a graph-based method that integrates
+  scRNA-seq and scATAC-seq to infer a pseudotime ordering of cells.

@@ -1,0 +1,22 @@
+name: PRISM-MM
+full_name: PRISM-MM
+category: dry
+summary: Introduces PRISM-MM, a sparse dictionary-learning framework analyzing bulk and scRNA-seq transcriptional drug responses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cancergen.2026.08.002
+  year: 2026
+  journal: Cancer Genet
+  first_author: Wu M
+  last_author: Ge Q
+  pmid: '42600555'
+  title: Sparse integrative dictionary learning resolves conserved drug-response states in multiple myeloma (MM)
+links: {}
+added: '2026-12-24'
+evidence: Here, we developed PRISM-MM (Perturbation Response Inference by Sparse integrative Modeling for Multiple Myeloma),
+  an interpretable sparse integrative dictionary-learning framework that decomposes drug-control transcriptional shifts into
+  signed response programs while accounting for drug identity, study background and cell-source state.

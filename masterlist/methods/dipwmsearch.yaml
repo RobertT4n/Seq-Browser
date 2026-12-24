@@ -1,0 +1,23 @@
+name: dipwmsearch
+full_name: dipwmsearch
+category: dry
+summary: Proposes dipwmsearch Python package for searching dinucleotide PWM DNA/RNA binding motifs.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad141
+  year: 2023
+  journal: Bioinformatics
+  first_author: Mille M
+  last_author: Rivals E
+  pmid: '37010504'
+  pmcid: PMC10081870
+  title: 'dipwmsearch: a Python package for searching di-PWM motifs'
+links: {}
+added: '2026-12-24'
+evidence: Results We propose a Python package called dipwmsearch, which provides an original and efficient algorithm for this
+  task (it first enumerates matching words for the di-PWM, and then searches these all at once in the sequence, even if the
+  latter contains IUPAC codes).

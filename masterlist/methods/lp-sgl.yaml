@@ -1,0 +1,22 @@
+name: LP_SGL
+full_name: LP_SGL
+category: dry
+summary: Proposes LP_SGL method integrating scRNA-seq and bulk expression to identify phenotype-associated subpopulations.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbad424
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Li J
+  last_author: Zhou K
+  pmid: '38008419'
+  pmcid: PMC10753413
+  title: Identifying phenotype-associated subpopulations through LP_SGL
+links: {}
+added: '2026-12-24'
+evidence: We proposed LP_SGL which incorporates cell group structure to identify phenotype-associated subpopulations by integrating
+  scRNA-seq, bulk expression and bulk phenotype data.
