@@ -8,8 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: Gemini-drafted pack, name and quote re-checked against the abstract or full text, tags and origin status
-  need a check
 reference:
   doi: 10.1093/nar/gkae365
   year: 2024
@@ -25,3 +23,5 @@ evidence: Here, we computationally model new types of co-localized ribosomal com
   translation complex profile sequencing (eTCP-seq) based on rapid in vivo crosslinking.
 builds_on:
 - tcp-seq
+chemistry:
+- reverse-transcription

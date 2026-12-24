@@ -7,8 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: found by name through a generated list of candidate methods, tags drafted by Gemini from the abstract only
-  and need a check
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1038/s41598-019-48771-4
@@ -23,3 +21,6 @@ links: {}
 added: '2026-12-20'
 evidence: To address this issue, we here introduce "pheno-seq" to directly link visual features of 3D cell culture systems
   with profiling their transcriptome.
+chemistry:
+- reverse-transcription
+- tn5
