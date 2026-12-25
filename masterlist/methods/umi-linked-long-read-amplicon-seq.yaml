@@ -1,0 +1,27 @@
+name: UMI-linked long-read amplicon-seq
+full_name: Unique molecular identifier long-read amplicon sequencing
+category: wet
+summary: Dual-UMI tagging of long DNA templates prior to PCR and ONT/PacBio sequencing yields single-molecule consensus amplicons
+  with <0.01% error.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+reference:
+  doi: 10.1038/s41592-020-01041-y
+  year: 2021
+  journal: Nat Methods
+  first_author: Karst SM
+  last_author: Albertsen M
+  pmid: '33432244'
+  title: High-accuracy long-read amplicon sequences using unique molecular identifiers with Nanopore or PacBio sequencing
+links: {}
+added: '2026-12-24'
+evidence: Here, we report a high-throughput amplicon sequencing approach combining unique molecular identifiers (UMIs) with
+  Oxford Nanopore Technologies (ONT) or Pacific Biosciences circular consensus sequencing, yielding high-accuracy single-molecule
+  consensus sequences of large genomic regions.

@@ -1,0 +1,26 @@
+name: M2-seq (RNA structure mutate-and-map)
+full_name: Mutate-and-map read out through next-generation sequencing
+category: wet
+summary: Sparse random mutagenesis coupled with DMS chemical probing and mutational profiling detects base-pair perturbations
+  to infer RNA secondary structure.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+reference:
+  doi: 10.1073/pnas.1619897114
+  year: 2017
+  journal: Proc Natl Acad Sci U S A
+  first_author: Cheng CY
+  last_author: Das R
+  pmid: '28851837'
+  pmcid: PMC5603990
+  title: RNA structure inference through chemical mapping after accidental or intentional mutations
+links: {}
+added: '2026-12-24'
+evidence: Here, we describe a multidimensional chemical-mapping method called "mutate-and-map read out through next-generation
+  sequencing" (M2-seq) that takes advantage of sparsely mutated nucleotides to induce structural perturbations at partner
+  nucleotides and then detects these events through dimethyl sulfate (DMS) probing and mutational profiling.
