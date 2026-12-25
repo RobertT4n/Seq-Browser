@@ -1,0 +1,23 @@
+name: Nextflow ARG long-read pipeline
+full_name: Nextflow pipeline for antibiotic resistance gene reads with taxonomy assignment
+category: dry
+summary: Assembly-free Nextflow workflow that finds long reads carrying antibiotic resistance genes and assigns taxonomy from
+  the full read.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.46471/gigabyte.201
+  year: 2026
+  journal: GigaByte
+  first_author: Dijkstra TRJ
+  last_author: Schokker D
+  pmid: '43195516'
+  pmcid: PMC13871184
+  title: A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy
+links: {}
+added: '2026-12-25'
+evidence: Here, we developed a Nextflow-implemented pipeline that identifies an ARG and leverages the full read to assign
+  taxonomy.

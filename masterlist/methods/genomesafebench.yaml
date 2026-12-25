@@ -1,0 +1,20 @@
+name: GenomeSafeBench
+full_name: Membership-inference benchmark for synthetic single-cell expression data
+category: dry
+summary: Membership-inference auditing benchmark for generative models of scRNA-seq data across GAN, VAE, diffusion and Transformer
+  generators.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.06.771744
+  year: 2026
+  journal: bioRxiv
+  first_author: Bhattacharjee U
+  last_author: Roy T
+  title: 'GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data'
+links: {}
+added: '2026-12-25'
+evidence: We present Genome-SafeBench, a membership-inference benchmark for synthetic scRNA-seq data.
