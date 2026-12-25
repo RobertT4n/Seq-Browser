@@ -1,0 +1,26 @@
+name: INT-Hi-C
+full_name: INTACT-coupled Hi-C
+category: wet
+summary: Combines affinity isolation of nuclei tagged in specific cell types (INTACT) with low-input Hi-C to map cell-type-specific
+  3D chromatin architecture.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- restriction-digest
+- proximity-ligation
+reference:
+  doi: 10.1093/nar/gkab191
+  year: 2021
+  journal: Nucleic Acids Res
+  first_author: Yadav VK
+  last_author: Köhler C
+  pmid: '33744975'
+  pmcid: PMC8096224
+  title: INT-Hi-C reveals distinct chromatin architecture in endosperm and leaf tissues of Arabidopsis
+links: {}
+added: '2026-12-24'
+evidence: To overcome this limitation, we established a protocol that is applicable to a limited amount of nuclei by combining
+  the INTACT (isolation of nuclei tagged in specific cell types) method and Hi-C (INT-Hi-C).

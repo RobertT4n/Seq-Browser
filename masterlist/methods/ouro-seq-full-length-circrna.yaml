@@ -1,0 +1,26 @@
+name: Ouro-seq (full-length circRNA)
+full_name: Ouro-seq (full-length circRNA)
+category: wet
+summary: Long-read sequencing library protocol optimized for full-length circular RNA recovery from low-input RNA samples,
+  distinct from single-cell splicing Ouro-Seq (10.1101/2025.01.17.633678). Not the single-cell Ouro-Seq long-read RNA-seq
+  framework.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- long-read-sequencing
+reference:
+  doi: 10.1016/j.isci.2026.118472
+  year: 2027
+  journal: iScience
+  first_author: Wever BMM
+  last_author: Moldovan N
+  pmid: '43217402'
+  pmcid: PMC13887262
+  title: 'Ouro-seq: Improved recovery of full-length circRNAs from samples with limited RNA content'
+links: {}
+added: '2026-12-24'
+evidence: We developed Ouro-seq, a long-read sequencing protocol that enables full-length circRNA recovery.
