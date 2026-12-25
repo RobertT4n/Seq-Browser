@@ -1,0 +1,25 @@
+name: hMeRIP-seq
+full_name: Hydroxymethylated RNA immunoprecipitation sequencing
+category: wet
+summary: Maps 5-hydroxymethylcytosine (hm5C) across the transcriptome via anti-5hmC RNA immunoprecipitation followed by high-throughput
+  sequencing.
+readouts:
+- rna-modification
+- rna-hm5c
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+reference:
+  doi: 10.1126/science.aac5253
+  year: 2016
+  journal: Science
+  first_author: Delatte B
+  last_author: Fuks F
+  pmid: '26816380'
+  title: RNA biochemistry. Transcriptome-wide distribution and function of RNA hydroxymethylcytosine
+links: {}
+added: '2026-12-25'
+evidence: Hydroxymethylcytosine, well described in DNA, occurs also in RNA.

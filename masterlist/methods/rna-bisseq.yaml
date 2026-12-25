@@ -1,0 +1,27 @@
+name: RNA-BisSeq
+full_name: Transcriptome-wide RNA bisulfite sequencing
+category: wet
+summary: Combines sodium bisulfite conversion of RNA with deep sequencing to map 5-methylcytosine (m5C) across human coding
+  and non-coding transcripts at single-nucleotide resolution.
+readouts:
+- rna-modification
+- rna-m5c
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+- reverse-transcription
+reference:
+  doi: 10.1093/nar/gks144
+  year: 2012
+  journal: Nucleic Acids Res
+  first_author: Squires JE
+  last_author: Preiss T
+  pmid: '22344696'
+  pmcid: PMC3367185
+  title: Widespread occurrence of 5-methylcytosine in human coding and non-coding RNA
+links: {}
+added: '2026-12-25'
+evidence: The modified base 5-methylcytosine (m(5)C) is well studied in DNA, but investigations of its prevalence in cellular
+  RNA have been largely confined to tRNA and rRNA.

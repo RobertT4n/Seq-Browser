@@ -1,0 +1,27 @@
+name: GRO-cap
+full_name: Global run-on sequencing of 5'-capped nascent RNA
+category: wet
+summary: Nuclear run-on assay selecting 5'-capped nascent transcripts to precisely map transcription initiation sites at both
+  stable promoters and unstable enhancers genome-wide.
+readouts:
+- nascent-rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- reverse-transcription
+- adapter-ligation
+reference:
+  doi: 10.1038/ng.3142
+  year: 2014
+  journal: Nat Genet
+  first_author: Core LJ
+  last_author: Lis JT
+  pmid: '25383968'
+  pmcid: PMC4254663
+  title: Analysis of nascent RNA identifies a unified architecture of initiation regions at mammalian promoters and enhancers
+links: {}
+added: '2026-12-25'
+evidence: Using a nuclear run-on protocol called GRO-cap, which captures TSSs for both stable and unstable transcripts, we
+  conduct detailed comparisons of thousands of promoters and enhancers in human cells.

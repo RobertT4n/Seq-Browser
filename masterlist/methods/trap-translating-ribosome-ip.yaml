@@ -1,0 +1,29 @@
+name: TRAP (translating ribosome IP)
+full_name: Translating ribosome affinity purification
+category: wet
+summary: Genetically targets EGFP-tagged ribosomal subunit L10a to defined cell types in vivo and immunopurifies translating
+  polysome-bound mRNAs for cell-type-specific translatome profiling. In vivo genetically targeted translating ribosome affinity
+  purification assay (2008), not the computational RNA pipeline TRAP (2015).
+readouts:
+- translation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+reference:
+  doi: 10.1016/j.cell.2008.10.028
+  year: 2008
+  journal: Cell
+  first_author: Heiman M
+  last_author: Heintz N
+  pmid: '19013281'
+  pmcid: PMC2696821
+  title: A translational profiling approach for the molecular characterization of CNS cell types
+links: {}
+added: '2026-12-25'
+evidence: This genetically targeted translating ribosome affinity purification (TRAP) methodology is a generalizable method
+  useful for the identification of molecular changes in any genetically defined cell type in response to genetic alterations,
+  disease, or pharmacological perturbations.

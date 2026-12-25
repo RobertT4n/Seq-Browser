@@ -1,0 +1,27 @@
+name: RiboTag
+full_name: Ribosome-tagged cell-type-specific mRNA isolation
+category: wet
+summary: Cre-inducible HA-tagged Rpl22 knock-in system that immunopurifies actively translating polyribosome-associated mRNAs
+  directly from genetically defined cell populations in complex tissues.
+readouts:
+- translation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+reference:
+  doi: 10.1073/pnas.0907143106
+  year: 2009
+  journal: Proc Natl Acad Sci U S A
+  first_author: Sanz E
+  last_author: Amieux PS
+  pmid: '19666516'
+  title: Cell-type-specific isolation of ribosome-associated mRNA from complex tissues
+links: {}
+added: '2026-12-25'
+evidence: We have created a mouse line, called RiboTag, which carries an Rpl22 allele with a floxed wild-type C-terminal exon
+  followed by an identical C-terminal exon that has three copies of the hemagglutinin (HA) epitope inserted before the stop
+  codon.

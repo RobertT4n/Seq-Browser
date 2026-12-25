@@ -1,0 +1,26 @@
+name: PEM
+full_name: Paired-end mapping
+category: wet
+summary: High-throughput paired-end sequencing method capturing paired termini of 3-kb genomic DNA fragments to identify structural
+  variants genome-wide at kilobase resolution. Not PEM-seq (primer-extension-mediated DSB repair assay).
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+reference:
+  doi: 10.1126/science.1149504
+  year: 2007
+  journal: Science
+  first_author: Korbel JO
+  last_author: Snyder M
+  pmid: '17901297'
+  pmcid: PMC2674581
+  title: Paired-end mapping reveals extensive structural variation in the human genome
+links: {}
+added: '2026-12-25'
+evidence: We introduce high-throughput and massive paired-end mapping (PEM), a large-scale genome-sequencing method to identify
+  structural variants (SVs) approximately 3 kilobases (kb) or larger that combines the rescue and capture of paired ends of
+  3-kb fragments, massive 454 sequencing, and a computational approach to map DNA reads onto a reference genome.

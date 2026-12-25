@@ -1,0 +1,26 @@
+name: Paired VH:VL-seq
+full_name: High-throughput paired immunoglobulin heavy- and light-chain sequencing
+category: wet
+summary: Isolates single B cells in high-density microwells with poly(dT) beads and uses overlap-extension RT-PCR to physically
+  link and sequence natively paired antibody VH and VL repertoires.
+readouts:
+- immune-repertoire
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- microwell-array
+- reverse-transcription
+- amplicon-pcr
+reference:
+  doi: 10.1038/nbt.2492
+  year: 2013
+  journal: Nat Biotechnol
+  first_author: DeKosky BJ
+  last_author: Georgiou G
+  pmid: '23334449'
+  pmcid: PMC3910347
+  title: High-throughput sequencing of the paired human immunoglobulin heavy and light chain repertoire
+links: {}
+added: '2026-12-25'
+evidence: Here we describe a way to retain this pairing information.

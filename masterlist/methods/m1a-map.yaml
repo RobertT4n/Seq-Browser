@@ -1,0 +1,27 @@
+name: m1A-MAP
+full_name: Single-base-resolution N1-methyladenosine mapping
+category: wet
+summary: Maps transcriptome-wide N1-methyladenosine at single-base resolution in nuclear and mitochondrial transcripts using
+  anti-m1A enrichment, AlkB validation, and TGIRT RT misincorporation.
+readouts:
+- rna-modification
+- rna-m1a
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+reference:
+  doi: 10.1016/j.molcel.2017.10.019
+  year: 2017
+  journal: Mol Cell
+  first_author: Li X
+  last_author: Yi C
+  pmid: '29107537'
+  pmcid: PMC5722686
+  title: Base-Resolution Mapping Reveals Distinct m 1 A Methylome in Nuclear- and Mitochondrial-Encoded Transcripts
+links: {}
+added: '2026-12-25'
+evidence: Here, we develop a base-resolution m 1 A profiling method, based on m 1 A-induced misincorporation during reverse
+  transcription, and report distinct classes of m 1 A methylome in the human transcriptome.

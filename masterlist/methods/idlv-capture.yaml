@@ -1,0 +1,24 @@
+name: IDLV capture
+full_name: Integrase-defective lentiviral vector capture
+category: wet
+summary: Unbiased genome-wide assay for mapping CRISPR-Cas9 and TALEN off-target double-strand breaks by trapping integrase-defective
+  lentiviral vectors at break sites followed by LAM-PCR sequencing.
+readouts:
+- dna-damage
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- amplicon-pcr
+reference:
+  doi: 10.1038/nbt.3127
+  year: 2015
+  journal: Nat Biotechnol
+  first_author: Wang X
+  last_author: Yee JK
+  pmid: '25599175'
+  title: Unbiased detection of off-target cleavage by CRISPR-Cas9 and TALENs using integrase-defective lentiviral vectors
+links: {}
+added: '2026-12-25'
+evidence: The utility of CRISPR-Cas9 and TALENs for genome editing may be compromised by their off-target activity.
