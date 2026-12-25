@@ -1,0 +1,24 @@
+name: scPCA (sparse contrastive PCA)
+category: dry
+summary: Extracts interpretable biological features from noisy high-dimensional sequencing data using sparse contrastive principal
+  component analysis. Not the scPCA (condition-aware) multi-condition cellular-heterogeneity factor model (Vohringer 2026)
+  that shares the name.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa176
+  year: 2020
+  journal: Bioinformatics
+  first_author: Boileau P
+  last_author: Dudoit S
+  pmid: '32176249'
+  title: Exploring high-dimensional biological data with sparse contrastive principal component analysis
+links: {}
+added: '2026-12-18'
+evidence: However, no procedure currently satisfies the dual objectives of recovering stable and relevant features simultaneously.ResultsInspired
+  by recent proposals for making use of control data in the removal of unwanted variation, we propose a variant of principal
+  component analysis (PCA), sparse contrastive PCA that extracts sparse, stable, interpretable and relevant biological signal.

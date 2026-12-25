@@ -1,0 +1,19 @@
+name: scHiCDiff (differential interactions)
+category: dry
+summary: Detects differential chromatin interactions in single-cell Hi-C data. Not the scHiC-Diff conditional diffusion model
+  for sparse scHi-C contact-map imputation (Liu/Li 2026) that shares the name.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad625
+  year: 2023
+  journal: Bioinformatics
+  first_author: Liu H
+  last_author: Ma W
+  title: 'scHiCDiff: detecting differential chromatin interactions in single-cell Hi-C data'
+links: {}
+added: '2026-11-21'
+evidence: 'scHiCDiff: detecting differential chromatin interactions in single-cell Hi-C data.'
