@@ -1,0 +1,26 @@
+name: Brunello / Dolcetto / Calabrese
+full_name: Optimized genome-wide CRISPRko, CRISPRi, and CRISPRa pooled screening libraries
+category: wet
+summary: Rule Set 2-optimized genome-wide pooled CRISPR knockout (Brunello), interference (Dolcetto), and activation (Calabrese)
+  sgRNA libraries read out by targeted amplicon sequencing.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1038/s41467-018-07901-8
+  year: 2018
+  journal: Nat Commun
+  first_author: Sanson KR
+  last_author: Doench JG
+  pmid: '30575746'
+  pmcid: PMC6303322
+  title: Optimized libraries for CRISPR-Cas9 genetic screens with multiple modalities
+links: {}
+added: '2026-12-25'
+evidence: Here, we show that our recently-described CRISPRko library (Brunello) is more effective than previously published
+  libraries at distinguishing essential and non-essential genes, providing approximately the same perturbation-level performance
+  improvement over GeCKO libraries as GeCKO provided over RNAi.

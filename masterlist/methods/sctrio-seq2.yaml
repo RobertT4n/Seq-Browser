@@ -1,0 +1,29 @@
+name: scTrio-seq2
+full_name: Single-cell triple omics sequencing 2
+category: wet
+summary: Upgraded single-cell triple-omics assay replacing scRRBS with scPBAT whole-genome bisulfite sequencing alongside
+  scRNA-seq and scCNV profiling from the same cell.
+readouts:
+- genome-sequence
+- dna-methylation
+- dna-5mc
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+- reverse-transcription
+- plate-based
+reference:
+  doi: 10.1126/science.aao3791
+  year: 2018
+  journal: Science
+  first_author: Bian S
+  last_author: Fu W
+  pmid: '30498128'
+  title: Single-cell multiomics sequencing and analyses of human colorectal cancer
+links: {}
+added: '2026-12-25'
+evidence: Using optimized single-cell multiomics sequencing together with multiregional sampling of the primary tumor and
+  lymphatic and distant metastases, we developed insights beyond intratumoral heterogeneity.

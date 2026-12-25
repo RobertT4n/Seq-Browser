@@ -1,0 +1,27 @@
+name: LoopSeq (synthetic long-read)
+full_name: LoopSeq Synthetic Long-Read Sequencing
+category: wet
+summary: Single-tube intramolecular UMI barcoding and random barcode distribution across full-length amplicons followed by
+  short-read sequencing and read-cloud assembly into synthetic long reads. Intramolecular UMI-barcoded synthetic long-read
+  amplicon sequencing assay (2021), not the DNA cyclizability mechanics assay Loop-seq (2021).
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- adapter-ligation
+reference:
+  doi: 10.1186/s40168-021-01072-3
+  year: 2021
+  journal: Microbiome
+  first_author: Callahan BJ
+  last_author: Yehezkel TB
+  pmid: '34090540'
+  pmcid: PMC8179091
+  title: Ultra-accurate microbial amplicon sequencing with synthetic long reads
+links: {}
+added: '2026-12-25'
+evidence: Here, we describe and analytically validate LoopSeq, a commercially available synthetic long-read (SLR) sequencing
+  technology that generates highly accurate long reads from standard short reads.

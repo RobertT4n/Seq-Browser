@@ -1,0 +1,29 @@
+name: MaPS-seq (metagenomic plot sampling)
+full_name: Metagenomic Plot Sampling by Sequencing
+category: wet
+summary: Embeds intact gut microbiome samples in a hydrogel matrix, cryofractures into micron-scale clusters, and co-encapsulates
+  clusters with barcoded beads in droplets for spatially barcoded 16S rRNA sequencing. Hydrogel-cryofractured spatial microbiome
+  16S sequencing assay (2019), not magnetic-bead single-cell RNA-seq MAPS-seq (2020).
+readouts:
+- microbial-composition
+resolution:
+- spatial
+- spatial-barcoded
+scope: targeted
+chemistry:
+- hydrogel-compartmentalization
+- droplet-microfluidics
+- amplicon-pcr
+reference:
+  doi: 10.1038/s41587-019-0183-2
+  year: 2019
+  journal: Nat Biotechnol
+  first_author: Sheth RU
+  last_author: Wang HH
+  pmid: '31332325'
+  pmcid: PMC6679743
+  title: Spatial metagenomic characterization of microbial biogeography in the gut
+links: {}
+added: '2026-12-25'
+evidence: Here we describe metagenomic plot sampling by sequencing (MaPS-seq), a culture-independent method to characterize
+  the spatial organization of a microbiome at micrometer-scale resolution.

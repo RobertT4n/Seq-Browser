@@ -1,0 +1,27 @@
+name: High-resolution X-ChIP-seq
+full_name: MNase-digested crosslinked chromatin immunoprecipitation sequencing
+category: wet
+summary: Combines gentle formaldehyde crosslinking, extensive MNase digestion, and paired-end sequencing of short protected
+  fragments for base-pair-resolution transcription factor footprinting.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- mnase
+reference:
+  doi: 10.7554/elife.09225
+  year: 2015
+  journal: Elife
+  first_author: Skene PJ
+  last_author: Henikoff S
+  pmid: '26079792'
+  pmcid: PMC4480131
+  title: A simple method for generating high-resolution maps of genome-wide protein binding
+links: {}
+added: '2026-12-25'
+evidence: By using micrococcal nuclease, which has both endo- and exo-nuclease activity, to fragment the chromatin and thereby
+  generate precise protein-DNA footprints, high-resolution X-ChIP-seq achieves single base-pair resolution of transcription
+  factor binding.

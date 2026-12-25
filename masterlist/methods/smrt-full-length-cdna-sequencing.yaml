@@ -1,0 +1,27 @@
+name: SMRT full-length cDNA sequencing
+full_name: PacBio single-molecule real-time full-length transcriptome sequencing
+category: wet
+summary: Foundational PacBio SMRT long-read full-length cDNA sequencing method (precursor to Iso-Seq) resolving complete human
+  transcript isoforms and splice variants without assembly.
+readouts:
+- rna
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- long-read-sequencing
+reference:
+  doi: 10.1038/nbt.2705
+  year: 2013
+  journal: Nat Biotechnol
+  first_author: Sharon D
+  last_author: Snyder M
+  pmid: '24108091'
+  pmcid: PMC4075632
+  title: A single-molecule long-read survey of the human transcriptome
+links: {}
+added: '2026-12-25'
+evidence: Here we use single-molecule long-read sequencing technology from Pacific Biosciences to sequence the polyadenylated
+  RNA complement of a pooled set of 20 human organs and tissues without the need for fragmentation or amplification.

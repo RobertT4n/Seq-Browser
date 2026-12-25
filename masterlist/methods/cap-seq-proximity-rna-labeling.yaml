@@ -1,0 +1,27 @@
+name: CAP-seq (proximity RNA labeling)
+full_name: Chromophore-assisted proximity labeling and sequencing
+category: wet
+summary: Blue-light illumination of subcellularly targeted miniSOG oxidizes nearby RNA guanosines for propargylamine bioorthogonal
+  capture and RNA-seq to map organelle-localized transcriptomes. MiniSOG blue-light proximity RNA labeling assay (2019), not
+  single-microbe genome sequencing CAP-seq (2024) or 5'-cap RNA CapSeq (2012).
+readouts:
+- rna
+resolution:
+- bulk
+- subcellular
+scope: genome-wide
+chemistry:
+- bioorthogonal-conjugation
+- reverse-transcription
+reference:
+  doi: 10.1038/s41589-019-0368-5
+  year: 2019
+  journal: Nat Chem Biol
+  first_author: Wang P
+  last_author: Zou P
+  pmid: '31591565'
+  title: Mapping spatial transcriptome with light-activated proximity-dependent RNA labeling
+links: {}
+added: '2026-12-25'
+evidence: Our method, called CAP-seq, capitalizes on light-activated, proximity-dependent photo-oxidation of RNA nucleobases,
+  which could be subsequently enriched via affinity purification and identified by high-throughput sequencing.
