@@ -1,0 +1,21 @@
+name: CLNN-loop
+category: dry
+summary: Deep learning model that predicts CTCF-mediated chromatin loops from sequence-based features.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac575
+  year: 2022
+  journal: Bioinformatics
+  first_author: Zhang P
+  last_author: Wu H
+  pmid: '35997565'
+  title: 'CLNN-loop: a deep learning model to predict CTCF-mediated chromatin loops in the different cell lines and CTCF-binding
+    sites (CBS) pair types'
+links: {}
+added: '2026-12-26'
+evidence: Here, we propose a novel deep learning model, called CLNN-loop, to predict chromatin loops in different cell lines
+  and CTCF-binding sites (CBS) pair types by fusing multiple sequence-based features.

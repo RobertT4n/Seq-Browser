@@ -1,0 +1,24 @@
+name: vRhyme
+category: dry
+summary: Bins viral genomes from metagenomes using coverage differences and machine learning on nucleotide features.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac341
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Kieft K
+  last_author: Anantharaman K
+  pmid: '35544285'
+  pmcid: PMC9371927
+  title: vRhyme enables binning of viral genomes from metagenomes
+links: {}
+added: '2026-12-26'
+evidence: We developed vRhyme, a fast and precise software for construction of viral metagenome-assembled genomes (vMAGs).
+  vRhyme utilizes single- or multi-sample coverage effect size comparisons between scaffolds and employs supervised machine
+  learning to identify nucleotide feature similarities, which are compiled into iterations of weighted networks and refined
+  bins.

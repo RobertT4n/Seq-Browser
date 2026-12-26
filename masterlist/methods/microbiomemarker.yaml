@@ -1,0 +1,22 @@
+name: microbiomeMarker
+category: dry
+summary: R package that finds microbiome biomarkers with several normalisation, differential abundance and supervised learning
+  methods.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac438
+  year: 2022
+  journal: Bioinformatics
+  first_author: Cao Y
+  last_author: Niu C
+  pmid: '35771644'
+  title: 'microbiomeMarker: an R/Bioconductor package for microbiome marker identification and visualization'
+links: {}
+added: '2026-12-26'
+evidence: Here, we present microbiomeMarker, an R/Bioconductor package implementing commonly used normalization and differential
+  analysis (DA) methods, and three supervised learning models to identify microbiome markers. microbiomeMarker also allows
+  comparison of different methods of DA and confounder analysis.

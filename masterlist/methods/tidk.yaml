@@ -1,0 +1,23 @@
+name: tidk
+full_name: Telomere identification toolkit
+category: dry
+summary: Scans long DNA reads and assemblies for short tandem repeats to identify and plot telomeric repeat units.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaf049
+  year: 2025
+  journal: Bioinformatics
+  first_author: Brown MR
+  last_author: Blaxter M
+  pmid: '39891350'
+  pmcid: PMC11814493
+  title: 'tidk: a toolkit to rapidly identify telomeric repeats from genomic datasets'
+links: {}
+added: '2026-12-26'
+evidence: Tools are provided to identify telomeric repeats de novo, scan genomes for known telomeric repeats, and to visualize
+  telomeric repeats on the assembly. "tidk" is implemented in Rust and is available as a command line tool which can be compiled
+  using the Rust toolchain or downloaded as a binary from bioconda.

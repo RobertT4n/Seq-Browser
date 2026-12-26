@@ -1,0 +1,22 @@
+name: spaVAE
+category: dry
+summary: Spatial variational autoencoder that models count data with a hybrid of Gaussian process and Gaussian priors.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-024-02257-y
+  year: 2024
+  journal: Nat Methods
+  first_author: Tian T
+  last_author: Hakonarson H
+  pmid: '38783067'
+  pmcid: PMC12410143
+  title: Dependency-aware deep generative models for multitasking analysis of spatial omics data
+links: {}
+added: '2026-12-26'
+evidence: Here, we propose spaVAE, a dependency-aware, deep generative spatial variational autoencoder model that probabilistically
+  characterizes count data while capturing spatial correlations. spaVAE introduces a hybrid embedding combining a Gaussian
+  process prior with a Gaussian prior to explicitly capture spatial correlations among spots.

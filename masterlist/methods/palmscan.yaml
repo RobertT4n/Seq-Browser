@@ -1,0 +1,22 @@
+name: Palmscan
+category: dry
+summary: Identifies polymerase palmprints in nucleotide and amino acid sequences to classify RNA viruses.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.7717/peerj.14055
+  year: 2022
+  journal: PeerJ
+  first_author: Babaian A
+  last_author: Edgar R
+  pmid: '36258794'
+  pmcid: PMC9573346
+  title: Ribovirus classification by a polymerase barcode sequence
+links: {}
+added: '2026-12-26'
+evidence: We present an algorithm, Palmscan, which identifies palmprints in nucleotide and amino acid sequences; PALMdb, a
+  collection of palmprints derived from public sequence databases; and palmID, a public website implementing palmprint identification,
+  search, and annotation.

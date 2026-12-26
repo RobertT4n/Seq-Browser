@@ -1,0 +1,21 @@
+name: Spatial Gradient Screening
+category: dry
+summary: Detects histology-associated gene expression gradients in spatial transcriptomics without grouping the data first.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-50904-x
+  year: 2024
+  journal: Nat Commun
+  first_author: Kueckelhaus J
+  last_author: Heiland DH
+  pmid: '39179527'
+  pmcid: PMC11343836
+  title: Inferring histology-associated gene expression gradients in spatial transcriptomic studies
+links: {}
+added: '2026-12-26'
+evidence: We present Spatial Gradient Screening, an algorithm which facilitates the supervised detection of histology-associated
+  gene expression patterns without prior data grouping.

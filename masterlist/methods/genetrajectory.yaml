@@ -1,0 +1,21 @@
+name: GeneTrajectory
+category: dry
+summary: Infers trajectories of genes rather than cells from optimal transport distances over the cell graph.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-024-02186-3
+  year: 2025
+  journal: Nat Biotechnol
+  first_author: Qu R
+  last_author: Kluger Y
+  pmid: '38580861'
+  pmcid: PMC11452571
+  title: Gene trajectory inference for single-cell data by optimal transport metrics
+links: {}
+added: '2026-12-26'
+evidence: To address this challenge, we present GeneTrajectory, an approach that identifies trajectories of genes rather than
+  trajectories of cells.

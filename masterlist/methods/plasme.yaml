@@ -1,0 +1,21 @@
+name: PLASMe
+category: dry
+summary: Identifies plasmid contigs in short-read assemblies by combining alignment with order-specific Transformer models.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkad578
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Tang X
+  last_author: Sun Y
+  pmid: '37427782'
+  pmcid: PMC10450166
+  title: 'PLASMe: a tool to identify PLASMid contigs from short-read assemblies using transformer'
+links: {}
+added: '2026-12-26'
+evidence: In this work, we develop a plasmid detection tool PLASMe that capitalizes on the strength of alignment and learning-based
+  methods.

@@ -1,0 +1,21 @@
+name: Epiphany
+category: dry
+summary: Neural network that predicts cell-type-specific Hi-C contact maps from one-dimensional epigenomic tracks.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-023-02934-9
+  year: 2023
+  journal: Genome Biol
+  first_author: Yang R
+  last_author: Leslie CS
+  pmid: '37280678'
+  pmcid: PMC10242996
+  title: 'Epiphany: predicting Hi-C contact maps from 1D epigenomic signals'
+links: {}
+added: '2026-12-26'
+evidence: We propose Epiphany, a neural network to predict cell-type-specific Hi-C contact maps from widely available epigenomic
+  tracks.

@@ -1,0 +1,23 @@
+name: SAILERX
+category: dry
+summary: Variational autoencoder for paired multimodal single-cell data that aligns pairwise similarities instead of projecting
+  both modalities to one space.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac781
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Cao Y
+  last_author: Xie X
+  pmid: '36130281'
+  pmcid: PMC9757079
+  title: Integrated analysis of multimodal single-cell data with structural similarity
+links: {}
+added: '2026-12-26'
+evidence: In this work, we propose a deep learning framework, named SAILERX, for efficient, robust, and flexible analysis
+  of multi-modal single-cell data.

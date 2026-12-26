@@ -1,0 +1,23 @@
+name: SpatialPCA
+category: dry
+summary: Spatially aware dimension reduction that keeps spatial correlation structure in the low-dimensional representation
+  of spatial transcriptomics data.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-34879-1
+  year: 2022
+  journal: Nat Commun
+  first_author: Shang L
+  last_author: Zhou X
+  pmid: '36418351'
+  pmcid: PMC9684472
+  title: Spatially aware dimension reduction for spatial transcriptomics
+links: {}
+added: '2026-12-26'
+evidence: Here, we develop a spatially-aware dimension reduction method, SpatialPCA, that can extract a low dimensional representation
+  of the spatial transcriptomics data with biological signal and preserved spatial correlation structure, thus unlocking many
+  existing computational tools previously developed in single-cell RNAseq studies for tailored analysis of spatial transcriptomics.

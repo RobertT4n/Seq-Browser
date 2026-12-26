@@ -1,0 +1,25 @@
+name: AMR++ 3.0
+category: dry
+summary: Pipeline that classifies antimicrobial resistance genes in metagenomic data against MEGARes v3.0 and checks resistance-conferring
+  SNPs and indels.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac1047
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Bonin N
+  last_author: Boucher C
+  pmid: '36382407'
+  pmcid: PMC9825433
+  title: 'MEGARes and AMR++, v3.0: an updated comprehensive database of antimicrobial resistance determinants and an improved
+    software pipeline for classification using high-throughput sequencing'
+links: {}
+added: '2026-12-26'
+evidence: Here, we present MEGARes v3.0, a comprehensive database of published ARG sequences for antimicrobial drugs, biocides,
+  and metals, and AMR++ v3.0, an update to our customized bioinformatic pipeline for high-throughput analysis of metagenomic
+  data (available at MEGLab.org).

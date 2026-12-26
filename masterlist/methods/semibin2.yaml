@@ -1,0 +1,21 @@
+name: SemiBin2
+category: dry
+summary: Bins metagenomic contigs into genomes with self-supervised contrastive learning, for short- and long-read data.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btad209
+  year: 2023
+  journal: Bioinformatics
+  first_author: Pan S
+  last_author: Coelho LP
+  pmid: '37387171'
+  pmcid: PMC10311329
+  title: 'SemiBin2: self-supervised contrastive learning leads to better MAGs for short- and long-read sequencing'
+links: {}
+added: '2026-12-26'
+evidence: We propose SemiBin2, which uses self-supervised learning to learn feature embeddings from the contigs.

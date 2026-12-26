@@ -1,0 +1,24 @@
+name: C.Origami
+category: dry
+summary: Deep neural network that predicts cell-type-specific chromatin organisation from DNA sequence, CTCF binding and chromatin
+  accessibility.
+readouts:
+- 3d-genome
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-022-01612-8
+  year: 2023
+  journal: Nat Biotechnol
+  first_author: Tan J
+  last_author: Tsirigos A
+  pmid: '36624151'
+  pmcid: PMC10329734
+  title: Cell-type-specific prediction of 3D chromatin organization enables high-throughput in silico genetic screening
+links: {}
+added: '2026-12-26'
+evidence: We present C.Origami, a multimodal deep neural network that performs de novo prediction of cell-type-specific chromatin
+  organization using DNA sequence and two cell-type-specific genomic features-CTCF binding and chromatin accessibility.

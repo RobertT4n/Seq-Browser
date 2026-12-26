@@ -1,0 +1,21 @@
+name: GraphMB
+category: dry
+summary: Bins long-read metagenomic contigs with graph neural networks that use the assembly graph.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac557
+  year: 2022
+  journal: Bioinformatics
+  first_author: Lamurias A
+  last_author: Nielsen TD
+  pmid: '35972375'
+  pmcid: PMC9525014
+  title: Metagenomic binning with assembly graph embeddings
+links: {}
+added: '2026-12-26'
+evidence: We propose GraphMB, which uses graph neural networks to incorporate the assembly graph into the binning process.

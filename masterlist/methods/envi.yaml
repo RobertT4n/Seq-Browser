@@ -1,0 +1,24 @@
+name: ENVI
+full_name: Environmental variational inference
+category: dry
+summary: Conditional variational autoencoder that embeds spatial and single-cell data together using the gene covariance of
+  each cell niche.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-024-02193-4
+  year: 2025
+  journal: Nat Biotechnol
+  first_author: Haviv D
+  last_author: Pe'er D
+  pmid: '38565973'
+  pmcid: PMC11445396
+  title: The covariance environment defines cellular niches for spatial inference
+links: {}
+added: '2026-12-26'
+evidence: Using COVET to encode spatial context, we developed environmental variational inference (ENVI), a conditional variational
+  autoencoder that jointly embeds spatial and single-cell RNA sequencing data into a latent space.

@@ -1,0 +1,23 @@
+name: BRAKER3
+category: dry
+summary: Annotates protein-coding genes in eukaryotic genomes from short-read RNA-seq and a protein database, combining GeneMark-ETP,
+  AUGUSTUS and TSEBRA.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.278090.123
+  year: 2024
+  journal: Genome Res
+  first_author: Gabriel L
+  last_author: Stanke M
+  pmid: '38866550'
+  pmcid: PMC11216308
+  title: 'BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA'
+links: {}
+added: '2026-12-26'
+evidence: We here present the BRAKER3 pipeline that builds on GeneMark-ETP and AUGUSTUS, and further improves accuracy using
+  the TSEBRA combiner.

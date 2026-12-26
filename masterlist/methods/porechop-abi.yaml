@@ -1,0 +1,21 @@
+name: Porechop_ABI
+category: dry
+summary: Discovers unknown adapter sequences in Oxford Nanopore reads from approximate k-mer frequency and trims them.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioadv/vbac085
+  year: 2023
+  journal: Bioinform Adv
+  first_author: Bonenfant Q
+  last_author: Touzet H
+  pmid: '36698762'
+  pmcid: PMC9869717
+  title: 'Porechop_ABI: discovering unknown adapters in Oxford Nanopore Technology sequencing reads for downstream trimming'
+links: {}
+added: '2026-12-26'
+evidence: Availability and implementation The resulting software, named Porechop_ABI, is open-source and is available at https://github.com/bonsai-team/Porechop_ABI.

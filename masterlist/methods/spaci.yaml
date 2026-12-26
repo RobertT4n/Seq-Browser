@@ -1,0 +1,23 @@
+name: spaCI
+category: dry
+summary: Adaptive graph model with attention that finds active ligand-receptor signalling between neighbouring cells.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbac563
+  year: 2023
+  journal: Brief Bioinform
+  first_author: Tang Z
+  last_author: Song Q
+  pmid: '36545790'
+  pmcid: PMC9851335
+  title: 'spaCI: deciphering spatial cellular communications through adaptive graph model'
+links: {}
+added: '2026-12-26'
+evidence: Herein, to decipher the cell-to-cell communications from SCST profiles, we propose a novel adaptive graph model
+  with attention mechanisms named spaCI. spaCI incorporates both spatial locations and gene expression profiles of cells to
+  identify the active L-R signalling axis across neighbouring cells.

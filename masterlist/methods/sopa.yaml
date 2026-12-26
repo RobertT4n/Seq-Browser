@@ -1,0 +1,23 @@
+name: Sopa
+category: dry
+summary: Pipeline for image-based spatial omics that works across Xenium, MERSCOPE, CosMX, MACSima and PhenoCycler data.
+readouts:
+- rna
+- protein
+resolution:
+- spatial-imaging
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-48981-z
+  year: 2024
+  journal: Nat Commun
+  first_author: Blampey Q
+  last_author: Cournède PH
+  pmid: '38862483'
+  pmcid: PMC11167053
+  title: 'Sopa: a technology-invariant pipeline for analyses of image-based spatial omics'
+links: {}
+added: '2026-12-26'
+evidence: We introduce Sopa ( https://github.com/gustaveroussy/sopa ), a technology-invariant, memory-efficient pipeline with
+  a unified visualizer for all image-based spatial omics.

@@ -1,0 +1,24 @@
+name: TCellSI
+full_name: T cell state identifier
+category: dry
+summary: Scores eight T cell states from transcriptome data with Mann-Whitney U statistics.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1002/imt2.231
+  year: 2024
+  journal: Imeta
+  first_author: Yang JM
+  last_author: Guo AY
+  pmid: '39429885'
+  pmcid: PMC11487559
+  title: 'TCellSI: A novel method for T cell state assessment and its applications in immune environment prediction'
+links: {}
+added: '2026-12-26'
+evidence: Validated against sizeable pseudo-bulk and actual bulk RNA-seq data across a range of T cell types, TCellSI not
+  only accurately characterizes T cell states but also surpasses existing well-discovered signatures in reflecting the nature
+  of T cells.

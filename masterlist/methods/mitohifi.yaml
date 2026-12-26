@@ -1,0 +1,21 @@
+name: MitoHiFi
+category: dry
+summary: Assembles mitochondrial genomes from PacBio HiFi reads or assembled contigs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-023-05385-y
+  year: 2023
+  journal: BMC Bioinformatics
+  first_author: Uliano-Silva M
+  last_author: McCarthy SA
+  pmid: '37464285'
+  pmcid: PMC10354987
+  title: 'MitoHiFi: a python pipeline for mitochondrial genome assembly from PacBio high fidelity reads'
+links: {}
+added: '2026-12-26'
+evidence: MitoHiFi was developed within the Darwin Tree of Life Project to assemble mitochondrial genomes from the HiFi reads
+  generated for target species.

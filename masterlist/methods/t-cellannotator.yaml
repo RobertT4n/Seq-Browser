@@ -1,0 +1,23 @@
+name: T-CellAnnoTator
+category: dry
+summary: Pipeline that annotates T cells by quantifying predefined gene expression programs in single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-025-02793-1
+  year: 2025
+  journal: Nat Methods
+  first_author: Kotliar D
+  last_author: Raychaudhuri S
+  pmid: '40903640'
+  pmcid: PMC12446064
+  title: Reproducible single-cell annotation of programs underlying T cell subsets, activation states and functions
+links: {}
+added: '2026-12-26'
+evidence: Here, we introduce T-CellAnnoTator (TCAT), a pipeline that improves T cell characterization by simultaneously quantifying
+  predefined GEPs capturing activation states and cellular subsets.
+aliases:
+- TCAT

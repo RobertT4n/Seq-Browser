@@ -1,0 +1,22 @@
+name: scGeneRAI
+category: dry
+summary: Infers gene regulatory networks for individual cells from scRNA-seq with layer-wise relevance propagation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkac1212
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Keyl P
+  last_author: Klauschen F
+  pmid: '36629274'
+  pmcid: PMC9976884
+  title: Single-cell gene regulatory network prediction by explainable AI
+links: {}
+added: '2026-12-26'
+evidence: To obtain more functional insights, we propose scGeneRAI, an explainable deep learning approach that uses layer-wise
+  relevance propagation (LRP) to infer gene regulatory networks from static single-cell RNA sequencing data for individual
+  cells.

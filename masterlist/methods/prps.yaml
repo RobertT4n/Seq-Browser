@@ -1,0 +1,23 @@
+name: PRPS
+full_name: Pseudo-replicates of pseudo-samples
+category: dry
+summary: Strategy that lets RUV-III remove library size, tumour purity and batch effects from large RNA-seq datasets.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-022-01440-w
+  year: 2023
+  journal: Nat Biotechnol
+  first_author: Molania R
+  last_author: Speed TP
+  pmid: '36109686'
+  pmcid: PMC9849124
+  title: Removing unwanted variation from large-scale RNA sequencing data with PRPS
+links: {}
+added: '2026-12-26'
+evidence: We propose a strategy, called pseudo-replicates of pseudo-samples (PRPS), for deploying our recently developed normalization
+  method, called removing unwanted variation III (RUV-III), to remove the variation caused by library size, tumor purity and
+  batch effects in TCGA RNA-seq data.

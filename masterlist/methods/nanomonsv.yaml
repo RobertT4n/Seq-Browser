@@ -1,0 +1,22 @@
+name: nanomonsv
+category: dry
+summary: Detects somatic structural variants at single-base resolution from tumour and matched control long-read sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkad526
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Shiraishi Y
+  last_author: Kataoka K
+  pmid: '37336583'
+  pmcid: PMC10415145
+  title: Precise characterization of somatic complex structural variations from tumor/control paired long-read sequencing
+    data with nanomonsv
+links: {}
+added: '2026-12-26'
+evidence: We present our novel software, nanomonsv, for detecting somatic structural variations (SVs) using tumor and matched
+  control long-read sequencing data with a single-base resolution.

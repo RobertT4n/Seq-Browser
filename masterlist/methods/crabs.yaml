@@ -1,0 +1,23 @@
+name: crabs
+full_name: Creating Reference databases for Amplicon-Based Sequencing
+category: dry
+summary: Builds and curates custom reference databases for metabarcoding by in silico PCR and filtering.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1111/1755-0998.13741
+  year: 2023
+  journal: Mol Ecol Resour
+  first_author: Jeunen GJ
+  last_author: Cross H
+  pmid: '36437603'
+  title: crabs-A software program to generate curated reference databases for metabarcoding sequencing data
+links: {}
+added: '2026-12-26'
+evidence: Here, we present crabs (Creating Reference databases for Amplicon-Based Sequencing), a software package to create
+  custom reference databases for metabarcoding studies. crabs includes tools to download sequences from multiple online repositories
+  (i.e., NCBI, BOLD, EMBL, MitoFish), retrieve amplicon regions through in silico PCR analysis and pairwise global alignments,
+  curate the database through mu

@@ -1,0 +1,22 @@
+name: NextPolish2
+category: dry
+summary: Corrects remaining base errors in HiFi genome assemblies without introducing overcorrections in repeats.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/gpbjnl/qzad009
+  year: 2024
+  journal: Genomics Proteomics Bioinformatics
+  first_author: Hu J
+  last_author: Wang DP
+  pmid: '38862426'
+  pmcid: PMC12016036
+  title: 'NextPolish2: A Repeat-aware Polishing Tool for Genomes Assembled Using HiFi Long Reads'
+links: {}
+added: '2026-12-26'
+evidence: Here, we describe an upgraded genome polishing tool - NextPolish2, which can fix base errors remaining in those
+  "highly accurate" genomes assembled from HiFi long reads without introducing excessive overcorrections and haplotype switch
+  errors.

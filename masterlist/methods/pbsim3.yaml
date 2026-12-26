@@ -1,0 +1,22 @@
+name: PBSIM3
+category: dry
+summary: Simulates PacBio and Nanopore long reads, including multi-pass and transcriptome sequencing.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqac092
+  year: 2022
+  journal: NAR Genom Bioinform
+  first_author: Ono Y
+  last_author: Asai K
+  pmid: '36465498'
+  pmcid: PMC9713900
+  title: 'PBSIM3: a simulator for all types of PacBio and ONT long reads'
+links: {}
+added: '2026-12-26'
+evidence: 'In this study, we developed PBSIM3 with three new functions: error models for long reads, multi-pass sequencing
+  for high-fidelity read simulation and transcriptome sequencing simulation.'

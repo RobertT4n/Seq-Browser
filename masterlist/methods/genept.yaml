@@ -1,0 +1,21 @@
+name: GenePT
+category: dry
+summary: Builds gene and cell embeddings from ChatGPT embeddings of gene text descriptions, weighted by expression.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41551-024-01284-6
+  year: 2025
+  journal: Nat Biomed Eng
+  first_author: Chen Y
+  last_author: Zou J
+  pmid: '39643729'
+  title: Simple and effective embedding model for single-cell biology built from ChatGPT
+links: {}
+added: '2026-12-26'
+evidence: On many downstream tasks used to evaluate pretrained single-cell embedding models-particularly, tasks of gene-property
+  and cell-type classifications-our model, which we named GenePT, achieved comparable or better performance than models pretrained
+  from gene-expression profiles of millions of cells.

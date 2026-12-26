@@ -1,0 +1,21 @@
+name: megaDNA
+category: dry
+summary: Long-context generative language model of bacteriophage genomes that predicts essential genes and variant effects.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-024-53759-4
+  year: 2024
+  journal: Nat Commun
+  first_author: Shao B
+  last_author: Yan J
+  pmid: '39477977'
+  pmcid: PMC11525655
+  title: A long-context language model for deciphering and generating bacteriophage genomes
+links: {}
+added: '2026-12-26'
+evidence: Our multiscale transformer model, megaDNA, is pre-trained on unannotated bacteriophage genomes with nucleotide-level
+  tokenization.
