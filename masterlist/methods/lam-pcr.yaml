@@ -1,0 +1,28 @@
+name: LAM-PCR
+full_name: Linear amplification-mediated PCR
+category: wet
+summary: Amplifies and sequences unknown genomic DNA next to a known vector sequence to locate integration sites and track
+  clones after gene therapy.
+readouts:
+- genome-sequence
+- lineage
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- restriction-digest
+- adapter-ligation
+reference:
+  doi: 10.1038/nmeth1103
+  year: 2007
+  journal: Nat Methods
+  first_author: Schmidt M
+  last_author: von Kalle C
+  pmid: '18049469'
+  title: High-resolution insertion-site analysis by linear amplification-mediated PCR (LAM-PCR)
+links: {}
+added: '2026-12-26'
+evidence: To gain insight into the physiology of gene-modified hematopoietic repopulation and vector-related influences on
+  clonal contributions, we have previously introduced a technology-linear amplification-mediated (LAM) PCR-for detecting and
+  sequencing unknown DNA flanking sequences down to the single cell.

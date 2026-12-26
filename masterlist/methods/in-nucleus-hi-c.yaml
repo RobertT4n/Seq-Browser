@@ -1,0 +1,24 @@
+name: In-nucleus Hi-C
+category: wet
+summary: Hi-C variant that ligates chromatin inside preserved nuclei instead of in solution, which lowers spurious contacts
+  between chromosomes. Not in situ Hi-C from Rao 2014.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- proximity-ligation
+reference:
+  doi: 10.1186/s13059-015-0753-7
+  year: 2015
+  journal: Genome Biol
+  first_author: Nagano T
+  last_author: Fraser P
+  pmid: '26306623'
+  pmcid: PMC4580221
+  title: Comparison of Hi-C results using in-solution versus in-nucleus ligation
+links: {}
+added: '2026-12-26'
+evidence: During development of single-cell Hi-C, we devised an alternative Hi-C protocol with ligation in preserved nuclei
+  rather than in solution.

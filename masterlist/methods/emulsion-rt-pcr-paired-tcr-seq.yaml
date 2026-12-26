@@ -1,0 +1,25 @@
+name: Emulsion RT-PCR paired TCR-seq
+category: wet
+summary: Fuses the alpha and beta T-cell receptor chain genes of individual cells by RT-PCR inside emulsion droplets, then
+  sequences the fused library to identify native pairs.
+readouts:
+- immune-repertoire
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1002/eji.201343453
+  year: 2013
+  journal: Eur J Immunol
+  first_author: Turchaninova MA
+  last_author: Chudakov DM
+  pmid: '23696157'
+  title: Pairing of T-cell receptor chains via emulsion PCR
+links: {}
+added: '2026-12-26'
+evidence: Here, we report a cell-based emulsion RT-PCR approach that allows the selective fusion of the native pairs of amplified
+  TCR alpha and beta chain genes for complex samples.

@@ -1,0 +1,24 @@
+name: Transposase-mediated strand-specific RNA-seq (Gertz 2012)
+category: wet
+summary: Builds RNA-seq libraries from double-stranded cDNA by transposition, then degrades the second strand with uracil
+  DNA glycosylase and endonuclease VIII to keep strand information.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- tn5
+reference:
+  doi: 10.1101/gr.127373.111
+  year: 2012
+  journal: Genome Res
+  first_author: Gertz J
+  last_author: Myers RM
+  pmid: '22128135'
+  pmcid: PMC3246200
+  title: Transposase mediated construction of RNA-seq libraries
+links: {}
+added: '2026-12-26'
+evidence: We also present a strand-specific RNA-seq library construction protocol that combines transposon-based library construction
+  with uracil DNA glycosylase and endonuclease VIII to specifically degrade the second strand constructed during cDNA synthesis.

@@ -1,0 +1,26 @@
+name: RNA bisulfite sequencing (Schaefer 2009)
+category: wet
+summary: Deaminates unmethylated cytosines in RNA, then amplifies and sequences the cDNA to detect 5-methylcytosine, shown
+  on tRNAs and rRNAs. Not the later transcriptome-wide RNA-BisSeq.
+readouts:
+- rna-modification
+- rna-m5c
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- bisulfite-or-enzymatic-conversion
+- amplicon-pcr
+reference:
+  doi: 10.1093/nar/gkn954
+  year: 2009
+  journal: Nucleic Acids Res
+  first_author: Schaefer M
+  last_author: Lyko F
+  pmid: '19059995'
+  pmcid: PMC2632927
+  title: RNA cytosine methylation analysis by bisulfite sequencing
+links: {}
+added: '2026-12-26'
+evidence: Using tRNAs and rRNAs as examples we show that cytosine methylation can be reproducibly and quantitatively detected
+  by bisulfite sequencing.

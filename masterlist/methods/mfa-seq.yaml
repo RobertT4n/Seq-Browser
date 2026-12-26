@@ -1,0 +1,23 @@
+name: MFA-seq
+full_name: Marker frequency analysis sequencing
+category: wet
+summary: Measures replication dynamics from DNA copy number in an exponentially growing culture, without cell synchronization
+  or sorting. Not the mfA single-cell copy-number method.
+readouts:
+- replication-timing
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1093/nar/gkt878
+  year: 2014
+  journal: Nucleic Acids Res
+  first_author: Müller CA
+  last_author: Nieduszynski CA
+  pmid: '24089142'
+  pmcid: PMC3874191
+  title: The dynamics of genome replication using deep sequencing
+links: {}
+added: '2026-12-26'
+evidence: This is the first time this approach, called marker frequency analysis, has been successfully applied to a eukaryote.

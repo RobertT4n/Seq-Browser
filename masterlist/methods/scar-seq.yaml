@@ -1,0 +1,26 @@
+name: SCAR-seq
+full_name: Sister chromatids after replication sequencing
+category: wet
+summary: Pulse-labels new DNA, immunoprecipitates chromatin and sequences the two new strands separately to measure how histones
+  and their marks are shared between sister chromatids.
+readouts:
+- histone-modification
+- replication-dynamics
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- antibody-pull-down
+reference:
+  doi: 10.1126/science.aau0294
+  year: 2018
+  journal: Science
+  first_author: Petryk N
+  last_author: Groth A
+  pmid: '30115746'
+  title: MCM2 promotes symmetric inheritance of modified histones during DNA replication
+  protocol_doi: 10.1038/s41596-021-00585-3
+links: {}
+added: '2026-12-26'
+evidence: We measured histone PTM partition to sister chromatids in embryonic stem cells.

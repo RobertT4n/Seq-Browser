@@ -1,0 +1,25 @@
+name: SMRTbell
+category: wet
+summary: Library format with a hairpin loop on each end of a double-stranded insert, so a single molecule can be read many
+  times on both strands for an accurate consensus.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.1093/nar/gkq543
+  year: 2010
+  journal: Nucleic Acids Res
+  first_author: Travers KJ
+  last_author: Turner SW
+  pmid: '20571086'
+  pmcid: PMC2926623
+  title: A flexible and efficient template format for circular consensus sequencing and SNP detection
+links: {}
+added: '2026-12-26'
+evidence: A novel template design for single-molecule sequencing is introduced, a structure we refer to as a SMRTbell template.

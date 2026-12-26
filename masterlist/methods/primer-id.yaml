@@ -1,0 +1,24 @@
+name: Primer ID
+category: wet
+summary: Puts a random sequence tag in the first primer so each template gets its own ID, allowing consensus sequences that
+  correct PCR resampling, recombination and sequencing errors. Shown on the HIV-1 protease gene.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1073/pnas.1110064108
+  year: 2011
+  journal: Proc Natl Acad Sci U S A
+  first_author: Jabara CB
+  last_author: Swanstrom R
+  pmid: '22135472'
+  pmcid: PMC3250168
+  title: Accurate sampling and deep sequencing of the HIV-1 protease gene using a Primer ID
+links: {}
+added: '2026-12-26'
+evidence: We have solved these problems by including a random sequence tag in the initial primer such that each template receives
+  a unique Primer ID.

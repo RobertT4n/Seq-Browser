@@ -1,0 +1,27 @@
+name: SHERRY
+full_name: Sequencing hetero RNA-DNA hybrid
+category: wet
+summary: Builds RNA-seq libraries by using Tn5 to tagment RNA/DNA hybrids directly after reverse transcription, with no second-strand
+  synthesis, from bulk RNA down to single cells.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- tn5
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1073/pnas.1919800117
+  year: 2020
+  journal: Proc Natl Acad Sci U S A
+  first_author: Di L
+  last_author: Wang J
+  pmid: '31988135'
+  pmcid: PMC7022195
+  title: RNA sequencing by direct tagmentation of RNA/DNA hybrids
+links: {}
+added: '2026-12-26'
+evidence: This method, Sequencing HEteRo RNA-DNA-hYbrid (SHERRY), is versatile and scalable.

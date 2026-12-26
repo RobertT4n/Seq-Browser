@@ -1,0 +1,22 @@
+name: sync-seq
+category: wet
+summary: Measures replication timing by sequencing DNA copy number at set points as a synchronized cell population moves through
+  S phase.
+readouts:
+- replication-timing
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1038/s41596-019-0287-7
+  year: 2020
+  journal: Nat Protoc
+  first_author: Batrakou DG
+  last_author: Nieduszynski CA
+  pmid: '32051615'
+  title: 'DNA copy-number measurement of genome replication dynamics by high-throughput sequencing: the sort-seq, sync-seq
+    and MFA-seq family'
+links: {}
+added: '2026-12-26'
+evidence: Sync-seq measures absolute replication time at specific points during S phase using a synchronized cell population.

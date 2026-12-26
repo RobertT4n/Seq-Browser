@@ -1,0 +1,23 @@
+name: Digital RNA-Seq (molecular barcode counting)
+category: wet
+summary: Attaches random barcodes to both ends of each cDNA molecule before PCR so RNA abundance is counted from unique barcodes.
+  Not the digital microfluidic single-cell method digital-RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+reference:
+  doi: 10.1073/pnas.1118018109
+  year: 2012
+  journal: Proc Natl Acad Sci U S A
+  first_author: Shiroguchi K
+  last_author: Xie XS
+  pmid: '22232676'
+  pmcid: PMC3268301
+  title: Digital RNA sequencing minimizes sequence-dependent bias and amplification noise with optimized single-molecule barcodes
+links: {}
+added: '2026-12-26'
+evidence: We developed a simple strategy for mitigating these complications, allowing truly digital RNA-Seq.

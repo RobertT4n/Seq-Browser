@@ -1,0 +1,26 @@
+name: Amplification-free Illumina library preparation
+category: wet
+summary: Skips library PCR and lets cluster amplification select fully ligated templates, which reduces duplicate reads and
+  improves mapping and assembly of genomes with extreme GC content.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+reference:
+  doi: 10.1038/nmeth.1311
+  year: 2009
+  journal: Nat Methods
+  first_author: Kozarewa I
+  last_author: Turner DJ
+  pmid: '19287394'
+  pmcid: PMC2664327
+  title: Amplification-free Illumina sequencing-library preparation facilitates improved mapping and assembly of (G+C)-biased
+    genomes
+links: {}
+added: '2026-12-26'
+evidence: Here we present an amplification-free method of library preparation, in which the cluster amplification step, rather
+  than the PCR, enriches for fully ligated template strands, reducing the incidence of duplicate sequences, improving read
+  mapping and single nucleotide polymorphism calling and aiding de novo assembly.

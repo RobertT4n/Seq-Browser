@@ -1,0 +1,23 @@
+name: Double indexing (Illumina multiplex sequencing)
+category: wet
+summary: Places sample indexes in both Illumina library adapters to detect and remove reads assigned to the wrong sample in
+  multiplexed runs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1093/nar/gkr771
+  year: 2012
+  journal: Nucleic Acids Res
+  first_author: Kircher M
+  last_author: Meyer M
+  pmid: '22021376'
+  pmcid: PMC3245947
+  title: Double indexing overcomes inaccuracies in multiplex sequencing on the Illumina platform
+links: {}
+added: '2026-12-26'
+evidence: By introducing indexes into both library adapters (double indexing), we have developed a method that reveals the
+  rate of sample misidentification within current multiplex sequencing experiments.
