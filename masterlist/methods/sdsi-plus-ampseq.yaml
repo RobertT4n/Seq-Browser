@@ -1,0 +1,26 @@
+name: SDSI + AmpSeq
+full_name: Synthetic DNA Spike-Ins with Amplicon Sequencing
+category: wet
+summary: Adds 96 synthetic DNA spike-ins to samples before viral amplicon sequencing to track sample identity and detect contamination
+  between samples.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1038/s41564-021-01019-2
+  year: 2022
+  journal: Nat Microbiol
+  first_author: Lagerborg KA
+  last_author: Siddle KJ
+  pmid: '34907347'
+  pmcid: PMC8923058
+  title: Synthetic DNA spike-ins (SDSIs) enable sample tracking and detection of inter-sample contamination in SARS-CoV-2
+    sequencing workflows
+links: {}
+added: '2026-12-25'
+evidence: We present SDSI + AmpSeq, an approach that uses 96 synthetic DNA spike-ins (SDSIs) to track samples and detect inter-sample
+  contamination throughout the sequencing workflow.

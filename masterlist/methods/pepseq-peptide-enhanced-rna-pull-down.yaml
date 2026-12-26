@@ -1,0 +1,27 @@
+name: PEPseq (peptide-enhanced RNA pull-down)
+full_name: Peptide-enhanced pull-down for RNA sequencing
+category: wet
+summary: Measures transcriptome-wide protein occupancy on RNA using 4-thiouridine crosslinking and NHS chemistry to isolate
+  protein-crosslinked RNA fragments. Not the PEP-seq prime-editing screen.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+reference:
+  doi: 10.1093/nar/gkad557
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Trendel J
+  last_author: Krijgsveld J
+  pmid: '37395449'
+  pmcid: PMC10415142
+  title: PEPseq quantifies transcriptome-wide changes in protein occupancy and reveals selective translational repression
+    after translational stress
+links: {}
+added: '2026-12-25'
+evidence: To this end, peptide-enhanced pull-down for RNA sequencing (or PEPseq) uses metabolic RNA labelling with 4-thiouridine
+  (4SU) for light-induced protein-RNA crosslinking, and N-hydroxysuccinimide (NHS) chemistry to isolate protein-crosslinked
+  RNA fragments across all long RNA biotypes.

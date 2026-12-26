@@ -9,12 +9,16 @@ resolution:
 - single-cell
 scope: genome-wide
 reference:
-  doi: 10.1101/470203
-  year: 2018
-  journal: bioRxiv
-  first_author: Boufea
-  last_author: N. N
-  title: Mapping transcriptionally equivalent populations across single cell RNA-seq datasets
+  doi: 10.1016/j.isci.2020.100914
+  year: 2020
+  journal: iScience
+  first_author: Boufea K
+  last_author: Batada NN
+  pmid: '32151972'
+  pmcid: PMC7063229
+  title: scID Uses Discriminant Analysis to Identify Transcriptionally Equivalent Cell Types across Single-Cell RNA-Seq Data
+    with Batch Effect
+  preprint_doi: 10.1101/470203
 links: {}
 added: '2026-11-21'
 evidence: scID uses Fisher's linear discriminant analysis to identify related cell types between datasets.

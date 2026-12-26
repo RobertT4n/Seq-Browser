@@ -1,0 +1,26 @@
+name: tAD-seq
+full_name: Trans-activation domain sequencing
+category: wet
+summary: Pooled functional screening assay that fuses candidate transcription factor fragments to a DNA-binding domain, sorts
+  GFP-reporter-positive cells by FACS, and quantifies active trans-activation domains by RNA sequencing.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- facs-sorting
+- reverse-transcription
+reference:
+  doi: 10.15252/embj.201798896
+  year: 2018
+  journal: EMBO J
+  first_author: Arnold CD
+  last_author: Stark A
+  pmid: '30006452'
+  pmcid: PMC6092621
+  title: A high-throughput method to identify trans-activation domains within transcription factor sequences
+links: {}
+added: '2026-12-25'
+evidence: Here, we present a novel high-throughput approach tAD-seq to functionally test thousands of candidate tADs from
+  different TFs in parallel.

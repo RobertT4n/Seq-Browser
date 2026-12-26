@@ -1,0 +1,28 @@
+name: NAD tagSeq II
+full_name: NAD-capped RNA tagging and nanopore sequencing II
+category: wet
+summary: Uses copper-free SPAAC click chemistry to attach a synthetic RNA tag to 5' NAD+-capped transcripts while reducing
+  RNA degradation for direct nanopore sequencing.
+readouts:
+- rna-modification
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- bioorthogonal-conjugation
+- long-read-sequencing
+variant_of:
+- nad-tagseq
+reference:
+  doi: 10.1073/pnas.2026183118
+  year: 2021
+  journal: Proc Natl Acad Sci U S A
+  first_author: Zhang H
+  last_author: Xia Y
+  pmid: '33782135'
+  pmcid: PMC8040648
+  title: Use of NAD tagSeq II to identify growth phase-dependent alterations in E. coli RNA NAD + capping
+links: {}
+added: '2026-12-25'
+evidence: Here we report development of NAD tagSeq II, which uses copper-free, strain-promoted azide-alkyne cycloaddition
+  (SPAAC) for labeling NAD-RNAs, followed by identification of tagged RNA by single-molecule direct RNA sequencing.

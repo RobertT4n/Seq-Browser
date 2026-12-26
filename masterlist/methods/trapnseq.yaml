@@ -1,0 +1,30 @@
+name: TRAPnSeq
+full_name: Antigen specificity mapping through immunoglobulin secretion TRAP and sequencing
+category: wet
+summary: Captures secreted antibodies on the surface of antibody-secreting cells to link antigen specificity with paired BCR
+  sequences and single-cell transcriptomes.
+readouts:
+- rna
+- immune-repertoire
+- receptor-ligand
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+- facs-sorting
+reference:
+  doi: 10.1016/j.crmeth.2023.100522
+  year: 2023
+  journal: Cell Rep Methods
+  first_author: Asrat S
+  last_author: Orengo JM
+  pmid: '37533642'
+  pmcid: PMC10391570
+  title: TRAPnSeq allows high-throughput profiling of antigen-specific antibody-secreting cells
+links: {}
+added: '2026-12-25'
+evidence: Here, we report an approach, TRAPnSeq (antigen specificity mapping through immunoglobulin [Ig] secretion TRAP and
+  Sequencing), that allows capture of secreted antibodies on the surface of ASCs, which in turn enables high-throughput screening
+  of single ASCs against large antigen panels.

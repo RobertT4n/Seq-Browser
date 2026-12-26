@@ -1,0 +1,26 @@
+name: TAPIN-seq
+full_name: Tandem Affinity Purification of Intact Nuclei followed by sequencing
+category: wet
+summary: Purifies genetically tagged nuclei of chosen cell types by two-step capture with antibody cleavage by the protease
+  IdeZ, followed by nuclear RNA sequencing.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+reference:
+  doi: 10.7554/elife.50901
+  year: 2020
+  journal: Elife
+  first_author: Davis FP
+  last_author: Henry GL
+  pmid: '31939737'
+  pmcid: PMC7034979
+  title: A genetic, genomic, and computational resource for exploring neural circuit function
+links: {}
+added: '2026-12-25'
+evidence: Here, we characterize gene expression patterns in distinct neural cell types of the Drosophila visual system using
+  genetic lines to access individual cell types, the TAPIN-seq method to measure their transcriptomes, and a probabilistic
+  method to interpret these measurements.
