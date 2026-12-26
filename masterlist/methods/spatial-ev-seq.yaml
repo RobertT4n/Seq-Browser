@@ -1,13 +1,17 @@
 name: Spatial-EV-seq
 full_name: Spatially resolved extracellular vesicle sequencing
 category: wet
-summary: Profiles extracellular vesicles in situ in tissue sections with spatial sequencing.
+summary: Captures extracellular vesicles in place on tissue sections with an antibody interface and profiles single vesicles
+  by aptamers and rolling circle amplification, mapped together with transcriptomics.
 readouts:
+- protein
 - rna
 resolution:
-- spatial-barcoded
+- spatial
+- spatial-imaging
 scope: genome-wide
-chemistry_unknown: abstract unavailable; chemistry to check in the full text
+chemistry_unknown: abstract names antibody capture, aptamers and rolling circle amplification; how the transcriptome is captured
+  is not stated
 reference:
   doi: 10.1038/s41587-026-03192-3
   year: 2026
@@ -17,4 +21,6 @@ reference:
   title: Spatially resolved profiling of extracellular vesicles in tissues with Spatial-EV-seq
 links: {}
 added: '2026-12-16'
-evidence: 'Title: Spatially resolved profiling of extracellular vesicles in tissues with Spatial-EV-seq'
+evidence: Spatial-EV-seq uses an antibody-engineered capture interface to preserve EVs' spatial distribution, followed by
+  rolling circle amplification with EV surface-binding aptamers, enabling fluorescence imaging and molecular profiling of
+  individual EVs.

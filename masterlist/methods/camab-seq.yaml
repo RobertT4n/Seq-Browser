@@ -3,6 +3,7 @@ category: wet
 summary: Direct base-resolution 5caC mapping combining enzymatic conversion of unmodified C to 5mC, chemical 5fC reduction
   to 5hmC, and bisulfite sequencing.
 readouts:
+- dna-methylation
 - dna-5cac
 resolution:
 - bulk
@@ -20,6 +21,5 @@ reference:
   title: Base-resolution profiling of active DNA demethylation using MAB-seq and caMAB-seq
 links: {}
 added: '2026-12-21'
-evidence: We have recently developed a methylase-assisted bisulfite sequencing (MAB-seq) method that allows base-resolution
-  mapping of 5-formylcytosine (5fC) and 5-carboxylcytosine (5caC), two oxidized 5mC bases indicative of active DNA demethylation
-  events.
+evidence: By combining MAB-seq with chemical reduction of 5fC to 5hmC, we also developed caMAB-seq, a method for direct 5caC
+  mapping.
