@@ -7,7 +7,7 @@
 <meta name="description" content="A curated, continuously updated catalogue of sequencing assays and analysis tools.">
 <link rel="alternate" type="text/markdown" href="https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md" title="LLM-readable masterlist">
 <link rel="icon" href="brand/seqbrowser-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261122-more">
+<link rel="stylesheet" href="style.css?v=20261227-new30">
 <style>
 @media (min-width:641px) {
   main > table { table-layout:fixed; }
@@ -20,16 +20,16 @@
 @media (min-width:761px) and (max-width:1100px) {
   main > table th { font-size:10px; letter-spacing:0; padding-inline:5px; }
   main > table td { padding-inline:5px; }
+  main > table td.when { font-size:12px; }
 }
 @media (min-width:761px) {
-  main > table th:nth-child(1) { width:29%; }
   main > table th:nth-child(2) { width:13%; }
   main > table th:nth-child(3) { width:10%; }
   main > table th:nth-child(4) { width:9%; }
-  main > table th:nth-child(5) { width:15%; }
+  main > table th:nth-child(5) { width:14%; }
   main > table th:nth-child(6) { width:11%; }
   main > table th:nth-child(7) { width:8%; }
-  main > table th:nth-child(8) { width:5%; }
+  main > table th:nth-child(8) { width:92px; }
 }
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="Seq-Browser"><meta property="og:title" content="Seq-Browser"><meta property="og:description" content="A curated, continuously updated catalogue of sequencing assays and analysis tools."><meta property="og:url" content="https://robertt4n.github.io/Seq-Browser/"><meta property="og:image" content="https://robertt4n.github.io/Seq-Browser/brand/seqbrowser-og.png"><meta property="og:image:width" content="600"><meta property="og:image:height" content="600"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://robertt4n.github.io/Seq-Browser/brand/seqbrowser-og.png">
@@ -45,6 +45,7 @@
     <input type="search" id="q" placeholder="Search names, readouts, authors, DOI…" aria-label="Search">
     <span class="count" id="count"></span>
     <label class="drytog">Show <select id="kind" aria-label="Show experimental or computational methods"><option value="wet">Experimental</option><option value="dry">Computational (beta)</option><option value="all">Both</option></select> <span class="beta" id="betab" hidden>beta</span></label>
+    <button class="chip" id="new30" type="button" aria-pressed="false" title="Papers first published in the 30 days before the last update">New (30 days)</button>
     <button class="btn" id="dl" type="button" title="Downloads exactly the methods currently shown, with your filters applied">Download CSV</button>
   </div>
   <details id="fwrap" class="fw" open><summary>Filters <span id="fcount"></span></summary><div id="facets"></div></details>
@@ -93,12 +94,24 @@ const relevance = (m, c) => { if (!c) return 0; const n = m._ntails; if (n[0] ==
 const hasTag = (m, k, v) => ((m._c ||= {})[k] ||= split(m[k])).some(t => t === v || SAME[t] === v || SAME[v] === t || PARENT[t] === v);   // per-row split cached: the live option counts call this ~1M times per keystroke
 const baseCount = {};   // number of rows carrying each option (independent of search), cached per Show setting
 const scopeMatches = (scope, selected, candidate) => (!selected.size && candidate == null) || selected.has(scope) || (candidate != null && scope === candidate);
-let data = [], on = {}, open = null, sortKey = "name", sortDir = "asc";
+let data = [], on = {}, open = null, sortKey = "name", sortDir = "asc", new30 = false;
+const MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+// first-publication date, or "" when unknown; 1 January is a placeholder for "year only"
+const realDate = m => /^\d{4}-(0[1-9]|1[0-2])-\d\d$/.test(m.date || "") && !m.date.endsWith("-01-01") ? m.date : "";
+const inYear = m => { const d = realDate(m); return d && +d.slice(0, 4) === +m.year ? d : ""; };   // print year can differ from the online date
+const when = m => { const d = inYear(m); return d ? MON[d.slice(5, 7) - 1] + " " + m.year : m.year ?? ""; };   // "Dec 2026", or the year alone
+let prevSort = ["name", "asc"];
+function setNew(v) {   // on: newest first; off: back to the sort used before
+  if (v && !new30) { prevSort = [sortKey, sortDir]; sortKey = "year"; sortDir = "desc"; } else if (!v && new30) [sortKey, sortDir] = prevSort;
+  new30 = v; document.getElementById("new30").setAttribute("aria-pressed", v);
+}
 const PAGE = 100; let limit = PAGE, viewKey = "";   // table shows the first 100 rows; "Show more" adds 100. Any new search/filter/sort starts again at 100
 
 fetch("methods.json", {cache: "no-cache"}).then(r => r.json()).then(j => {
   data = j.methods; window._upd = j.updated; { const u = document.getElementById("upd"); if (u && j.updated) u.textContent = "Last updated " + j.updated + ". Entries are found by automated paper scans, then classified and curated; each one links to its source paper."; }   // wet and dry; the "Include computational tools" switch decides what is shown
   data.forEach(m => { const c = split(m.chemistry); m._bar = c.filter(t => PART.has(t)).join("; "); m._chem = c.filter(t => !PART.has(t)).join("; "); m._search = " " + norm(searchText(m)) + " "; m._ntails = wordTails(m.name); m._tails = [...m._ntails, ...(m.aliases || "").split("; ").flatMap(wordTails), ...wordTails(m.full_name)]; });
+  { const end = Date.parse(j.updated); data.forEach(m => { const d = realDate(m), age = d ? (end - Date.parse(d)) / 864e5 : -1; m._new = age >= 0 && age <= 30; }); }   // both dates parse as UTC, so time zones cannot shift the window
+  document.getElementById("new30").onclick = () => { setNew(!new30); render(); };
   FACETS.forEach(([k]) => on[k] = new Set());
   const LAB = Object.fromEntries(FACETS);
   document.getElementById("facets").innerHTML = DDS.map((d, i) => {
@@ -112,7 +125,7 @@ fetch("methods.json", {cache: "no-cache"}).then(r => r.json()).then(j => {
   document.querySelectorAll("#facets input").forEach(b => b.onchange = () => { const s = on[b.dataset.k]; b.checked ? s.add(b.dataset.v) : s.delete(b.dataset.v); render(); });
   document.querySelectorAll("details.dd").forEach(d => d.ontoggle = () => { if (d.open) document.querySelectorAll("details.dd").forEach(o => { if (o !== d) o.open = false; }); });
   document.addEventListener("click", e => { if (!e.target.closest("details.dd")) document.querySelectorAll("details.dd").forEach(o => o.open = false); });
-  document.getElementById("clear").onclick = () => { FACETS.forEach(([k]) => on[k].clear()); document.querySelectorAll("#facets input").forEach(b => b.checked = false); document.getElementById("q").value = ""; if (location.hash) history.replaceState(null, "", location.pathname + location.search); open = null; render(); };   // also clears the typed search and any permalink
+  document.getElementById("clear").onclick = () => { setNew(false); FACETS.forEach(([k]) => on[k].clear()); document.querySelectorAll("#facets input").forEach(b => b.checked = false); document.getElementById("q").value = ""; if (location.hash) history.replaceState(null, "", location.pathname + location.search); open = null; render(); };   // also clears the typed search and any permalink
   document.addEventListener("keydown", e => { if (e.key === "Escape") { open = null; cmpOpen(false); render(); } });
   document.querySelectorAll("th.sort").forEach(th => th.onclick = () => {
     const k = th.dataset.key;
@@ -133,6 +146,7 @@ fetch("methods.json", {cache: "no-cache"}).then(r => r.json()).then(j => {
 function fromHash() { let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} return h ? data.find(m => m.id === h || (m.accession || "").toLowerCase() === h.toLowerCase()) : null; }
 // open one method: filters that would hide it are cleared, and Show switches to its category (else the row is hidden)
 function showMethod(t) {
+  setNew(false); sortKey = "name"; sortDir = "asc";   // best name match first
   FACETS.forEach(([k]) => on[k].clear()); document.querySelectorAll("#facets input").forEach(b => b.checked = false);
   const kind = document.getElementById("kind"); if (kind.value !== "all") kind.value = t.category === "dry" ? "dry" : "wet";
   document.getElementById("q").value = t.name; open = t.id; render();
@@ -142,7 +156,7 @@ function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
   // within a facet: entry must have every selected value; scope is single-valued, so selected scopes are OR'd
   const has = hasTag;
-  const pass = (m, xk, xv) => FACETS.every(([k]) => (k === "scope" ? scopeMatches(m.scope, on[k], k === xk ? xv : null) : [...on[k]].every(v => has(m, k, v))) && (k !== xk || k === "scope" || has(m, k, xv))) && m._sq;
+  const pass = (m, xk, xv) => FACETS.every(([k]) => (k === "scope" ? scopeMatches(m.scope, on[k], k === xk ? xv : null) : [...on[k]].every(v => has(m, k, v))) && (k !== xk || k === "scope" || has(m, k, xv))) && m._sq && (!new30 || m._new);
   for (const m of data) m._sq = searchMatches(m, q);   // search match computed once per row per render, reused by every option count below
   // Safety net: if the strict (word-start) search finds fewer than 5 rows, also accept the query anywhere inside a method NAME or alias
   // (e.g. a lower-case "digenome-seq" for "genome"), ranked last. Strict results stay clean whenever there are enough of them.
@@ -153,7 +167,7 @@ function render() {
   if (kind === "dry") ["_bar", "_chem", "platform"].forEach(k => { if (on[k].size) { on[k].clear(); document.querySelectorAll(`#facets input[data-k="${k}"]`).forEach(b => b.checked = false); } });   // these filters are hidden for computational tools, so they must not keep filtering
   { const g = document.querySelectorAll("#facets .fg"); if (g[6]) g[6].hidden = !dryOn; [3,4,5].forEach(i => { if (g[i]) g[i].hidden = kind === "dry"; }); }   // barcoding, chemistry, platform have no meaning for computational-only view   // the Task filter only exists for computational tools
   const rows = pool.filter(m => pass(m)); window._rows = rows;
-  const hiddenDry = dryOn || !(q || FACETS.some(([k]) => on[k].size)) ? 0 : data.filter(m => m.category === "dry" && pass(m)).length;
+  const hiddenDry = dryOn || !(q || new30 || FACETS.some(([k]) => on[k].size)) ? 0 : data.filter(m => m.category === "dry" && pass(m)).length;
   // live option counts: how many methods you would have if you also picked this option, given everything else selected
   document.querySelectorAll("#facets label").forEach(l => {
     const b = l.querySelector("input"), k = b.dataset.k, v = b.dataset.v, n = l.querySelector(".n");
@@ -161,34 +175,36 @@ function render() {
     n.textContent = c; n.classList.toggle("ghost", c < base && c > 0); n.title = c < base ? `${c} of ${base} with current filters` : "";
     l.classList.toggle("zero", c === 0 && !b.checked); b.disabled = c === 0 && !b.checked;
   });
-  const val = m => sortKey === "name" ? m.name.toLowerCase() : (m[sortKey] ?? -1);
+  const val = m => sortKey === "name" ? m.name.toLowerCase() : (m[sortKey] ?? null);
   const cmp = (x, y) => (x < y ? -1 : x > y ? 1 : 0);
   // Year: newest first by publication date within a year (entries without a date follow, A-Z); ties on the other keys fall back to A-Z
   const qc = norm(q).replace(/ /g, ""), byRel = !!qc && sortKey === "name" && sortDir === "asc";   // typed search + default order: best name match first
   if (byRel) for (const m of rows) m._rel = relevance(m, qc);
   rows.sort((a, b) => {
     if (byRel && a._rel !== b._rel) return a._rel - b._rel;
-    const s = cmp(val(a), val(b)) * (sortDir === "asc" ? 1 : -1);
+    if (new30 && sortKey === "year") { const d = cmp(realDate(a), realDate(b)) * (sortDir === "asc" ? 1 : -1); if (d) return d; }
+    const va = val(a), vb = val(b); if ((va === null) !== (vb === null)) return va === null ? 1 : -1;   // no value: always last
+    const s = cmp(va, vb) * (sortDir === "asc" ? 1 : -1);
     if (s || sortKey === "name") return s;
-    if (sortKey === "year") { const d = cmp(b.date || "", a.date || "") * (sortDir === "desc" ? 1 : -1); if (d) return d; }
+    if (sortKey === "year") { const da = inYear(a), db = inYear(b); if (!da !== !db) return da ? -1 : 1; const d = cmp(db, da) * (sortDir === "desc" ? 1 : -1); if (d) return d; }
     return cmp(a.name.toLowerCase(), b.name.toLowerCase());
   });
   document.querySelectorAll("th.sort").forEach(th => th.dataset.dir = th.dataset.key === sortKey ? sortDir : "");
   const queryWords = q.split(/\s+/).filter(Boolean), suggestsReadouts = queryWords.length === 2 && queryWords.includes("rna") && queryWords.includes("atac");
-  document.getElementById("count").innerHTML = `${rows.length} of ${pool.length} methods` + (hiddenDry ? ` · <button type="button" class="showdry" id="showdry">${hiddenDry} computational tool${hiddenDry > 1 ? "s" : ""} also match: show</button>` : "") + (suggestsReadouts ? ' · <button type="button" class="showdry" id="readout-suggestion">Filter for RNA + chromatin accessibility</button>' : "");
+  document.getElementById("count").innerHTML = `${rows.length} of ${pool.length} methods` + (new30 ? " · papers published in the last 30 days" : "") + (hiddenDry ? ` · <button type="button" class="showdry" id="showdry">${hiddenDry} computational tool${hiddenDry > 1 ? "s" : ""} also match: show</button>` : "") + (suggestsReadouts ? ' · <button type="button" class="showdry" id="readout-suggestion">Filter for RNA + chromatin accessibility</button>' : "");
   { const b = document.getElementById("showdry"); if (b) b.onclick = () => { document.getElementById("kind").value = "all"; render(); }; }
   { const b = document.getElementById("readout-suggestion"); if (b) b.onclick = () => { ["rna", "chromatin-accessibility"].forEach(v => { on.readouts.add(v); const cb = [...document.querySelectorAll('#facets input[data-k="readouts"]')].find(x => x.dataset.v === v); if (cb) cb.checked = true; }); document.getElementById("q").value = ""; render(); }; }
   document.querySelector(".drytog").classList.toggle("hint", hiddenDry > 0);
   { const b = document.getElementById("dl"); if (b) b.textContent = `Download CSV (${rows.length})`; }
   const tags = s => split(s).map(t => `<span class="tag">${esc(t)}</span>`).join("");
-  { const key = JSON.stringify([q, kind, sortKey, sortDir, FACETS.map(([k]) => [...on[k]].sort())]); if (key !== viewKey) { viewKey = key; limit = PAGE; } }
+  { const key = JSON.stringify([q, kind, new30, sortKey, sortDir, FACETS.map(([k]) => [...on[k]].sort())]); if (key !== viewKey) { viewKey = key; limit = PAGE; } }
   { const i = open ? rows.findIndex(m => m.id === open) : -1; if (i >= limit) limit = Math.ceil((i + 1) / PAGE) * PAGE; }   // an opened or linked method is never hidden below the cutoff
   const shown = rows.slice(0, limit);
   document.getElementById("rows").innerHTML = shown.map(m => `
     <tr class="row${open === m.id ? ' sel' : ''}" data-id="${m.id}"><td class="name">${esc(m.name)}${m.preprint ? '<span class="pre">preprint</span>' : ""}${m.category === "dry" ? '<span class="pre comp">computational</span>' : (document.getElementById("kind").value === "all" ? '<span class="pre exp">experimental</span>' : "")}${m.full_name ? `<small>${esc(m.full_name)}</small>` : ""}</td>
     <td class="reads">${tags(m.readouts)}</td><td>${tags(m.resolution)}${tags(m.temporal)}${tags(m.perturbation)}</td><td class="hide-sm">${esc(m.scope)}</td><td class="hide-sm chem">${m.category === "dry" ? tags(m.task) : tags(m.chemistry)}</td>
     <td class="hide-sm doi">${m.doi ? `<a href="https://doi.org/${esc(m.doi)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(m.doi)}</a>` : m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">product page</a>` : ""}</td>
-    <td class="num">${m.citations != null ? m.citations.toLocaleString() : "–"}</td><td class="num">${m.year ?? ""}</td></tr>
+    <td class="num">${m.citations != null ? m.citations.toLocaleString() : "–"}</td><td class="num when"${realDate(m) ? ` title="First published ${realDate(m)}"` : ""}>${when(m)}</td></tr>
 `).join("") || '<tr><td colspan="8">No matching methods. Try fewer search words, remove a filter, or <button type="button" class="showdry" id="empty-clear">clear search and filters</button>.</td></tr>';
   { const b = document.getElementById("empty-clear"); if (b) b.onclick = () => document.getElementById("clear").click(); }
   { const mo = document.getElementById("more"), left = rows.length - shown.length;
@@ -213,7 +229,7 @@ function drawer() {
   el.innerHTML = `<button class="x" id="dx" type="button" aria-label="Close">×</button><h2>${esc(m.name)}${m.preprint ? '<span class="pre">preprint</span>' : ""}${m.category === "dry" ? '<span class="pre comp">computational</span>' : (document.getElementById("kind").value === "all" ? '<span class="pre exp">experimental</span>' : "")}</h2>${m.full_name ? `<p class="aka">${esc(m.full_name)}</p>` : ""}
     <p>${esc(m.summary)}</p>${m.how ? `<details class="how" open><summary>How it works</summary><p>${esc(m.how)}</p></details>` : ""}${m.aliases ? `<p class="aka">Also called: ${esc(m.aliases)}</p>` : ""}${grp}${lin}
     ${m.title ? `<p class="ptitle">${esc(m.title)}</p>` : ""}
-    <p class="meta">${pl ? `<a href="${esc(pl)}" target="_blank" rel="noopener">` : ""}${m.first_author ? `${esc(m.first_author)} … ${esc(m.last_author)}, <i>${esc(m.journal)}</i> ${m.year ?? ""}` : `${m.doi ? "Paper" : "Vendor page"}: ${esc(pl.replace(/^https?:\/\//, "").replace(/^www\./, "").slice(0, 60))}`}${pl ? "</a>" : ""}${m.citations != null ? ` · ${m.citations.toLocaleString()} citations` : ""}</p>${seeAlso}
+    <p class="meta">${pl ? `<a href="${esc(pl)}" target="_blank" rel="noopener">` : ""}${m.first_author ? `${esc(m.first_author)} … ${esc(m.last_author)}, <i>${esc(m.journal)}</i> ${when(m)}` : `${m.doi ? "Paper" : "Vendor page"}: ${esc(pl.replace(/^https?:\/\//, "").replace(/^www\./, "").slice(0, 60))}`}${pl ? "</a>" : ""}${m.citations != null ? ` · ${m.citations.toLocaleString()} citations` : ""}</p>${seeAlso}
     <p class="links">${[m.protocol ? `<a href="${esc(m.protocol)}" target="_blank" rel="noopener">Protocol</a>` : "", m.code ? `<a href="${esc(m.code)}" target="_blank" rel="noopener">Code</a>` : "", m.category === "dry" ? "" : '<a href="family.html">Family graph</a>', '<a href="#" id="dlink">Copy link</a>'].filter(Boolean).join(" · ")}</p>
     <p class="meta">Accession <b>${esc(m.accession)}</b> · cite a method in your methods section by its paper DOI plus this ID</p>
     <button class="btn" id="dcmp" type="button">${cmp.includes(m.id) ? "Remove from compare" : "Add to compare"}</button>`;
@@ -230,7 +246,7 @@ function cmpBar() {
 function cmpOpen(v) {
   const el = document.getElementById("cmp"); el.classList.toggle("on", v && cmp.length > 1); if (!v || cmp.length < 2) return;
   const ms = cmp.map(id => data.find(d => d.id === id)), row = (lab, f) => { const values = ms.map(f); return values.some(v => v !== "" && v != null) ? `<tr><th>${lab}</th>${values.map(v => `<td>${v === "" || v == null ? "Not recorded" : v}</td>`).join("")}</tr>` : ""; }, tg = s => split(s).map(t => `<span class="tag">${esc(t)}</span>`).join("");
-  el.innerHTML = `<div class="cbox"><button class="x" id="cx" type="button" aria-label="Close">×</button><table><thead><tr><th></th>${ms.map(m => `<th>${esc(m.name)}</th>`).join("")}</tr></thead><tbody>${row("Full name", m => esc(m.full_name || ""))}${row("Summary", m => esc(m.summary))}${FACETS.map(([k, lab]) => row(lab, m => tg(m[k]))).join("")}${row("Year", m => m.year ?? "")}${row("Citations", m => m.citations != null ? m.citations.toLocaleString() : "–")}${row("Paper", m => m.doi ? `<a href="https://doi.org/${esc(m.doi)}" target="_blank" rel="noopener">${esc(m.doi)}</a>` : "")}</tbody></table></div>`;
+  el.innerHTML = `<div class="cbox"><button class="x" id="cx" type="button" aria-label="Close">×</button><table><thead><tr><th></th>${ms.map(m => `<th>${esc(m.name)}</th>`).join("")}</tr></thead><tbody>${row("Full name", m => esc(m.full_name || ""))}${row("Summary", m => esc(m.summary))}${FACETS.map(([k, lab]) => row(lab, m => tg(m[k]))).join("")}${row("Year", when)}${row("Citations", m => m.citations != null ? m.citations.toLocaleString() : "–")}${row("Paper", m => m.doi ? `<a href="https://doi.org/${esc(m.doi)}" target="_blank" rel="noopener">${esc(m.doi)}</a>` : "")}</tbody></table></div>`;
   document.getElementById("cx").onclick = () => cmpOpen(false); el.onclick = e => { if (e.target === el) cmpOpen(false); };
 }
 </script>
