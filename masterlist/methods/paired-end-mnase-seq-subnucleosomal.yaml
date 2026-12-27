@@ -1,0 +1,25 @@
+name: Paired-end MNase-seq (subnucleosomal)
+category: wet
+summary: MNase digestion with a paired-end library protocol that keeps short fragments, so nucleosomes and smaller particles
+  such as transcription factors are both mapped.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- mnase
+reference:
+  doi: 10.1073/pnas.1110731108
+  year: 2011
+  journal: Proc Natl Acad Sci U S A
+  first_author: Henikoff JG
+  last_author: Henikoff S
+  pmid: '22025700'
+  pmcid: PMC3215028
+  title: Epigenome characterization at single base-pair resolution
+links: {}
+added: '2026-12-27'
+evidence: We have combined standard micrococcal nuclease (MNase) digestion of nuclei with a modified protocol for constructing
+  paired-end DNA sequencing libraries to map both nucleosomes and subnucleosome-sized particles at single base-pair resolution
+  throughout the budding yeast genome.

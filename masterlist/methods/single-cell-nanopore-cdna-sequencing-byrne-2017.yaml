@@ -1,0 +1,31 @@
+name: Single-cell nanopore cDNA sequencing (Byrne 2017)
+category: wet
+summary: Sequences full-length cDNA from single sorted B1a cells on the Oxford Nanopore MinION to identify and count transcript
+  isoforms.
+readouts:
+- rna
+resolution:
+- single-cell
+- single-molecule
+scope: genome-wide
+chemistry:
+- facs-sorting
+- reverse-transcription
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/ncomms16027
+  year: 2017
+  journal: Nat Commun
+  first_author: Byrne A
+  last_author: Vollmers C
+  pmid: '28722025'
+  pmcid: PMC5524981
+  title: Nanopore long-read RNAseq reveals widespread transcriptional variation among the surface receptors of individual
+    B cells
+links: {}
+added: '2026-12-27'
+evidence: Here, we investigate whether RNAseq using the long-read single-molecule Oxford Nanopore MinION sequencer is able
+  to identify and quantify complex isoforms without sacrificing accurate gene expression quantification.

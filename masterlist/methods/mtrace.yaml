@@ -1,0 +1,26 @@
+name: mTRACE
+full_name: Modification-enabled tracking of RNA-associated cellular events
+category: wet
+summary: Records RNA events in living cells by directing the enzyme M.EcoGII to write lasting N6-adenosine marks on transcripts.
+  Used to track RNA-protein interactions, translation and subcellular location over time.
+readouts:
+- rna
+- rna-protein-interaction
+- translation
+resolution:
+- bulk
+- subcellular
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1038/s41592-026-03363-9
+  year: 2026
+  journal: Nat Methods
+  first_author: Wu F
+  last_author: Luo GZ
+  pmid: '43228860'
+  title: 'mTRACE: modification-enabled tracking of RNA-associated cellular events'
+links: {}
+added: '2026-12-27'
+evidence: Here we introduce mTRACE (modification-enabled tracking of RNA-associated cellular events), a molecular recording
+  framework that leverages RNA modification enzymes to capture the history of RNA-associated cellular processes.

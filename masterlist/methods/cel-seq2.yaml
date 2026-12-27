@@ -1,5 +1,5 @@
 name: CEL-seq2
-full_name: "Cell expression by linear amplification and sequencing 2"
+full_name: Cell expression by linear amplification and sequencing 2
 category: wet
 summary: Improved CEL-seq with UMIs and random-primed second-strand chemistry, with a Fluidigm C1 on-chip barcoding implementation.
 readouts:
@@ -23,7 +23,8 @@ reference:
   pmid: '27121950'
   pmcid: PMC4848782
   title: 'CEL-Seq2: sensitive highly-multiplexed single-cell RNA-Seq'
-links: {}
+links:
+  code: https://github.com/yanailab/CEL-Seq-pipeline
 added: '2026-10-26'
 evidence: Here, we present CEL-Seq2, a modified version of our CEL-Seq method, with threefold higher sensitivity, lower costs,
   and less hands-on time.

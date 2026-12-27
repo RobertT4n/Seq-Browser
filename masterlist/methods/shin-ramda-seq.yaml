@@ -1,0 +1,25 @@
+name: Shin-RamDA-seq
+category: wet
+summary: Full-length stranded total RNA sequencing of single cells that pairs modified RT-RamDA amplification with Tn5 tagmentation.
+  Detects fusion junctions in transcripts without poly(A) tails.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- tn5
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.64898/2026.12.22.775993
+  year: 2026
+  journal: bioRxiv
+  first_author: Hayashi T
+  last_author: Nikaido I
+  title: 'Shin-RamDA-seq: High-sensitivity stranded total RNA sequencing for identifying genomic structural variations through
+    breakpoint detection at single-base and single-cell resolution'
+links: {}
+added: '2026-12-27'
+evidence: This streamlined, cost-effective protocol combines modified RT-RamDA cDNA amplification with Tn5 tagmentation to
+  reduce rRNA-derived reads and preserve transcriptional directionality.

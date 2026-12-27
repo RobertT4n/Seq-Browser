@@ -1,0 +1,27 @@
+name: pAG-MNase CUT&RUN
+category: wet
+summary: CUT&RUN with a protein A-protein G-MNase fusion that works with more antibodies, a digestion step that limits early
+  release, and calibration by carry-over E. coli DNA.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-tethered-enzyme
+- mnase
+reference:
+  doi: 10.7554/eLife.46314
+  year: 2019
+  journal: Elife
+  first_author: Meers MP
+  last_author: Henikoff S
+  pmid: '31232687'
+  pmcid: PMC6598765
+  title: Improved CUT&RUN chromatin profiling tools
+links: {}
+added: '2026-12-27'
+evidence: 'Here we introduce three enhancements to CUT&RUN: A hybrid protein A-Protein G-MNase construct that expands antibody
+  compatibility and simplifies purification, a modified digestion protocol that inhibits premature release of the nuclease-bound
+  complex, and a calibration strategy based on carry-over of E. coli DNA introduced with the fusion protein.'

@@ -1,0 +1,25 @@
+name: Microfluidic single-cell whole-transcriptome sequencing (Streets 2014)
+category: wet
+summary: Captures and lyses single cells on a microfluidic device and makes cDNA there, which detects more mRNA and measures
+  it more precisely than tube-based preparation.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- microfluidic-chip
+- reverse-transcription
+reference:
+  doi: 10.1073/pnas.1402030111
+  year: 2014
+  journal: Proc Natl Acad Sci U S A
+  first_author: Streets AM
+  last_author: Huang Y
+  pmid: '24782542'
+  pmcid: PMC4024894
+  title: Microfluidic single-cell whole-transcriptome sequencing
+links: {}
+added: '2026-12-27'
+evidence: We adapted a previously developed strategy for single-cell RNA-Seq that has shown promise for superior sensitivity
+  and implemented the chemistry in a microfluidic platform for single-cell whole-transcriptome analysis.

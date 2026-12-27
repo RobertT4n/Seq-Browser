@@ -1,5 +1,5 @@
 name: CRISPR-sciATAC
-full_name: "CRISPR single-cell combinatorial indexing ATAC-seq"
+full_name: CRISPR single-cell combinatorial indexing ATAC-seq
 category: wet
 summary: Pooled CRISPR perturbations read out by combinatorial-indexing scATAC-seq, linking each guide to chromatin accessibility
   in the same cell.
@@ -25,7 +25,8 @@ reference:
   pmid: '33927415'
   pmcid: PMC8516442
   title: Profiling the genetic determinants of chromatin accessibility with scalable single-cell CRISPR screens
-links: {}
+links:
+  code: https://gitlab.com/sanjanalab/crispr-sciatac
 added: '2026-10-26'
 evidence: Here we describe a CRISPR-based, single-cell combinatorial indexing assay for transposase-accessible chromatin (CRISPR-sciATAC)
   to link genetic perturbations to genome-wide chromatin accessibility in a large number of cells.
