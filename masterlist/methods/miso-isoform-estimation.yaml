@@ -1,0 +1,22 @@
+name: MISO isoform estimation
+category: dry
+summary: Estimates isoform expression and regulation from RNA-seq with a probabilistic model.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.1528
+  year: 2010
+  journal: Nat Methods
+  first_author: Katz Y
+  last_author: Burge CB
+  pmid: '21057496'
+  pmcid: PMC3037023
+  title: Analysis and design of RNA sequencing experiments for identifying isoform regulation
+links: {}
+added: '2026-12-27'
+evidence: To infer isoform regulation from high-throughput sequencing of cDNA fragments (RNA-seq), we developed the mixture-of-isoforms
+  (MISO) model, a statistical model that estimates expression of alternatively spliced exons and isoforms and assesses confidence
+  in these estimates.

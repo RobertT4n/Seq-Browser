@@ -1,0 +1,21 @@
+name: apeglm
+category: dry
+summary: Shrinks effect sizes for sequence count data with a heavy-tailed prior.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty895
+  year: 2019
+  journal: Bioinformatics
+  first_author: Zhu A
+  last_author: Love MI
+  pmid: '30395178'
+  pmcid: PMC6581436
+  title: 'Heavy-tailed prior distributions for sequence count data: removing the noise and preserving large differences'
+links: {}
+added: '2026-12-27'
+evidence: Here, we propose the use of a heavy-tailed Cauchy prior distribution for effect sizes, which avoids the use of filter
+  thresholds or pseudocounts.

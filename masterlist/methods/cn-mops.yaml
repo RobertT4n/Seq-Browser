@@ -1,0 +1,22 @@
+name: cn.MOPS
+category: dry
+summary: Finds copy number variation in sequencing data with a mixture of Poissons model.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gks003
+  year: 2012
+  journal: Nucleic Acids Res
+  first_author: Klambauer G
+  last_author: Hochreiter S
+  pmid: '22302147'
+  pmcid: PMC3351174
+  title: 'cn.MOPS: mixture of Poissons for discovering copy number variations in next-generation sequencing data with a low
+    false discovery rate'
+links: {}
+added: '2026-12-27'
+evidence: We propose 'Copy Number estimation by a Mixture Of PoissonS' (cn.MOPS), a data processing pipeline for CNV detection
+  in NGS data.

@@ -1,0 +1,24 @@
+name: dRep
+category: dry
+summary: Compares and de-replicates genomes recovered from metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/ismej.2017.126
+  year: 2017
+  journal: ISME J
+  first_author: Olm MR
+  last_author: Banfield JF
+  pmid: '28742071'
+  pmcid: PMC5702732
+  title: 'dRep: a tool for fast and accurate genomic comparisons that enables improved genome recovery from metagenomes through
+    de-replication'
+links: {}
+added: '2026-12-27'
+evidence: Here we present dRep, a program that reduces the computational time for pairwise genome comparisons by sequentially
+  applying a fast, inaccurate estimation of genome distance, and a slow, accurate measure of average nucleotide identity.
+  dRep achieves a 28 × increase in speed with perfect recall and precision when benchmarked against previously developed algorithms.

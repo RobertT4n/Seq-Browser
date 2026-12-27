@@ -1,0 +1,22 @@
+name: DeconSeq
+category: dry
+summary: Identifies and removes contaminating sequences from genomic and metagenomic datasets.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0017288
+  year: 2011
+  journal: PLoS One
+  first_author: Schmieder R
+  last_author: Edwards R
+  pmid: '21408061'
+  pmcid: PMC3052304
+  title: Fast identification and removal of sequence contamination from genomic and metagenomic datasets
+links: {}
+added: '2026-12-27'
+evidence: We developed DeconSeq, a robust framework for the rapid, automated identification and removal of sequence contamination
+  in longer-read datasets (150 bp mean read length).

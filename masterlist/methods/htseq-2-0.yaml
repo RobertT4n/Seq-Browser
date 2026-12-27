@@ -1,0 +1,25 @@
+name: HTSeq 2.0
+category: dry
+summary: Version 2 of the HTSeq Python library for analysing high-throughput sequencing data.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+variant_of:
+- htseq
+reference:
+  doi: 10.1093/bioinformatics/btac166
+  year: 2022
+  journal: Bioinformatics
+  first_author: Putri GH
+  last_author: Zanini F
+  pmid: '35561197'
+  pmcid: PMC9113351
+  title: Analysing high-throughput sequencing data in Python with HTSeq 2.0
+links: {}
+added: '2026-12-27'
+evidence: Summary HTSeq 2.0 provides a more extensive application programming interface including a new representation for
+  sparse genomic data, enhancements for htseq-count to suit single-cell omics, a new script for data using cell and molecular
+  barcodes, improved documentation, testing and deployment, bug fixes and Python 3 support.

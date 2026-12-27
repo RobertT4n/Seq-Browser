@@ -1,0 +1,22 @@
+name: SEACR
+category: dry
+summary: Calls peaks from low-background CUT&RUN chromatin profiles.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13072-019-0287-4
+  year: 2019
+  journal: Epigenetics Chromatin
+  first_author: Meers MP
+  last_author: Henikoff S
+  pmid: '31300027'
+  pmcid: PMC6624997
+  title: Peak calling by Sparse Enrichment Analysis for CUT&RUN chromatin profiling
+links: {}
+added: '2026-12-27'
+evidence: Results Here we introduce Sparse Enrichment Analysis for CUT&RUN (SEACR), an analysis strategy that uses the global
+  distribution of background signal to calibrate a simple threshold for peak calling.

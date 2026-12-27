@@ -1,0 +1,21 @@
+name: Supernova
+category: dry
+summary: Assembles diploid genomes from linked reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.214874.116
+  year: 2017
+  journal: Genome Res
+  first_author: Weisenfeld NI
+  last_author: Jaffe DB
+  pmid: '28381613'
+  pmcid: PMC5411770
+  title: Direct determination of diploid genome sequences
+links: {}
+added: '2026-12-27'
+evidence: We applied this technique to seven human samples, generating low-cost HiSeq X data, then assembled these using a
+  new "pushbutton" algorithm, Supernova.

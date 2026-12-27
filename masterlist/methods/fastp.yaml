@@ -1,0 +1,22 @@
+name: fastp
+category: dry
+summary: Filters, trims and quality-checks FASTQ files in a single multithreaded pass.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty560
+  year: 2018
+  journal: Bioinformatics
+  first_author: Chen S
+  last_author: Gu J
+  pmid: '30423086'
+  pmcid: PMC6129281
+  title: 'fastp: an ultra-fast all-in-one FASTQ preprocessor'
+links: {}
+added: '2026-12-27'
+evidence: Reading and loading data multiple times also renders preprocessing slow and I/O inefficient.ResultsWe developed
+  fastp as an ultra-fast FASTQ preprocessor with useful quality control and data-filtering features.

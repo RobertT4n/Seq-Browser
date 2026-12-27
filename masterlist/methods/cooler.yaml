@@ -1,0 +1,23 @@
+name: cooler
+category: dry
+summary: Sparse, compressed file format and Python library for storing and querying Hi-C contact matrices at many resolutions.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz540
+  year: 2020
+  journal: Bioinformatics
+  first_author: Abdennur N
+  last_author: Mirny LA
+  pmid: '31290943'
+  pmcid: PMC8205516
+  title: 'Cooler: scalable storage for Hi-C data and other genomically labeled arrays'
+links: {}
+added: '2026-12-27'
+evidence: Hence, there is a pressing need to develop data storage strategies that handle the full range of useful resolutions
+  in multidimensional genomic datasets by taking advantage of their sparse nature, while supporting efficient compression
+  and providing fast random access to facilitate development of scalable algorithms for data analysis.ResultsWe developed
+  a file format called cooler, based on a spar

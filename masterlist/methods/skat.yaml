@@ -1,0 +1,22 @@
+name: SKAT
+category: dry
+summary: Kernel regression test for association between sets of rare and common variants and a trait in sequencing studies.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ajhg.2011.05.029
+  year: 2011
+  journal: Am J Hum Genet
+  first_author: Wu MC
+  last_author: Lin X
+  pmid: '21737059'
+  pmcid: PMC3135811
+  title: Rare-variant association testing for sequencing data with the sequence kernel association test
+links: {}
+added: '2026-12-27'
+evidence: We propose the sequence kernel association test (SKAT), a supervised, flexible, computationally efficient regression
+  method to test for association between genetic variants (common and rare) in a region and a continuous or dichotomous trait
+  while easily adjusting for covariates.

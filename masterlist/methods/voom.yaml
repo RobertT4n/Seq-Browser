@@ -1,0 +1,21 @@
+name: voom
+category: dry
+summary: Models the mean-variance trend of log-counts as precision weights so RNA-seq counts can enter limma linear models.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/gb-2014-15-2-r29
+  year: 2014
+  journal: Genome Biol
+  first_author: Law CW
+  last_author: Smyth GK
+  pmid: '24485249'
+  pmcid: PMC4053721
+  title: 'voom: Precision weights unlock linear model analysis tools for RNA-seq read counts'
+links: {}
+added: '2026-12-27'
+evidence: The voom method estimates the mean-variance relationship of the log-counts, generates a precision weight for each
+  observation and enters these into the limma empirical Bayes analysis pipeline.

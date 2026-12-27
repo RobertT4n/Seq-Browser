@@ -1,0 +1,22 @@
+name: Mash
+category: dry
+summary: Estimates distances between genomes and metagenomes from MinHash sketches.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-016-0997-x
+  year: 2016
+  journal: Genome Biol
+  first_author: Ondov BD
+  last_author: Phillippy AM
+  pmid: '27323842'
+  pmcid: PMC4915045
+  title: 'Mash: fast genome and metagenome distance estimation using MinHash'
+links: {}
+added: '2026-12-27'
+evidence: Mash extends the MinHash dimensionality-reduction technique to include a pairwise mutation distance and P value
+  significance test, enabling the efficient clustering and search of massive sequence collections.

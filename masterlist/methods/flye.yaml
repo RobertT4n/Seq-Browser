@@ -1,0 +1,20 @@
+name: Flye
+category: dry
+summary: Assembles long, error-prone reads by building and resolving repeat graphs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-019-0072-8
+  year: 2019
+  journal: Nat Biotechnol
+  first_author: Kolmogorov M
+  last_author: Pevzner PA
+  pmid: '30936562'
+  title: Assembly of long, error-prone reads using repeat graphs
+links: {}
+added: '2026-12-27'
+evidence: Here, we present Flye, a long-read assembly algorithm that generates arbitrary paths in an unknown repeat graph,
+  called disjointigs, and constructs an accurate repeat graph from these error-riddled disjointigs.

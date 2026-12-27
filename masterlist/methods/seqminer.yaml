@@ -1,0 +1,24 @@
+name: seqMINER
+category: dry
+summary: Integrates and compares ChIP-seq signals across genomic positions.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkq1287
+  year: 2011
+  journal: Nucleic Acids Res
+  first_author: Ye T
+  last_author: Tora L
+  pmid: '21177645'
+  pmcid: PMC3064796
+  title: 'seqMINER: an integrated ChIP-seq data interpretation platform'
+links: {}
+added: '2026-12-27'
+evidence: We created an integrated portable ChIP-seq data interpretation platform called seqMINER, with optimized performances
+  for efficient handling of multiple genome-wide datasets. seqMINER allows comparison and integration of multiple ChIP-seq
+  datasets and extraction of qualitative as well as quantitative information. seqMINER can handle the biological complexity
+  of most experimental situations and prop

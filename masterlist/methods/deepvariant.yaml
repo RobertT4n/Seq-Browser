@@ -1,0 +1,19 @@
+name: DeepVariant
+category: dry
+summary: Calls SNPs and small indels by classifying read pileup images with a deep convolutional network.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nbt.4235
+  year: 2018
+  journal: Nat Biotechnol
+  first_author: Poplin R
+  last_author: DePristo MA
+  pmid: '30247488'
+  title: A universal SNP and small-indel variant caller using deep neural networks
+links: {}
+added: '2026-12-27'
+evidence: The approach, called DeepVariant, outperforms existing state-of-the-art tools.

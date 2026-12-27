@@ -1,0 +1,23 @@
+name: Metastats
+category: dry
+summary: Detects differentially abundant features between groups of metagenomic samples.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1000352
+  year: 2009
+  journal: PLoS Comput Biol
+  first_author: White JR
+  last_author: Pop M
+  pmid: '19360128'
+  pmcid: PMC2661018
+  title: Statistical methods for detecting differentially abundant features in clinical metagenomic samples
+links: {}
+added: '2026-12-27'
+evidence: An important prerequisite for such discoveries are computational tools that are able to rapidly and accurately compare
+  large datasets generated from complex bacterial communities to identify features that distinguish them.We present a statistical
+  method for comparing clinical metagenomic samples from two treatment populations on the basis of count data (e.g. as obtained
+  through sequencing) to dete

@@ -1,0 +1,21 @@
+name: Trans-ABySS
+category: dry
+summary: Assembles and analyses transcriptomes de novo from RNA-seq.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.1517
+  year: 2010
+  journal: Nat Methods
+  first_author: Robertson G
+  last_author: Birol I
+  pmid: '20935650'
+  title: De novo assembly and analysis of RNA-seq data
+links: {}
+added: '2026-12-27'
+evidence: We describe Trans-ABySS, a de novo short-read transcriptome assembly and analysis pipeline that addresses variation
+  in local read densities by assembling read substrings with varying stringencies and then merging the resulting contigs before
+  analysis.

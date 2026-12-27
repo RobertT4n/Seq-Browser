@@ -1,0 +1,22 @@
+name: ComBat-seq
+category: dry
+summary: Adjusts batch effects in RNA-seq counts with negative binomial regression, keeping integer counts.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nargab/lqaa078
+  year: 2020
+  journal: NAR Genom Bioinform
+  first_author: Zhang Y
+  last_author: Johnson WE
+  pmid: '33015620'
+  pmcid: PMC7518324
+  title: 'ComBat-seq : batch effect adjustment for RNA-seq count data'
+links: {}
+added: '2026-12-27'
+evidence: We developed a batch correction method, ComBat-seq, using a negative binomial regression model that retains the
+  integer nature of count data in RNA-seq studies, making the batch adjusted data compatible with common differential expression
+  software packages that require integer counts.

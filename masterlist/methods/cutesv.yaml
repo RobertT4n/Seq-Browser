@@ -1,0 +1,22 @@
+name: cuteSV
+category: dry
+summary: Detects structural variants from long reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-020-02107-y
+  year: 2020
+  journal: Genome Biol
+  first_author: Jiang T
+  last_author: Wang Y
+  pmid: '32746918'
+  pmcid: PMC7477834
+  title: Long-read-based human genomic structural variation detection with cuteSV
+links: {}
+added: '2026-12-27'
+evidence: We propose cuteSV, a sensitive, fast, and scalable long-read-based SV detection approach. cuteSV uses tailored methods
+  to collect the signatures of various types of SVs and employs a clustering-and-refinement method to implement sensitive
+  SV detection.

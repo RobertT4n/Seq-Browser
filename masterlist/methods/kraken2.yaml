@@ -1,0 +1,24 @@
+name: Kraken2
+category: dry
+summary: Faster, lower-memory successor to Kraken for k-mer taxonomic classification of metagenomic reads, with a translated
+  search mode.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+variant_of:
+- kraken
+reference:
+  doi: 10.1186/s13059-019-1891-0
+  year: 2019
+  journal: Genome Biol
+  first_author: Wood DE
+  last_author: Langmead B
+  pmid: '31779668'
+  pmcid: PMC6883579
+  title: Improved metagenomic analysis with Kraken 2
+links: {}
+added: '2026-12-27'
+evidence: Kraken 2 improves upon Kraken 1 by reducing memory usage by 85%, allowing greater amounts of reference genomic data
+  to be used, while maintaining high accuracy and increasing speed fivefold.

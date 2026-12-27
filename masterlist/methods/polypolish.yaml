@@ -1,0 +1,21 @@
+name: Polypolish
+category: dry
+summary: Polishes long-read bacterial assemblies with short reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1009802
+  year: 2022
+  journal: PLoS Comput Biol
+  first_author: Wick RR
+  last_author: Holt KE
+  pmid: '35073327'
+  pmcid: PMC8812927
+  title: 'Polypolish: Short-read polishing of long-read bacterial genome assemblies'
+links: {}
+added: '2026-12-27'
+evidence: Here we introduce Polypolish, a new short-read polisher which uses all-per-read alignments to repair errors in repeat
+  sequences that other polishers cannot.

@@ -1,0 +1,22 @@
+name: Phred
+category: dry
+summary: Base caller for automated Sanger sequencer traces.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.8.3.175
+  year: 1998
+  journal: Genome Res
+  first_author: Ewing B
+  last_author: Green P
+  pmid: '9521921'
+  title: Base-calling of automated sequencer traces using phred. I. Accuracy assessment
+links: {}
+added: '2026-12-27'
+evidence: 'Here, we describe one step toward that goal: a base-calling program for automated sequencer traces, phred, with
+  improved accuracy. phred appears to be the first base-calling program to achieve a lower error rate than the ABI software,
+  averaging 40%-50% fewer errors in the data sets examined independent of position in read, machine running conditions, or
+  sequencing chemistry.'

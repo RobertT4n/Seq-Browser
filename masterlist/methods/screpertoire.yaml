@@ -1,0 +1,23 @@
+name: scRepertoire
+category: dry
+summary: R toolkit for analysing single-cell immune receptor sequences alongside expression.
+readouts:
+- immune-repertoire
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.12688/f1000research.22139.2
+  year: 2020
+  journal: F1000Res
+  first_author: Borcherding N
+  last_author: Kraus G
+  pmid: '32789006'
+  pmcid: PMC7400693
+  title: 'scRepertoire: An R-based toolkit for single-cell immune receptor analysis'
+links: {}
+added: '2026-12-27'
+evidence: Enabling users to easily combine mRNA and immune profiling, scRepertoire was built to process data derived from
+  10x Genomics Chromium Immune Profiling for both T-cell receptor (TCR) and immunoglobulin (Ig) enrichment workflows and subsequently
+  interacts with a number of popular R packages for single-cell expression, such as Seurat.

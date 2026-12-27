@@ -1,0 +1,22 @@
+name: Gubbins
+category: dry
+summary: Finds recombinant regions and builds phylogenies from bacterial whole-genome sequences.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gku1196
+  year: 2015
+  journal: Nucleic Acids Res
+  first_author: Croucher NJ
+  last_author: Harris SR
+  pmid: '25414349'
+  pmcid: PMC4330336
+  title: Rapid phylogenetic analysis of large samples of recombinant bacterial whole genome sequences using Gubbins
+links: {}
+added: '2026-12-27'
+evidence: Gubbins is an iterative algorithm that uses spatial scanning statistics to identify loci containing elevated densities
+  of base substitutions suggestive of horizontal sequence transfer while concurrently constructing a maximum likelihood phylogeny
+  based on the putative point mutations outside these regions of high sequence diversity.

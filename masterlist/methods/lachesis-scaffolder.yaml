@@ -1,0 +1,22 @@
+name: LACHESIS scaffolder
+category: dry
+summary: Orders and orients contigs into chromosome-scale scaffolds using chromatin contact data.
+readouts:
+- 3d-genome
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nbt.2727
+  year: 2013
+  journal: Nat Biotechnol
+  first_author: Burton JN
+  last_author: Shendure J
+  pmid: '24185095'
+  pmcid: PMC4117202
+  title: Chromosome-scale scaffolding of de novo genome assemblies based on chromatin interactions
+links: {}
+added: '2026-12-27'
+evidence: To exploit this finding, we developed an algorithm that uses Hi-C data for ultra-long-range scaffolding of de novo
+  genome assemblies.

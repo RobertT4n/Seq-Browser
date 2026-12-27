@@ -1,0 +1,20 @@
+name: LTR_retriever
+category: dry
+summary: Identifies long terminal repeat retrotransposons in genome assemblies.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1104/pp.17.01310
+  year: 2018
+  journal: Plant Physiol
+  first_author: Ou S
+  last_author: Jiang N
+  pmid: '29233850'
+  title: 'LTR_retriever: A Highly Accurate and Sensitive Program for Identification of Long Terminal Repeat Retrotransposons'
+links: {}
+added: '2026-12-27'
+evidence: Here, we report LTR_retriever, a multithreading-empowered Perl program that identifies LTR-RTs and generates high-quality
+  LTR libraries from genomic sequences.

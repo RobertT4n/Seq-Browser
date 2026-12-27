@@ -1,0 +1,20 @@
+name: WhatsHap
+category: dry
+summary: Phases genetic variants into haplotypes using sequencing reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2014.0157
+  year: 2015
+  journal: J Comput Biol
+  first_author: Patterson M
+  last_author: Schönhuth A
+  pmid: '25658651'
+  title: 'WhatsHap: Weighted Haplotype Assembly for Future-Generation Sequencing Reads'
+links: {}
+added: '2026-12-27'
+evidence: Here, we suggest WhatsHap, the first approach that yields provably optimal solutions to the weighted minimum error
+  correction problem in runtime linear in the number of SNPs.

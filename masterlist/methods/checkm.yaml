@@ -1,0 +1,23 @@
+name: CheckM
+category: dry
+summary: Estimates completeness and contamination of recovered microbial genomes from lineage-specific marker genes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.186072.114
+  year: 2015
+  journal: Genome Res
+  first_author: Parks DH
+  last_author: Tyson GW
+  pmid: '25977477'
+  pmcid: PMC4484387
+  title: 'CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes'
+links: {}
+added: '2026-12-27'
+evidence: Here we introduce CheckM, an automated method for assessing the quality of a genome using a broader set of marker
+  genes specific to the position of a genome within a reference genome tree and information about the collocation of these
+  genes.

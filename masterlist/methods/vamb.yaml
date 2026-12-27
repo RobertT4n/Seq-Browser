@@ -1,0 +1,21 @@
+name: VAMB
+category: dry
+summary: Bins metagenome contigs using deep variational autoencoders.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-020-00777-4
+  year: 2021
+  journal: Nat Biotechnol
+  first_author: Nissen JN
+  last_author: Rasmussen S
+  pmid: '33398153'
+  title: Improved metagenome binning and assembly using deep variational autoencoders
+links: {}
+added: '2026-12-27'
+evidence: Here we develop variational autoencoders for metagenomic binning (VAMB), a program that uses deep variational autoencoders
+  to encode sequence coabundance and k-mer distribution information before clustering.

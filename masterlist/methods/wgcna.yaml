@@ -1,0 +1,22 @@
+name: WGCNA
+category: dry
+summary: Builds weighted gene co-expression networks and finds modules of correlated genes.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/1471-2105-9-559
+  year: 2008
+  journal: BMC Bioinformatics
+  first_author: Langfelder P
+  last_author: Horvath S
+  pmid: '19114008'
+  pmcid: PMC2631488
+  title: 'WGCNA: an R package for weighted correlation network analysis'
+links: {}
+added: '2026-12-27'
+evidence: Weighted correlation network analysis (WGCNA) can be used for finding clusters (modules) of highly correlated genes,
+  for summarizing such clusters using the module eigengene or an intramodular hub gene, for relating modules to one another
+  and to external sample traits (using eigengene network methodology), and for calculating module membership measures.

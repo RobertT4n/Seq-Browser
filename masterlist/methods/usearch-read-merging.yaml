@@ -1,0 +1,22 @@
+name: USEARCH read merging
+category: dry
+summary: Merges read pairs, filters errors and corrects sequencing reads.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btv401
+  year: 2015
+  journal: Bioinformatics
+  first_author: Edgar RC
+  last_author: Flyvbjerg H
+  pmid: '26139637'
+  title: Error filtering, pair assembly and error correction for next-generation sequencing reads
+links: {}
+added: '2026-12-27'
+evidence: 'Results We demonstrate large reductions in error frequencies, especially for high-error-rate reads, by three independent
+  means: (i) filtering reads according to their expected number of errors, (ii) assembling overlapping read pairs and (iii)
+  for amplicon reads, by exploiting unique sequence abundances to perform error correction.'

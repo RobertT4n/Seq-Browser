@@ -1,0 +1,93 @@
+annovar:
+- variants-clones
+augustus:
+- genome-assembly
+bcftools:
+- variants-clones
+- preprocessing-qc
+busco:
+- genome-assembly
+- preprocessing-qc
+cadd:
+- variants-clones
+- sequence-to-function
+canu:
+- genome-assembly
+cd-hit:
+- preprocessing-qc
+chromhmm:
+- peak-calling-signal
+- clustering-annotation
+cibersort:
+- transcript-quantification
+- clustering-annotation
+clusterprofiler:
+- differential-analysis
+combat-seq:
+- integration
+cooler:
+- 3d-genome-analysis
+- benchmark-infrastructure
+cutadapt:
+- preprocessing-qc
+deeptools:
+- peak-calling-signal
+- genome-visualization
+deepvariant:
+- variants-clones
+delly:
+- variants-clones
+fastp:
+- preprocessing-qc
+flye:
+- genome-assembly
+freebayes:
+- variants-clones
+gatk:
+- variants-clones
+- benchmark-infrastructure
+gsea:
+- differential-analysis
+homer:
+- regulatory-networks
+- peak-calling-signal
+kraken:
+- metagenomics-taxonomy
+kraken2:
+- metagenomics-taxonomy
+limma:
+- differential-analysis
+maker:
+- genome-assembly
+manta:
+- variants-clones
+megahit:
+- genome-assembly
+- metagenomics-taxonomy
+mmseqs2:
+- read-alignment
+- metagenomics-taxonomy
+phast:
+- genome-assembly
+- metagenomics-taxonomy
+phaster:
+- genome-assembly
+- metagenomics-taxonomy
+quast:
+- genome-assembly
+- preprocessing-qc
+ruvseq:
+- preprocessing-qc
+- differential-analysis
+skat:
+- differential-analysis
+- population-genetics
+snpeff:
+- variants-clones
+vep:
+- variants-clones
+voom:
+- differential-analysis
+wgcna:
+- regulatory-networks
+- clustering-annotation

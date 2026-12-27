@@ -1,0 +1,20 @@
+name: Nanopolish methylation calling
+category: dry
+summary: Detects DNA cytosine methylation from nanopore sequencing signal.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.4184
+  year: 2017
+  journal: Nat Methods
+  first_author: Simpson JT
+  last_author: Timp W
+  pmid: '28218898'
+  title: Detecting DNA cytosine methylation using nanopore sequencing
+links: {}
+added: '2026-12-27'
+evidence: Here we quantified the strength of this effect for the Oxford Nanopore Technologies MinION sequencer.

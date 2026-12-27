@@ -1,0 +1,22 @@
+name: RUVSeq
+category: dry
+summary: Normalises RNA-seq by removing unwanted variation estimated from control genes or samples.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nbt.2931
+  year: 2014
+  journal: Nat Biotechnol
+  first_author: Risso D
+  last_author: Dudoit S
+  pmid: '25150836'
+  pmcid: PMC4404308
+  title: Normalization of RNA-seq data using factor analysis of control genes or samples
+links: {}
+added: '2026-12-27'
+evidence: We propose a normalization strategy, called remove unwanted variation (RUV), that adjusts for nuisance technical
+  effects by performing factor analysis on suitable sets of control genes (e.g., ERCC spike-ins) or samples (e.g., replicate
+  libraries).

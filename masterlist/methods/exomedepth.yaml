@@ -1,0 +1,20 @@
+name: ExomeDepth
+category: dry
+summary: Calls copy number variants from exome sequencing read counts.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bts526
+  year: 2012
+  journal: Bioinformatics
+  first_author: Plagnol V
+  last_author: Nejentsev S
+  pmid: '22942019'
+  pmcid: PMC3476336
+  title: A robust model for read count data in exome sequencing experiments and implications for copy number variant calling
+links: {}
+added: '2026-12-27'
+evidence: Results Here, we introduce ExomeDepth, a new CNV calling algorithm designed to control for this technical variability.

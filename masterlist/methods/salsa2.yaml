@@ -1,0 +1,22 @@
+name: SALSA2
+category: dry
+summary: Scaffolds assemblies to chromosome scale by combining Hi-C links with the assembly graph.
+readouts:
+- 3d-genome
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1007273
+  year: 2019
+  journal: PLoS Comput Biol
+  first_author: Ghurye J
+  last_author: Koren S
+  pmid: '31433799'
+  pmcid: PMC6719893
+  title: Integrating Hi-C links with assembly graphs for chromosome-scale assembly
+links: {}
+added: '2026-12-27'
+evidence: We present a novel open-source Hi-C scaffolder that does not require an a priori estimate of chromosome number and
+  minimizes errors by scaffolding with the assistance of an assembly graph.

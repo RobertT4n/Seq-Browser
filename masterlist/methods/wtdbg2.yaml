@@ -1,0 +1,21 @@
+name: wtdbg2
+category: dry
+summary: Assembles long noisy reads with fuzzy Bruijn graphs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-019-0669-3
+  year: 2020
+  journal: Nat Methods
+  first_author: Ruan J
+  last_author: Li H
+  pmid: '31819265'
+  pmcid: PMC7004874
+  title: Fast and accurate long-read assembly with wtdbg2
+links: {}
+added: '2026-12-27'
+evidence: We developed a long-read assembler wtdbg2 (https://github.com/ruanjue/wtdbg2) that is 2-17 times as fast as published
+  tools while achieving comparable contiguity and accuracy.

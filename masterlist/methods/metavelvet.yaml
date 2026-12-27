@@ -1,0 +1,24 @@
+name: MetaVelvet
+category: dry
+summary: Extends the Velvet assembler to metagenomes from short reads.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+variant_of:
+- velvet-assembler
+reference:
+  doi: 10.1093/nar/gks678
+  year: 2012
+  journal: Nucleic Acids Res
+  first_author: Namiki T
+  last_author: Sakakibara Y
+  pmid: '22821567'
+  pmcid: PMC3488206
+  title: 'MetaVelvet: an extension of Velvet assembler to de novo metagenome assembly from short sequence reads'
+links: {}
+added: '2026-12-27'
+evidence: We extended a single-genome assembler for short reads, known as 'Velvet', to metagenome assembly, which we called
+  'MetaVelvet', for mixed short reads of multiple species.

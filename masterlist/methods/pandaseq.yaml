@@ -1,0 +1,21 @@
+name: PANDAseq
+category: dry
+summary: Merges overlapping paired-end Illumina reads from amplicons.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/1471-2105-13-31
+  year: 2012
+  journal: BMC Bioinformatics
+  first_author: Masella AP
+  last_author: Neufeld JD
+  pmid: '22333067'
+  pmcid: PMC3471323
+  title: 'PANDAseq: paired-end assembler for illumina sequences'
+links: {}
+added: '2026-12-27'
+evidence: Results PANDAseq assembles paired-end reads rapidly and with the correction of most errors.

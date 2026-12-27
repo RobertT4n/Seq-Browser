@@ -1,21 +1,21 @@
 name: SPARK
 category: dry
-summary: Bayesian structure-learning method that builds enhancer-based gene regulatory networks from single-cell multiome
-  data plus prior knowledge.
+summary: Statistical test for spatially patterned gene expression in spatial transcriptomics.
 readouts:
 - rna
-- chromatin-accessibility
 resolution:
-- single-cell
+- spatial
 scope: genome-wide
 reference:
-  doi: 10.64898/2026.10.22.761021
-  year: 2026
-  journal: bioRxiv
-  first_author: Masaki N
-  last_author: Spivakov M
-  title: 'SPARK: Bayesian Structure Learning of Enhancer-based Gene Regulatory Networks from Single-cell Multiomics Data and
-    Prior Knowledge'
+  doi: 10.1038/s41592-019-0701-7
+  year: 2020
+  journal: Nat Methods
+  first_author: Sun S
+  last_author: Zhou X
+  pmid: '31988518'
+  pmcid: PMC7233129
+  title: Statistical analysis of spatial expression patterns for spatially resolved transcriptomic studies
 links: {}
-added: '2026-11-13'
-evidence: Here, we present SPARK,
+added: '2026-12-27'
+evidence: Here we present a statistical method, SPARK, for identifying spatial expression patterns of genes in data generated
+  from various spatially resolved transcriptomic techniques.

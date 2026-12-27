@@ -1,0 +1,23 @@
+name: TopHat-Fusion
+category: dry
+summary: Discovers fusion transcripts from RNA-seq reads.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+variant_of:
+- tophat
+reference:
+  doi: 10.1186/gb-2011-12-8-r72
+  year: 2011
+  journal: Genome Biol
+  first_author: Kim D
+  last_author: Salzberg SL
+  pmid: '21835007'
+  pmcid: PMC3245612
+  title: 'TopHat-Fusion: an algorithm for discovery of novel fusion transcripts'
+links: {}
+added: '2026-12-27'
+evidence: TopHat-Fusion is an algorithm designed to discover transcripts representing fusion gene products, which result from
+  the breakage and re-joining of two different chromosomes, or from rearrangements within a chromosome.
