@@ -1,0 +1,29 @@
+name: uATAC-seq
+full_name: Nanowell single-cell ATAC-seq
+category: wet
+summary: Runs single-cell ATAC-seq in an array of 5,184 nanowells, using fluorescence imaging to choose wells and adding reagents
+  to each one. Not Nanowell sciATAC, which uses combinatorial indexing.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+- microwell-array
+- imaging-guided-selection
+reference:
+  doi: 10.1038/s41467-018-05887-x
+  year: 2018
+  journal: Nat Commun
+  first_author: Mezger A
+  last_author: Greenleaf W
+  pmid: '30194434'
+  pmcid: PMC6128862
+  title: High-throughput chromatin accessibility profiling at single-cell resolution
+links: {}
+added: '2026-12-27'
+evidence: Here we develop a high-throughput single-cell ATAC-seq (assay for transposition of accessible chromatin) method
+  to measure physical access to DNA in whole cells.
+aliases:
+- µATAC-seq

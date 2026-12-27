@@ -1,17 +1,16 @@
 name: MCSeEd
-full_name: massive active enhancer sequencing
+full_name: Methylation content sensitive enzyme ddRAD
 category: wet
 summary: Reduced-representation, reference-free ddRAD approach using methylation-sensitive and insensitive enzymes to profile
   genome-wide cytosine and adenine methylation and genetic variants.
 readouts:
-- functional-screen
+- dna-methylation
+- dna-5mc
+- dna-6ma
+- genome-sequence
 resolution:
 - bulk
-perturbation:
-- reporter-assay
-scope: targeted
-chemistry:
-- facs-sorting
+scope: genome-wide
 reference:
   doi: 10.1038/s41598-019-51423-2
   year: 2019
@@ -26,5 +25,8 @@ reference:
 links:
   code: https://bitbucket.org/capemaster/mcseed
 added: '2026-11-21'
-evidence: Random 25-base DNA sequences are inserted into a fluorescent reporter vector, and positive transfected cells are
-  sorted for sequencing.
+evidence: Here we describe the methylation content sensitive enzyme double-digest restriction-site-associated DNA (ddRAD)
+  technique (MCSeEd), a reduced-representation, reference-free, cost-effective approach for characterizing whole genome methylation
+  patterns across different methylation contexts (e.g., CG, CHG, CHH, 6 mA).
+chemistry:
+- restriction-digest

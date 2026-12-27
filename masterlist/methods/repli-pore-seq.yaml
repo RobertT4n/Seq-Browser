@@ -1,0 +1,30 @@
+name: Repli-pore-seq
+category: wet
+summary: Digests chromatin replicated in a test tube with MNase and reads it by nanopore, to see where old histones land on
+  the two daughter strands.
+readouts:
+- replication-dynamics
+- chromatin-accessibility
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- mnase
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/s41467-026-76520-5
+  year: 2026
+  journal: Nat Commun
+  first_author: Nagae F
+  last_author: Terakawa T
+  pmid: '42711322'
+  pmcid: PMC13554108
+  title: In vitro reconstitution of chromatin replication recapitulates symmetric histone recycling
+links: {}
+added: '2026-12-27'
+evidence: Here, we successfully reconstitute histone recycling with 24 purified proteins and analyze the products digested
+  by Micrococcal nuclease with Repli-pore-seq, the newly developed pipeline combining nanopore sequencing and deep-learning-based
+  classification.

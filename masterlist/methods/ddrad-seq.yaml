@@ -1,8 +1,8 @@
 name: ddRAD-Seq
 full_name: double digest restriction-site associated DNA sequencing
 category: wet
-summary: An improved restriction-digest sequencing protocol identifies SNPs using size-selected genomic fragments and streamlined
-  library preparation.
+summary: Cuts DNA with two restriction enzymes and selects fragments by size, so the same small part of the genome is sequenced
+  in hundreds of individuals to find and genotype SNPs without a reference genome.
 readouts:
 - genome-sequence
 resolution:
@@ -10,8 +10,6 @@ resolution:
 scope: genome-wide
 chemistry:
 - restriction-digest
-species:
-- plant
 reference:
   doi: 10.1371/journal.pone.0037135
   year: 2012
@@ -24,9 +22,11 @@ reference:
   related_doi: 10.1016/j.ab.2022.115001
   preprint_doi: 10.1101/2022.09.06.506835
 links: {}
-notes: The earlier citation was the 2023 Anal Biochem paper on ddRAD improvements kept as related_doi; preprint_doi is that 2023 paper's bioRxiv preprint, kept so the ledger links it.
+notes: The earlier citation was the 2023 Anal Biochem paper on ddRAD improvements kept as related_doi; preprint_doi is that
+  2023 paper's bioRxiv preprint, kept so the ledger links it.
 added: '2026-11-21'
-evidence: The protocol identifies SNPs from optimally sized restriction fragments and was compared with whole-genome resequencing
-  in two Gossypium species.
+evidence: Here, we describe a complete laboratory protocol, including a custom combinatorial indexing method, and accompanying
+  software tools to facilitate genotyping across large numbers (hundreds or more) of individuals for a range of markers (hundreds
+  to hundreds of thousands).
 aliases:
 - ddRADseq

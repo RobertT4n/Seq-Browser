@@ -1,0 +1,27 @@
+name: 4-thiouracil pulse-chase RNA-seq (Munchel 2011)
+category: wet
+summary: Labels yeast RNA with 4-thiouracil in a pulse-chase, then sequences it to measure the decay rate of every mRNA. Not
+  4sU-seq, which uses 4-thiouridine.
+readouts:
+- rna
+- rna-degradation
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+reference:
+  doi: 10.1091/mbc.e11-01-0028
+  year: 2011
+  journal: Mol Biol Cell
+  first_author: Munchel SE
+  last_author: Weis K
+  pmid: '21680716'
+  pmcid: PMC3145553
+  title: Dynamic profiling of mRNA turnover reveals gene-specific and system-wide regulation of mRNA decay
+links: {}
+added: '2026-12-27'
+evidence: Here, we describe a metabolic pulse-chase labeling protocol using 4-thiouracil combined with large-scale RNA sequencing
+  to determine decay rates of all mRNAs in Saccharomyces cerevisiae.
+temporal:
+- metabolic-labeling

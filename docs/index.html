@@ -126,10 +126,17 @@ fetch("methods.json", {cache: "no-cache"}).then(r => r.json()).then(j => {
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"})); a.download = "seq-browser-filtered.csv"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
   document.getElementById("kind").onchange = render;
-  const h = decodeURIComponent(location.hash.slice(1)), t = data.find(m => m.id === h || (m.accession || "").toLowerCase() === h.toLowerCase());
-  if (t) { document.getElementById("q").value = t.name; open = t.id; document.getElementById("kind").value = t.category === "dry" ? "dry" : "wet"; }   // a computational permalink must switch Show to Computational, else the row is hidden
-  render();
+  const t = fromHash(); if (t) showMethod(t); else render();
+  addEventListener("hashchange", () => { const m = fromHash(); if (m && m.id !== open) showMethod(m); });   // Back/Forward and links pasted into an open tab
 });
+
+function fromHash() { let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} return h ? data.find(m => m.id === h || (m.accession || "").toLowerCase() === h.toLowerCase()) : null; }
+// open one method: filters that would hide it are cleared, and Show switches to its category (else the row is hidden)
+function showMethod(t) {
+  FACETS.forEach(([k]) => on[k].clear()); document.querySelectorAll("#facets input").forEach(b => b.checked = false);
+  const kind = document.getElementById("kind"); if (kind.value !== "all") kind.value = t.category === "dry" ? "dry" : "wet";
+  document.getElementById("q").value = t.name; open = t.id; render();
+}
 
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
@@ -143,6 +150,7 @@ function render() {
   const kind = document.getElementById("kind").value, dryOn = kind !== "wet", pool = data.filter(m => kind === "all" || m.category === (kind === "dry" ? "dry" : "wet"));
   document.getElementById("betab").hidden = kind !== "dry"; document.getElementById("chemhead").textContent = kind === "dry" ? "Task" : kind === "all" ? "Chemistry/barcoding/task" : "Chemistry/barcoding";   // the beta bubble belongs to the computational view only
   if (!dryOn && on.task.size) { on.task.clear(); document.querySelectorAll('#facets input[data-k="task"]').forEach(b => b.checked = false); }
+  if (kind === "dry") ["_bar", "_chem", "platform"].forEach(k => { if (on[k].size) { on[k].clear(); document.querySelectorAll(`#facets input[data-k="${k}"]`).forEach(b => b.checked = false); } });   // these filters are hidden for computational tools, so they must not keep filtering
   { const g = document.querySelectorAll("#facets .fg"); if (g[6]) g[6].hidden = !dryOn; [3,4,5].forEach(i => { if (g[i]) g[i].hidden = kind === "dry"; }); }   // barcoding, chemistry, platform have no meaning for computational-only view   // the Task filter only exists for computational tools
   const rows = pool.filter(m => pass(m)); window._rows = rows;
   const hiddenDry = dryOn || !(q || FACETS.some(([k]) => on[k].size)) ? 0 : data.filter(m => m.category === "dry" && pass(m)).length;
@@ -192,10 +200,6 @@ function render() {
   document.querySelectorAll("#active .chip").forEach(c => c.onclick = () => { on[c.dataset.rk].delete(c.dataset.rv); const cb = [...document.querySelectorAll("#facets input")].find(x => x.dataset.k === c.dataset.rk && x.dataset.v === c.dataset.rv); if (cb) cb.checked = false; render(); });
   drawer();
   document.querySelectorAll("tr.row").forEach(tr => tr.onclick = () => { open = open === tr.dataset.id ? null : tr.dataset.id; render(); });
-  document.querySelectorAll("[data-goto]").forEach(a => a.onclick = e => {
-    e.preventDefault(); const t = data.find(m => m.id === a.dataset.goto);
-    if (t) { document.getElementById("q").value = t.name; open = t.id; render(); }
-  });
 }
 
 const cmp = [];
@@ -216,7 +220,7 @@ function drawer() {
   document.getElementById("dx").onclick = () => { open = null; render(); };
   document.getElementById("dlink").onclick = e => { e.preventDefault(); const u = location.origin + location.pathname + "#" + m.accession; history.replaceState(null, "", "#" + m.accession); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => e.target.textContent = "Link copied", () => e.target.textContent = "Link is now in the address bar"); };
   document.getElementById("dcmp").onclick = () => { const i = cmp.indexOf(m.id); i >= 0 ? cmp.splice(i, 1) : cmp.length < 3 ? cmp.push(m.id) : alert("Compare holds up to 3 methods."); cmpBar(); drawer(); };
-  el.querySelectorAll("[data-goto]").forEach(a => a.onclick = e => { e.preventDefault(); const t = data.find(d => d.id === a.dataset.goto); if (t) { document.getElementById("q").value = t.name; open = t.id; render(); } });
+  el.querySelectorAll("[data-goto]").forEach(a => a.onclick = e => { e.preventDefault(); const t = data.find(d => d.id === a.dataset.goto); if (t) showMethod(t); });
 }
 function cmpBar() {
   const b = document.getElementById("cmpbar"); b.classList.toggle("on", cmp.length > 0);

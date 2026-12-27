@@ -1,0 +1,27 @@
+name: ACT (Acoustic Cell Tagmentation)
+full_name: Acoustic Cell Tagmentation
+category: wet
+summary: Sorts single nuclei into 384-well plates and uses acoustic liquid transfer for tagmentation, to measure DNA copy
+  number in thousands of cells. Not ACT-seq, the chromatin assay.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+- facs-sorting
+- plate-based
+reference:
+  doi: 10.1038/s41586-021-03357-x
+  year: 2021
+  journal: Nature
+  first_author: Minussi DC
+  last_author: Navin NE
+  pmid: '33762732'
+  pmcid: PMC8049101
+  title: Breast tumours maintain a reservoir of subclonal diversity during expansion
+links: {}
+added: '2026-12-27'
+evidence: Here, to investigate this process, we developed a single-cell, single-molecule DNA-sequencing method and performed
+  copy number analysis of 16,178 single cells from 8 human triple-negative breast cancers and 4 cell lines.

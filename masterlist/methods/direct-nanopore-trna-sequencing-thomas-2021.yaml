@@ -1,0 +1,27 @@
+name: Direct nanopore tRNA sequencing (Thomas 2021)
+category: wet
+summary: Sequences individual full-length tRNA strands directly on a MinION using custom adapters. Known modifications show
+  up as systematic miscalls. Not Nano-tRNAseq.
+readouts:
+- rna
+- rna-modification
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1021/acsnano.1c06488
+  year: 2021
+  journal: ACS Nano
+  first_author: Thomas NK
+  last_author: Abu-Shumays RL
+  pmid: '34618430'
+  pmcid: PMC10189790
+  title: Direct Nanopore Sequencing of Individual Full Length tRNA Strands
+links: {}
+added: '2026-12-27'
+evidence: We describe a method for direct tRNA sequencing using the Oxford Nanopore MinION.

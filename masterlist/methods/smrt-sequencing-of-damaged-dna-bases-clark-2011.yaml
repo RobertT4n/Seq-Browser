@@ -1,0 +1,28 @@
+name: SMRT sequencing of damaged DNA bases (Clark 2011)
+category: wet
+summary: Detects damaged bases such as 8-oxoguanine and thymine dimers directly from changes in polymerase kinetics during
+  single-molecule real-time sequencing.
+readouts:
+- dna-damage
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.1186/2041-9414-2-10
+  year: 2011
+  journal: Genome Integr
+  first_author: Clark TA
+  last_author: Korlach J
+  pmid: '22185597'
+  pmcid: PMC3264494
+  title: Direct detection and sequencing of damaged DNA bases
+links: {}
+added: '2026-12-27'
+evidence: Here, we demonstrate that single-molecule, real-time (SMRT®) DNA sequencing can directly detect damaged DNA bases
+  in the DNA template - as a by-product of the sequencing method - through an analysis of the DNA polymerase kinetics that
+  are altered by the presence of a modified base.

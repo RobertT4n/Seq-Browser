@@ -97,7 +97,8 @@ fetch("methods.json").then(r => r.json()).then(j => {
   const d = j.methods.filter(m => m.category === "wet");
   const count = key => { const c = {}; d.forEach(m => split(m[key]).forEach(v => c[v] = (c[v] || 0) + 1)); return Object.entries(c).sort((a, b) => b[1] - a[1]); };
   const pre = d.filter(m => m.preprint).length, sc = d.filter(m => split(m.resolution).includes("single-cell")).length;
-  const multi = d.filter(m => split(m.readouts).length > 1).length;
+  const PARENT_RE = /^(dna-(5mc|5hmc|5fc|5cac|4mc|6ma)|rna-(m6a|m5c|m1a|m7g|psi|a-to-i|ac4c|2ome|m5u|d|m3c|hm5c|f5c)|3d-genome-multiway)$/;   // sub-tags of a broader readout: not a second modality
+  const multi = d.filter(m => split(m.readouts).filter(r => !PARENT_RE.test(r)).length > 1).length;
   document.getElementById("tiles").innerHTML = [
     [d.length, "methods"], [d.length - pre, "published"], [pre, "preprints"], [sc, "single-cell"], [multi, "multiomic (2+ readouts)"]
   ].map(([v, l]) => `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");

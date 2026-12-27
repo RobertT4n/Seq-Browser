@@ -1,0 +1,24 @@
+name: Stitch-seq (PCR-stitched interactome)
+category: wet
+summary: Joins the two genes of each interacting protein pair by PCR so that pooled sequencing keeps the pairing. Not Stitch-seq,
+  the 2026 CRISPR response assay.
+readouts:
+- protein-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1038/nmeth.1597
+  year: 2011
+  journal: Nat Methods
+  first_author: Yu H
+  last_author: Vidal M
+  pmid: '21516116'
+  pmcid: PMC3188388
+  title: Next-generation sequencing to generate interactome datasets
+links: {}
+added: '2026-12-27'
+evidence: We describe a massively parallel interactome-mapping pipeline, Stitch-seq, that combines PCR stitching with next-generation
+  sequencing and used it to generate a new human interactome dataset.

@@ -6,7 +6,6 @@ readouts:
 - histone-modification
 - rna
 - protein
-- spatial-position
 resolution:
 - spatial
 - spatial-barcoded
@@ -27,3 +26,5 @@ added: '2026-12-21'
 evidence: Herein we developed and applied spatial tri-omic sequencing technologies, DBiT ARP-seq (spatial ATAC–RNA–Protein-seq)
   and DBiT CTRP-seq (spatial CUT&Tag– RNA–Protein-seq) together with multiplexed immunofluorescence imaging (CODEX) to map
   spatial dynamic remodeling in brain development and neuroinflammation.
+builds_on:
+- cut-and-tag

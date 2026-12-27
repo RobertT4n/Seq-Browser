@@ -1,0 +1,27 @@
+name: SNES
+full_name: Single nucleus exome sequencing
+category: wet
+summary: Sorts single G1/0 or G2/M nuclei, amplifies their DNA for a limited time and captures the exome, giving high coverage
+  from one human cell.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- facs-sorting
+- oligo-capture
+reference:
+  doi: 10.1186/s13059-015-0616-2
+  year: 2015
+  journal: Genome Biol
+  first_author: Leung ML
+  last_author: Navin NE
+  pmid: '25853327'
+  pmcid: PMC4373516
+  title: 'SNES: single nucleus exome sequencing'
+links: {}
+added: '2026-12-27'
+evidence: To address this problem, we developed a method called SNES that combines flow-sorting of single G1/0 or G2/M nuclei,
+  time-limited multiple-displacement-amplification, exome capture, and next-generation sequencing to generate high coverage
+  (96%) data from single human cells.

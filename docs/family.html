@@ -112,7 +112,9 @@ const LANE_NAME = {"3d-genome": "3D genome", "chromatin-accessibility": "accessi
   "rna": "RNA", "nascent-rna": "nascent RNA", "translation": "translation", "rna-structure": "RNA structure",
   "rna-modification": "RNA modification", "rna-protein-interaction": "RNA-protein binding", "rna-chromatin-interaction": "RNA-chromatin contacts",
   "immune-repertoire": "immune repertoire", "protein": "protein", "glycan": "glycan", "genome-sequence": "genome sequence", "lineage": "lineage",
-  "functional-screen": "screens & reporters", "chromatin-condensability": "condensability", "rna-rna-interaction": "RNA-RNA contacts", "microbial-composition": "microbial composition", "dna-damage": "DNA damage", "dna-6ma": "6mA", "dna-5fc": "5fC", "dna-5cac": "5caC", "histone-turnover": "histone turnover", "raman-spectrum": "Raman", "protein-localization": "protein localization", "replication-timing": "replication timing"};
+  "functional-screen": "screens & reporters", "chromatin-condensability": "condensability", "rna-rna-interaction": "RNA-RNA contacts", "microbial-composition": "microbial composition", "dna-damage": "DNA damage", "dna-6ma": "6mA", "dna-5fc": "5fC", "dna-5cac": "5caC", "histone-turnover": "histone turnover", "raman-spectrum": "Raman", "protein-localization": "protein localization",
+  "r-loop": "R-loops", "dna-secondary-structure": "DNA secondary structure", "dna-supercoiling": "DNA supercoiling", "adp-ribosylation": "ADP-ribosylation", "small-molecule-rna-binding": "small molecule-RNA binding", "rna-degradation": "RNA degradation", "receptor-ligand": "receptor-ligand", "protein-protein-interaction": "protein-protein contacts", "spatial-position": "spatial position", "replication-dynamics": "replication dynamics", "cell-cell-contact": "cell-cell contact"};
+const PARENT_RE = /^(dna-(5mc|5hmc|5fc|5cac|4mc|6ma)|rna-(m6a|m5c|m1a|m7g|psi|a-to-i|ac4c|2ome|m5u|d|m3c|hm5c|f5c)|3d-genome-multiway)$/;   // sub-tags of a broader readout: not a second modality
 const split = s => (s || "").split("; ").filter(Boolean);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const stage = document.getElementById("stage"), card = document.getElementById("card");
@@ -249,7 +251,7 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
 
   const node = root.append("g").selectAll("g").data(nodes).join("g").attr("class", "node").attr("transform", d => `translate(${d.x},${d.y})`);
   node.each(function (d) {
-    const g = d3.select(this), rs = split(d.readouts), n = rs.length;
+    const g = d3.select(this), all = split(d.readouts), top = all.filter(q => !PARENT_RE.test(q)), rs = top.length ? top : all, n = rs.length;
     g.append("rect").attr("class", "hit").attr("x", -d.r - 6).attr("y", -Math.max(d.r, 9) - 4)
       .attr("width", 2 * d.r + 12 + d.lw).attr("height", 2 * Math.max(d.r, 9) + 8);  // hover/click target: dot + name
     g.append("circle").attr("class", "soft").attr("r", d.r + 1).attr("stroke", laneCol[rs[0]]);
@@ -379,7 +381,8 @@ Promise.all([fetch("methods.json").then(r => r.json()), fetch("taxonomy.json").t
   document.getElementById("zin").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.5);
   document.getElementById("zout").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.5);
   document.getElementById("zfit").onclick = () => { release(); fq.value = ""; svg.transition().duration(500).call(zoom.transform, home); };
-  { const q = decodeURIComponent(location.hash.slice(1)), n = nodes.find(x => x.id === q || (x.accession || "").toLowerCase() === q.toLowerCase()); if (n) setTimeout(() => goTo(n), 300); }
+  { let q = location.hash.slice(1); try { q = decodeURIComponent(q); } catch (e) {}   // a stray % in a link must not stop the page
+    const n = nodes.find(x => x.id === q || (x.accession || "").toLowerCase() === q.toLowerCase()); if (n) setTimeout(() => goTo(n), 300); }
   document.getElementById("loading").classList.add("done");   // layout finished: fade the loading screen out
 });
 </script>
