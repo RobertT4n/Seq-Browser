@@ -1,0 +1,25 @@
+name: Maxam-Gilbert sequencing
+full_name: Chemical cleavage DNA sequencing
+category: wet
+summary: Reads DNA by breaking end-labelled molecules at specific bases with chemicals and sizing the fragments on a gel.
+  Not Sanger sequencing, which uses chain terminators.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- chemical-cleavage
+reference:
+  doi: 10.1073/pnas.74.2.560
+  year: 1977
+  journal: Proc Natl Acad Sci U S A
+  first_author: Maxam AM
+  last_author: Gilbert W
+  pmid: '265521'
+  pmcid: PMC392330
+  title: A new method for sequencing DNA
+links: {}
+added: '2026-12-27'
+evidence: DNA can be sequenced by a chemical procedure that breaks a terminally labeled DNA molecule partially at each repetition
+  of a base.

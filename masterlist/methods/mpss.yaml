@@ -1,0 +1,25 @@
+name: MPSS
+full_name: Massively parallel signature sequencing
+category: wet
+summary: Reads 16 to 20 base signatures from millions of templates cloned on microbeads, using repeated type IIs cleavage,
+  adaptor ligation and probe hybridization.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- restriction-digest
+- adapter-ligation
+reference:
+  doi: 10.1038/76469
+  year: 2000
+  journal: Nat Biotechnol
+  first_author: Brenner S
+  last_author: Corcoran K
+  pmid: '10835600'
+  title: Gene expression analysis by massively parallel signature sequencing (MPSS) on microbead arrays
+links: {}
+added: '2026-12-27'
+evidence: Signature sequences of 16-20 bases were obtained by repeated cycles of enzymatic cleavage with a type IIs restriction
+  endonuclease, adaptor ligation, and sequence interrogation by encoded hybridization probes.

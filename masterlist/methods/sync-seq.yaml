@@ -9,14 +9,17 @@ resolution:
 scope: genome-wide
 chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 reference:
-  doi: 10.1038/s41596-019-0287-7
-  year: 2020
-  journal: Nat Protoc
-  first_author: Batrakou DG
+  doi: 10.1093/nar/gkt878
+  year: 2014
+  journal: Nucleic Acids Res
+  first_author: Müller CA
   last_author: Nieduszynski CA
-  pmid: '32051615'
-  title: 'DNA copy-number measurement of genome replication dynamics by high-throughput sequencing: the sort-seq, sync-seq
-    and MFA-seq family'
+  pmid: '24089142'
+  pmcid: PMC3874191
+  title: The dynamics of genome replication using deep sequencing
+  protocol_doi: 10.1038/s41596-019-0287-7
 links: {}
 added: '2026-12-26'
-evidence: Sync-seq measures absolute replication time at specific points during S phase using a synchronized cell population.
+evidence: Measuring the increase in DNA copy number during a synchronous S-phase allowed the precise determination of genome
+  replication.
+shared_doi: one paper measures replication both in synchronized cells (sync-seq) and in exponentially growing cells (MFA-seq)

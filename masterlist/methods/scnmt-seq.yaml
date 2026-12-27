@@ -1,5 +1,5 @@
 name: scNMT-seq
-full_name: "Single-cell nucleosome, methylation and transcription sequencing"
+full_name: Single-cell nucleosome, methylation and transcription sequencing
 category: wet
 summary: A GpC methyltransferase marks open chromatin before bisulfite conversion, and RNA is split off, giving accessibility,
   methylation and transcriptome from one cell.
@@ -30,7 +30,8 @@ reference:
   pmid: '29472610'
   pmcid: PMC5823944
   title: scNMT-seq enables joint profiling of chromatin accessibility DNA methylation and transcription in single cells
-links: {}
+links:
+  code: https://github.com/PMBio/scNMT-seq
 added: '2026-10-26'
 evidence: scNMT-seq (single-cell nucleosome, methylation and transcription sequencing) uses a GpC methyltransferase to label
   open chromatin followed by bisulfite and RNA sequencing.

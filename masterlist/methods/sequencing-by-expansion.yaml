@@ -1,23 +1,26 @@
-name: sequencing-by-expansion
+name: Sequencing by Expansion
 category: wet
-summary: Sequencing-by-expansion chemistry adapted to high-throughput single-cell RNA isoform profiling at million-cell scale.
+summary: Single-molecule sequencing that copies DNA into a much longer surrogate polymer, the Xpandomer, whose large reporter
+  codes are read through a nanopore.
 readouts:
-- rna
+- genome-sequence
 resolution:
-- single-cell
+- single-molecule
 scope: genome-wide
-chemistry:
-- reverse-transcription
-partition_unknown: not stated in the abstract
+chemistry: []
 reference:
-  doi: 10.64898/2026.07.15.738809
-  year: 2026
+  doi: 10.1101/2025.02.19.639056
+  year: 2025
   journal: bioRxiv
-  first_author: Georgescu CH
-  last_author: Al’Khafaji AM
-  title: Scalable single-cell isoform profiling with sequencing-by-expansion
+  first_author: Kokoris M
+  last_author: Corning M
+  title: Sequencing by Expansion (SBX) – a novel, high-throughput single-molecule sequencing technology
+  related_doi: 10.64898/2026.07.15.738809
 links: {}
 added: '2026-11-21'
-evidence: we developed and optimized sequencing-by-expansion (SBX) chemistry for high-throughput single-cell RNA isoform profiling
+evidence: Here, we describe Sequencing by Expansion (SBX), a single-molecule sequencing technology that overcomes these limitations
+  by using a biochemical conversion process to encode the sequence of a target nucleic acid molecule into an Xpandomer, a
+  highly measurable surrogate polymer.
 aliases:
 - SBX
+chemistry_unknown: converts DNA to an expanded polymer; no matching chemistry tag

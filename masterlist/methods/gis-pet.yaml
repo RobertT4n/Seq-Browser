@@ -1,0 +1,23 @@
+name: GIS-PET
+full_name: Gene identification signature analysis with paired-end ditags
+category: wet
+summary: Joins the 5-prime and 3-prime signatures of full-length cDNAs into paired-end ditags to mark where each transcript
+  starts and ends. Not CAGE, which reads only the 5-prime end.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1038/nmeth733
+  year: 2005
+  journal: Nat Methods
+  first_author: Ng P
+  last_author: Ruan Y
+  pmid: '15782207'
+  title: Gene identification signature (GIS) analysis for transcriptome characterization and genome annotation
+links: {}
+added: '2026-12-27'
+evidence: paired-end ditags (PETs) that are concatenated for efficient sequencing and mapped to genome sequences to demarcate
+  the transcription boundaries of every gene.

@@ -1,6 +1,7 @@
 name: T-WGBS
 category: wet
-summary: T-WGBS uses tagmentation-based whole-genome bisulfite sequencing to profile methylation from ultra-low DNA input.
+summary: Whole-genome bisulfite sequencing that uses Tn5 to fragment DNA and add adapters in one step, so 20 ng of DNA or
+  less is enough.
 readouts:
 - dna-methylation
 - dna-5mc
@@ -10,19 +11,17 @@ scope: genome-wide
 chemistry:
 - tn5
 - bisulfite-or-enzymatic-conversion
-species:
-- plant
-- other-vertebrate
 input_sample:
 - low-input
 reference:
-  doi: 10.2217/epi.14.76
-  year: 2015
-  journal: Epigenomics
-  first_author: Lu H
-  last_author: Gao F
-  title: Improved tagmentation-based whole-genome bisulfite sequencing for input DNA from less than 100 mammalian cells
+  doi: 10.1038/nprot.2013.118
+  year: 2013
+  journal: Nat Protoc
+  first_author: Wang Q
+  last_author: Weichenhan D
+  pmid: '24071908'
+  title: Tagmentation-based whole-genome bisulfite sequencing
+  related_doi: 10.2217/epi.14.76
 links: {}
 added: '2026-11-21'
-evidence: The modified T-WGBS workflow was tested on a rice strain and rhesus monkey pre-implantation embryos using as little
-  as 0.5 ng of input DNA.
+evidence: In T-WGBS, a hyperactive Tn5 transposase fragments the DNA and appends sequencing adapters in a single step.
