@@ -1,0 +1,26 @@
+name: Illumina 16S rRNA amplicon sequencing (Caporaso 2011)
+category: wet
+summary: Profiles microbial communities by deep Illumina sequencing of 16S rRNA amplicons, first shown on the GAIIx and extended
+  to HiSeq2000 and MiSeq in a 2012 protocol.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1073/pnas.1000080107
+  year: 2011
+  journal: Proc Natl Acad Sci U S A
+  first_author: Caporaso JG
+  last_author: Knight R
+  pmid: '20534432'
+  pmcid: PMC3063599
+  title: Global patterns of 16S rRNA diversity at a depth of millions of sequences per sample
+  related_doi: 10.1038/ismej.2012.8
+links: {}
+added: '2026-12-27'
+evidence: Here we report the next stage in this coevolutionary arms race, using the Illumina GAIIx platform to sequence a
+  diverse array of 25 environmental samples and three known "mock communities" at a depth averaging 3.1 million reads per
+  sample.

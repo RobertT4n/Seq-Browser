@@ -3,17 +3,22 @@ category: dry
 summary: Statistical method that combines 16S and shotgun metagenomic sequencing data from the same samples to test differential
   abundance at genus and community levels with greater power.
 readouts:
-- translation
+- microbial-composition
 resolution:
 - bulk
 scope: genome-wide
 reference:
-  doi: 10.1101/2023.06.27.546795
-  year: 2023
-  journal: bioRxiv
+  doi: 10.1080/01621459.2025.2516205
+  year: 2025
+  journal: J Am Stat Assoc
   first_author: Yue Y
-  last_author: Hu Y
+  last_author: Hu YJ
+  pmid: '40857503'
+  pmcid: PMC12356148
   title: Integrative analysis of microbial 16S gene and shotgun metagenomic sequencing data improves statistical efficiency
+    in testing differential abundance
+  preprint_doi: 10.1101/2023.06.27.546795
 links: {}
 added: '2026-11-21'
-evidence: PSite infers read-specific offsets and improved reading-frame assignment and translated ORF prediction.
+evidence: In this article, we introduce the first method of this kind, named Com-2seq, that combines the two datasets for
+  testing differential abundance at the genus level as well as the community level while overcoming these difficulties.

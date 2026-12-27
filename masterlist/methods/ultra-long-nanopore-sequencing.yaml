@@ -1,0 +1,25 @@
+name: Ultra-long nanopore sequencing
+category: wet
+summary: Protocol for nanopore reads with N50 above 100 kb and lengths up to 882 kb, used to assemble a human genome.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/nbt.4060
+  year: 2018
+  journal: Nat Biotechnol
+  first_author: Jain M
+  last_author: Loose M
+  pmid: '29431738'
+  pmcid: PMC5889714
+  title: Nanopore sequencing and assembly of a human genome with ultra-long reads
+links: {}
+added: '2026-12-27'
+evidence: We developed a protocol to generate ultra-long reads (N50 > 100 kb, read lengths up to 882 kb).

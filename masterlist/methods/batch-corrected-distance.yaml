@@ -7,13 +7,18 @@ resolution:
 - single-cell
 scope: genome-wide
 reference:
-  doi: 10.1101/2020.10.08.332080
-  year: 2020
-  journal: bioRxiv
-  first_author: Liang
-  last_author: K
-  title: Batch-Corrected Distance Mitigates Temporal and Spatial Variability for Clustering and Visualization of Single-Cell
-    Gene Expression Data
+  doi: 10.1038/s42003-024-05988-y
+  year: 2024
+  journal: Commun Biol
+  first_author: Liang S
+  last_author: Chen K
+  pmid: '38486077'
+  pmcid: PMC10940680
+  title: Label-aware distance mitigates temporal and spatial variability for clustering and visualization of single-cell gene
+    expression data
+  preprint_doi: 10.1101/2020.10.08.332080
 links: {}
 added: '2026-11-21'
 evidence: The metric controls batch effects associated with samples collected at different times and locations.
+aliases:
+- Label-Aware Distance

@@ -1,0 +1,25 @@
+name: acRIP-seq
+full_name: Acetylated RNA immunoprecipitation sequencing
+category: wet
+summary: Maps N4-acetylcytidine across the transcriptome by antibody pull-down of acetylated RNA and sequencing. Not ac4C-seq,
+  the chemical method with single-base resolution.
+readouts:
+- rna-modification
+- rna-ac4c
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+reference:
+  doi: 10.1016/j.cell.2018.10.030
+  year: 2018
+  journal: Cell
+  first_author: Arango D
+  last_author: Oberdoerffer S
+  pmid: '30449621'
+  pmcid: PMC6295233
+  title: Acetylation of Cytidine in mRNA Promotes Translation Efficiency
+links: {}
+added: '2026-12-27'
+evidence: Here, we describe N4-acetylcytidine (ac4C) as an mRNA modification that is catalyzed by the acetyltransferase NAT10.

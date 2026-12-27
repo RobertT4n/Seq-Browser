@@ -1,7 +1,7 @@
 name: GRIC-seq
 category: wet
-summary: RIC-seq RNA-RNA interactomes analysed with a circRNA target-mapping framework to find circRNA-mRNA interactions and
-  P-body-mediated repression.
+summary: Granule version of RIC-seq that captures RNA-RNA interactions inside membraneless granules, used to study how circular
+  RNAs repress translation.
 readouts:
 - rna-rna-interaction
 resolution:
@@ -20,5 +20,6 @@ reference:
   title: Global mapping of circRNA-target RNA interactions reveal P-body-mediated translational repression
 links: {}
 added: '2026-11-21'
-evidence: circTargetMap, a computational framework for globally mapping circRNA targets using RNA-RNA interactomes obtained
-  via RNA in situ conformation sequencing (RIC-seq)
+evidence: To directly capture granule-associated interactions, we developed the granule RIC-seq (GRIC-seq) method, revealing
+  the broad role of circRNA-target RNA interactions in translational repression.
+shared_doi: Same paper also describes the circTargetMap software (separate entry)
