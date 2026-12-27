@@ -1,0 +1,25 @@
+name: Hairpin-bisulfite PCR
+category: wet
+summary: Reads cytosine methylation on both complementary strands of individual DNA molecules at a target locus, to measure
+  how faithfully methylation is maintained.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- bisulfite-or-enzymatic-conversion
+- amplicon-pcr
+reference:
+  doi: 10.1073/pnas.2536758100
+  year: 2004
+  journal: Proc Natl Acad Sci U S A
+  first_author: Laird CD
+  last_author: Stöger R
+  pmid: '14673087'
+  pmcid: PMC314163
+  title: 'Hairpin-bisulfite PCR: assessing epigenetic methylation patterns on complementary strands of individual DNA molecules'
+links: {}
+added: '2026-12-26'
+evidence: We developed "hairpin-bisulfite PCR" to analyze these mechanisms.

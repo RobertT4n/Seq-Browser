@@ -1,0 +1,29 @@
+name: PacBio CCS full-length 16S rRNA amplicon sequencing (Callahan 2019)
+category: wet
+summary: Sequences the whole 16S rRNA gene with PacBio circular consensus reads and DADA2 inference, resolving single-nucleotide
+  differences at a near-zero error rate.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.1093/nar/gkz569
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: Callahan BJ
+  last_author: Dougherty MK
+  pmid: '31269198'
+  pmcid: PMC6765137
+  title: High-throughput amplicon sequencing of the full-length 16S rRNA gene with single-nucleotide resolution
+links: {}
+added: '2026-12-26'
+evidence: Here we present a high-throughput amplicon sequencing methodology based on PacBio circular consensus sequencing
+  and the DADA2 sample inference method that measures the full-length 16S rRNA gene with single-nucleotide resolution and
+  a near-zero error rate.

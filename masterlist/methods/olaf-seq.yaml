@@ -16,7 +16,8 @@ species:
 chemistry:
 - long-read-sequencing
 - adapter-ligation
-aliases: [linked-pair sequencing]
+aliases:
+- linked-pair sequencing
 reference:
   doi: 10.1038/s41598-024-56402-w
   preprint_doi: 10.1101/2023.10.26.564243
@@ -28,7 +29,8 @@ reference:
   pmcid: PMC10917763
   title: A long-read sequencing strategy with overlapping linkers on adjacent fragments (OLAF-Seq) for targeted resequencing
     and enrichment
-links: {}
+links:
+  code: https://github.com/Yip-Lab/Linked-seq
 added: '2026-11-14'
 evidence: In this report, we present OLAF-Seq, a novel strategy to construct a long-read sequencing library such that adjacent
   fragments are linked with end-terminal duplications.

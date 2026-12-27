@@ -1,0 +1,26 @@
+name: DM-seq (6mA deaminase-mediated sequencing)
+full_name: Deaminase-mediated sequencing for N6-methyladenine
+category: wet
+summary: Maps N6-methyladenine in genomic DNA at single-base resolution with an evolved adenine deaminase (ABE8e) that converts
+  adenine but not 6mA. Not DM-Seq, the 5-methylcytosine method.
+readouts:
+- dna-methylation
+- dna-6ma
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1021/acscentsci.3c00481
+  year: 2023
+  journal: ACS Cent Sci
+  first_author: Ma CJ
+  last_author: Yuan BF
+  pmid: '37780356'
+  pmcid: PMC10540296
+  title: Single-Nucleotide Resolution Mapping of N 6 -Methyladenine in Genomic DNA
+links: {}
+added: '2026-12-26'
+evidence: Herein, we developed a deaminase-mediated sequencing (DM-seq) method for genome-wide mapping of 6mA at single-nucleotide
+  resolution.

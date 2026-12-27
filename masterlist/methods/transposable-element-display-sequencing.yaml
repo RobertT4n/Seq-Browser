@@ -1,5 +1,6 @@
 name: transposable element display sequencing
-aliases: [TE display sequencing]
+aliases:
+- TE display sequencing
 category: wet
 summary: Target amplification of transposable-element extremities that detects non-reference TE insertions at frequencies
   down to 1 in 250,000.
@@ -20,7 +21,8 @@ reference:
   pmid: '40050910'
   pmcid: PMC11887134
   title: Ultra-sensitive detection of transposon insertions across multiple families by transposable element display sequencing
-links: {}
+links:
+  code: https://github.com/LeanQ/TEd-seq-short-read
 added: '2026-11-21'
 evidence: a TE display sequencing approach that leverages target amplification of TE extremities to detect non-reference TE
   insertions with high specificity and sensitivity

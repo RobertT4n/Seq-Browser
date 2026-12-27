@@ -1,0 +1,28 @@
+name: Read Until
+full_name: Read Until real-time selective nanopore sequencing
+category: wet
+summary: Selects DNA molecules during a nanopore run by matching the signal to a reference in real time and reversing the
+  pore voltage to eject unwanted ones.
+readouts:
+- genome-sequence
+resolution:
+- single-molecule
+scope: targeted
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/nmeth.3930
+  year: 2016
+  journal: Nat Methods
+  first_author: Loose M
+  last_author: Stout M
+  pmid: '27454285'
+  pmcid: PMC5008457
+  title: Real-time selective sequencing using nanopore technology
+links: {}
+added: '2026-12-26'
+evidence: The Oxford Nanopore Technologies MinION sequencer enables the selection of specific DNA molecules for sequencing
+  by reversing the driving voltage across individual nanopores.

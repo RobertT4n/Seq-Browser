@@ -1,0 +1,26 @@
+name: HiSeq X transposase WGBS (Suzuki 2018)
+category: wet
+summary: Transposase-based whole-genome bisulfite library preparation tuned for low DNA input and lower cost on the Illumina
+  HiSeq X.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- tn5
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1101/gr.232587.117
+  year: 2018
+  journal: Genome Res
+  first_author: Suzuki M
+  last_author: Greally JM
+  pmid: '30093547'
+  pmcid: PMC6120621
+  title: Whole-genome bisulfite sequencing with improved accuracy and cost
+links: {}
+added: '2026-12-26'
+evidence: We have optimized a new transposase-based library preparation assay for the Illumina HiSeq X platform suitable for
+  limited amounts of DNA and providing a major cost reduction for WGBS.

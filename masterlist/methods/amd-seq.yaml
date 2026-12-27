@@ -1,0 +1,26 @@
+name: AMD-seq
+full_name: APOBEC3A-mediated deamination sequencing
+category: wet
+summary: Detects 5-hydroxymethylcytosine at single-base resolution without bisulfite. Glucose protects 5hmC while APOBEC3A
+  deaminates C and 5mC.
+readouts:
+- dna-methylation
+- dna-5hmc
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1021/acs.analchem.8b04833
+  year: 2018
+  journal: Anal Chem
+  first_author: Li QY
+  last_author: Feng YQ
+  pmid: '30457326'
+  title: Single-Nucleotide Resolution Analysis of 5-Hydroxymethylcytosine in DNA by Enzyme-Mediated Deamination in Combination
+    with Sequencing
+links: {}
+added: '2026-12-26'
+evidence: This APOBEC3A-mediated deamination sequencing (AMD-seq) is straightforward and involves no bisulfite treatment,
+  which avoids the substantial degradation of DNA.

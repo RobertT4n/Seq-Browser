@@ -1,0 +1,25 @@
+name: μDamID (microfluidic single-cell DamID)
+category: wet
+summary: Isolates, images and sorts single cells on a microfluidic chip and then runs DamID, giving paired imaging and sequencing
+  of protein-DNA contacts for each cell.
+readouts:
+- protein-dna-binding
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- microfluidic-chip
+- imaging-guided-selection
+reference:
+  doi: 10.1016/j.cels.2020.08.015
+  year: 2020
+  journal: Cell Syst
+  first_author: Altemose N
+  last_author: Streets A
+  pmid: '33099405'
+  pmcid: PMC7588622
+  title: 'μDamID: A Microfluidic Approach for Joint Imaging and Sequencing of Protein-DNA Interactions in Single Cells'
+links: {}
+added: '2026-12-26'
+evidence: Here, we combine these imaging and sequencing technologies in an integrated microfluidic platform (μDamID) that
+  enables single-cell isolation, imaging, and sorting, followed by DamID.

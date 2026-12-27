@@ -7,13 +7,16 @@ resolution:
 - bulk
 scope: genome-wide
 reference:
-  doi: 10.1101/2021.08.12.456081
-  year: 2021
-  journal: bioRxiv
+  doi: 10.1093/bioinformatics/btad101
+  year: 2023
+  journal: Bioinformatics
   first_author: Srikakulam SK
   last_author: Kalinina OV
-  title: 'MetaProFi: A protein-based Bloom filter for storing and querying sequence data for accurate identification of functionally
-    relevant genetic variants'
+  pmid: '36825843'
+  pmcid: PMC9994790
+  title: 'MetaProFi: an ultrafast chunked Bloom filter for storing and querying protein and nucleotide sequence data for accurate
+    identification of functionally relevant genetic variants'
+  preprint_doi: 10.1101/2021.08.12.456081
 links: {}
 added: '2026-11-21'
 evidence: MetaProFi supports sequence searches and was demonstrated on UniProtKB, Tara Oceans, and human RNA-seq datasets.

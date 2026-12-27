@@ -1,0 +1,24 @@
+name: SBO transient barcoding scRNA-seq (Shin 2019)
+category: wet
+summary: Labels samples by transient transfection with short barcode oligonucleotides so many can be pooled in one single-cell
+  RNA-seq run. Shown with a 48-plex drug experiment on Drop-seq.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+reference:
+  doi: 10.1126/sciadv.aav2249
+  year: 2019
+  journal: Sci Adv
+  first_author: Shin D
+  last_author: Bang D
+  pmid: '31106268'
+  pmcid: PMC6520024
+  title: Multiplexed single-cell RNA-seq via transient barcoding for simultaneous expression profiling of various drug perturbations
+links: {}
+added: '2026-12-26'
+evidence: To simultaneously analyze multiple samples with scRNA-seq, we developed a universal sample barcoding method through
+  transient transfection with short barcode oligonucleotides.

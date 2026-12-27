@@ -1,0 +1,25 @@
+name: CAP-seq (CXXC affinity purification)
+full_name: CXXC Affinity Purification plus deep sequencing
+category: wet
+summary: Enriches CpG islands by CXXC affinity purification and sequences them, to count CpG islands in the mouse and human
+  genomes. Not the other methods named CAP-seq or CapSeq.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1371/journal.pgen.1001134
+  year: 2010
+  journal: PLoS Genet
+  first_author: Illingworth RS
+  last_author: Bird AP
+  pmid: '20885785'
+  pmcid: PMC2944787
+  title: Orphan CpG islands identify numerous conserved promoters in the mammalian genome
+links: {}
+added: '2026-12-26'
+evidence: We set out to quantify the number of CGIs in mouse and human genomes using CXXC Affinity Purification plus deep
+  sequencing (CAP-seq).

@@ -1,0 +1,24 @@
+name: UDI-UMI sequencing adapters (MacConaill 2018)
+category: wet
+summary: Sequencing adapters with matched unique dual indexes and unique molecular identifiers, which cut index cross-talk
+  to about one misassigned read per lane.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1186/s12864-017-4428-5
+  year: 2018
+  journal: BMC Genomics
+  first_author: MacConaill LE
+  last_author: Thorner AR
+  pmid: '29310587'
+  pmcid: PMC5759201
+  title: Unique, dual-indexed sequencing adapters with UMIs effectively eliminate index cross-talk and significantly improve
+    sensitivity of massively parallel sequencing
+links: {}
+added: '2026-12-26'
+evidence: Here, we demonstrate that using unique, dual-matched indexed adapters dramatically reduces index cross-talk to ≤1
+  misassigned reads per flow cell lane.

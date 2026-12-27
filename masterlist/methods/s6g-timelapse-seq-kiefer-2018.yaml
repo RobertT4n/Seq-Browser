@@ -1,0 +1,25 @@
+name: s6G TimeLapse-seq (Kiefer 2018)
+category: wet
+summary: Extends TimeLapse-seq to 6-thioguanosine, which is recoded chemically so that newly made RNA can be told apart by
+  sequencing.
+readouts:
+- nascent-rna
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+reference:
+  doi: 10.1021/jacs.8b08554
+  year: 2018
+  journal: J Am Chem Soc
+  first_author: Kiefer L
+  last_author: Simon MD
+  pmid: '30353734'
+  pmcid: PMC6779120
+  title: 'Expanding the Nucleoside Recoding Toolkit: Revealing RNA Population Dynamics with 6-Thioguanosine'
+links: {}
+added: '2026-12-26'
+evidence: Using TimeLapse sequencing (TimeLapse-seq), s6G can be recoded under RNA-friendly oxidative nucleophilic-aromatic
+  substitution conditions to produce adenine analogues (substituted 2-aminoadenosines).
