@@ -1,7 +1,7 @@
 name: 4sUDRB-seq
 category: wet
-summary: Measures genome-wide RNA polymerase II transcriptional elongation rates and initiation frequencies in cells by combining
-  reversible elongation inhibition with 4-thiouridine tagging of newly transcribed RNA and sequencing
+summary: Measures genome-wide RNA polymerase II transcriptional elongation rates and initiation frequencies in cells by
+  combining reversible elongation inhibition with 4-thiouridine tagging of newly transcribed RNA and sequencing.
 readouts:
 - nascent-rna
 resolution:
@@ -9,6 +9,8 @@ resolution:
 scope: genome-wide
 chemistry:
 - nucleotide-labeling
+temporal:
+- metabolic-labeling
 reference:
   doi: 10.1186/gb-2014-15-5-r69
   year: 2014

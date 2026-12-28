@@ -1,0 +1,27 @@
+name: PAM-SCANR
+full_name: PAM screen achieved by NOT-gate repression
+category: wet
+summary: Finds the PAM sequences a CRISPR-Cas system recognises. In bacteria, a working PAM switches on GFP through a NOT
+  gate, and sorted cells are read by amplicon sequencing.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- facs-sorting
+- amplicon-pcr
+reference:
+  doi: 10.1016/j.molcel.2016.02.031
+  year: 2016
+  journal: Mol Cell
+  first_author: Leenay RT
+  last_author: Beisel CL
+  pmid: '27041224'
+  pmcid: PMC4826307
+  title: Identifying and Visualizing Functional PAM Diversity across CRISPR-Cas Systems
+links: {}
+added: '2026-12-27'
+evidence: Here, we developed an in vivo, positive, and tunable screen termed PAM-SCANR (PAM screen achieved by NOT-gate repression)
+  to elucidate functional PAMs as well as an interactive visualization scheme termed the PAM wheel to convey individual PAM
+  sequences and their activities.

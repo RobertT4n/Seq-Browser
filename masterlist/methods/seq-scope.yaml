@@ -10,6 +10,7 @@ resolution:
 scope: genome-wide
 chemistry:
 - reverse-transcription
+- spatial-barcode-array
 reference:
   doi: 10.1016/j.cell.2021.05.010
   year: 2021
@@ -20,6 +21,7 @@ reference:
   pmid: '34115981'
   pmcid: PMC8238917
   title: Microscopic examination of spatial transcriptome using Seq-Scope
-links: {}
+links:
+  code: https://github.com/leeju-umich/Cho_Xi_Seqscope
 added: '2026-10-26'
 evidence: Here, we report Seq-Scope, a spatial barcoding technology with a resolution comparable to an optical microscope.

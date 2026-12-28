@@ -1,0 +1,25 @@
+name: eNET-seq
+full_name: Enhanced native elongating transcript sequencing
+category: wet
+summary: Modified mNET-seq protocol that maps paused RNA polymerase II through nascent transcripts across the genome.
+readouts:
+- nascent-rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+variant_of:
+- mnet-seq
+reference:
+  doi: 10.1016/j.molcel.2022.09.001
+  year: 2022
+  journal: Mol Cell
+  first_author: Fong N
+  last_author: Bentley DL
+  pmid: '36206739'
+  pmcid: PMC9555879
+  title: 'The pausing zone and control of RNA polymerase II elongation by Spt5: Implications for the pause-release model'
+links: {}
+added: '2026-12-27'
+evidence: We mapped paused polymerases by eNET-seq and found frequent pausing in zones that extend ∼0.3-3 kb into genes even
+  when PTEFb is inhibited.

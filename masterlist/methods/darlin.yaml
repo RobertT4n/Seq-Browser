@@ -14,6 +14,8 @@ chemistry:
 partition_unknown: not stated in the abstract
 builds_on:
 - scgestalt
+temporal:
+- molecular-recording
 reference:
   doi: 10.1016/j.cell.2023.09.019
   year: 2023
@@ -24,7 +26,8 @@ reference:
   pmcid: PMC13409469
   title: A mouse model with high clonal barcode diversity for joint lineage, transcriptomic, and epigenomic profiling in single
     cells
-links: {}
+links:
+  code: https://github.com/ShouWenWang-Lab/snakemake_DARLIN
 added: '2026-10-28'
 evidence: Here, we developed DARLIN, an inducible Cas9 barcoding mouse line that utilizes terminal deoxynucleotidyl transferase
   (TdT) and 30 CRISPR target sites.
