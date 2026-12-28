@@ -1,0 +1,32 @@
+name: iRIL-seq
+full_name: intracellular RIL-seq
+category: wet
+summary: Version of RIL-seq in which an RNA ligase made inside the bacteria joins small RNAs to their targets. Hfq pull-down
+  and sequencing then map the pairs.
+readouts:
+- rna-rna-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- proximity-ligation
+- antibody-pull-down
+- reverse-transcription
+species:
+- microbe
+variant_of:
+- ril-seq
+reference:
+  doi: 10.1038/s41467-023-43632-1
+  year: 2023
+  journal: Nat Commun
+  first_author: Liu F
+  last_author: Chao Y
+  pmid: '38062076'
+  pmcid: PMC10703908
+  title: In vivo RNA interactome profiling reveals 3'UTR-processed small RNA targeting a central regulatory hub
+  preprint_doi: 10.21203/rs.3.rs-3125059/v1
+links: {}
+added: '2026-12-28'
+evidence: To systematically investigate the RNA-RNA interactome in living cells, we have developed a streamlined in vivo approach
+  iRIL-seq (intracellular RIL-seq).

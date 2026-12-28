@@ -1,0 +1,21 @@
+name: TIMER2.0
+category: dry
+summary: Estimates immune cell infiltration in tumours from bulk RNA-seq with six algorithms and links it to genes and outcome.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkaa407
+  year: 2020
+  journal: Nucleic Acids Res
+  first_author: Li T
+  last_author: Liu XS
+  pmid: '32442275'
+  pmcid: PMC7319575
+  title: TIMER2.0 for analysis of tumor-infiltrating immune cells
+links: {}
+added: '2026-12-28'
+evidence: Instead of just using one algorithm, TIMER2.0 (http://timer.cistrome.org/) provides more robust estimation of immune
+  infiltration levels for The Cancer Genome Atlas (TCGA) or user-provided tumor profiles using six state-of-the-art algorithms.

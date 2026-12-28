@@ -7,10 +7,12 @@ readouts:
 resolution:
 - single-molecule
 scope: genome-wide
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 platform:
 - long-read
 - pacbio
+chemistry:
+- adapter-ligation
+- long-read-sequencing
 reference:
   doi: 10.1093/nar/gkq543
   year: 2010

@@ -1,0 +1,29 @@
+name: RoCM-LP
+full_name: robotic centrifugal microfluidic library preparation
+category: wet
+summary: Prepares nine tagmentation libraries per run by pairing a spinning microfluidic cartridge with a pipetting robot.
+  Uses a tenth of the usual reagents.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- tn5
+- microfluidic-chip
+species:
+- microbe
+reference:
+  doi: 10.1021/acs.analchem.6c03501
+  year: 2026
+  journal: Anal Chem
+  first_author: Nguyen T
+  last_author: Hess JF
+  pmid: '42915690'
+  pmcid: PMC13647976
+  title: Robotic Centrifugal Microfluidic Automation Enables Library Preparation of Nine Samples with a Tenfold Reduction
+    in Reagent Consumption for Decentralized Sequencing
+links: {}
+added: '2026-12-28'
+evidence: Here, we implement a robotic centrifugal microfluidic platform around the Illumina Nextera XT DNA Library Preparation
+  Kit or RoCM-LP platform, which supports library generation from microbial genomes.

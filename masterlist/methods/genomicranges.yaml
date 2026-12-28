@@ -1,0 +1,21 @@
+name: GenomicRanges
+category: dry
+summary: R infrastructure for storing genomic intervals, alignments and coverage and computing on them.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1003118
+  year: 2013
+  journal: PLoS Comput Biol
+  first_author: Lawrence M
+  last_author: Carey VJ
+  pmid: '23950696'
+  pmcid: PMC3738458
+  title: Software for computing and annotating genomic ranges
+links: {}
+added: '2026-12-28'
+evidence: We describe Bioconductor infrastructure for representing and computing on annotated genomic ranges and integrating
+  genomic data with the statistical computing features of R and its extensions.

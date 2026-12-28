@@ -1,0 +1,28 @@
+name: Reprogram-Seq
+category: wet
+summary: Pooled screen of transcription factor cocktails read by single-cell RNA-seq. Compares each reprogrammed cell with
+  a cell atlas to find the factors that make a wanted cell type.
+readouts:
+- functional-screen
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+species:
+- mouse
+reference:
+  doi: 10.1016/j.celrep.2019.05.079
+  year: 2019
+  journal: Cell Rep
+  first_author: Duan J
+  last_author: Hon GC
+  pmid: '31216470'
+  pmcid: PMC6667192
+  title: Rational Reprogramming of Cellular States by Combinatorial Perturbation
+  preprint_doi: 10.1101/468249
+links: {}
+added: '2026-12-28'
+evidence: Here, we develop Reprogram-Seq to experimentally screen thousands of TF cocktails for reprogramming performance.

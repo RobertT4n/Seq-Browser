@@ -1,0 +1,29 @@
+name: iMAP (mosaic CRISPR mice)
+full_name: inducible mosaic animal for perturbation
+category: wet
+summary: Mice that carry a long array of guide RNAs, of which Cre leaves one active per cell. Guide counts show how 90 genes
+  matter in 39 tissues.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+species:
+- mouse
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1016/j.cell.2022.06.039
+  year: 2022
+  journal: Cell
+  first_author: Liu B
+  last_author: Chi T
+  pmid: '35870449'
+  title: Large-scale multiplexed mosaic CRISPR perturbation in the whole organism
+links: {}
+added: '2026-12-28'
+evidence: Here, we report inducible mosaic animal for perturbation (iMAP), a transgenic platform enabling in situ CRISPR targeting
+  of at least 100 genes in parallel throughout the mouse body. iMAP combines Cre-loxP and CRISPR-Cas9 technologies and utilizes
+  a germline-transmitted transgene carrying a large array of individually floxed, tandemly linked gRNA-coding units.

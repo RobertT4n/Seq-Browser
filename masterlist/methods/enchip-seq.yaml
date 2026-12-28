@@ -1,0 +1,27 @@
+name: enChIP-seq
+full_name: engineered DNA-binding molecule-mediated chromatin immunoprecipitation with sequencing
+category: wet
+summary: Pulls down one chosen genomic site with tagged dCas9 and a guide RNA. Sequencing the DNA that comes with it shows
+  which regions touch that site.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- antibody-pull-down
+species:
+- human
+reference:
+  doi: 10.1111/gtc.12492
+  year: 2017
+  journal: Genes Cells
+  first_author: Fujita T
+  last_author: Fujii H
+  pmid: '28474362'
+  title: Identification of physical interactions between genomic regions by enChIP-Seq
+  preprint_doi: 10.1101/036160
+links: {}
+added: '2026-12-28'
+evidence: Here, we show the feasibility of using engineered DNA-binding molecule-mediated chromatin immunoprecipitation (enChIP)
+  in combination with next-generation sequencing (NGS) (enChIP-Seq) to detect such interactions.

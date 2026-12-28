@@ -1,0 +1,35 @@
+name: NASC-seq2
+category: wet
+summary: Improved NASC-seq. Labels new RNA with 4-thiouridine and profiles it in single cells deeply enough to measure bursts
+  of transcription.
+readouts:
+- nascent-rna
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- reverse-transcription
+- plate-based
+- facs-sorting
+species:
+- mouse
+- human
+temporal:
+- metabolic-labeling
+variant_of:
+- nasc-seq
+reference:
+  doi: 10.1038/s41556-024-01486-9
+  year: 2024
+  journal: Nat Cell Biol
+  first_author: Ramsköld D
+  last_author: Sandberg R
+  pmid: '39198695'
+  pmcid: PMC11469958
+  title: Single-cell new RNA sequencing reveals principles of transcription at the resolution of individual bursts
+links: {}
+added: '2026-12-28'
+evidence: Here we profiled newly transcribed (4-thiouridine-labelled) RNA across 10,000 individual primary mouse fibroblasts
+  to more broadly infer bursting kinetics and coordination.

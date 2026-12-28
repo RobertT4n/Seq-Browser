@@ -1,0 +1,30 @@
+name: CRISPR-Select
+category: wet
+summary: Knocks in a genetic variant next to a neutral control mutation and follows their ratio by amplicon sequencing. The
+  ratio over time, space or cell state shows what the variant does.
+readouts:
+- functional-screen
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- facs-sorting
+- amplicon-pcr
+species:
+- human
+reference:
+  doi: 10.1038/s41588-022-01224-7
+  year: 2022
+  journal: Nat Genet
+  first_author: Niu Y
+  last_author: Frödin M
+  pmid: '36471068'
+  pmcid: PMC9729100
+  title: Multiparametric and accurate functional analysis of genetic sequence variants using CRISPR-Select
+links: {}
+added: '2026-12-28'
+evidence: Here we present clustered regularly interspaced short palindromic repeat (CRISPR)-Select TIME , CRISPR-Select SPACE
+  and CRISPR-Select STATE , a set of flexible knock-in assays that introduce a genetic variant in a cell population and track
+  its absolute frequencies relative to an internal, neutral control mutation as a function of time, space or a cell state
+  measurable by flow cytometry.

@@ -1,0 +1,31 @@
+name: scAAVengr
+full_name: single-cell AAV engineering pipeline
+category: wet
+summary: Injects a pool of barcoded AAV capsids and reads them by single-cell RNA-seq. Ranks how well each vector works in
+  every cell type of one animal.
+readouts:
+- functional-screen
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+species:
+- other-vertebrate
+- mouse
+reference:
+  doi: 10.7554/eLife.64175
+  year: 2021
+  journal: Elife
+  first_author: Öztürk BE
+  last_author: Byrne LC
+  pmid: '34664552'
+  pmcid: PMC8612735
+  title: scAAVengr, a transcriptome-based pipeline for quantitative ranking of engineered AAVs with single-cell resolution
+  preprint_doi: 10.1101/2020.10.01.323196
+links: {}
+added: '2026-12-28'
+evidence: Methods Here, we developed an efficient single-cell AAV engineering pipeline (scAAVengr) to simultaneously quantify
+  and rank efficiency of competing AAV vectors across all cell types in the same animal.

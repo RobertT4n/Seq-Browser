@@ -1,0 +1,22 @@
+name: BlastKOALA and GhostKOALA
+category: dry
+summary: Servers that assign KEGG functions to genes of genomes and metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.jmb.2015.11.006
+  year: 2016
+  journal: J Mol Biol
+  first_author: Kanehisa M
+  last_author: Morishima K
+  pmid: '26585406'
+  title: 'BlastKOALA and GhostKOALA: KEGG Tools for Functional Characterization of Genome and Metagenome Sequences'
+links: {}
+added: '2026-12-28'
+evidence: BlastKOALA and GhostKOALA are automatic annotation servers for genome and metagenome sequences, which perform KO
+  (KEGG Orthology) assignments to characterize individual gene functions and reconstruct KEGG pathways, BRITE hierarchies
+  and KEGG modules to infer high-level functions of the organism or the ecosystem.

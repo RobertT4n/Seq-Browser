@@ -1,0 +1,35 @@
+name: VirION
+full_name: Viral, long-read metagenomics via MinION sequencing
+category: wet
+summary: Linker-amplified nanopore libraries for viral metagenomes, polished with short reads. Recovers more complete viral
+  genomes from small amounts of DNA.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+species:
+- microbe
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.7717/peerj.6800
+  year: 2019
+  journal: PeerJ
+  first_author: Warwick-Dugdale J
+  last_author: Temperton B
+  pmid: '31086738'
+  pmcid: PMC6487183
+  title: Long-read viral metagenomics captures abundant and microdiverse viral populations and their niche-defining genomic
+    islands
+  preprint_doi: 10.1101/345041
+links: {}
+added: '2026-12-28'
+evidence: The 'VirION' (Viral, long-read metagenomics via MinION sequencing) approach was first validated using mock communities
+  where it was found to be as relatively quantitative as short-read methods and provided significant improvements in recovery
+  of viral genomes.

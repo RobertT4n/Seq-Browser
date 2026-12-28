@@ -7,8 +7,8 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: S1 nuclease digestion step has no taxonomy chemistry tag
+chemistry:
+- adapter-ligation
 reference:
   doi: 10.1126/science.aak9704
   year: 2017

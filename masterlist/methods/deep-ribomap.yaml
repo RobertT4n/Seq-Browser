@@ -1,0 +1,33 @@
+name: Deep-RIBOmap
+category: wet
+summary: Three-dimensional version of RIBOmap. Images which mRNAs are being translated, for thousands of genes, in tissue
+  blocks 60 to 200 micrometres thick.
+readouts:
+- translation
+resolution:
+- single-cell
+- spatial
+- spatial-imaging
+scope: targeted
+chemistry:
+- in-situ-hybridization
+partition_unknown: not stated in the abstract
+species:
+- human
+- mouse
+variant_of:
+- ribomap
+reference:
+  doi: 10.1038/s41592-025-02867-0
+  year: 2025
+  journal: Nat Methods
+  first_author: Sui X
+  last_author: Wang X
+  pmid: '41286200'
+  title: Scalable spatial single-cell transcriptomics and translatomics in 3D thick tissue blocks
+  preprint_doi: 10.1101/2024.08.05.606553
+shared_doi: Deep-STARmap reads the transcripts and Deep-RIBOmap reads their translation; both come from this paper
+links: {}
+added: '2026-12-28'
+evidence: Here, we developed Deep-STARmap and Deep-RIBOmap, which enable 3D in situ quantification of thousands of gene transcripts
+  and their corresponding translation activities, respectively, within 60-200-µm thick tissue blocks.

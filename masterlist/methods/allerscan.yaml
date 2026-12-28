@@ -1,0 +1,29 @@
+name: AllerScan
+category: wet
+summary: Phage library that displays about 19,000 allergen peptides. Sequencing the phages bound by IgE or IgG in serum shows
+  which epitopes a person reacts to.
+readouts:
+- protein-protein-interaction
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- antibody-pull-down
+- amplicon-pcr
+species:
+- human
+variant_of:
+- phip-seq
+reference:
+  doi: 10.1038/s41467-020-20622-1
+  year: 2021
+  journal: Nat Commun
+  first_author: Monaco DR
+  last_author: Larman HB
+  pmid: '33483508'
+  pmcid: PMC7822912
+  title: Profiling serum antibodies with a pan allergen phage library identifies key wheat allergy epitopes
+links: {}
+added: '2026-12-28'
+evidence: Here we create the 'AllerScan' programmable phage display system to characterize the binding specificities of anti-allergen
+  IgG and IgE antibodies in serum against thousands of allergenic proteins from hundreds of organisms at peptide resolution.

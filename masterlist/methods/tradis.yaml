@@ -10,9 +10,10 @@ resolution:
 scope: genome-wide
 perturbation:
 - transposon-insertion
-chemistry_unknown: library-prep steps (fragmentation, adapter/PCR) not stated in abstract
 species:
 - microbe
+chemistry:
+- amplicon-pcr
 reference:
   doi: 10.1101/gr.097097.109
   year: 2009

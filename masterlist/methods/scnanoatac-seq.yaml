@@ -1,0 +1,33 @@
+name: scNanoATAC-seq
+full_name: single-cell assay for transposase-accessible chromatin on Nanopore sequencing platform
+category: wet
+summary: Plate-based single-cell ATAC-seq read on nanopore. Detects open chromatin together with genetic and structural variants
+  in the same cell.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+- plate-based
+- long-read-sequencing
+species:
+- human
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/s41422-022-00730-x
+  year: 2023
+  journal: Cell Res
+  first_author: Hu Y
+  last_author: Tang F
+  pmid: '36220860'
+  pmcid: PMC9810643
+  title: 'scNanoATAC-seq: a long-read single-cell ATAC sequencing method to detect chromatin accessibility and genetic variants
+    simultaneously within an individual cell'
+links: {}
+added: '2026-12-28'
+evidence: To integrate advantages of long-read sequencing into scATAC-seq, we developed single-cell assay for transposase-accessible
+  chromatin on Nanopore sequencing platform (scNanoATAC-seq), a plate-based scATAC-seq method suitable for TGS platform.

@@ -1,0 +1,31 @@
+name: CAPTURE 2.0
+category: wet
+summary: Improved CAPTURE with biotinylated dCas9 and pooled guides. Maps the chromatin contacts of up to hundreds of enhancers
+  or promoters in one experiment.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- restriction-digest
+- proximity-ligation
+species:
+- mouse
+- human
+variant_of:
+- capture-dcas9-chromatin
+reference:
+  doi: 10.1186/s13059-020-01973-w
+  year: 2020
+  journal: Genome Biol
+  first_author: Liu X
+  last_author: Xu J
+  pmid: '32138752'
+  pmcid: PMC7059722
+  title: Multiplexed capture of spatial configuration and temporal dynamics of locus-specific 3D chromatin by biotinylated
+    dCas9
+links: {}
+added: '2026-12-28'
+evidence: Using C-terminally biotinylated dCas9, endogenous biotin ligases, and pooled sgRNAs, we describe the dCas9-based
+  CAPTURE method for multiplexed analysis of locus-specific chromatin interactions.

@@ -11,8 +11,9 @@ readouts:
 resolution:
 - bulk
 scope: targeted
-chemistry: []
-chemistry_unknown: abstract does not describe the capture/library chemistry
+chemistry:
+- adapter-ligation
+- amplicon-pcr
 species:
 - human
 reference:

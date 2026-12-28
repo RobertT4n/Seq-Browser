@@ -1,0 +1,28 @@
+name: EvoCaP
+full_name: Evolution in Cancer of the Prostate
+category: wet
+summary: Mouse prostate cancer model whose tumour cells carry a barcode edited by Cas9 over time. Sequencing the barcode traces
+  how clones spread to distant organs.
+readouts:
+- lineage
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+species:
+- mouse
+reference:
+  doi: 10.1158/2159-8290.CD-23-1332
+  year: 2024
+  journal: Cancer Discov
+  first_author: Serio RN
+  last_author: Nowak DG
+  pmid: '38969342'
+  pmcid: PMC11984259
+  title: Clonal Lineage Tracing with Somatic Delivery of Recordable Barcodes Reveals Migration Histories of Metastatic Prostate
+    Cancer
+links: {}
+added: '2026-12-28'
+evidence: Here, we define patterns of metastatic seeding in prostate cancer using a novel injection-based mouse model— EvoCaP
+  (Evolution in Cancer of the Prostate), featuring aggressive metastatic cancer to bone, liver, lungs, and lymph nodes.
