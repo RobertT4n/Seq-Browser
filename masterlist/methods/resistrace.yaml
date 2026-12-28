@@ -1,0 +1,29 @@
+name: ReSisTrace
+category: wet
+summary: Splits barcoded sister cells before treatment. One sister is profiled by single-cell RNA-seq and the other is treated,
+  which shows the cell states that were already primed for resistance.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1038/s41467-024-45478-7
+  year: 2024
+  journal: Nat Commun
+  first_author: Dai J
+  last_author: Vähärautio A
+  pmid: '38326354'
+  pmcid: PMC10850087
+  title: Tracing back primed resistance in cancer via sister cells
+  preprint_doi: 10.1101/2022.07.06.498926
+links: {}
+added: '2026-12-28'
+evidence: Here, we present ReSisTrace that uses shared transcriptomic features of sister cells to predict the states priming
+  treatment resistance.

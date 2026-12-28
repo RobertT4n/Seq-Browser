@@ -1,0 +1,26 @@
+name: BASH MaP
+category: wet
+summary: DMS footprinting that also reads the N7 position of guanosine. Potassium borohydride turns the methylated bases into
+  sites read as mutations, revealing tertiary structures such as G-quadruplexes.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+reference:
+  doi: 10.7554/eLife.98540
+  year: 2024
+  journal: Elife
+  first_author: Oleynikov M
+  last_author: Jaffrey SR
+  pmid: '39625751'
+  pmcid: PMC11614387
+  title: RNA tertiary structure and conformational dynamics revealed by BASH MaP
+  preprint_doi: 10.1101/2024.04.11.589009
+links: {}
+added: '2026-12-28'
+evidence: To address this, we developed BASH MaP, a single-molecule dimethyl sulfate (DMS) footprinting method and DAGGER,
+  a computational pipeline, to identify alternative tertiary structures adopted by different molecules of RNA.

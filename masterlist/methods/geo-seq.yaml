@@ -15,8 +15,11 @@ chemistry:
 input_sample:
 - fresh-tissue
 - low-input
+builds_on:
+- single-cell-rna-seq
 reference:
   doi: 10.1016/j.devcel.2016.02.020
+  protocol_doi: 10.1038/nprot.2017.003
   year: 2016
   journal: Dev Cell
   first_author: Peng G

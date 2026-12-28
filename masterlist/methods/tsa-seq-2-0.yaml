@@ -1,0 +1,32 @@
+name: TSA-seq 2.0
+category: wet
+summary: TSA-seq with stronger tyramide labelling, needing 10 to 20 times fewer cells while still measuring how far each genomic
+  region lies from nuclear speckles.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+- subcellular
+scope: genome-wide
+chemistry:
+- antibody-tethered-enzyme
+- antibody-pull-down
+species:
+- human
+variant_of:
+- tsa-seq
+reference:
+  doi: 10.1101/gr.266239.120
+  year: 2021
+  journal: Genome Res
+  first_author: Zhang L
+  last_author: Belmont AS
+  pmid: '33355299'
+  pmcid: PMC7849416
+  title: TSA-seq reveals a largely conserved genome organization relative to nuclear speckles with small position changes
+    tightly correlated with gene expression changes
+  preprint_doi: 10.1101/824433
+links: {}
+added: '2026-12-28'
+evidence: Gene expression correlates inversely with distance to nuclear speckles, with chromosome regions of unusually high
+  expression located at the apex of chromosome loops protruding from the nuclear periphery into the interior.

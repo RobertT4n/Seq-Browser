@@ -1,0 +1,16 @@
+name: bwa-meth
+category: dry
+summary: Aligns bisulfite sequencing reads by converting them to a three-letter genome and running BWA-MEM.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.48550/arXiv.1401.1129
+links:
+  code: https://github.com/brentp/bwa-meth
+added: '2026-12-28'
+evidence: We sought to perform the first comparison using longer reads to determine which aligners were most accurate and
+  efficient and to evaluate a novel software tool, bwa-meth, built on a traditional mapper that supports insertions, deletions
+  and clipped alignments.

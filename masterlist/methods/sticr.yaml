@@ -1,0 +1,30 @@
+name: STICR
+full_name: single-cell-RNA-sequencing-compatible tracer for identifying clonal relationships
+category: wet
+summary: Expressed lentiviral barcodes recovered in droplet single-cell RNA-seq. Links the clonal origin and the cell type
+  of the progeny of human cortical progenitors.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1038/s41586-021-04230-7
+  year: 2022
+  journal: Nature
+  first_author: Delgado RN
+  last_author: Nowakowski TJ
+  pmid: '34912114'
+  pmcid: PMC8994470
+  title: Individual human cortical progenitors can produce excitatory and inhibitory neurons
+links: {}
+added: '2026-12-28'
+evidence: By developing a cellular barcoding tool called 'single-cell-RNA-sequencing-compatible tracer for identifying clonal
+  relationships' (STICR), we were able to carry out clonal lineage tracing of 1,912 primary human cortical progenitors from
+  six specimens, and to capture both the transcriptional identities and the clonal relationships of their progeny.

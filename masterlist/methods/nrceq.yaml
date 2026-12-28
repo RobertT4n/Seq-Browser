@@ -1,0 +1,30 @@
+name: NRCeq
+full_name: Nanopore ReCappable Sequencing
+category: wet
+summary: Replaces the RNA 5-prime cap with a cap-linked sequencing adapter before nanopore direct RNA sequencing. Separates
+  full-length capped transcripts from fragments and locates capping sites.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1093/nar/gkac144
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Ugolini C
+  last_author: Leonardi T
+  pmid: '35244721'
+  pmcid: PMC8989550
+  title: Nanopore ReCappable sequencing maps SARS-CoV-2 5' capping sites and provides new insights into the structure of sgRNAs
+  preprint_doi: 10.1101/2021.11.24.469860
+links: {}
+added: '2026-12-28'
+evidence: Here we used Nanopore ReCappable Sequencing (NRCeq), a new technique that can identify capped full-length RNAs,
+  to assemble a complete annotation of SARS-CoV-2 sgRNAs and annotate the location of capping sites across the viral genome.

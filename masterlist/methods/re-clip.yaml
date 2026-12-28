@@ -1,0 +1,32 @@
+name: Re-CLIP
+full_name: sequential immunoprecipitation irCLIP
+category: wet
+summary: Two rounds of irCLIP immunoprecipitation against different proteins, followed by sequencing. Finds the RNA molecules
+  that two RNA-binding proteins occupy at the same time.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- adapter-ligation
+- reverse-transcription
+species:
+- human
+builds_on:
+- irclip
+reference:
+  doi: 10.1038/s41586-025-08787-5
+  year: 2025
+  journal: Nature
+  first_author: Ducoli L
+  last_author: Khavari PA
+  pmid: '40140581'
+  pmcid: PMC13020776
+  title: irCLIP-RNP and Re-CLIP reveal patterns of dynamic protein assemblies on RNA
+  preprint_doi: 10.1101/2024.09.27.615518
+links: {}
+added: '2026-12-28'
+evidence: To identify the RNAs simultaneously co-bound by multiple studied RBPs, a sequential immunoprecipitation irCLIP (Re-CLIP)
+  method was also developed.

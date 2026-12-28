@@ -1,0 +1,22 @@
+name: Control-FREEC
+category: dry
+summary: Computes copy number and allelic content from sequencing data and calls gains, losses and loss of heterozygosity.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btr670
+  year: 2012
+  journal: Bioinformatics
+  first_author: Boeva V
+  last_author: Barillot E
+  pmid: '22155870'
+  pmcid: PMC3268243
+  title: 'Control-FREEC: a tool for assessing copy number and allelic content using next-generation sequencing data'
+links:
+  code: https://github.com/BoevaLab/FREEC
+added: '2026-12-28'
+evidence: Here, we present the tool Control-FREEC that enables automatic calculation of copy number and allelic content profiles
+  from NGS data, and consequently predicts regions of genomic alteration such as gains, losses and LOH.

@@ -1,0 +1,30 @@
+name: Watermelon
+category: wet
+summary: Lentiviral barcode library that records each cell clone, how often it has divided and its transcriptome together.
+  Used to find drug-tolerant cancer cells that keep cycling.
+readouts:
+- lineage
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- droplet-microfluidics
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1038/s41586-021-03796-6
+  year: 2021
+  journal: Nature
+  first_author: Oren Y
+  last_author: Regev A
+  pmid: '34381210'
+  pmcid: PMC9209846
+  title: Cycling cancer persister cells arise from lineages with distinct programs
+  preprint_doi: 10.1101/2020.06.05.136358
+links: {}
+added: '2026-12-28'
+evidence: To study this rare, transiently resistant, proliferative persister population, we developed Watermelon, a high-complexity
+  expressed barcode lentiviral library for simultaneous tracing of each cell's clonal origin and proliferative and transcriptional
+  states.

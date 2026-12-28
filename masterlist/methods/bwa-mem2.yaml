@@ -1,0 +1,19 @@
+name: BWA-MEM2
+category: dry
+summary: Faster version of BWA-MEM, redesigned for multicore processors, that gives the same alignments.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1109/IPDPS.2019.00041
+  year: 2019
+  journal: 2019 IEEE International Parallel and Distributed Processing Symposium (IPDPS)
+  first_author: Vasimuddin M
+  last_author: Aluru S
+  title: Efficient Architecture-Aware Acceleration of BWA-MEM for Multicore Systems
+links:
+  code: https://github.com/bwa-mem2/bwa-mem2
+added: '2026-12-28'
+evidence: Large sequencing centers typically employ hundreds of such systems.

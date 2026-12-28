@@ -1,0 +1,22 @@
+name: ataqv
+category: dry
+summary: Measures, compares and displays quality metrics across ATAC-seq samples.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2020.02.009
+  year: 2020
+  journal: Cell Syst
+  first_author: Orchard P
+  last_author: Parker SCJ
+  pmid: '32213349'
+  pmcid: PMC8245295
+  title: Quantification, Dynamic Visualization, and Validation of Bias in ATAC-Seq Data with ataqv
+links:
+  code: https://github.com/ParkerLab/ataqv
+added: '2026-12-28'
+evidence: Here, we present ataqv, a computational toolkit for efficiently measuring, visualizing, and comparing quality control
+  (QC) results across samples and experiments.

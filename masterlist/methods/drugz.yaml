@@ -1,0 +1,22 @@
+name: drugZ
+category: dry
+summary: Finds gene knockouts that sensitise cells to a drug or protect them from it in CRISPR screens.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13073-019-0665-3
+  year: 2019
+  journal: Genome Med
+  first_author: Colic M
+  last_author: Hart T
+  pmid: '31439014'
+  pmcid: PMC6706933
+  title: Identifying chemogenetic interactions from CRISPR screens with drugZ
+links:
+  code: https://github.com/hart-lab/drugz
+added: '2026-12-28'
+evidence: Results We present drugZ, an algorithm for identifying both synergistic and suppressor chemogenetic interactions
+  from CRISPR screens.

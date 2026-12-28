@@ -1,0 +1,30 @@
+name: EASI-FISH
+full_name: Expansion-Assisted Iterative Fluorescence In Situ Hybridization
+category: wet
+summary: Expands thick brain sections and images RNA over repeated hybridization rounds. Maps cell types in three dimensions
+  through 300 micrometres of tissue.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-imaging
+- single-cell
+scope: targeted
+chemistry:
+- in-situ-hybridization
+partition_unknown: not stated in the abstract
+species:
+- mouse
+reference:
+  doi: 10.1016/j.cell.2021.11.024
+  year: 2021
+  journal: Cell
+  first_author: Wang Y
+  last_author: Tillberg PW
+  pmid: '34875226'
+  title: EASI-FISH for thick tissue defines lateral hypothalamus spatio-molecular organization
+  preprint_doi: 10.1101/2021.03.08.434304
+links: {}
+added: '2026-12-28'
+evidence: We developed Expansion-Assisted Iterative Fluorescence In Situ Hybridization (EASI-FISH) to survey gene expression
+  in brain tissue, as well as a turnkey computational pipeline to rapidly process large EASI-FISH image datasets.

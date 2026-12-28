@@ -1,0 +1,22 @@
+name: BEDOPS
+category: dry
+summary: Fast set and mapping operations on genomic intervals, with a compressed file format for large inputs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bts277
+  year: 2012
+  journal: Bioinformatics
+  first_author: Neph S
+  last_author: Stamatoyannopoulos JA
+  pmid: '22576172'
+  pmcid: PMC3389768
+  title: 'BEDOPS: high-performance genomic feature operations'
+links:
+  code: https://github.com/bedops/bedops
+added: '2026-12-28'
+evidence: We introduce BEDOPS, a software suite for common genomic analysis tasks which offers improved flexibility, scalability
+  and execution time characteristics over previously published packages.

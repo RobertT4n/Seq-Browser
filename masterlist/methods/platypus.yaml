@@ -1,0 +1,21 @@
+name: Platypus
+category: dry
+summary: Calls SNPs, indels and complex variants by combining read mapping, local assembly and haplotype estimation.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/ng.3036
+  year: 2014
+  journal: Nat Genet
+  first_author: Rimmer A
+  last_author: Lunter G
+  pmid: '25017105'
+  pmcid: PMC4753679
+  title: Integrating mapping-, assembly- and haplotype-based approaches for calling variants in clinical sequencing applications
+links:
+  code: https://github.com/andyrimmer/Platypus
+added: '2026-12-28'
+evidence: We present a new approach to this problem, implemented in a software package called Platypus.

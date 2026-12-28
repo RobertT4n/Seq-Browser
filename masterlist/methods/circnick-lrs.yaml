@@ -1,0 +1,34 @@
+name: circNick-LRS
+full_name: circRNA Nicking and Long-Read Sequencing
+category: wet
+summary: Enriches circular RNAs, nicks them open and sequences them on nanopore. Shows full exon usage and intron retention
+  inside circRNAs.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- long-read-sequencing
+species:
+- human
+- mouse
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/s41467-021-24975-z
+  year: 2021
+  journal: Nat Commun
+  first_author: Rahimi K
+  last_author: Kjems J
+  pmid: '34376658'
+  pmcid: PMC8355340
+  title: Nanopore sequencing of brain-derived full-length circRNAs reveals circRNA-specific exon usage, intron retention and
+    microexons
+  preprint_doi: 10.1101/567164
+links: {}
+added: '2026-12-28'
+evidence: Here, we use long-read nanopore sequencing of nicked circRNAs (circNick-LRS) and characterize a total of 18,266
+  and 39,623 circRNAs in human and mouse brain, respectively.

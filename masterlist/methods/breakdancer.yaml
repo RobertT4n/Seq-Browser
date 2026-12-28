@@ -1,0 +1,22 @@
+name: BreakDancer
+category: dry
+summary: Predicts structural variants such as deletions, inversions and translocations from paired-end reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.1363
+  year: 2009
+  journal: Nat Methods
+  first_author: Chen K
+  last_author: Mardis ER
+  pmid: '19668202'
+  pmcid: PMC3661775
+  title: 'BreakDancer: an algorithm for high-resolution mapping of genomic structural variation'
+links:
+  code: https://github.com/genome/breakdancer
+added: '2026-12-28'
+evidence: The algorithm BreakDancer predicts a wide variety of structural variants including insertion-deletions (indels),
+  inversions and translocations.

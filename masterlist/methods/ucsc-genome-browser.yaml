@@ -1,0 +1,22 @@
+name: UCSC Genome Browser
+category: dry
+summary: Web tool that displays any part of a genome at any scale with aligned annotation tracks.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.229102
+  year: 2002
+  journal: Genome Res
+  first_author: Kent WJ
+  last_author: Haussler D
+  pmid: '12045153'
+  pmcid: PMC186604
+  title: The human genome browser at UCSC
+links:
+  code: https://github.com/ucscGenomeBrowser/kent
+added: '2026-12-28'
+evidence: A mature web tool for rapid and reliable display of any requested portion of the genome at any scale, together with
+  several dozen aligned annotation tracks, is provided at http://genome.ucsc.edu.

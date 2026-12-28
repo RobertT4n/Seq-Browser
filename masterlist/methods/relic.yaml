@@ -1,0 +1,33 @@
+name: ReLiC
+full_name: RNA-linked CRISPR
+category: wet
+summary: CRISPR screen that reads RNA metabolism directly. Each guide is linked to a barcoded reporter mRNA at one genomic
+  site, so barcode counts show how 2,092 gene knockouts change ribosome occupancy, splicing or decay.
+readouts:
+- functional-screen
+- rna
+- translation
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+species:
+- human
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1038/s41592-025-02702-6
+  year: 2025
+  journal: Nat Methods
+  first_author: Nugent PJ
+  last_author: Subramaniam AR
+  pmid: '40442371'
+  pmcid: PMC12507174
+  title: Decoding post-transcriptional regulatory networks by RNA-linked CRISPR screening in human cells
+  preprint_doi: 10.1101/2024.07.25.605204
+links: {}
+added: '2026-12-28'
+evidence: Here we introduce ReLiC, a scalable and high-throughput RNA-linked CRISPR approach to measure the responses of diverse
+  RNA metabolic processes to knockout of 2,092 human genes encoding all known RNA-associated proteins.

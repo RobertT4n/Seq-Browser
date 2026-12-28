@@ -1,0 +1,20 @@
+name: Mutect2
+category: dry
+summary: Somatic variant caller that uses local assembly to detect single-base changes and indels, with or without a matched
+  normal.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/861054
+  year: 2019
+  journal: bioRxiv
+  first_author: Benjamin D
+  last_author: Lichtenstein L
+  title: Calling Somatic SNVs and Indels with Mutect2
+links:
+  code: https://github.com/broadinstitute/gatk
+added: '2026-12-28'
+evidence: Mutect2 is a somatic variant caller that uses local assembly and realignment to detect SNVs and indels.

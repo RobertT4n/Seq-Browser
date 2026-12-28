@@ -1,0 +1,29 @@
+name: Raft-Seq
+category: wet
+summary: Pooled genetic screen on microraft plates. Imaging and machine learning pick cells with a phenotype, the rafts are
+  lifted out, and sequencing identifies the perturbation.
+readouts:
+- functional-screen
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- microwell-array
+- imaging-guided-selection
+- amplicon-pcr
+species:
+- human
+reference:
+  doi: 10.1038/s42003-022-04089-y
+  year: 2022
+  journal: Commun Biol
+  first_author: Yenkin AL
+  last_author: Buchser WJ
+  pmid: '36284160'
+  pmcid: PMC9596453
+  title: Pooled image-base screening of mitochondria with microraft isolation distinguishes pathogenic mitofusin 2 mutations
+  preprint_doi: 10.1101/2021.03.12.434746
+links: {}
+added: '2026-12-28'
+evidence: In this paper, we present a generalizable functional genomics platform that combines high-content imaging, machine
+  learning, and microraft isolation in a method termed "Raft-Seq".

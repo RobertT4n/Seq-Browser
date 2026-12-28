@@ -1,0 +1,29 @@
+name: HTR-SELEX
+full_name: high-throughput RNA-SELEX
+category: wet
+summary: Selects RNAs bound by a protein from random RNA pools over several rounds and sequences them. Gave linear and structured
+  binding motifs for 86 human RNA-binding proteins.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+species:
+- human
+reference:
+  doi: 10.1101/gr.258848.119
+  year: 2020
+  journal: Genome Res
+  first_author: Jolma A
+  last_author: Taipale J
+  pmid: '32703884'
+  pmcid: PMC7397871
+  title: Binding specificities of human RNA-binding proteins toward structured and linear RNA sequences
+  preprint_doi: 10.1101/317909
+links: {}
+added: '2026-12-28'
+evidence: To address this, we have assembled a genome-scale collection of RBPs and their RNA-binding domains (RBDs) and assessed
+  their specificities using high-throughput RNA-SELEX (HTR-SELEX).

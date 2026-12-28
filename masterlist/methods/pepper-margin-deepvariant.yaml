@@ -1,0 +1,22 @@
+name: PEPPER-Margin-DeepVariant
+category: dry
+summary: Haplotype-aware variant calling pipeline for nanopore long reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-021-01299-w
+  year: 2021
+  journal: Nat Methods
+  first_author: Shafin K
+  last_author: Paten B
+  pmid: '34725481'
+  pmcid: PMC8571015
+  title: Haplotype-aware variant calling with PEPPER-Margin-DeepVariant enables high accuracy in nanopore long-reads
+links:
+  code: https://github.com/kishwarshafin/pepper
+added: '2026-12-28'
+evidence: Here, we introduce a haplotype-aware variant calling pipeline, PEPPER-Margin-DeepVariant, that produces state-of-the-art
+  variant calling results with nanopore data.

@@ -1,0 +1,22 @@
+name: MACS3
+category: dry
+summary: Current version of the MACS peak caller, with added support for single-cell workflows.
+readouts:
+- protein-dna-binding
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/gpbjnl/qzag097
+  year: 2026
+  journal: Genomics Proteomics Bioinformatics
+  first_author: Doherty P
+  last_author: Liu T
+  pmid: '42747312'
+  title: 'MACS3: A Peak-calling Platform for Bulk and Single-cell Regulatory Genomics'
+links:
+  code: https://github.com/macs3-project/MACS
+added: '2026-12-28'
+evidence: Over the years, MACS has evolved substantially, with MACS version 3 (MACS3) now serving as the actively maintained
+  implementation.

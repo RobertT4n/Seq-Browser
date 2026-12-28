@@ -1,0 +1,21 @@
+name: IDR
+full_name: irreproducible discovery rate
+category: dry
+summary: Measures how reproducible findings such as ChIP-seq peaks are between replicates and sets a cut-off from it.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1214/11-AOAS466
+  year: 2011
+  journal: The Annals of Applied Statistics
+  first_author: Li Q
+  last_author: Bickel PJ
+  title: Measuring reproducibility of high-throughput experiments
+links:
+  code: https://github.com/nboley/idr
+added: '2026-12-28'
+evidence: In this work we propose a unified approach to measure the reproducibility of findings identified from replicate
+  experiments and identify putative discoveries using reproducibility.

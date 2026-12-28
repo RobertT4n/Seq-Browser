@@ -1,0 +1,23 @@
+name: CheckV
+category: dry
+summary: Estimates how complete a viral genome assembled from metagenomes is and removes host sequence at its ends.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-020-00774-7
+  year: 2021
+  journal: Nat Biotechnol
+  first_author: Nayfach S
+  last_author: Kyrpides NC
+  pmid: '33349699'
+  pmcid: PMC8116208
+  title: CheckV assesses the quality and completeness of metagenome-assembled viral genomes
+links:
+  code: https://bitbucket.org/berkeleylab/checkv
+added: '2026-12-28'
+evidence: Here we present CheckV, an automated pipeline for identifying closed viral genomes, estimating the completeness
+  of genome fragments and removing flanking host regions from integrated proviruses.

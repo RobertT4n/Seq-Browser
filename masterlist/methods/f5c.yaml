@@ -1,0 +1,22 @@
+name: f5c
+category: dry
+summary: GPU-accelerated alignment of raw nanopore signal to a reference, used for methylation calling.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-020-03697-x
+  year: 2020
+  journal: BMC Bioinformatics
+  first_author: Gamaarachchi H
+  last_author: Parameswaran S
+  pmid: '32758139'
+  pmcid: PMC7430849
+  title: GPU accelerated adaptive banded event alignment for rapid comparative nanopore signal analysis
+links:
+  code: https://github.com/hasindu2008/f5c
+added: '2026-12-28'
+evidence: Here, we parallelise and optimise an implementation of the ABEA algorithm (termed f5c) to efficiently run on heterogeneous
+  CPU-GPU architectures.

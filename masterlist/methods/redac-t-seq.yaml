@@ -1,0 +1,27 @@
+name: RedaC:T-seq
+full_name: reduction of ac4C and C-to-T sequencing
+category: wet
+summary: Maps N4-acetylcytidine at single-base resolution without antibodies. Sodium borohydride reduces ac4C so that it is
+  read as C-to-T changes in the cDNA.
+readouts:
+- rna-modification
+- rna-ac4c
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1016/j.molcel.2022.05.016
+  year: 2022
+  journal: Mol Cell
+  first_author: Arango D
+  last_author: Oberdoerffer S
+  pmid: '35679869'
+  pmcid: PMC9361928
+  title: Direct epitranscriptomic regulation of mammalian translation initiation through N4-acetylcytidine
+links: {}
+added: '2026-12-28'
+evidence: We show that a single modification mediates distinct impacts on mRNA translation in a position-dependent manner.

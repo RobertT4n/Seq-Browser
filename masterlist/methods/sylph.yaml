@@ -1,0 +1,23 @@
+name: sylph
+category: dry
+summary: Species-level metagenome profiler that estimates genome containment from k-mer statistics and works at low abundance.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-024-02412-y
+  year: 2025
+  journal: Nat Biotechnol
+  first_author: Shaw J
+  last_author: Yu YW
+  pmid: '39379646'
+  pmcid: PMC12339375
+  title: Rapid species-level metagenome profiling and containment estimation with sylph
+links:
+  code: https://github.com/bluenote-1577/sylph
+added: '2026-12-28'
+evidence: We introduce sylph, a species-level metagenome profiler that estimates genome-to-metagenome containment average
+  nucleotide identity (ANI) through zero-inflated Poisson k-mer statistics, enabling ANI-based taxa detection.

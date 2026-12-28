@@ -1,0 +1,22 @@
+name: VCFtools
+category: dry
+summary: Validates, filters, merges and compares variant call files, introduced with the VCF format itself.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btr330
+  year: 2011
+  journal: Bioinformatics
+  first_author: Danecek P
+  last_author: 1000 Genomes Project Analysis Group
+  pmid: '21653522'
+  pmcid: PMC3137218
+  title: The variant call format and VCFtools
+links:
+  code: https://github.com/vcftools/vcftools
+added: '2026-12-28'
+evidence: VCFtools is a software suite that implements various utilities for processing VCF files, including validation, merging,
+  comparing and also provides a general Perl API.

@@ -1,0 +1,32 @@
+name: FUDGE
+full_name: FUsion Detection from Gene Enrichment
+category: wet
+summary: Cuts next to a known fusion gene with Cas9 and sequences outward on nanopore. Finds the unknown partner and the exact
+  breakpoint within two days.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+platform:
+- nanopore
+- long-read
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+species:
+- human
+reference:
+  doi: 10.1038/s41467-020-16641-7
+  year: 2020
+  journal: Nat Commun
+  first_author: Stangl C
+  last_author: Monroe GR
+  pmid: '32504042'
+  pmcid: PMC7275081
+  title: Partner independent fusion gene detection by multiplexed CRISPR-Cas9 enrichment and long read nanopore sequencing
+  preprint_doi: 10.1101/807545
+shared_doi: FUDGE is the assay; NanoFG is its fusion-calling pipeline from the same paper
+links: {}
+added: '2026-12-28'
+evidence: Here, we develop FUDGE (FUsion Detection from Gene Enrichment) to accurately and impartially identify fusions.

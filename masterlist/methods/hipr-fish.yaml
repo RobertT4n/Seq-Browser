@@ -1,0 +1,32 @@
+name: HiPR-FISH
+full_name: high-phylogenetic-resolution microbiome mapping by fluorescence in situ hybridization
+category: wet
+summary: Gives each microbial taxon a binary colour barcode on its ribosomal RNA. Spectral imaging then maps hundreds of species
+  at micrometre scale in a community.
+readouts:
+- microbial-composition
+resolution:
+- spatial
+- spatial-imaging
+- single-cell
+scope: targeted
+chemistry:
+- in-situ-hybridization
+partition_unknown: not stated in the abstract
+species:
+- microbe
+reference:
+  doi: 10.1038/s41586-020-2983-4
+  year: 2020
+  journal: Nature
+  first_author: Shi H
+  last_author: De Vlaminck I
+  pmid: '33268897'
+  pmcid: PMC8050837
+  title: Highly multiplexed spatial mapping of microbial communities
+  preprint_doi: 10.1101/678672
+links: {}
+added: '2026-12-28'
+evidence: Here we introduce high-phylogenetic-resolution microbiome mapping by fluorescence in situ hybridization (HiPR-FISH),
+  a versatile technology that uses binary encoding, spectral imaging and decoding based on machine learning to create micrometre-scale
+  maps of the locations and identities of hundreds of microbial species in complex communities.
