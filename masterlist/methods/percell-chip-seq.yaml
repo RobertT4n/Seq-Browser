@@ -1,0 +1,28 @@
+name: PerCell ChIP-seq
+category: wet
+summary: Quantitative ChIP-seq that mixes in cells of a related species at a fixed ratio, so binding can be compared between
+  conditions and species.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+variant_of:
+- chip-seq
+reference:
+  doi: 10.1016/j.crmeth.2025.101052
+  preprint_doi: 10.1101/2024.07.12.603283
+  year: 2025
+  journal: Cell Rep Methods
+  first_author: Tallan A
+  last_author: Stanton BZ
+  pmid: '40393455'
+  pmcid: PMC12272247
+  title: Highly quantitative measurement of differential protein-genome binding with PerCell chromatin sequencing
+links: {}
+added: '2026-12-28'
+evidence: Here, we report a strategy combining the use of well-defined cellular spike-in ratios of orthologous species' chromatin
+  and a bioinformatic analysis pipeline to facilitate highly quantitative comparisons of 2D chromatin sequencing across experimental
+  conditions.

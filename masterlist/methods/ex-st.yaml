@@ -13,6 +13,8 @@ species:
 chemistry:
 - spatial-barcode-array
 - reverse-transcription
+builds_on:
+- spatial-transcriptomics
 reference:
   doi: 10.1038/s41592-023-01911-1
   year: 2023
@@ -22,7 +24,8 @@ reference:
   pmid: '37349575'
   pmcid: PMC11078125
   title: Expansion spatial transcriptomics
-links: {}
+links:
+  code: https://github.com/fyh1221/Expansion_Spatial_Transcriptomics
 added: '2026-11-11'
 evidence: we present expansion spatial transcriptomics to overcome this limitation by clearing and expanding tissue prior
   to capturing the entire polyadenylated transcriptome

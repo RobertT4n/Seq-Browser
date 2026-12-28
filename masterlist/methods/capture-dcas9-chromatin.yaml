@@ -1,0 +1,27 @@
+name: CAPTURE (dCas9 chromatin)
+full_name: CRISPR affinity purification in situ of regulatory elements
+category: wet
+summary: Pulls down one chosen genomic locus with biotinylated dCas9. The bound proteins are identified, and the DNA it contacts
+  is sequenced by CAPTURE-3C-seq.
+readouts:
+- 3d-genome
+- protein
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- proximity-ligation
+- restriction-digest
+reference:
+  doi: 10.1016/j.cell.2017.08.003
+  year: 2017
+  journal: Cell
+  first_author: Liu X
+  last_author: Xu J
+  pmid: '28841410'
+  pmcid: PMC6857456
+  title: In Situ Capture of Chromatin Interactions by Biotinylated dCas9
+links: {}
+added: '2026-12-28'
+evidence: Here, we describe a CRISPR affinity purification in situ of regulatory elements (CAPTURE) approach to unbiasedly
+  identify locus-specific chromatin-regulating protein complexes and long-range DNA interactions.

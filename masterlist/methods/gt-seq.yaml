@@ -1,0 +1,26 @@
+name: GT-seq
+full_name: Genotyping-in-Thousands by sequencing
+category: wet
+summary: Genotypes 50 to 500 chosen SNPs in thousands of individuals in one sequencing lane, using multiplex PCR and dual
+  sample barcodes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1111/1755-0998.12357
+  year: 2015
+  journal: Mol Ecol Resour
+  first_author: Campbell NR
+  last_author: Narum SR
+  pmid: '25476721'
+  title: 'Genotyping-in-Thousands by sequencing (GT-seq): A cost effective SNP genotyping method based on custom amplicon
+    sequencing'
+links: {}
+added: '2026-12-28'
+evidence: Genotyping-in-Thousands by sequencing (GT-seq) is a method that uses next-generation sequencing of multiplexed PCR
+  products to generate genotypes from relatively small panels (50-500) of targeted single-nucleotide polymorphisms (SNPs)
+  for thousands of individuals in a single Illumina HiSeq lane.

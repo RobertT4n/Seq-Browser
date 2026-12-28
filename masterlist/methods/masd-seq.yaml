@@ -11,6 +11,8 @@ scope: genome-wide
 chemistry:
 - bisulfite-or-enzymatic-conversion
 - restriction-digest
+builds_on:
+- duplex-sequencing
 reference:
   doi: 10.1038/s44321-026-00509-2
   year: 2026

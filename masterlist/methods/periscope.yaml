@@ -1,0 +1,30 @@
+name: PERISCOPE
+category: wet
+summary: Genome-wide pooled CRISPR knockout screen read by microscopy. Cell Painting records the shape of each cell and in
+  situ sequencing reads its guide, across more than 30 million cells.
+readouts:
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- reverse-transcription
+partition_unknown: not stated in the abstract
+perturbation:
+- crispr-knockout
+builds_on:
+- optical-pooled-screens
+reference:
+  doi: 10.1038/s41592-024-02537-7
+  preprint_doi: 10.1101/2023.08.06.552164
+  year: 2025
+  journal: Nat Methods
+  first_author: Ramezani M
+  last_author: Neal JT
+  pmid: '39870862'
+  pmcid: PMC11903339
+  title: A genome-wide atlas of human cell morphology
+links: {}
+added: '2026-12-28'
+evidence: Here we present the first unbiased morphology-based genome-wide perturbation atlas in human cells, containing three
+  genome-wide genotype-phenotype maps comprising CRISPR-Cas9-based knockouts of >20,000 genes in >30 million cells.

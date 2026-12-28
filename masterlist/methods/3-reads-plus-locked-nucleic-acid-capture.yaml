@@ -1,0 +1,27 @@
+name: 3'READS+ (locked nucleic acid capture)
+category: wet
+summary: Maps polyadenylation sites with a locked nucleic acid oligo that captures poly(A) RNA and trims most of the tail.
+  Over 100 times more sensitive than 3'READS.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- adapter-ligation
+variant_of:
+- 3-reads
+reference:
+  doi: 10.1261/rna.057075.116
+  year: 2016
+  journal: RNA
+  first_author: Zheng D
+  last_author: Tian B
+  pmid: '27512124'
+  pmcid: PMC5029459
+  title: 3'READS+, a sensitive and accurate method for 3' end sequencing of polyadenylated RNA
+links: {}
+added: '2026-12-28'
+evidence: We previously developed a method, 3' region extraction and deep sequencing (3'READS), to address mispriming issues
+  that often plague 3' end sequencing.

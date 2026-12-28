@@ -1,0 +1,27 @@
+name: Cellular self-reporting (VLP live-cell transcriptomics)
+category: wet
+summary: Living cells export their own mRNA in virus-like particles, so the culture medium can be sampled and sequenced repeatedly
+  without killing the cells.
+readouts:
+- rna
+resolution:
+- bulk
+temporal:
+- longitudinal-sampling
+scope: genome-wide
+chemistry:
+- reverse-transcription
+reference:
+  doi: 10.1016/j.cell.2026.08.005
+  preprint_doi: 10.1101/2024.10.01.616098
+  year: 2026
+  journal: Cell
+  first_author: Najia MA
+  last_author: Blainey PC
+  pmid: '42679822'
+  pmcid: PMC13618706
+  title: Live-cell transcriptomics with engineered virus-like particles
+links: {}
+added: '2026-12-28'
+evidence: We addressed this limitation by engineering mammalian cells to "self-report" their transcriptional states via mRNA
+  export in virus-like particles (VLPs).

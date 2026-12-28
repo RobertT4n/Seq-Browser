@@ -1,0 +1,30 @@
+name: MIPSA
+full_name: Molecular indexing of proteins by self-assembly
+category: wet
+summary: Links thousands of full-length human proteins to their own DNA barcodes in a cell-free reaction, then finds which
+  ones a patient's antibodies bind by pull-down and sequencing.
+readouts:
+- protein-protein-interaction
+- receptor-ligand
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- antibody-pull-down
+reference:
+  doi: 10.1038/s41551-022-00925-y
+  preprint_doi: 10.1101/2021.03.02.432977
+  year: 2022
+  journal: Nat Biomed Eng
+  first_author: Credle JJ
+  last_author: Benjamin Larman H
+  pmid: '35986181'
+  pmcid: PMC10034860
+  title: Unbiased discovery of autoantibodies associated with severe COVID-19 via genome-scale self-assembled DNA-barcoded
+    protein libraries
+links: {}
+added: '2026-12-28'
+evidence: By screening 11,076 DNA-barcoded proteins expressed from a sequence-verified human ORFeome library, the method,
+  which we named MIPSA (for Molecular Indexing of Proteins by Self-Assembly), allowed us to detect circulating neutralizing
+  type-I and type-III interferon (IFN) autoantibodies in five plasma samples from 55 patients with life-threatening COVID-19.

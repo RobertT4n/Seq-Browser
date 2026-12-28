@@ -1,0 +1,30 @@
+name: cPRIME
+full_name: Prime editing with cDNA readout
+category: wet
+summary: Writes genetic variants into their native locus with prime editing and compares their frequency in RNA and genomic
+  DNA, showing which variants change RNA processing or abundance.
+readouts:
+- functional-screen
+- rna
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- reverse-transcription
+perturbation:
+- prime-editing
+reference:
+  doi: 10.1038/s41467-026-78344-9
+  year: 2026
+  journal: Nat Commun
+  first_author: El Kassem G
+  last_author: Boettcher M
+  pmid: '42888231'
+  pmcid: PMC13675207
+  title: cPRIME enables endogenous mapping of genetic variant effects at RNA level
+links: {}
+added: '2026-12-28'
+evidence: Here, we introduce cPRIME (prime editing with cDNA readout), a scalable method for assessing variant effects at
+  RNA level. cPRIME employs prime editing to insert genetic variants into endogenous genomic loci, followed by the quantification
+  of changes in variant frequencies at RNA (cDNA) and genomic DNA (gDNA) level.
