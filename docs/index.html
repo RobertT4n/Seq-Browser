@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seq-Browser</title>
 <meta name="description" content="A curated, continuously updated catalogue of sequencing assays and analysis tools.">
-<link rel="alternate" type="text/markdown" href="https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md" title="LLM-readable masterlist">
+<link rel="alternate" type="application/json" href="methods.json" title="Seq-Browser database (JSON)">
 <link rel="icon" href="brand/seqbrowser-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=20261228-bar">
 <style>
@@ -61,7 +61,7 @@
   </table>
   <div id="more" class="more" hidden></div>
   <div class="llm" id="upd"></div>
-  <div class="llm">Using an LLM? Point it at the <a href="https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md">Markdown masterlist</a> (the whole database in one file) or <a href="methods.json">methods.json</a>. Also: <a href="llms.txt">llms.txt</a>, <a href="methods.csv" download>full CSV</a>. Citation counts indicate literature attention, not experimental quality; counts come from Crossref (OpenAlex where Crossref has none) and may have different refresh dates.</div>
+  <div class="llm">Using an LLM or a script? Point it at <a href="methods.json">methods.json</a>, the whole database in one file (about 17 MB, so use an assistant that can run code). Citation counts indicate literature attention, not experimental quality; counts come from Crossref (OpenAlex where Crossref has none) and may have different refresh dates.</div>
 </main>
 <script>
 // _bar / _chem split the chemistry tags: how cells are kept apart (barcoding) vs. what is done to the molecules (chemistry)

@@ -40,7 +40,7 @@
     <div class="step s1"><h3><i>1</i>Collect</h3><p>Every new bioRxiv/medRxiv preprint and PubMed journal paper, via their public APIs (and other databases).</p></div>
     <div class="step s2"><h3><i>2</i>Filter</h3><p>Free rule-based triage cuts ~1,200 papers a week to ~100 candidates. Abstracts and refined full-text name phrase scanning catches new sequencing methods.</p></div>
     <div class="step s3"><h3><i>3</i>Classify</h3><p>A lightweight language model reads candidates and decides whether each introduces a new sequencing method, wet-lab or computational, and tags it.</p></div>
-    <div class="step s4"><h3><i>4</i>Publish</h3><p>The Seq-Browser master list is updated, as well as other readable CSV/JSON formats.</p></div>
+    <div class="step s4"><h3><i>4</i>Publish</h3><p>The Seq-Browser table is updated, along with <code>methods.json</code>, the whole database in one machine-readable file.</p></div>
   </div>
   </div>
   <div class="why"><h2>Why</h2><p>New sequencing assays appear every week, across single-cell, spatial and temporal genomics. Seq-Browser was designed to keep one curated, searchable list of them, easily readable by people and by language models.</p></div>
@@ -57,7 +57,7 @@
     </dl>
     <div class="cols"><div>
     <h2>Using it with an LLM</h2>
-    <p>Point your assistant at the <a href="https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md">Markdown masterlist</a>, which is the whole database in one file, or at <a href="llms.txt">llms.txt</a>. It won't need to search the web.</p>
+    <p>Point your assistant at <a href="methods.json">methods.json</a>, the whole database in one file. It is about 17 MB, so use an assistant that can run code.</p>
 
     </div><div>
     <h2>Missing a method?</h2>
