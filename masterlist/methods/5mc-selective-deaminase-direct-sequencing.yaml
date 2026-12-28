@@ -1,0 +1,26 @@
+name: 5mC-selective deaminase direct sequencing
+category: wet
+summary: Phage-derived enzymes deaminate 5mC but leave unmodified cytosine alone, so methylated sites are read directly and
+  the genome and methylome come from the same sequencing.
+readouts:
+- dna-methylation
+- dna-5mc
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1016/j.molcel.2026.03.027
+  year: 2026
+  journal: Mol Cell
+  first_author: Yang W
+  last_author: Ettwiller LM
+  pmid: '41997155'
+  title: The discovery of 5mC-selective deaminases and their application to ultra-sensitive direct sequencing of methylated
+    sites at base resolution
+links: {}
+added: '2026-12-28'
+evidence: In this study, we used MetaGPA-a method linking genotype to phenotype in metagenomic data-to identify deoxycytidine
+  deaminases, a protein family highly associated with cytosine modifications in metaviromes.

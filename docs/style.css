@@ -16,7 +16,8 @@ nav { margin-left:auto; display:flex; gap:4px; }
 nav a { text-decoration:none; color:var(--ink); padding:6px 12px; border-radius:8px; font-weight:500; }
 nav a[aria-current=page] { background:var(--accent); color:#fff; }
 main { max-width:1440px; margin:0 auto; padding:8px 16px 48px; }
-.bar { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:16px 0 8px; }
+.bar { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:16px 0 4px; }
+.subbar { margin:0 0 8px; min-height:20px; }
 input[type=search] { flex:1 1 260px; padding:9px 12px; border:1px solid var(--rule); border-radius:8px; background:var(--panel); color:var(--ink); font:inherit; }
 .count { color:var(--muted); font-size:13px; }
 .btn { border:1px solid var(--rule); background:var(--panel); color:var(--ink); border-radius:8px; padding:7px 12px; font:inherit; font-size:13px; text-decoration:none; }

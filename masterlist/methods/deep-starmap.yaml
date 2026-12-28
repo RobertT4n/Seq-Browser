@@ -1,0 +1,28 @@
+name: Deep-STARmap
+category: wet
+summary: Maps thousands of transcripts in 3D inside tissue blocks 60 to 200 micrometres thick. The same paper introduces Deep-RIBOmap,
+  which maps their translation.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+scope: targeted
+chemistry:
+- in-situ-hybridization
+variant_of:
+- starmap
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1038/s41592-025-02867-0
+  preprint_doi: 10.1101/2024.08.05.606553
+  year: 2025
+  journal: Nat Methods
+  first_author: Sui X
+  last_author: Wang X
+  pmid: '41286200'
+  title: Scalable spatial single-cell transcriptomics and translatomics in 3D thick tissue blocks
+links: {}
+added: '2026-12-28'
+evidence: Here, we developed Deep-STARmap and Deep-RIBOmap, which enable 3D in situ quantification of thousands of gene transcripts
+  and their corresponding translation activities, respectively, within 60-200-µm thick tissue blocks.

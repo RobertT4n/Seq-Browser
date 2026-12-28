@@ -1,0 +1,28 @@
+name: Single-chip NGS-TGS spatial isoform transcriptomics (Yue 2026)
+category: wet
+summary: Lab-made spatial array with three-part barcodes. Full-length cDNA from one chip is split between short reads for
+  expression and long reads for isoforms.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+chemistry:
+- spatial-barcode-array
+- reverse-transcription
+- long-read-sequencing
+platform:
+- long-read
+reference:
+  doi: 10.1038/s41467-026-79323-w
+  year: 2026
+  journal: Nat Commun
+  first_author: Yue Z
+  last_author: Li B
+  pmid: '43126849'
+  pmcid: PMC13830298
+  title: Isoform-resolved spatial transcriptomics on a lab-made high-density array via a single-chip NGS-TGS workflow
+links: {}
+added: '2026-12-28'
+evidence: Long-read sequencing provides transcript-structure information, although its higher sequencing error rates can complicate
+  spatial-barcode identification on high-density arrays.

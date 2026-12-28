@@ -1,0 +1,30 @@
+name: Proxi-RIMS-seq2
+category: wet
+summary: Combines RIMS-seq2 with proximity ligation on whole microbiomes, linking m5C methylation motifs to the bacterial
+  methyltransferases that make them without isolating strains.
+readouts:
+- dna-methylation
+- dna-5mc
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- proximity-ligation
+- bisulfite-or-enzymatic-conversion
+variant_of:
+- rims-seq2
+reference:
+  doi: 10.1093/nar/gkaf226
+  preprint_doi: 10.1101/2024.07.15.603628
+  year: 2025
+  journal: Nucleic Acids Res
+  first_author: Yang W
+  last_author: Ettwiller L
+  pmid: '40156868'
+  pmcid: PMC11954522
+  title: Proxi-RIMS-seq2 applied to native microbiomes uncovers hundreds of known and novel m5C methyltransferase specificities
+links: {}
+added: '2026-12-28'
+evidence: While m4C and m6A methylation are well characterized mainly through PacBio sequencing, the landscape of m5C methylation
+  is under-characterized.

@@ -10,6 +10,8 @@ scope: genome-wide
 chemistry:
 - antibody-tethered-enzyme
 - combinatorial-indexing
+builds_on:
+- scchic-seq
 reference:
   doi: 10.1101/gr.260893.120
   year: 2021

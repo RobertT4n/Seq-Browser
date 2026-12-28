@@ -9,6 +9,8 @@ resolution:
 scope: genome-wide
 chemistry:
 - droplet-microfluidics
+builds_on:
+- single-cell-rna-seq
 reference:
   doi: 10.1038/s41586-018-0393-7
   year: 2018

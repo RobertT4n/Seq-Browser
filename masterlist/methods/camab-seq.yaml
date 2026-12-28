@@ -10,6 +10,8 @@ resolution:
 scope: genome-wide
 chemistry:
 - bisulfite-or-enzymatic-conversion
+builds_on:
+- mab-seq-5fc-5cac-methylation
 reference:
   doi: 10.1038/nprot.2016.069
   year: 2016

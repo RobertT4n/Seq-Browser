@@ -13,6 +13,8 @@ chemistry:
 - antibody-tethered-enzyme
 - droplet-microfluidics
 - tn5
+builds_on:
+- cut-and-tag
 reference:
   doi: 10.1038/s41587-021-00869-9
   year: 2021
@@ -22,7 +24,8 @@ reference:
   pmid: '33846645'
   pmcid: PMC7611252
   title: Single-cell CUT&Tag profiles histone modifications and transcription factors in complex tissues
-links: {}
+links:
+  code: https://github.com/Castelo-Branco-lab/scCut-Tag_2020
 added: '2026-12-24'
 evidence: Here, we combine the CUT&Tag technology, developed to measure bulk histone modifications, with droplet-based single-cell
   library preparation to produce high-quality single-cell data on chromatin modifications.

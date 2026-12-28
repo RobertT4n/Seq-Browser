@@ -10,6 +10,8 @@ resolution:
 scope: genome-wide
 chemistry:
 - reverse-transcription
+builds_on:
+- rna-seq
 reference:
   doi: 10.1073/pnas.1709166114
   year: 2017

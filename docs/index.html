@@ -7,7 +7,7 @@
 <meta name="description" content="A curated, continuously updated catalogue of sequencing assays and analysis tools.">
 <link rel="alternate" type="text/markdown" href="https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md" title="LLM-readable masterlist">
 <link rel="icon" href="brand/seqbrowser-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261227-new30">
+<link rel="stylesheet" href="style.css?v=20261228-bar">
 <style>
 @media (min-width:641px) {
   main > table { table-layout:fixed; }
@@ -43,25 +43,25 @@
 <main>
   <div class="bar">
     <input type="search" id="q" placeholder="Search names, readouts, authors, DOI…" aria-label="Search">
-    <span class="count" id="count"></span>
     <label class="drytog">Show <select id="kind" aria-label="Show experimental or computational methods"><option value="wet">Experimental</option><option value="dry">Computational (beta)</option><option value="all">Both</option></select> <span class="beta" id="betab" hidden>beta</span></label>
     <button class="chip" id="new30" type="button" aria-pressed="false" title="Papers first published in the 30 days before the last update">New (30 days)</button>
     <button class="btn" id="dl" type="button" title="Downloads exactly the methods currently shown, with your filters applied">Download CSV</button>
   </div>
+  <div class="count subbar" id="count" aria-live="polite"></div>
   <details id="fwrap" class="fw" open><summary>Filters <span id="fcount"></span></summary><div id="facets"></div></details>
   <p style="margin:6px 0 2px;color:var(--muted);font-size:12px">All selected filters must match; selecting both scope values matches either.</p>
   <div id="active"></div>
   <table>
     <thead><tr>
       <th class="sort" data-key="name">Method</th><th>Readouts</th><th>Resolution</th>
-      <th class="hide-sm">Scope</th><th class="hide-sm" id="chemhead">Chemistry/barcoding</th><th class="hide-sm">DOI</th>
+      <th class="hide-sm">Scope</th><th class="hide-sm" id="chemhead">Chemistry/&#8203;barcoding</th><th class="hide-sm">DOI</th>
       <th class="sort num" data-key="citations">Citations</th><th class="sort num" data-key="year">Year</th>
     </tr></thead>
     <tbody id="rows"><tr><td class="loading" colspan="8">Loading methods…</td></tr></tbody>
   </table>
   <div id="more" class="more" hidden></div>
   <div class="llm" id="upd"></div>
-  <div class="llm">Using an LLM? Point it at the <a href="https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md">Markdown masterlist</a> (the whole database in one file) or <a href="methods.json">methods.json</a>. Also: <a href="llms.txt">llms.txt</a>, <a href="methods.csv" download>full CSV</a>. Citation counts indicate literature attention, not experimental quality; counts come from Crossref and may have different refresh dates.</div>
+  <div class="llm">Using an LLM? Point it at the <a href="https://raw.githubusercontent.com/RobertT4n/Seq-Browser/main/METHODS.md">Markdown masterlist</a> (the whole database in one file) or <a href="methods.json">methods.json</a>. Also: <a href="llms.txt">llms.txt</a>, <a href="methods.csv" download>full CSV</a>. Citation counts indicate literature attention, not experimental quality; counts come from Crossref (OpenAlex where Crossref has none) and may have different refresh dates.</div>
 </main>
 <script>
 // _bar / _chem split the chemistry tags: how cells are kept apart (barcoding) vs. what is done to the molecules (chemistry)
@@ -162,7 +162,7 @@ function render() {
   // (e.g. a lower-case "digenome-seq" for "genome"), ranked last. Strict results stay clean whenever there are enough of them.
   if (q && data.reduce((n, m) => n + m._sq, 0) < 5) { const toks = q.split(/\s+/).map(t => norm(t).replace(/ /g, "")).filter(Boolean); for (const m of data) if (!m._sq) m._sq = toks.every(c => c.length >= 3 && m._tails.some(x => x.includes(c))); }
   const kind = document.getElementById("kind").value, dryOn = kind !== "wet", pool = data.filter(m => kind === "all" || m.category === (kind === "dry" ? "dry" : "wet"));
-  document.getElementById("betab").hidden = kind !== "dry"; document.getElementById("chemhead").textContent = kind === "dry" ? "Task" : kind === "all" ? "Chemistry/barcoding/task" : "Chemistry/barcoding";   // the beta bubble belongs to the computational view only
+  document.getElementById("betab").hidden = kind !== "dry"; document.getElementById("chemhead").textContent = kind === "dry" ? "Task" : kind === "all" ? "Chemistry/\u200bbarcoding/\u200btask" : "Chemistry/\u200bbarcoding";   // the beta bubble belongs to the computational view only
   if (!dryOn && on.task.size) { on.task.clear(); document.querySelectorAll('#facets input[data-k="task"]').forEach(b => b.checked = false); }
   if (kind === "dry") ["_bar", "_chem", "platform"].forEach(k => { if (on[k].size) { on[k].clear(); document.querySelectorAll(`#facets input[data-k="${k}"]`).forEach(b => b.checked = false); } });   // these filters are hidden for computational tools, so they must not keep filtering
   { const g = document.querySelectorAll("#facets .fg"); if (g[6]) g[6].hidden = !dryOn; [3,4,5].forEach(i => { if (g[i]) g[i].hidden = kind === "dry"; }); }   // barcoding, chemistry, platform have no meaning for computational-only view   // the Task filter only exists for computational tools
