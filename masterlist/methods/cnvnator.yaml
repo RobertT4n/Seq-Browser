@@ -1,0 +1,23 @@
+name: CNVnator
+category: dry
+summary: Finds and genotypes copy number variants from the read depth of whole-genome sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.114876.110
+  year: 2011
+  journal: Genome Res
+  first_author: Abyzov A
+  last_author: Gerstein M
+  pmid: '21324876'
+  pmcid: PMC3106330
+  title: 'CNVnator: an approach to discover, genotype, and characterize typical and atypical CNVs from family and population
+    genome sequencing'
+links:
+  code: https://github.com/abyzovlab/CNVnator
+added: '2026-12-28'
+evidence: We have developed a method, CNVnator, for CNV discovery and genotyping from read-depth (RD) analysis of personal
+  genome sequencing.

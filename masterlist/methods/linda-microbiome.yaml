@@ -1,0 +1,21 @@
+name: LinDA (microbiome)
+full_name: linear models for differential abundance analysis
+category: dry
+summary: Tests which microbes differ in abundance between groups with bias-corrected linear regression.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-022-02655-5
+  year: 2022
+  journal: Genome Biol
+  first_author: Zhou H
+  last_author: Zhang X
+  pmid: '35421994'
+  pmcid: PMC9012043
+  title: 'LinDA: linear models for differential abundance analysis of microbiome compositional data'
+links: {}
+added: '2026-12-28'
+evidence: The compositional nature of microbiome sequencing data makes false positive control challenging.

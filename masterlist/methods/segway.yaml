@@ -1,0 +1,25 @@
+name: Segway
+category: dry
+summary: Splits the genome into labelled segments by finding patterns across many chromatin datasets.
+readouts:
+- histone-modification
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.1937
+  year: 2012
+  journal: Nat Methods
+  first_author: Hoffman MM
+  last_author: Noble WS
+  pmid: '22426492'
+  pmcid: PMC3340533
+  title: Unsupervised pattern discovery in human chromatin structure through genomic segmentation
+links:
+  code: https://github.com/hoffmangroup/segway
+added: '2026-12-28'
+evidence: We trained Segway, a dynamic Bayesian network method, simultaneously on chromatin data from multiple experiments,
+  including positions of histone modifications, transcription-factor binding and open chromatin, all derived from a human
+  chronic myeloid leukemia cell line.

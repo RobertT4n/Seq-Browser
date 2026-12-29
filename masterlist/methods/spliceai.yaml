@@ -1,0 +1,22 @@
+name: SpliceAI
+category: dry
+summary: Deep neural network that predicts splice sites, and variants that disturb splicing, from pre-mRNA sequence.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cell.2018.12.015
+  year: 2019
+  journal: Cell
+  first_author: Jaganathan K
+  last_author: Farh KK
+  pmid: '30661751'
+  title: Predicting Splicing from Primary Sequence with Deep Learning
+links:
+  code: https://github.com/Illumina/SpliceAI
+added: '2026-12-28'
+evidence: Here, we describe a deep neural network that accurately predicts splice junctions from an arbitrary pre-mRNA transcript
+  sequence, enabling precise prediction of noncoding genetic variants that cause cryptic splicing.

@@ -12,6 +12,8 @@ scope: genome-wide
 chemistry:
 - combinatorial-indexing
 - reverse-transcription
+builds_on:
+- single-cell-rna-seq
 reference:
   doi: 10.1038/s41592-026-03237-0
   year: 2026

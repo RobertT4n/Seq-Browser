@@ -1,0 +1,29 @@
+name: HiCap (promoter capture)
+category: wet
+summary: Hi-C with a frequent-cutting enzyme followed by capture of promoter fragments. Maps promoter contacts at close to
+  single-enhancer resolution.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- restriction-digest
+- proximity-ligation
+- oligo-capture
+species:
+- mouse
+builds_on:
+- hi-c
+reference:
+  doi: 10.1186/s13059-015-0727-9
+  year: 2015
+  journal: Genome Biol
+  first_author: Sahlén P
+  last_author: Sandberg R
+  pmid: '26313521'
+  pmcid: PMC4557751
+  title: Genome-wide mapping of promoter-anchored interactions with close to single-enhancer resolution
+links: {}
+added: '2026-12-28'
+evidence: We developed HiCap, which combines a 4-cutter restriction enzyme Hi-C with sequence capture of promoter regions.

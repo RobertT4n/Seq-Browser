@@ -1,0 +1,21 @@
+name: CABOG
+category: dry
+summary: Celera Assembler adapted to combine 454 and Sanger reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btn548
+  year: 2008
+  journal: Bioinformatics
+  first_author: Miller JR
+  last_author: Sutton G
+  pmid: '18952627'
+  pmcid: PMC2639302
+  title: Aggressive assembly of pyrosequencing reads with mates
+links: {}
+added: '2026-12-28'
+evidence: The revised pipeline called CABOG (Celera Assembler with the Best Overlap Graph) is robust to homopolymer run length
+  uncertainty, high read coverage and heterogeneous read lengths.

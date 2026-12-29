@@ -1,0 +1,30 @@
+name: fRIP-seq
+full_name: formaldehyde RNA immunoprecipitation sequencing
+category: wet
+summary: Fixes cells lightly with formaldehyde, pulls down a protein with an antibody and sequences the RNA attached to it.
+  Used on 24 chromatin and RNA-binding proteins.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+species:
+- human
+variant_of:
+- rip-seq
+reference:
+  doi: 10.1186/s13059-016-0878-3
+  year: 2016
+  journal: Genome Biol
+  first_author: G Hendrickson D
+  last_author: Rinn JL
+  pmid: '26883116'
+  pmcid: PMC4756407
+  title: Widespread RNA binding by chromatin-associated proteins
+links: {}
+added: '2026-12-28'
+evidence: Results Here, we perform formaldehyde RNA immunoprecipitation (fRIP-Seq) to survey the RNA associated with a panel
+  of 24 chromatin regulators and traditional RNA binding proteins.

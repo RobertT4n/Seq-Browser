@@ -1,0 +1,22 @@
+name: chewBBACA
+category: dry
+summary: Builds typing schemes and calls alleles to tell bacterial strains apart from their genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1099/mgen.0.000166
+  year: 2018
+  journal: Microb Genom
+  first_author: Silva M
+  last_author: Carriço JA
+  pmid: '29543149'
+  pmcid: PMC5885018
+  title: 'chewBBACA: A complete suite for gene-by-gene schema creation and strain identification'
+links: {}
+added: '2026-12-28'
+evidence: The chewBBACA suite was designed to assist users in the creation and evaluation of novel whole-genome or core-genome
+  gene-by-gene typing schemas and subsequent allele calling in bacterial strains of interest. chewBBACA performs the schema
+  creation and allele calls on complete or draft genomes resulting from de novo assemblers.

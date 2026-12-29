@@ -1,0 +1,23 @@
+name: DestVI
+full_name: deconvolution of spatial transcriptomics profiles using variational inference
+category: dry
+summary: Estimates the cell types, and the variation within each type, in every spot of spatial transcriptomics.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-022-01272-8
+  year: 2022
+  journal: Nat Biotechnol
+  first_author: Lopez R
+  last_author: Yosef N
+  pmid: '35449415'
+  pmcid: PMC9756396
+  title: DestVI identifies continuums of cell types in spatial transcriptomics data
+links:
+  code: https://github.com/scverse/scvi-tools
+added: '2026-12-28'
+evidence: To identify continuous variation of the transcriptome within cells of the same type, we developed Deconvolution
+  of Spatial Transcriptomics profiles using Variational Inference (DestVI).

@@ -1,0 +1,22 @@
+name: tximport
+category: dry
+summary: Brings transcript-level estimates into gene-level differential expression analysis.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.12688/f1000research.7563.2
+  year: 2015
+  journal: F1000Res
+  first_author: Soneson C
+  last_author: Robinson MD
+  pmid: '26925227'
+  pmcid: PMC4712774
+  title: 'Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences'
+links:
+  code: https://github.com/thelovelab/tximport
+added: '2026-12-28'
+evidence: Finally, we provide an R package ( tximport) to help users integrate transcript-level abundance estimates from common
+  quantification pipelines into count-based statistical inference engines.

@@ -1,0 +1,23 @@
+name: Stereoscope
+category: dry
+summary: Uses single-cell data to estimate the mix of cell types at each spot of spatial transcriptomics.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s42003-020-01247-y
+  year: 2020
+  journal: Commun Biol
+  first_author: Andersson A
+  last_author: Lundeberg J
+  pmid: '33037292'
+  pmcid: PMC7547664
+  title: Single-cell and spatial transcriptomics enables probabilistic inference of cell type topography
+links:
+  code: https://github.com/almaan/stereoscope
+added: '2026-12-28'
+evidence: Motivated by an interest to put gene expression into context and delineate the spatial arrangement of cell types
+  within a tissue, we here present a model-based probabilistic method that uses single cell data to deconvolve the cell mixtures
+  in spatial data.

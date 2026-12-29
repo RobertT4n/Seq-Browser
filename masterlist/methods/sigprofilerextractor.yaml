@@ -1,0 +1,23 @@
+name: SigProfilerExtractor
+category: dry
+summary: Extracts mutational signatures from cancer genome sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.xgen.2022.100179
+  year: 2022
+  journal: Cell Genom
+  first_author: Islam SMA
+  last_author: Alexandrov LB
+  pmid: '36388765'
+  pmcid: PMC9646490
+  title: Uncovering novel mutational signatures by de novo extraction with SigProfilerExtractor
+links:
+  code: https://github.com/SigProfilerSuite/SigProfilerExtractor
+added: '2026-12-28'
+evidence: Here, we present SigProfilerExtractor, an automated tool for de novo extraction of mutational signatures, and benchmark
+  it against another 13 bioinformatics tools by using 34 scenarios encompassing 2,500 simulated signatures found in 60,000
+  synthetic genomes and 20,000 synthetic exomes.

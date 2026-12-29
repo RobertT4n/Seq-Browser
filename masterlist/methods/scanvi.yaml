@@ -1,0 +1,24 @@
+name: scANVI
+full_name: single-cell annotation using variational inference
+category: dry
+summary: Semi-supervised version of scVI that integrates datasets and transfers cell-type labels.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.15252/msb.20209620
+  year: 2021
+  journal: Mol Syst Biol
+  first_author: Xu C
+  last_author: Yosef N
+  pmid: '33491336'
+  pmcid: PMC7829634
+  title: Probabilistic harmonization and annotation of single-cell transcriptomics data with deep generative models
+links:
+  code: https://github.com/scverse/scvi-tools
+added: '2026-12-28'
+evidence: In this manuscript, we demonstrate that our previously developed method, scVI, provides an effective and fully probabilistic
+  approach for joint representation and analysis of scRNA-seq data, while accounting for uncertainty caused by biological
+  and measurement noise.

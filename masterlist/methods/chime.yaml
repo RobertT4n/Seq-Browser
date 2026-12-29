@@ -1,0 +1,30 @@
+name: CHIME
+full_name: chimeric immune editing
+category: wet
+summary: Edits blood stem cells with Cas9 guide libraries and transplants them into mice. Guide counts in the mature immune
+  cells show which genes matter in a living animal.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- facs-sorting
+species:
+- mouse
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1038/s41467-019-09656-2
+  year: 2019
+  journal: Nat Commun
+  first_author: LaFleur MW
+  last_author: Sharpe AH
+  pmid: '30971695'
+  pmcid: PMC6458184
+  title: A CRISPR-Cas9 delivery system for in vivo screening of genes in the immune system
+links: {}
+added: '2026-12-28'
+evidence: 'Here we describe CHIME: CHimeric IMmune Editing, a CRISPR-Cas9 bone marrow delivery system to rapidly evaluate
+  gene function in innate and adaptive immune cells in vivo without ex vivo manipulation of these mature lineages.'

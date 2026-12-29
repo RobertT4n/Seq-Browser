@@ -1,0 +1,23 @@
+name: Mixscape
+category: dry
+summary: Removes confounding variation, such as cells that escaped editing, from single-cell CRISPR screens.
+readouts:
+- rna
+- functional-screen
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41588-021-00778-2
+  year: 2021
+  journal: Nat Genet
+  first_author: Papalexi E
+  last_author: Satija R
+  pmid: '33649593'
+  pmcid: PMC8011839
+  title: Characterizing the molecular regulation of inhibitory immune checkpoints with multimodal single-cell screens
+links:
+  code: https://github.com/satijalab/seurat
+added: '2026-12-28'
+evidence: We also develop a computational framework, mixscape, that substantially improves the signal-to-noise ratio in single-cell
+  perturbation screens by identifying and removing confounding sources of variation.

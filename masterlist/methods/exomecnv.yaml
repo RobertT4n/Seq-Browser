@@ -1,0 +1,21 @@
+name: ExomeCNV
+category: dry
+summary: Detects copy number changes and loss of heterozygosity from exome sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btr462
+  year: 2011
+  journal: Bioinformatics
+  first_author: Sathirapongsasuti JF
+  last_author: Nelson SF
+  pmid: '21828086'
+  pmcid: PMC3179661
+  title: 'Exome sequencing-based copy-number variation and loss of heterozygosity detection: ExomeCNV'
+links: {}
+added: '2026-12-28'
+evidence: Results We present ExomeCNV, a statistical method to detect CNV and LOH using depth-of-coverage and B-allele frequencies,
+  from mapped short sequence reads, and we assess both the method's power and the effects of confounding variables.

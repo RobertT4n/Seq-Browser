@@ -1,0 +1,24 @@
+name: Pangolin (SARS-CoV-2 lineages)
+full_name: Phylogenetic Assignment of Named Global Outbreak Lineages
+category: dry
+summary: Assigns a SARS-CoV-2 genome sequence to its most likely lineage.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/ve/veab064
+  year: 2021
+  journal: Virus Evol
+  first_author: O'Toole Á
+  last_author: Rambaut A
+  pmid: '34527285'
+  pmcid: PMC8344591
+  title: Assignment of epidemiological lineages in an emerging pandemic using the pangolin tool
+links:
+  code: https://github.com/cov-lineages/pangolin
+added: '2026-12-28'
+evidence: Here, we present and describe Phylogenetic Assignment of Named Global Outbreak Lineages (pangolin), a computational
+  tool that has been developed to assign the most likely lineage to a given SARS-CoV-2 genome sequence according to the Pango
+  dynamic lineage nomenclature scheme.

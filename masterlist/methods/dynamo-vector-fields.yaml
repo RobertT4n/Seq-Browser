@@ -1,0 +1,24 @@
+name: Dynamo (vector fields)
+category: dry
+summary: Learns RNA velocity and a continuous vector field of cell states, and predicts cell fates from it.
+readouts:
+- rna
+- nascent-rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cell.2021.12.045
+  year: 2022
+  journal: Cell
+  first_author: Qiu X
+  last_author: Weissman JS
+  pmid: '35108499'
+  pmcid: PMC9332140
+  title: Mapping transcriptomic vector fields of single cells
+links:
+  code: https://github.com/aristoteleo/dynamo-release
+added: '2026-12-28'
+evidence: Here, we introduce an analytical framework dynamo (https://github.com/aristoteleo/dynamo-release), which infers
+  absolute RNA velocity, reconstructs continuous vector fields that predict cell fates, employs differential geometry to extract
+  underlying regulations, and ultimately predicts optimal reprogramming paths and perturbation outcomes.

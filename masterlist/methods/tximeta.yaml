@@ -1,0 +1,22 @@
+name: tximeta
+category: dry
+summary: Imports transcript quantifications into R and works out by checksum which reference was used.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1007664
+  year: 2020
+  journal: PLoS Comput Biol
+  first_author: Love MI
+  last_author: Patro R
+  pmid: '32097405'
+  pmcid: PMC7059966
+  title: 'Tximeta: Reference sequence checksums for provenance identification in RNA-seq'
+links:
+  code: https://github.com/thelovelab/tximeta
+added: '2026-12-28'
+evidence: We provide a solution in the form of an R/Bioconductor package tximeta that performs numerous annotation and metadata
+  gathering tasks automatically on behalf of users during the import of transcript quantification files.

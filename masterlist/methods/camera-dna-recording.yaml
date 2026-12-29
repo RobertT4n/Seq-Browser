@@ -1,0 +1,30 @@
+name: CAMERA (DNA recording)
+full_name: CRISPR-mediated analog multi-event recording apparatus
+category: wet
+summary: Records signals that a cell receives as changes in its DNA, made by Cas9 or base editors. Sequencing the site shows
+  how strong or how long each signal was.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+species:
+- human
+- microbe
+temporal:
+- molecular-recording
+reference:
+  doi: 10.1126/science.aap8992
+  year: 2018
+  journal: Science
+  first_author: Tang W
+  last_author: Liu DR
+  pmid: '29449507'
+  pmcid: PMC5898985
+  title: Rewritable multi-event analog recording in bacterial and mammalian cells
+links: {}
+added: '2026-12-28'
+evidence: We present two CRISPR-mediated analog multi-event recording apparatus (CAMERA) systems that use base editors and
+  Cas9 nucleases to record cellular events in bacteria and mammalian cells.

@@ -1,0 +1,21 @@
+name: Redundans
+category: dry
+summary: Assembles highly heterozygous genomes by removing duplicate contigs, scaffolding and closing gaps.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkw294
+  year: 2016
+  journal: Nucleic Acids Res
+  first_author: Pryszcz LP
+  last_author: Gabaldón T
+  pmid: '27131372'
+  pmcid: PMC4937319
+  title: 'Redundans: an assembly pipeline for highly heterozygous genomes'
+links: {}
+added: '2026-12-28'
+evidence: To circumvent these caveats we have developed a pipeline that specifically deals with the assembly of heterozygous
+  genomes by introducing a step to recognise and selectively remove alternative heterozygous contigs.

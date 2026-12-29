@@ -1,0 +1,21 @@
+name: EPA-ng
+category: dry
+summary: Places sequencing reads from environmental samples on a reference tree, in parallel on many cores.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/sysbio/syy054
+  year: 2019
+  journal: Syst Biol
+  first_author: Barbera P
+  last_author: Stamatakis A
+  pmid: '30165689'
+  pmcid: PMC6368480
+  title: 'EPA-ng: Massively Parallel Evolutionary Placement of Genetic Sequences'
+links: {}
+added: '2026-12-28'
+evidence: Herein, we present EPA-NG, a complete reimplementation of the EPA that is substantially faster, offers a distributed
+  memory parallelization, and integrates concepts from both, RAxML-EPA and PPLACER.

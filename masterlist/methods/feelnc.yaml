@@ -1,0 +1,21 @@
+name: FEELnc
+category: dry
+summary: Tells long noncoding RNAs from protein-coding transcripts in RNA-seq assemblies and classifies them.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkw1306
+  year: 2017
+  journal: Nucleic Acids Res
+  first_author: Wucher V
+  last_author: Derrien T
+  pmid: '28053114'
+  pmcid: PMC5416892
+  title: 'FEELnc: a tool for long non-coding RNA annotation and its application to the dog transcriptome'
+links: {}
+added: '2026-12-28'
+evidence: Here, we present FEELnc (FlExible Extraction of LncRNAs), an alignment-free program that accurately annotates lncRNAs
+  based on a Random Forest model trained with general features such as multi k-mer frequencies and relaxed open reading frames.

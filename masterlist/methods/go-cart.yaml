@@ -9,6 +9,8 @@ scope: genome-wide
 chemistry:
 - antibody-tethered-enzyme
 - mnase
+builds_on:
+- cut-and-run
 reference:
   doi: 10.1038/s41593-021-00879-5
   year: 2021

@@ -1,0 +1,29 @@
+name: Akron-seq
+category: wet
+summary: Captures the natural 5-prime and 3-prime ends of messenger RNAs without fragmenting them first. Shows where RNAs
+  are cut in the cell.
+readouts:
+- rna
+- rna-degradation
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1038/s41594-018-0042-8
+  year: 2018
+  journal: Nat Struct Mol Biol
+  first_author: Ibrahim F
+  last_author: Mourelatos Z
+  pmid: '29507394'
+  pmcid: PMC5889319
+  title: Ribothrypsis, a novel process of canonical mRNA decay, mediates ribosome-phased mRNA endonucleolysis
+links: {}
+added: '2026-12-28'
+evidence: By developing Akron-seq, a novel approach that captures the native 3' and 5' ends of capped and polyadenylated RNAs,
+  respectively, we show that canonical human mRNAs are subject to repeated cotranslational and ribosome-phased endonucleolytic
+  cuts at the exit site of the mRNA ribosome channel, in a process that we term ribothrypsis.

@@ -1,0 +1,31 @@
+name: BaseScope
+category: wet
+summary: In situ hybridization with short paired probes that tells a mutated RNA from the normal one. Maps cancer mutations
+  within archived tissue sections.
+readouts:
+- rna
+resolution:
+- single-cell
+- spatial
+- spatial-imaging
+scope: targeted
+chemistry:
+- in-situ-hybridization
+partition_unknown: not stated in the abstract
+species:
+- human
+variant_of:
+- rnascope
+reference:
+  doi: 10.1038/s41467-017-02295-5
+  year: 2017
+  journal: Nat Commun
+  first_author: Baker AM
+  last_author: Graham TA
+  pmid: '29222441'
+  pmcid: PMC5722928
+  title: Robust RNA-based in situ mutation detection delineates colorectal cancer subclonal evolution
+links: {}
+added: '2026-12-28'
+evidence: Here, we address these shortfalls by developing and validating BaseScope-a novel mutation-specific RNA in situ hybridization
+  assay.

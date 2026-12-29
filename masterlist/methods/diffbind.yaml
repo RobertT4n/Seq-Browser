@@ -1,0 +1,24 @@
+name: DiffBind
+category: dry
+summary: Finds ChIP-seq binding sites that differ between groups of samples. Introduced in a study of oestrogen receptor in
+  breast cancer.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nature10730
+  year: 2012
+  journal: Nature
+  first_author: Ross-Innes CS
+  last_author: Carroll JS
+  pmid: '22217937'
+  pmcid: PMC3272464
+  title: Differential oestrogen receptor binding is associated with clinical outcome in breast cancer
+links:
+  code: https://bioconductor.org/packages/DiffBind
+added: '2026-12-28'
+evidence: Here we map genome-wide ER-binding events, by chromatin immunoprecipitation followed by high-throughput sequencing
+  (ChIP-seq), in primary breast cancers from patients with different clinical outcomes and in distant ER-positive metastases.

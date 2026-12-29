@@ -1,0 +1,22 @@
+name: BAGEL2
+category: dry
+summary: Classifies essential and tumour suppressor genes from pooled CRISPR knockout screens.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13073-020-00809-3
+  year: 2021
+  journal: Genome Med
+  first_author: Kim E
+  last_author: Hart T
+  pmid: '33407829'
+  pmcid: PMC7789424
+  title: Improved analysis of CRISPR fitness screens and reduced off-target effects with the BAGEL2 gene essentiality classifier
+links:
+  code: https://github.com/hart-lab/bagel
+added: '2026-12-28'
+evidence: We previously described the Bayesian Analysis of Gene Essentiality (BAGEL) algorithm for accurate classification
+  of gene essentiality from short hairpin RNA and CRISPR/Cas9 genome-wide genetic screens.

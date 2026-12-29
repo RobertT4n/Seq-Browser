@@ -1,0 +1,30 @@
+name: CHyMErA
+full_name: Cas hybrid for multiplexed editing and screening applications
+category: wet
+summary: CRISPR screen that uses Cas9 and Cas12a together with hybrid guide RNAs. Tests pairs of genes, or deletes single
+  exons, to see which matter for cell fitness.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+species:
+- human
+- mouse
+perturbation:
+- crispr-knockout
+reference:
+  doi: 10.1038/s41587-020-0437-z
+  year: 2020
+  journal: Nat Biotechnol
+  first_author: Gonatopoulos-Pournatzis T
+  last_author: Moffat J
+  pmid: '32249828'
+  title: Genetic interaction mapping and exon-resolution functional genomics with a hybrid Cas9-Cas12a platform
+links: {}
+added: '2026-12-28'
+evidence: To advance these goals, we present a CRISPR (clustered regularly interspaced short palindromic repeats)-based screening
+  system for combinatorial genetic manipulation that employs coexpression of CRISPR-associated nucleases 9 and 12a (Cas9 and
+  Cas12a) and machine-learning-optimized libraries of hybrid Cas9-Cas12a guide RNAs.

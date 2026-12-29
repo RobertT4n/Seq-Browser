@@ -1,0 +1,23 @@
+name: FitHiC2
+category: dry
+summary: Finds statistically significant contacts in Hi-C data across the whole genome.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41596-019-0273-0
+  year: 2020
+  journal: Nat Protoc
+  first_author: Kaul A
+  last_author: Ay F
+  pmid: '31980751'
+  pmcid: PMC7451401
+  title: Identifying statistically significant chromatin contacts from Hi-C data with FitHiC2
+links:
+  code: https://github.com/ay-lab/fithic
+added: '2026-12-28'
+evidence: Fit-Hi-C is best applied for the study of mid-range (e.g., 20 kb-2 Mb for human genome) intra-chromosomal contacts;
+  however, with the latest reimplementation, named FitHiC2, it is possible to perform genome-wide analysis for high-resolution
+  Hi-C data, including all intra-chromosomal distances and inter-chromosomal contacts.

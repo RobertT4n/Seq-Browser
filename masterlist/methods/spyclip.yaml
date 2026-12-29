@@ -1,0 +1,29 @@
+name: SpyCLIP
+category: wet
+summary: CLIP in which the RNA-binding protein is locked to beads by a covalent SpyTag and SpyCatcher bond. Harsh washes then
+  remove background, with no radioactive labelling or gel.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- human
+builds_on:
+- clip
+reference:
+  doi: 10.1093/nar/gkz049
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: Zhao Y
+  last_author: Wu L
+  pmid: '30715466'
+  pmcid: PMC6451120
+  title: 'SpyCLIP: an easy-to-use and high-throughput compatible CLIP platform for the characterization of protein-RNA interactions
+    with high accuracy'
+links: {}
+added: '2026-12-28'
+evidence: Herein, we report a SpyCLIP method that employs a covalent linkage formed between the RBP-fused SpyTag and SpyCatcher,
+  which can withstand the harshest washing conditions for removing nonspecific interactions.

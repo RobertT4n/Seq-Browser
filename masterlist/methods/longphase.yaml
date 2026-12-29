@@ -1,0 +1,21 @@
+name: LongPhase
+category: dry
+summary: Phases SNPs and structural variants together across whole chromosomes from long reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac058
+  year: 2022
+  journal: Bioinformatics
+  first_author: Lin JH
+  last_author: Huang YT
+  pmid: '35104333'
+  title: 'LongPhase: an ultra-fast chromosome-scale phasing algorithm for small and large variants'
+links:
+  code: https://github.com/twolinin/LongPhase
+added: '2026-12-28'
+evidence: Results This article presents a novel algorithm, LongPhase, which can simultaneously phase single nucleotide polymorphisms
+  (SNPs) and SVs of a human genome in 10-20 min, 10× faster than the state-of-the-art WhatsHap, HapCUT2 and Margin.

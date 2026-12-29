@@ -1,0 +1,27 @@
+name: Record-seq
+category: wet
+summary: Bacteria copy pieces of their own RNA into a CRISPR array over time. Sequencing the array gives a history of which
+  genes were active.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+species:
+- microbe
+temporal:
+- molecular-recording
+reference:
+  doi: 10.1038/s41586-018-0569-1
+  year: 2018
+  journal: Nature
+  first_author: Schmidt F
+  last_author: Platt RJ
+  pmid: '30283135'
+  title: Transcriptional recording by CRISPR spacer acquisition from RNA
+links: {}
+added: '2026-12-28'
+evidence: In the future, CRISPR spacer acquisition-mediated recording of RNA followed by deep sequencing (Record-seq) could
+  be used to reconstruct transcriptional histories that describe complex cell behaviours or pathological states.

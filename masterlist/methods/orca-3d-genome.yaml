@@ -1,0 +1,23 @@
+name: Orca (3D genome)
+category: dry
+summary: Predicts 3D genome structure from DNA sequence, from kilobases to whole chromosomes.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41588-022-01065-4
+  year: 2022
+  journal: Nat Genet
+  first_author: Zhou J
+  last_author: Zhou J
+  pmid: '35551308'
+  pmcid: PMC9186125
+  title: Sequence-based modeling of three-dimensional genome architecture from kilobase to chromosome scale
+links:
+  code: https://github.com/jzhoulab/orca
+added: '2026-12-28'
+evidence: Orca captures the sequence dependencies of structures including chromatin compartments and topologically associating
+  domains, as well as diverse types of interactions from CTCF-mediated to enhancer-promoter interactions and Polycomb-mediated
+  interactions with cell-type specificity.

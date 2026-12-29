@@ -1,0 +1,22 @@
+name: MinPath
+category: dry
+summary: Infers the smallest set of biological pathways that explains the genes found in a genome or metagenome.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1000465
+  year: 2009
+  journal: PLoS Comput Biol
+  first_author: Ye Y
+  last_author: Doak TG
+  pmid: '19680427'
+  pmcid: PMC2714467
+  title: A parsimony approach to biological pathway reconstruction/inference for genomes and metagenomes
+links: {}
+added: '2026-12-28'
+evidence: We report, however, that this naïve mapping approach leads to an inflated estimate of biological pathways, and thus
+  overestimates the functional diversity of the sample from which the DNA sequences are derived.

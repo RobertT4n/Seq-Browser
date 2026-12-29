@@ -1,0 +1,21 @@
+name: METAXA2
+category: dry
+summary: Finds and classifies ribosomal RNA sequences in metagenomic data.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1111/1755-0998.12399
+  year: 2015
+  journal: Mol Ecol Resour
+  first_author: Bengtsson-Palme J
+  last_author: Nilsson RH
+  pmid: '25732605'
+  title: 'METAXA2: improved identification and taxonomic classification of small and large subunit rRNA in metagenomic data'
+links: {}
+added: '2026-12-28'
+evidence: This study describes a comprehensive update to METAXA - METAXA2 - that extends the capabilities of the tool, introducing
+  support for the LSU rRNA gene, a greatly improved classifier allowing classification down to genus or species level, as
+  well as enhanced support for short-read (100 bp) and paired-end sequences, among other changes.

@@ -1,0 +1,24 @@
+name: opt-SNE
+category: dry
+summary: Tunes t-SNE automatically so that maps of millions of single cells stay clear.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-019-13055-y
+  year: 2019
+  journal: Nat Commun
+  first_author: Belkina AC
+  last_author: Snyder-Cappione JE
+  pmid: '31780669'
+  pmcid: PMC6882880
+  title: Automated optimized parameters for T-distributed stochastic neighbor embedding improve visualization and analysis
+    of large datasets
+links: {}
+added: '2026-12-28'
+evidence: We develop opt-SNE, an automated toolkit for t-SNE parameter selection that utilizes Kullback-Leibler divergence
+  evaluation in real time to tailor the early exaggeration and overall number of gradient descent iterations in a dataset-specific
+  manner.

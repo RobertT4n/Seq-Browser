@@ -9,6 +9,8 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
+builds_on:
+- 10x-chromium-single-cell-multiome-atac-plus-gene-expression
 reference:
   doi: 10.21203/rs.3.rs-8400524/v1
   year: 2025

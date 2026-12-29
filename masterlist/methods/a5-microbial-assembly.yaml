@@ -1,0 +1,22 @@
+name: A5 (microbial assembly)
+category: dry
+summary: Pipeline that cleans, assembles, scaffolds and checks microbial genomes from short reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0042304
+  year: 2012
+  journal: PLoS One
+  first_author: Tritt A
+  last_author: Darling AE
+  pmid: '23028432'
+  pmcid: PMC3441570
+  title: An integrated pipeline for de novo assembly of microbial genomes
+links: {}
+added: '2026-12-28'
+evidence: We present an assembly pipeline called A5 (Andrew And Aaron's Awesome Assembly pipeline) that simplifies the entire
+  genome assembly process by automating these stages, by integrating several previously published algorithms with new algorithms
+  for quality control and automated assembly parameter selection.

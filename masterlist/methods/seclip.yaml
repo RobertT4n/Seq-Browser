@@ -1,0 +1,31 @@
+name: seCLIP
+full_name: single-end enhanced CLIP
+category: wet
+summary: Version of eCLIP with new adapters that lets protein binding sites on RNA be read with single-end sequencing.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+species:
+- human
+variant_of:
+- eclip
+reference:
+  doi: 10.1007/978-1-4939-7204-3_14
+  year: 2017
+  journal: Methods Mol Biol
+  first_author: Van Nostrand EL
+  last_author: Yeo GW
+  pmid: '28766298'
+  pmcid: PMC5991800
+  title: Robust, Cost-Effective Profiling of RNA Binding Protein Targets with Single-end Enhanced Crosslinking and Immunoprecipitation
+    (seCLIP)
+  protocol_doi: 10.17504/protocols.io.bphwmj7e
+links: {}
+added: '2026-12-28'
+evidence: In particular, we describe improvements to the adaptor strategy that enables single-end enhanced CLIP (seCLIP),
+  which removes the requirement for paired-end sequencing of eCLIP libraries.

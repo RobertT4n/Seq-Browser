@@ -1,0 +1,31 @@
+name: fSHAPE
+full_name: footprinting SHAPE
+category: wet
+summary: Compares SHAPE signals of RNA in cells with the same RNA stripped of protein. The difference shows which bases form
+  hydrogen bonds with proteins.
+readouts:
+- rna-structure
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- human
+builds_on:
+- shape
+- eclip
+reference:
+  doi: 10.1016/j.molcel.2020.11.014
+  year: 2020
+  journal: Mol Cell
+  first_author: Corley M
+  last_author: Yeo GW
+  pmid: '33242392'
+  pmcid: PMC8074864
+  title: Footprinting SHAPE-eCLIP Reveals Transcriptome-wide Hydrogen Bonds at RNA-Protein Interfaces
+links: {}
+added: '2026-12-28'
+evidence: Here, we apply selective 2'-hydroxyl acylation analyzed by primer extension (SHAPE) on in vivo transcripts compared
+  to protein-absent transcripts in four human cell lines to identify transcriptome-wide footprints (fSHAPE) on RNA.

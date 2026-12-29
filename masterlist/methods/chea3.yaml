@@ -1,0 +1,23 @@
+name: ChEA3
+full_name: ChIP-X enrichment analysis 3
+category: dry
+summary: Ranks the transcription factors most likely to explain a list of genes, using ChIP-seq and expression data.
+readouts:
+- rna
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkz446
+  year: 2019
+  journal: Nucleic Acids Res
+  first_author: Keenan AB
+  last_author: Ma'ayan A
+  pmid: '31114921'
+  pmcid: PMC6602523
+  title: 'ChEA3: transcription factor enrichment analysis by orthogonal omics integration'
+links: {}
+added: '2026-12-28'
+evidence: ChIP-X Enrichment Analysis 3 (ChEA3) is a transcription factor enrichment analysis tool that ranks TFs associated
+  with user-submitted gene sets.
