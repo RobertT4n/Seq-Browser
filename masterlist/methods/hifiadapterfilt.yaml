@@ -1,0 +1,22 @@
+name: HiFiAdapterFilt
+category: dry
+summary: Removes PacBio HiFi reads that still contain adapter sequence before assembly.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-022-08375-1
+  year: 2022
+  journal: BMC Genomics
+  first_author: Sim SB
+  last_author: Geib SM
+  pmid: '35193521'
+  pmcid: PMC8864876
+  title: HiFiAdapterFilt, a memory efficient read processing pipeline, prevents occurrence of adapter sequence in PacBio HiFi
+    reads and their negative impacts on genome assembly
+links: {}
+added: '2026-12-29'
+evidence: Here we describe the nature of adapter contaminated reads, their consequences in assembly, and present HiFiAdapterFilt,
+  a simple and memory efficient solution for removing adapter contaminated reads prior to assembly.

@@ -1,0 +1,21 @@
+name: iRNA-Methyl
+category: dry
+summary: Predicts m6A sites in RNA from sequence composition.
+readouts:
+- rna-modification
+- rna-m6a
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ab.2015.08.021
+  year: 2015
+  journal: Anal Biochem
+  first_author: Chen W
+  last_author: Chou KC
+  pmid: '26314792'
+  title: 'iRNA-Methyl: Identifying N(6)-methyladenosine sites using pseudo nucleotide composition'
+links: {}
+added: '2026-12-29'
+evidence: In view of this, a predictor called "iRNA-Methyl" is proposed by formulating RNA sequences with the "pseudo dinucleotide
+  composition" into which three RNA physiochemical properties were incorporated.

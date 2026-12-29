@@ -1,0 +1,24 @@
+name: ELMER v.2
+category: dry
+summary: Rebuilds gene regulatory networks from DNA methylation and expression.
+readouts:
+- dna-methylation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty902
+  year: 2019
+  journal: Bioinformatics
+  first_author: Silva TC
+  last_author: Berman BP
+  pmid: '30364927'
+  pmcid: PMC6546131
+  title: 'ELMER v.2: an R/Bioconductor package to reconstruct gene regulatory networks from DNA methylation and transcriptome
+    profiles'
+links:
+  code: https://bioconductor.org/packages/ELMER/
+added: '2026-12-29'
+evidence: We present a completely revised version 2 of ELMER that provides numerous new features including an optional web-based
+  interface and a new Supervised Analysis mode to use pre-defined sample groupings.

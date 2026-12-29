@@ -1,0 +1,23 @@
+name: DIYABC Random Forest
+category: dry
+summary: Infers the history of populations from genetic data with simulations and random forests.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1111/1755-0998.13413
+  year: 2021
+  journal: Mol Ecol Resour
+  first_author: Collin FD
+  last_author: Estoup A
+  pmid: '33950563'
+  pmcid: PMC8596733
+  title: Extending approximate Bayesian computation with supervised machine learning to infer demographic history from genetic
+    polymorphisms using DIYABC Random Forest
+links: {}
+added: '2026-12-29'
+evidence: 'The resulting computer package, named DIYABC Random Forest v1.0, integrates two functionalities into a user-friendly
+  interface: the simulation under custom evolutionary scenarios of different types of molecular data (microsatellites, DNA
+  sequences or SNPs) and RF treatments including statistical tools to evaluate the power and accuracy of inferences.'

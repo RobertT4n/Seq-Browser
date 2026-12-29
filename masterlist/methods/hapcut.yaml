@@ -1,0 +1,20 @@
+name: HapCUT
+category: dry
+summary: Assembles haplotypes from sequencing reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btn298
+  year: 2008
+  journal: Bioinformatics
+  first_author: Bansal V
+  last_author: Bafna V
+  pmid: '18689818'
+  title: 'HapCUT: an efficient and accurate algorithm for the haplotype assembly problem'
+links: {}
+added: '2026-12-29'
+evidence: We describe a novel combinatorial approach for the haplotype assembly problem based on computing max-cuts in certain
+  graphs derived from the sequenced fragments.

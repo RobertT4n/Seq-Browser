@@ -1,0 +1,20 @@
+name: GPseq (generalized Poisson model)
+category: dry
+summary: Models RNA sequencing counts with a two-parameter Poisson model to compare expression.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkq670
+  year: 2010
+  journal: Nucleic Acids Res
+  first_author: Srivastava S
+  last_author: Chen L
+  pmid: '20671027'
+  pmcid: PMC2943596
+  title: A two-parameter generalized Poisson model to improve the analysis of RNA-seq data
+links: {}
+added: '2026-12-29'
+evidence: Specifically, we propose a two-parameter generalized Poisson (GP) model to the position-level read counts.

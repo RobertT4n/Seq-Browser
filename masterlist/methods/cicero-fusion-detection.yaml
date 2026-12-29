@@ -1,0 +1,22 @@
+name: CICERO (fusion detection)
+category: dry
+summary: Finds complex driver gene fusions in tumour RNA sequencing.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-020-02043-x
+  year: 2020
+  journal: Genome Biol
+  first_author: Tian L
+  last_author: Zhang J
+  pmid: '32466770'
+  pmcid: PMC7325161
+  title: 'CICERO: a versatile method for detecting complex and diverse driver fusions using cancer RNA sequencing data'
+links:
+  code: https://github.com/stjude/Cicero
+added: '2026-12-29'
+evidence: To discover driver fusions beyond canonical exon-to-exon chimeric transcripts, we develop CICERO, a local assembly-based
+  algorithm that integrates RNA-seq read support with extensive annotation for candidate ranking.

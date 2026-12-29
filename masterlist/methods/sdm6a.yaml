@@ -1,0 +1,22 @@
+name: SDM6A
+category: dry
+summary: Predicts N6-methyladenine sites in the rice genome.
+readouts:
+- dna-methylation
+- dna-6ma
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.omtn.2019.08.011
+  year: 2019
+  journal: Mol Ther Nucleic Acids
+  first_author: Basith S
+  last_author: Lee G
+  pmid: '31542696'
+  pmcid: PMC6796762
+  title: 'SDM6A: A Web-Based Integrative Machine-Learning Framework for Predicting 6mA Sites in the Rice Genome'
+links: {}
+added: '2026-12-29'
+evidence: Here, we developed a novel computational predictor, called the Sequence-based DNA N6-methyladenine predictor (SDM6A),
+  which is a two-layer ensemble approach for identifying 6mA sites in the rice genome.

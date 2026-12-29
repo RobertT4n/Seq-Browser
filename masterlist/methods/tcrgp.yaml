@@ -1,0 +1,21 @@
+name: TCRGP
+category: dry
+summary: Predicts which T-cell receptors recognize a given epitope.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1008814
+  year: 2021
+  journal: PLoS Comput Biol
+  first_author: Jokinen E
+  last_author: Lähdesmäki H
+  pmid: '33764977'
+  pmcid: PMC8023491
+  title: Predicting recognition between T cell receptors and epitopes with TCRGP
+links: {}
+added: '2026-12-29'
+evidence: For this task, we have developed TCRGP, a novel Gaussian process method that predicts if TCRs recognize specified
+  epitopes.

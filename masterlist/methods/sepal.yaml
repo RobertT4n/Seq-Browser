@@ -1,0 +1,22 @@
+name: sepal
+category: dry
+summary: Finds genes with spatial patterns by simulating how fast they would spread out.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab164
+  year: 2021
+  journal: Bioinformatics
+  first_author: Andersson A
+  last_author: Lundeberg J
+  pmid: '33704427'
+  pmcid: PMC8428601
+  title: 'sepal: identifying transcript profiles with spatial patterns by diffusion-based modeling'
+links:
+  code: https://github.com/almaan/sepal
+added: '2026-12-29'
+evidence: We propose an unexplored approach to analyze spatial transcriptomics data, simulating diffusion of individual transcripts
+  to extract genes with spatial patterns.

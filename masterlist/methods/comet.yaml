@@ -1,22 +1,23 @@
-name: COMET
+name: coMET
 category: dry
-summary: Computational framework that finds combinatorial marker gene panels for cell populations from single-cell RNA-seq
-  data.
+summary: Plots methylation association results for a region with its co-methylation pattern.
 readouts:
-- rna
+- dna-methylation
 resolution:
-- single-cell
+- bulk
 scope: genome-wide
 reference:
-  doi: 10.15252/msb.20199005
-  year: 2019
-  journal: Mol Syst Biol
-  first_author: Delaney C
-  last_author: Singer M
-  pmid: '31657111'
-  pmcid: PMC6811728
-  title: Combinatorial prediction of marker panels from single-cell transcriptomic data
+  doi: 10.1186/s12859-015-0568-2
+  year: 2015
+  journal: BMC Bioinformatics
+  first_author: Martin TC
+  last_author: Bell JT
+  pmid: '25928765'
+  pmcid: PMC4422463
+  title: 'coMET: visualisation of regional epigenome-wide association scan results and DNA co-methylation patterns'
 links: {}
-added: '2026-11-13'
-evidence: In this work, we introduce COMET, a computational framework for the identification of candidate marker panels consisting
-  of one or more genes for cell populations of interest identified with single-cell RNA-seq data.
+added: '2026-12-29'
+evidence: We developed coMET, an R package and online tool for visualisation of EWAS results in a genomic region of interest.
+  coMET generates a regional plot of epigenetic-phenotype association results and the estimated DNA methylation correlation
+  between CpG sites (co-methylation), with further options to visualise genomic annotations based on ENCODE data, gene tracks,
+  reference CpG-sites, and user-defined

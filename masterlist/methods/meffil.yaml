@@ -1,0 +1,22 @@
+name: Meffil
+category: dry
+summary: Quality control and normalization of very large DNA methylation datasets.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bty476
+  year: 2018
+  journal: Bioinformatics
+  first_author: Min JL
+  last_author: Suderman M
+  pmid: '29931280'
+  pmcid: PMC6247925
+  title: 'Meffil: efficient normalization and analysis of very large DNA methylation datasets'
+links:
+  code: https://github.com/perishky/meffil
+added: '2026-12-29'
+evidence: We have developed meffil, an R package designed for efficient quality control, normalization and epigenome-wide
+  association studies of large samples of Illumina Methylation BeadChip microarrays.

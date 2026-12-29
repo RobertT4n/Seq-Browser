@@ -1,0 +1,22 @@
+name: BEADS
+category: dry
+summary: Corrects systematic bias in ChIP-seq and other sequencing data.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkr425
+  year: 2011
+  journal: Nucleic Acids Res
+  first_author: Cheung MS
+  last_author: Ahringer J
+  pmid: '21646344'
+  pmcid: PMC3159482
+  title: Systematic bias in high-throughput sequencing data and its correction by BEADS
+links: {}
+added: '2026-12-29'
+evidence: To correct sequence bias, we present BEADS (bias elimination algorithm for deep sequencing), a simple three-step
+  normalization scheme that successfully unmasks real binding patterns in ChIP-seq data.

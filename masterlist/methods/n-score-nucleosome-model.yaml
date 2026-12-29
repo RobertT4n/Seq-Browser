@@ -1,0 +1,21 @@
+name: N-score nucleosome model
+category: dry
+summary: Predicts regions of the genome that lack nucleosomes from DNA sequence alone.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.0040013
+  year: 2008
+  journal: PLoS Comput Biol
+  first_author: Yuan GC
+  last_author: Liu JS
+  pmid: '18225943'
+  pmcid: PMC2211532
+  title: Genomic sequence is highly predictive of local nucleosome depletion
+links: {}
+added: '2026-12-29'
+evidence: We developed a statistical multi-resolution approach to identify a sequence signature, called the N-score, that
+  distinguishes nucleosome binding DNA from non-nucleosome DNA.

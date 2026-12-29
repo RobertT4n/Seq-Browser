@@ -1,0 +1,22 @@
+name: MXfold2
+category: dry
+summary: Predicts RNA structure with deep learning combined with folding energies.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-021-21194-4
+  year: 2021
+  journal: Nat Commun
+  first_author: Sato K
+  last_author: Sakakibara Y
+  pmid: '33574226'
+  pmcid: PMC7878809
+  title: RNA secondary structure prediction using deep learning with thermodynamic integration
+links: {}
+added: '2026-12-29'
+evidence: In computational experiments designed for newly discovered non-coding RNAs, our algorithm (MXfold2) achieves the
+  most robust and accurate predictions of RNA secondary structures without sacrificing computational efficiency compared to
+  several other algorithms.

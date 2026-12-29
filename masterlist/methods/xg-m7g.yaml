@@ -1,0 +1,22 @@
+name: XG-m7G
+category: dry
+summary: Predicts N7-methylguanosine sites in RNA and explains each prediction.
+readouts:
+- rna-modification
+- rna-m7g
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.omtn.2020.08.022
+  year: 2020
+  journal: Mol Ther Nucleic Acids
+  first_author: Bi Y
+  last_author: Song J
+  pmid: '33230441'
+  pmcid: PMC7533297
+  title: An Interpretable Prediction Model for Identifying N 7 -Methylguanosine Sites Based on XGBoost and SHAP
+links: {}
+added: '2026-12-29'
+evidence: In this study, we develop a novel interpretable machine learning-based approach termed XG-m7G for the differentiation
+  of m7G sites using the XGBoost algorithm and six different types of sequence-encoding schemes.

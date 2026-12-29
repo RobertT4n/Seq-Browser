@@ -1,0 +1,20 @@
+name: TWINSCAN
+category: dry
+summary: Predicts genes by combining a single-genome model with similarity to a related genome.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/17.suppl_1.s140
+  year: 2001
+  journal: Bioinformatics
+  first_author: Korf I
+  last_author: Brent MR
+  pmid: '11473003'
+  title: Integrating genomic homology into gene structure prediction
+links: {}
+added: '2026-12-29'
+evidence: TWINSCAN is a new gene-structure prediction system that directly extends the probability model of GENSCAN, allowing
+  it to exploit homology between two related genomes.

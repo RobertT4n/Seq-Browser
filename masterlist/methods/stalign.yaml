@@ -1,0 +1,22 @@
+name: STalign
+category: dry
+summary: Aligns spatial transcriptomics sections to each other or to an atlas.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-023-43915-7
+  year: 2023
+  journal: Nat Commun
+  first_author: Clifton K
+  last_author: Fan J
+  pmid: '38065970'
+  pmcid: PMC10709594
+  title: 'STalign: Alignment of spatial transcriptomics data using diffeomorphic metric mapping'
+links:
+  code: https://github.com/JEFworks-Lab/STalign
+added: '2026-12-29'
+evidence: To address this challenge, we develop STalign to align ST datasets in a manner that accounts for partially matched
+  tissue sections and other local non-linear distortions using diffeomorphic metric mapping.

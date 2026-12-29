@@ -1,0 +1,30 @@
+name: B-BEST
+full_name: HBV can be seen on host transcriptome
+category: wet
+summary: Adds hepatitis B virus probes to the capture beads of single-cell RNA sequencing. Reads the state of the virus and
+  the RNA of the host cell together.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: targeted
+partition_unknown: not stated in the abstract
+chemistry:
+- oligo-capture
+- reverse-transcription
+species:
+- human
+reference:
+  doi: 10.1097/hep.0000000000001750
+  year: 2026
+  journal: Hepatology
+  first_author: Huang Y
+  last_author: Qiu C
+  pmid: '41875300'
+  title: Host-viral interaction of HBV infection revealed by single-cell transcriptome jointly profiling the viral replication
+    state
+links: {}
+added: '2026-12-29'
+evidence: To overcome this, we developed B-BEST (HBV can BE Seen on host Transcriptome), a targeted sc/snRNA-seq approach
+  using custom beads conjugated with HBV-specific probes to simultaneously quantify 5 viral genomic regions (S, X, pgRNA,
+  rcDNA, cccDNA).

@@ -1,0 +1,22 @@
+name: EpiCSeg
+category: dry
+summary: Divides the genome into chromatin states directly from read counts.
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-015-0708-z
+  year: 2015
+  journal: Genome Biol
+  first_author: Mammana A
+  last_author: Chung HR
+  pmid: '26206277'
+  pmcid: PMC4514447
+  title: Chromatin segmentation based on a probabilistic model for read counts explains a large portion of the epigenome
+links:
+  code: https://github.com/lamortenera/epicseg
+added: '2026-12-29'
+evidence: 'Here, we propose EpiCSeg: a novel algorithm that combines several histone modification maps for the segmentation
+  and characterization of cell-type specific epigenomic landscapes.'

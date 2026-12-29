@@ -1,0 +1,22 @@
+name: AncesTree
+category: dry
+summary: Rebuilds the clone tree of a tumour from several sequenced samples.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btv261
+  year: 2015
+  journal: Bioinformatics
+  first_author: El-Kebir M
+  last_author: Raphael BJ
+  pmid: '26072510'
+  pmcid: PMC4542783
+  title: Reconstruction of clonal trees and tumor composition from multi-sample sequencing data
+links: {}
+added: '2026-12-29'
+evidence: The resulting AncesTree algorithm is better able to identify ancestral relationships between individual mutations
+  than existing approaches, particularly in ultra-deep sequencing data when high read counts for mutations yield high confidence
+  VAFs.

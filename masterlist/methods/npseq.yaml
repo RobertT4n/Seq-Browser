@@ -1,0 +1,20 @@
+name: npSeq
+category: dry
+summary: Finds differentially expressed genes without assuming how read counts are distributed.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1177/0962280211428386
+  year: 2013
+  journal: Stat Methods Med Res
+  first_author: Li J
+  last_author: Tibshirani R
+  pmid: '22127579'
+  pmcid: PMC4605138
+  title: 'Finding consistent patterns: a nonparametric approach for identifying differential expression in RNA-Seq data'
+links: {}
+added: '2026-12-29'
+evidence: We introduce a simple, non-parametric method with resampling to account for the different sequencing depths.

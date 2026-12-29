@@ -1,0 +1,26 @@
+name: RACE-Nm
+category: wet
+summary: Copies RNA at low nucleotide levels so that copying stops at 2-prime-O-methylated bases, then clones and sequences
+  the cDNA ends. Maps these marks on rare viral RNA.
+readouts:
+- rna-modification
+- rna-2ome
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+reference:
+  doi: 10.1371/journal.ppat.1014455
+  year: 2026
+  journal: PLoS Pathog
+  first_author: Zhang K
+  last_author: Liu H
+  pmid: '42475391'
+  pmcid: PMC13405287
+  title: Fibrillarin-mediated 2'-O-methylation serves as a translation brake on uncapped enterovirus RNA
+links: {}
+added: '2026-12-29'
+evidence: To systematically investigate the landscape and functional significance of internal Nm modifications on enterovirus
+  RNAs, a sensitive sequencing method termed RACE-Nm was established, in combination with the machine learning-based predictor
+  NanoNm, to map Nm sites on low-abundance RNAs at single-nucleotide resolution.

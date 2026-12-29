@@ -1,0 +1,30 @@
+name: MPS-ATAC-seq
+full_name: multiplex plate-based single-nucleus ATAC-seq
+category: wet
+summary: Plate-based open chromatin assay for single nuclei with a flexible indexing scheme. Used on rice pollen to find genetic
+  variants that change open chromatin.
+readouts:
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- tn5
+- plate-based
+species:
+- plant
+reference:
+  doi: 10.1186/s13059-026-04226-4
+  year: 2026
+  journal: Genome Biol
+  first_author: Liu Y
+  last_author: Xie W
+  pmid: '42972586'
+  pmcid: PMC13726271
+  title: GAMETE maps the genetic architecture of chromatin accessibility in rice pollen at single-nucleus resolution
+  preprint_doi: 10.64898/2026.07.04.736471
+links: {}
+added: '2026-12-29'
+evidence: We present GAMETE (Genetic Architecture Mapping of Epigenetic Traits at single-nucleus resolution), an integrated
+  framework combining MPS-ATAC-seq, a high-throughput single-nucleus ATAC-seq method, with robust computational approaches
+  for genotype inference and genetic mapping from sparse single-nucleus data.

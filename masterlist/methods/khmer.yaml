@@ -1,0 +1,22 @@
+name: khmer
+category: dry
+summary: Stores k-mer graphs in little memory so that large metagenomes can be split up and assembled.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1073/pnas.1121464109
+  year: 2012
+  journal: Proc Natl Acad Sci U S A
+  first_author: Pell J
+  last_author: Brown CT
+  pmid: '22847406'
+  pmcid: PMC3421212
+  title: Scaling metagenome sequence assembly with probabilistic de Bruijn graphs
+links: {}
+added: '2026-12-29'
+evidence: Here we introduce a memory-efficient graph representation with which we can analyze the k-mer connectivity of metagenomic
+  samples.

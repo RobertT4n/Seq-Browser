@@ -1,0 +1,25 @@
+name: ZINBA
+category: dry
+summary: Finds broad and narrow enriched regions in ChIP-seq and similar data, also in amplified genome regions.
+readouts:
+- protein-dna-binding
+- histone-modification
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/gb-2011-12-7-r67
+  year: 2011
+  journal: Genome Biol
+  first_author: Rashid NU
+  last_author: Lieb JD
+  pmid: '21787385'
+  pmcid: PMC3218829
+  title: ZINBA integrates local covariates with DNA-seq data to identify broad and narrow regions of enrichment, even within
+    amplified genomic regions
+links: {}
+added: '2026-12-29'
+evidence: ZINBA (Zero-Inflated Negative Binomial Algorithm) identifies genomic regions enriched in a variety of ChIP-seq and
+  related next-generation sequencing experiments (DNA-seq), calling both broad and narrow modes of enrichment across a range
+  of signal-to-noise ratios.

@@ -1,0 +1,23 @@
+name: CRISP (pooled variant calling)
+category: dry
+summary: Finds rare and common variants in sequencing of pooled DNA samples.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btq214
+  year: 2010
+  journal: Bioinformatics
+  first_author: Bansal V
+  last_author: Bansal V
+  pmid: '20529923'
+  pmcid: PMC2881398
+  title: A statistical method for the detection of variants from next-generation resequencing of DNA pools
+links: {}
+added: '2026-12-29'
+evidence: 'We describe a novel statistical approach, CRISP [Comprehensive Read analysis for Identification of Single Nucleotide
+  Polymorphisms (SNPs) from Pooled sequencing] that is able to identify both rare and common variants by using two approaches:
+  (i) comparing the distribution of allele counts across multiple pools using contingency tables and (ii) evaluating the probability
+  of observing multiple non-r'

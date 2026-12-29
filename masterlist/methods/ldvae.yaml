@@ -1,0 +1,22 @@
+name: LDVAE
+category: dry
+summary: Links cell representations to genes with a linear decoder so that they can be interpreted.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa169
+  year: 2020
+  journal: Bioinformatics
+  first_author: Svensson V
+  last_author: Pachter L
+  pmid: '32176273'
+  pmcid: PMC7267837
+  title: Interpretable factor models of single-cell RNA-seq via variational autoencoders
+links:
+  code: https://github.com/YosefLab/scVI
+added: '2026-12-29'
+evidence: We present an approach based on a modification of a recently published highly scalable variational autoencoder framework
+  that provides interpretability without sacrificing much accuracy.

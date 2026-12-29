@@ -1,0 +1,21 @@
+name: mlDNA
+category: dry
+summary: Machine learning comparison of gene networks between conditions, used on stressed Arabidopsis.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1105/tpc.113.121913
+  year: 2014
+  journal: Plant Cell
+  first_author: Ma C
+  last_author: Wang X
+  pmid: '24520154'
+  title: 'Machine learning-based differential network analysis: a study of stress-responsive transcriptomes in Arabidopsis'
+links: {}
+added: '2026-12-29'
+evidence: We present an ML-based methodology for transcriptome analysis via comparison of gene coexpression networks, implemented
+  as an R package called machine learning-based differential network analysis (mlDNA) and apply this method to reanalyze a
+  set of abiotic stress expression data in Arabidopsis thaliana.

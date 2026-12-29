@@ -7,6 +7,8 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
+builds_on:
+- bustools
 reference:
   doi: 10.1038/s41587-021-00870-2
   year: 2021

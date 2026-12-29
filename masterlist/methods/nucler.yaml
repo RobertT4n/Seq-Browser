@@ -1,0 +1,20 @@
+name: nucleR
+category: dry
+summary: Finds nucleosome positions from sequencing or array data.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btr345
+  year: 2011
+  journal: Bioinformatics
+  first_author: Flores O
+  last_author: Orozco M
+  pmid: '21653521'
+  title: 'nucleR: a package for non-parametric nucleosome positioning'
+links: {}
+added: '2026-12-29'
+evidence: nucleR is an R/Bioconductor package for a flexible and fast recognition of nucleosome positioning from next generation
+  sequencing and tiling arrays experiments.

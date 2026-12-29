@@ -1,0 +1,22 @@
+name: MaxBin
+category: dry
+summary: Recovers single genomes from a metagenome with an expectation-maximization algorithm.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/2049-2618-2-26
+  year: 2014
+  journal: Microbiome
+  first_author: Wu YW
+  last_author: Singer SW
+  pmid: '25136443'
+  pmcid: PMC4129434
+  title: 'MaxBin: an automated binning method to recover individual genomes from metagenomes using an expectation-maximization
+    algorithm'
+links: {}
+added: '2026-12-29'
+evidence: We have developed a binning algorithm, MaxBin, which automates the binning of assembled metagenomic scaffolds using
+  an expectation-maximization algorithm after the assembly of metagenomic sequencing reads.

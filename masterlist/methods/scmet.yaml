@@ -1,0 +1,24 @@
+name: scMET
+category: dry
+summary: Measures how much DNA methylation varies between single cells.
+readouts:
+- dna-methylation
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02329-8
+  year: 2021
+  journal: Genome Biol
+  first_author: Kapourani CA
+  last_author: Vallejos CA
+  pmid: '33879195'
+  pmcid: PMC8056718
+  title: 'scMET: Bayesian modeling of DNA methylation heterogeneity at single-cell resolution'
+links:
+  code: https://github.com/andreaskapou/scMET
+added: '2026-12-29'
+evidence: However, technical limitations and sparse coverage can preclude this task. scMET is a hierarchical Bayesian model
+  which overcomes sparsity, sharing information across cells and genomic features to robustly quantify genuine biological
+  heterogeneity. scMET can identify highly variable features that drive epigenetic heterogeneity, and perform differential
+  methylation and variability analyses.

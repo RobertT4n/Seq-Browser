@@ -1,0 +1,23 @@
+name: WHAM
+category: dry
+summary: Finds structural variants and can test them for association with a disease.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1004572
+  year: 2015
+  journal: PLoS Comput Biol
+  first_author: Kronenberg ZN
+  last_author: Yandell M
+  pmid: '26625158'
+  pmcid: PMC4666669
+  title: 'Wham: Identifying Structural Variants of Biological Consequence'
+links:
+  code: https://github.com/zeeev/wham
+added: '2026-12-29'
+evidence: In response, we have created Wham (Whole-genome Alignment Metrics) to provide a single, integrated framework for
+  both structural variant calling and association testing, thereby bypassing many of the difficulties that currently frustrate
+  attempts to employ SVs in association testing.

@@ -1,0 +1,21 @@
+name: SSAKE
+category: dry
+summary: Early assembler that extends short reads step by step into longer sequences.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btl629
+  year: 2007
+  journal: Bioinformatics
+  first_author: Warren RL
+  last_author: Holt RA
+  pmid: '17158514'
+  pmcid: PMC7109930
+  title: Assembling millions of short DNA sequences using SSAKE
+links: {}
+added: '2026-12-29'
+evidence: We describe SSAKE, a tool for aggressively assembling millions of short nucleotide sequences by progressively searching
+  through a prefix tree for the longest possible overlap between any two sequences.

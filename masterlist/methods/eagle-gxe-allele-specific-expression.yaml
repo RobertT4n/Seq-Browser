@@ -1,0 +1,22 @@
+name: EAGLE (GxE allele-specific expression)
+category: dry
+summary: Uses allele-specific expression to find interactions between genes and environment.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.4298
+  year: 2017
+  journal: Nat Methods
+  first_author: Knowles DA
+  last_author: Battle A
+  pmid: '28530654'
+  pmcid: PMC5501199
+  title: Allele-specific expression reveals interactions between genetic variation and environment
+links: {}
+added: '2026-12-29'
+evidence: We have developed EAGLE, a hierarchical Bayesian model for identifying GxE interactions based on associations between
+  environmental variables and allele-specific expression.

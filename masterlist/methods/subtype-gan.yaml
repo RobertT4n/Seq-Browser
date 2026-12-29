@@ -1,0 +1,22 @@
+name: Subtype-GAN
+category: dry
+summary: Deep learning tool that finds cancer subtypes from several kinds of omics data.
+readouts:
+- rna
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btab109
+  year: 2021
+  journal: Bioinformatics
+  first_author: Yang H
+  last_author: Wang Z
+  pmid: '33599254'
+  title: 'Subtype-GAN: a deep learning approach for integrative cancer subtyping of multi-omics data'
+links:
+  code: https://github.com/haiyang1986/Subtype-GAN
+added: '2026-12-29'
+evidence: We propose Subtype-GAN, a deep adversarial learning approach based on the multiple-input multiple-output neural
+  network to model the complex omics data accurately.

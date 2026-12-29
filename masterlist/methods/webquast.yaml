@@ -1,0 +1,23 @@
+name: WebQUAST
+category: dry
+summary: Online version of QUAST for judging the quality of genome assemblies.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+builds_on:
+- quast
+reference:
+  doi: 10.1093/nar/gkad406
+  year: 2023
+  journal: Nucleic Acids Res
+  first_author: Mikheenko A
+  last_author: Gurevich A
+  pmid: '37194696'
+  pmcid: PMC10320133
+  title: 'WebQUAST: online evaluation of genome assemblies'
+links: {}
+added: '2026-12-29'
+evidence: We present WebQUAST, a web server for multifaceted quality assessment and comparison of genome assemblies based
+  on the state-of-the-art QUAST tool.

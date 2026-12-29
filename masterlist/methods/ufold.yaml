@@ -1,0 +1,22 @@
+name: UFold
+category: dry
+summary: Deep learning prediction of RNA secondary structure.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkab1074
+  year: 2022
+  journal: Nucleic Acids Res
+  first_author: Fu L
+  last_author: Xie X
+  pmid: '34792173'
+  pmcid: PMC8860580
+  title: 'UFold: fast and accurate RNA secondary structure prediction with deep learning'
+links:
+  code: https://github.com/uci-cbcl/UFold
+added: '2026-12-29'
+evidence: Here, we propose a deep learning-based method, called UFold, for RNA secondary structure prediction, trained directly
+  on annotated data and base-pairing rules.

@@ -1,0 +1,22 @@
+name: LinearFold
+category: dry
+summary: Folds long RNA sequences in linear time.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz375
+  year: 2019
+  journal: Bioinformatics
+  first_author: Huang L
+  last_author: Mathews DH
+  pmid: '31510672'
+  pmcid: PMC6681470
+  title: 'LinearFold: linear-time approximate RNA folding by 5''-to-3'' dynamic programming and beam search'
+links:
+  code: https://github.com/LinearFold/LinearFold
+added: '2026-12-29'
+evidence: We present a novel alternative O(n3)-time dynamic programming algorithm for RNA folding that is amenable to heuristics
+  that make it run in O(n) time and O(n) space, while producing a high-quality approximation to the optimal solution.

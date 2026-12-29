@@ -1,0 +1,23 @@
+name: LADS
+full_name: linear amplification for deep sequencing
+category: wet
+summary: Copies adapter-ligated DNA into RNA with T7 polymerase instead of using PCR, then sequences the cDNA. Avoids the
+  bias of PCR against regions rich in AT or GC.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+reference:
+  doi: 10.1038/nprot.2011.345
+  year: 2011
+  journal: Nat Protoc
+  first_author: Hoeijmakers WA
+  last_author: Stunnenberg HG
+  pmid: '21720315'
+  title: Linear amplification for deep sequencing
+links: {}
+added: '2026-12-29'
+evidence: Linear amplification for deep sequencing (LADS) is an amplification method that produces representative libraries
+  for Illumina next-generation sequencing within 2 d.

@@ -1,0 +1,21 @@
+name: Dinopore
+category: dry
+summary: Finds A-to-I editing sites from nanopore sequencing of native RNA.
+readouts:
+- rna-modification
+- rna-a-to-i
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-022-01513-3
+  year: 2022
+  journal: Nat Methods
+  first_author: Nguyen TA
+  last_author: Tan MH
+  pmid: '35697834'
+  title: Direct identification of A-to-I editing sites with nanopore native RNA sequencing
+links: {}
+added: '2026-12-29'
+evidence: Traditionally, inosines are identified indirectly as variants from Illumina RNA-sequencing data because they are
+  interpreted as guanosines by cellular machineries.

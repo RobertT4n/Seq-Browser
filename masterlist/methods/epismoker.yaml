@@ -1,0 +1,20 @@
+name: EpiSmokEr
+category: dry
+summary: Predicts smoking status from blood DNA methylation.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.2217/epi-2019-0206
+  year: 2019
+  journal: Epigenomics
+  first_author: Bollepalli S
+  last_author: Ollikainen M
+  pmid: '31466478'
+  title: 'EpiSmokEr: a robust classifier to determine smoking status from DNA methylation data'
+links: {}
+added: '2026-12-29'
+evidence: We provide an R package, EpiSmokEr (Epigenetic Smoking status Estimator), facilitating the use of our classifier
+  to predict smoking status in future studies.

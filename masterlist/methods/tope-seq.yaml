@@ -1,0 +1,35 @@
+name: Tope-seq
+full_name: T cell epitope sequencing
+category: wet
+summary: T cells attack target cells that each carry one peptide-coding minigene. Attacked cells are sorted and their minigenes
+  sequenced to find what the T cells recognize.
+readouts:
+- receptor-ligand
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- facs-sorting
+- amplicon-pcr
+species:
+- mouse
+reference:
+  doi: 10.1038/s41467-019-12444-7
+  year: 2019
+  journal: Nat Commun
+  first_author: Sharma G
+  last_author: Holt RA
+  pmid: '31591401'
+  pmcid: PMC6779888
+  title: Rapid selection and identification of functional CD8 + T cell epitopes from large peptide-coding libraries
+see_also:
+- doi: 10.3389/fimmu.2025.1719827
+  year: 2025
+  journal: Front Immunol
+  first_author: Sharma G
+  note: later paper that uses the name Tope-seq and cites the 2019 paper as its source
+links: {}
+added: '2026-12-29'
+evidence: Here, we report a method for deep and unbiased T cell epitope profiling, using in vitro co-culture of CD8+ T cells
+  together with target cells transduced with high-complexity, epitope-encoding minigene libraries.

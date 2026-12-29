@@ -1,0 +1,22 @@
+name: MAGeCKFlute
+category: dry
+summary: Pipeline for the analysis of pooled CRISPR screens and the pathways behind the hits.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+builds_on:
+- mageck
+reference:
+  doi: 10.1038/s41596-018-0113-7
+  year: 2019
+  journal: Nat Protoc
+  first_author: Wang B
+  last_author: Liu XS
+  pmid: '30710114'
+  pmcid: PMC6862721
+  title: Integrative analysis of pooled CRISPR genetic screens using MAGeCKFlute
+links: {}
+added: '2026-12-29'
+evidence: Here, we describe how to perform computational analysis of CRISPR screens using the MAGeCKFlute pipeline.

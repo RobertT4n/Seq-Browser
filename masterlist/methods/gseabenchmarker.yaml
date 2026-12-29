@@ -1,0 +1,22 @@
+name: GSEABenchmarkeR
+category: dry
+summary: Framework for testing gene set enrichment methods on many datasets.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bib/bbz158
+  year: 2021
+  journal: Brief Bioinform
+  first_author: Geistlinger L
+  last_author: Waldron L
+  pmid: '32026945'
+  pmcid: PMC7820859
+  title: Toward a gold standard for benchmarking gene set enrichment analysis
+links:
+  code: https://bioconductor.org/packages/GSEABenchmarkeR
+added: '2026-12-29'
+evidence: We develop an extensible framework for reproducible benchmarking of enrichment methods based on defined criteria
+  for applicability, gene set prioritization and detection of relevant processes.

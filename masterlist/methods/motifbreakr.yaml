@@ -1,0 +1,24 @@
+name: motifbreakR
+category: dry
+summary: Predicts whether a variant disrupts a transcription factor binding site.
+readouts:
+- genome-sequence
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btv470
+  year: 2015
+  journal: Bioinformatics
+  first_author: Coetzee SG
+  last_author: Hazelett DJ
+  pmid: '26272984'
+  pmcid: PMC4653394
+  title: 'motifbreakR: an R/Bioconductor package for predicting variant effects at transcription factor binding sites'
+links:
+  code: https://github.com/Simon-Coetzee/MotifBreakR
+added: '2026-12-29'
+evidence: Consequently we introduce motifbreakR, which allows the biologist to judge whether the sequence surrounding a polymorphism
+  or mutation is a good match, and how much information is gained or lost in one allele of the polymorphism or mutation relative
+  to the other.

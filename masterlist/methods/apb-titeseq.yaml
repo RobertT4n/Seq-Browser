@@ -1,0 +1,28 @@
+name: APB-TiteSeq
+full_name: Amplicon/Protein Bead Display titration sequencing
+category: wet
+summary: Hydrogel beads each display many copies of one protein variant and its DNA. Sorting the beads at several ligand levels
+  and sequencing gives binding strength for thousands of variants.
+readouts:
+- receptor-ligand
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- particle-templated-emulsion
+- facs-sorting
+- amplicon-pcr
+builds_on:
+- tite-seq
+reference:
+  doi: 10.64898/2026.05.28.728566
+  year: 2026
+  journal: bioRxiv
+  first_author: Passow DR
+  last_author: Fordyce PM
+  title: Amplicon/Protein Bead Display enables quantitative in vitro biochemistry at scale
+links: {}
+added: '2026-12-29'
+evidence: Here, we present Amplicon/Protein Bead Display (APB-Display), which expresses and purifies >100,000 protein variants
+  in vitro in 1 day.

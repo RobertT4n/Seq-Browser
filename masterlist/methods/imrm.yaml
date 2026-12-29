@@ -1,0 +1,21 @@
+name: iMRM
+category: dry
+summary: Predicts several kinds of RNA modification from sequence at once.
+readouts:
+- rna-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa155
+  year: 2020
+  journal: Bioinformatics
+  first_author: Liu K
+  last_author: Chen W
+  pmid: '32134472'
+  title: 'iMRM: a platform for simultaneously identifying multiple kinds of RNA modifications'
+links:
+  code: https://github.com/liukeweiaway/iMRM
+added: '2026-12-29'
+evidence: To address such a challenge, in this article, we developed a new predictor called iMRM, which is able to simultaneously
+  identify m6A, m5C, m1A, ψ and A-to-I modifications in Homo sapiens, Mus musculus and Saccharomyces cerevisiae.

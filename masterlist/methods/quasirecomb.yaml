@@ -1,0 +1,21 @@
+name: QuasiRecomb
+category: dry
+summary: Infers the mix of virus strains in a patient, including recombinants.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1089/cmb.2012.0232
+  year: 2013
+  journal: J Comput Biol
+  first_author: Töpfer A
+  last_author: Beerenwinkel N
+  pmid: '23383997'
+  pmcid: PMC3576916
+  title: Probabilistic inference of viral quasispecies subject to recombination
+links: {}
+added: '2026-12-29'
+evidence: We present a jumping hidden Markov model that describes the generation of viral quasispecies and a method to infer
+  its parameters from next-generation sequencing data.

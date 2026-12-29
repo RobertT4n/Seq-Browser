@@ -1,0 +1,21 @@
+name: Melissa
+category: dry
+summary: Clusters single cells by DNA methylation and fills in missing sites.
+readouts:
+- dna-methylation
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-019-1665-8
+  year: 2019
+  journal: Genome Biol
+  first_author: Kapourani CA
+  last_author: Sanguinetti G
+  pmid: '30898142'
+  pmcid: PMC6427844
+  title: 'Melissa: Bayesian clustering and imputation of single-cell methylomes'
+links: {}
+added: '2026-12-29'
+evidence: Here, we introduce Melissa (MEthyLation Inference for Single cell Analysis), a Bayesian hierarchical method to cluster
+  cells based on local methylation patterns, discovering patterns of epigenetic variability between cells.

@@ -1,0 +1,27 @@
+name: DNA-barcoded pMHC multimers
+full_name: DNA-barcoded peptide-MHC multimer T-cell screening
+category: wet
+summary: Labels each peptide-MHC multimer with its own DNA barcode, sorts the T cells that bind and sequences the barcodes.
+  More than 1,000 peptides can be tested in one sample.
+readouts:
+- receptor-ligand
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- facs-sorting
+- amplicon-pcr
+species:
+- human
+reference:
+  doi: 10.1038/nbt.3662
+  year: 2016
+  journal: Nat Biotechnol
+  first_author: Bentzen AK
+  last_author: Hadrup SR
+  pmid: '27571370'
+  title: Large-scale detection of antigen-specific T cells using peptide-MHC-I multimers labeled with DNA barcodes
+links: {}
+added: '2026-12-29'
+evidence: Current cytometry-based approaches are limited to the simultaneous screening of 10-100 distinct T-cell specificities
+  in one sample.

@@ -1,0 +1,21 @@
+name: CCAT
+category: dry
+summary: Judges ChIP-seq signal against a control, also for weak signals.
+readouts:
+- protein-dna-binding
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btq128
+  year: 2010
+  journal: Bioinformatics
+  first_author: Xu H
+  last_author: Sung WK
+  pmid: '20371496'
+  title: A signal-noise model for significance analysis of ChIP-seq with negative control
+links: {}
+added: '2026-12-29'
+evidence: We propose a linear signal-noise model, in which a noise rate was introduced to represent the fraction of noise
+  in a ChIP library.

@@ -1,0 +1,31 @@
+name: Lantern
+category: wet
+summary: Light-activated protein, improved by directed evolution, that labels nearby RNA and proteins in under a minute. Sequencing
+  the labelled RNA shows what sits in each part of the cell.
+readouts:
+- rna
+- protein-localization
+resolution:
+- bulk
+- subcellular
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- human
+builds_on:
+- cap-seq-proximity-rna-labeling
+reference:
+  doi: 10.1038/s41589-026-02313-y
+  year: 2026
+  journal: Nat Chem Biol
+  first_author: Fang Y
+  last_author: Zou P
+  pmid: '42706326'
+  pmcid: PMC13787997
+  title: Directed evolution of Lantern enables rapid RNA and protein proximity labeling
+  preprint_doi: 10.21203/rs.3.rs-6890342/v1
+links: {}
+added: '2026-12-29'
+evidence: Here we introduce Lantern, an engineered flavoprotein optimized via directed evolution, which enables sub‑minute,
+  spatially resolved labeling of cellular biomolecules.

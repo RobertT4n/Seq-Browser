@@ -1,0 +1,23 @@
+name: Circle-Map
+category: dry
+summary: Finds circular DNA in sequencing data to the exact base.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-019-3160-3
+  year: 2019
+  journal: BMC Bioinformatics
+  first_author: Prada-Luengo I
+  last_author: Regenberg B
+  pmid: '31830908'
+  pmcid: PMC6909605
+  title: Sensitive detection of circular DNAs at single-nucleotide resolution using guided realignment of partially aligned
+    reads
+links:
+  code: https://github.com/iprada/Circle-Map
+added: '2026-12-29'
+evidence: Here, we propose a new method, Circle-Map that guides the realignment of partially aligned reads using information
+  from discordantly mapped reads to map the short unaligned portions using a probabilistic model.

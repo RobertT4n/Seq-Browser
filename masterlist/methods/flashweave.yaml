@@ -1,0 +1,23 @@
+name: FlashWeave
+category: dry
+summary: Infers networks of direct interactions between microbes from large sequencing datasets.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cels.2019.08.002
+  year: 2019
+  journal: Cell Syst
+  first_author: Tackmann J
+  last_author: von Mering C
+  pmid: '31542415'
+  title: Rapid Inference of Direct Interactions in Large-Scale Ecological Networks from Heterogeneous Microbial Sequencing
+    Data
+links:
+  code: https://github.com/meringlab/FlashWeave.jl
+added: '2026-12-29'
+evidence: Here, we present FlashWeave, a computational approach based on a flexible Probabilistic Graphical Model framework
+  that integrates metadata and predicts direct microbial interactions from heterogeneous microbial abundance data sets with
+  hundreds of thousands of samples.

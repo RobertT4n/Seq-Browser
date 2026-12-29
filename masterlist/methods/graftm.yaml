@@ -1,0 +1,23 @@
+name: GraftM
+category: dry
+summary: Finds and classifies marker genes in metagenomes by their place in a gene tree.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gky174
+  year: 2018
+  journal: Nucleic Acids Res
+  first_author: Boyd JA
+  last_author: Tyson GW
+  pmid: '29562347'
+  pmcid: PMC6007438
+  title: 'GraftM: a tool for scalable, phylogenetically informed classification of genes within metagenomes'
+links:
+  code: https://github.com/geronimp/graftM
+added: '2026-12-29'
+evidence: Here we introduce GraftM, a tool that uses gene specific packages to rapidly identify gene families in metagenomic
+  data using hidden Markov models (HMMs) or DIAMOND databases, and classifies these sequences using placement into pre-constructed
+  gene trees.

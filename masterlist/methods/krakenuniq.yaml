@@ -1,0 +1,24 @@
+name: KrakenUniq
+category: dry
+summary: Metagenomic classifier that counts unique k-mers to reduce false hits.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+builds_on:
+- kraken
+reference:
+  doi: 10.1186/s13059-018-1568-0
+  year: 2018
+  journal: Genome Biol
+  first_author: Breitwieser FP
+  last_author: Salzberg SL
+  pmid: '30445993'
+  pmcid: PMC6238331
+  title: 'KrakenUniq: confident and fast metagenomics classification using unique k-mer counts'
+links:
+  code: https://github.com/fbreitwieser/krakenuniq
+added: '2026-12-29'
+evidence: We present KrakenUniq, a novel metagenomics classifier that combines the fast k-mer-based classification of Kraken
+  with an efficient algorithm for assessing the coverage of unique k-mers found in each species in a dataset.

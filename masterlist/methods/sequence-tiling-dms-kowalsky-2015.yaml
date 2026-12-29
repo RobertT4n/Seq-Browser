@@ -1,0 +1,24 @@
+name: Sequence-tiling DMS (Kowalsky 2015)
+category: wet
+summary: Splits a full-length gene into tiles short enough for sequencing and scores mutations in each tile. Gives the effect
+  of single mutations across whole proteins.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1371/journal.pone.0118193
+  year: 2015
+  journal: PLoS One
+  first_author: Kowalsky CA
+  last_author: Whitehead TA
+  pmid: '25790064'
+  pmcid: PMC4366243
+  title: High-resolution sequence-function mapping of full-length proteins
+links: {}
+added: '2026-12-29'
+evidence: Deep sequencing of library DNA allows frequency reconstruction for tens of thousands of variants in a single experiment,
+  yet short read lengths of current sequencers makes it challenging to probe genes encoding full-length proteins.

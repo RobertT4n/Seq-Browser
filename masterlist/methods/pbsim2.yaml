@@ -1,0 +1,23 @@
+name: PBSIM2
+category: dry
+summary: Simulates long reads with realistic quality scores.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa835
+  year: 2021
+  journal: Bioinformatics
+  first_author: Ono Y
+  last_author: Hamada M
+  pmid: '32976553'
+  pmcid: PMC8097687
+  title: 'PBSIM2: a simulator for long-read sequencers with a novel generative model of quality scores'
+links:
+  code: https://github.com/yukiteruono/pbsim2
+added: '2026-12-29'
+evidence: To capture characteristics of errors in reads for long-read sequencers, here, we introduce a generative model for
+  quality scores, in which a hidden Markov Model with a latest model selection method, called factorized information criteria,
+  is utilized.

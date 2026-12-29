@@ -1,0 +1,22 @@
+name: ElasticBLAST
+category: dry
+summary: Runs BLAST searches with very many sequences on cloud computers.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+builds_on:
+- blast
+reference:
+  doi: 10.1186/s12859-023-05245-9
+  year: 2023
+  journal: BMC Bioinformatics
+  first_author: Camacho C
+  last_author: Madden TL
+  pmid: '36967390'
+  pmcid: PMC10040096
+  title: 'ElasticBLAST: accelerating sequence search via cloud computing'
+links: {}
+added: '2026-12-29'
+evidence: We present ElasticBLAST, a cloud native application to perform BLAST alignments in the cloud.

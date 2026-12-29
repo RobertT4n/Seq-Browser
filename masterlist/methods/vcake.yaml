@@ -1,0 +1,20 @@
+name: VCAKE
+category: dry
+summary: Assembles small genomes from short reads while tolerating errors.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btm451
+  year: 2007
+  journal: Bioinformatics
+  first_author: Jeck WR
+  last_author: Jones CD
+  pmid: '17893086'
+  title: Extending assembly of short DNA sequences to handle error
+links: {}
+added: '2026-12-29'
+evidence: We present VCAKE (Verified Consensus Assembly by K-mer Extension), a modification of simple k-mer extension that
+  overcomes error by using high depth coverage.

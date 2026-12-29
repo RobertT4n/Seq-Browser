@@ -1,0 +1,20 @@
+name: Homopolish
+category: dry
+summary: Fixes systematic nanopore errors in microbial genomes by comparison with related genomes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02282-6
+  year: 2021
+  journal: Genome Biol
+  first_author: Huang YT
+  last_author: Shih PW
+  pmid: '33789731'
+  pmcid: PMC8011154
+  title: 'Homopolish: a method for the removal of systematic errors in nanopore sequencing by homologous polishing'
+links: {}
+added: '2026-12-29'
+evidence: The developed program, Homopolish, outperforms Medaka and HELEN in bacteria, viruses, fungi, and metagenomic datasets.

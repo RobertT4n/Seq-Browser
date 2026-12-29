@@ -1,0 +1,22 @@
+name: BinSanity
+category: dry
+summary: Groups metagenomic contigs into genomes by coverage and composition.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.7717/peerj.3035
+  year: 2017
+  journal: PeerJ
+  first_author: Graham ED
+  last_author: Tully BJ
+  pmid: '28289564'
+  pmcid: PMC5345454
+  title: 'BinSanity: unsupervised clustering of environmental microbial assemblies using coverage and affinity propagation'
+links: {}
+added: '2026-12-29'
+evidence: We are introducing a new binning method, BinSanity, that utilizes the clustering algorithm affinity propagation
+  (AP), to cluster assemblies using coverage with compositional based refinement (tetranucleotide frequency and percent GC
+  content) to optimize bins containing multiple source organisms.

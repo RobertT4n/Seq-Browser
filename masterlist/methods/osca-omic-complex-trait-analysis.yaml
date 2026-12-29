@@ -1,0 +1,22 @@
+name: OSCA (omic complex trait analysis)
+category: dry
+summary: Tests links between omic profiles such as DNA methylation and complex traits.
+readouts:
+- dna-methylation
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-019-1718-z
+  year: 2019
+  journal: Genome Biol
+  first_author: Zhang F
+  last_author: Yang J
+  pmid: '31138268'
+  pmcid: PMC6537380
+  title: 'OSCA: a tool for omic-data-based complex trait analysis'
+links: {}
+added: '2026-12-29'
+evidence: Here, we propose a mixed-linear-model-based method called MOMENT that tests for association between a DNAm probe
+  and trait with all other distal probes fitted in multiple random-effect components to account for unobserved confounders.

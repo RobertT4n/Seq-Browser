@@ -1,0 +1,23 @@
+name: Traitar
+category: dry
+summary: Predicts microbial traits from genome sequences.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1128/mSystems.00101-16
+  year: 2016
+  journal: mSystems
+  first_author: Weimann A
+  last_author: McHardy AC
+  pmid: '28066816'
+  pmcid: PMC5192078
+  title: 'From Genomes to Phenotypes: Traitar, the Microbial Trait Analyzer'
+links:
+  code: https://github.com/hzi-bifo/traitar
+added: '2026-12-29'
+evidence: We describe Traitar, the microbial trait analyzer, which is a fully automated software package for deriving phenotypes
+  from a genome sequence.

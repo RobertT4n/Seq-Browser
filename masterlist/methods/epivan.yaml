@@ -1,0 +1,21 @@
+name: EPIVAN
+category: dry
+summary: Neural network that predicts which enhancers and promoters interact, from DNA sequence.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz694
+  year: 2020
+  journal: Bioinformatics
+  first_author: Hong Z
+  last_author: Liu X
+  pmid: '31588505'
+  title: Identifying enhancer-promoter interactions with neural network based on pre-trained DNA vectors and attention mechanism
+links:
+  code: https://github.com/hzy95/EPIVAN
+added: '2026-12-29'
+evidence: In this article, we propose a new deep learning method, namely EPIVAN, that enables predicting long-range EPIs using
+  only genomic sequences.

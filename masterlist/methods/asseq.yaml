@@ -1,0 +1,22 @@
+name: asSeq
+category: dry
+summary: Maps expression QTLs from RNA sequencing with total and allele-specific counts.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1111/j.1541-0420.2011.01654.x
+  year: 2012
+  journal: Biometrics
+  first_author: Sun W
+  last_author: Sun W
+  pmid: '21838806'
+  pmcid: PMC3218220
+  title: A statistical framework for eQTL mapping using RNA-seq data
+links: {}
+added: '2026-12-29'
+evidence: Using RNA-seq, the expression of a gene can be estimated using the total number of sequence reads mapped to that
+  gene, known as the total read count (TReC).

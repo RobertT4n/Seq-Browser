@@ -1,0 +1,23 @@
+name: DENA
+category: dry
+summary: Finds and measures m6A in native RNA with a neural network trained on Arabidopsis.
+readouts:
+- rna-modification
+- rna-m6a
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02598-3
+  year: 2022
+  journal: Genome Biol
+  first_author: Qin H
+  last_author: Li X
+  pmid: '35039061'
+  pmcid: PMC8762864
+  title: 'DENA: training an authentic neural network model using Nanopore sequencing data of Arabidopsis transcripts for detection
+    and quantification of N 6 -methyladenosine on RNA'
+links: {}
+added: '2026-12-29'
+evidence: Here, we develop a neural network, DENA, for m6A quantification using the sequencing data of in vivo transcripts
+  from Arabidopsis.

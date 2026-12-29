@@ -1,0 +1,21 @@
+name: GPSA
+category: dry
+summary: Aligns spatial samples to a common coordinate system.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-023-01972-2
+  year: 2023
+  journal: Nat Methods
+  first_author: Jones A
+  last_author: Engelhardt BE
+  pmid: '37592182'
+  pmcid: PMC10482692
+  title: Alignment of spatial genomics data using deep Gaussian processes
+links: {}
+added: '2026-12-29'
+evidence: Here, we propose a probabilistic model that aligns spatially-resolved samples onto a known or unknown common coordinate
+  system (CCS) with respect to phenotypic readouts (for example, gene expression).

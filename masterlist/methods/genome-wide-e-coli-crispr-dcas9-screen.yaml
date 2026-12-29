@@ -1,0 +1,29 @@
+name: Genome-wide E. coli CRISPR-dCas9 screen
+category: wet
+summary: Silences genes across the E. coli genome with about 92,000 guide RNAs and counts the guides by sequencing. Finds
+  essential genes and genes that phages need.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+species:
+- microbe
+perturbation:
+- crispr-interference
+reference:
+  doi: 10.1371/journal.pgen.1007749
+  year: 2018
+  journal: PLoS Genet
+  first_author: Rousset F
+  last_author: Bikard D
+  pmid: '30403660'
+  pmcid: PMC6242692
+  title: Genome-wide CRISPR-dCas9 screens in E. coli identify essential genes and phage host factors
+  preprint_doi: 10.1101/308916
+links: {}
+added: '2026-12-29'
+evidence: Here, we report a genome-wide CRISPR-dCas9 screen using a starting pool of ~ 92,000 sgRNAs which target random positions
+  in the chromosome of E. coli.

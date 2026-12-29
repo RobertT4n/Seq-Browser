@@ -1,0 +1,21 @@
+name: ChromaSig
+category: dry
+summary: Finds chromatin patterns that recur across the genome without prior knowledge.
+readouts:
+- histone-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1000201
+  year: 2008
+  journal: PLoS Comput Biol
+  first_author: Hon G
+  last_author: Wang W
+  pmid: '18927605'
+  pmcid: PMC2556089
+  title: 'ChromaSig: a probabilistic approach to finding common chromatin signatures in the human genome'
+links: {}
+added: '2026-12-29'
+evidence: Here, we describe an unsupervised learning method called ChromaSig to find, in an unbiased fashion, commonly occurring
+  chromatin signatures in both tiling microarray and sequencing data.

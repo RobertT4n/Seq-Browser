@@ -1,0 +1,21 @@
+name: Chiron
+category: dry
+summary: Deep learning basecaller that turns nanopore signal directly into DNA sequence.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/gigascience/giy037
+  year: 2018
+  journal: Gigascience
+  first_author: Teng H
+  last_author: Coin LJM
+  pmid: '29648610'
+  pmcid: PMC5946831
+  title: 'Chiron: translating nanopore raw signal directly into nucleotide sequence using deep learning'
+links: {}
+added: '2026-12-29'
+evidence: Here, we report Chiron, the first deep learning model to achieve end-to-end basecalling and directly translate the
+  raw signal to DNA sequence without the error-prone segmentation step.

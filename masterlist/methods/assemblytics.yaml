@@ -1,0 +1,22 @@
+name: Assemblytics
+category: dry
+summary: Web app that finds structural variants by comparing a genome assembly with a reference.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btw369
+  year: 2016
+  journal: Bioinformatics
+  first_author: Nattestad M
+  last_author: Schatz MC
+  pmid: '27318204'
+  pmcid: PMC6191160
+  title: 'Assemblytics: a web analytics tool for the detection of variants from an assembly'
+links:
+  code: https://github.com/marianattestad/assemblytics
+added: '2026-12-29'
+evidence: Assemblytics is a web app for detecting and analyzing variants from a de novo genome assembly aligned to a reference
+  genome.

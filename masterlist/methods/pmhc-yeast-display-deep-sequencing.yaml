@@ -1,0 +1,27 @@
+name: pMHC yeast display deep sequencing
+full_name: peptide-MHC yeast display with deep sequencing
+category: wet
+summary: Yeast cells display a large library of peptide-MHC molecules, and a T-cell receptor picks out the ones it binds.
+  Sequencing the selected peptides shows what each receptor can recognize.
+readouts:
+- receptor-ligand
+resolution:
+- bulk
+scope: targeted
+chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+species:
+- human
+- mouse
+reference:
+  doi: 10.1016/j.cell.2014.03.047
+  year: 2014
+  journal: Cell
+  first_author: Birnbaum ME
+  last_author: Garcia KC
+  pmid: '24855945'
+  pmcid: PMC4071348
+  title: Deconstructing the peptide-MHC specificity of T cell recognition
+links: {}
+added: '2026-12-29'
+evidence: We developed a system to identify MHC-presented peptide ligands by combining TCR selection of highly diverse yeast-displayed
+  peptide-MHC libraries with deep sequencing.
