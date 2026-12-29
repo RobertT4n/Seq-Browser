@@ -1,0 +1,23 @@
+name: tensorQTL
+category: dry
+summary: Maps genetic variants that affect gene expression, using graphics processors for speed.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-019-1836-7
+  year: 2019
+  journal: Genome Biol
+  first_author: Taylor-Weiner A
+  last_author: Getz G
+  pmid: '31675989'
+  pmcid: PMC6823959
+  title: Scaling computational genomics to millions of individuals with GPUs
+links:
+  code: https://github.com/broadinstitute/tensorqtl
+added: '2026-12-29'
+evidence: Here, we show that high efficiency at low cost can be achieved by leveraging general-purpose libraries for computing
+  using graphics processing units (GPUs), such as PyTorch and TensorFlow.

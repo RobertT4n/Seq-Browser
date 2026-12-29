@@ -1,0 +1,21 @@
+name: omniCLIP
+category: dry
+summary: Bayesian peak finder for CLIP-seq data that models background and technical noise.
+readouts:
+- rna-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-018-1521-2
+  year: 2018
+  journal: Genome Biol
+  first_author: Drewe-Boss P
+  last_author: Ohler U
+  pmid: '30384847'
+  pmcid: PMC6211453
+  title: 'omniCLIP: probabilistic identification of protein-RNA interactions from CLIP-seq data'
+links: {}
+added: '2026-12-29'
+evidence: Here, we present a probabilistic model called omniCLIP that can detect regulatory elements in RNAs from data of
+  all CLIP-seq assays. omniCLIP jointly models data across replicates and can integrate background information.

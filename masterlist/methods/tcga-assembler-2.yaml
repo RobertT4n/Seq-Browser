@@ -1,0 +1,21 @@
+name: TCGA-assembler 2
+category: dry
+summary: Downloads and prepares cancer genome and proteome project data.
+readouts:
+- genome-sequence
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btx812
+  year: 2018
+  journal: Bioinformatics
+  first_author: Wei L
+  last_author: Ji Y
+  pmid: '29272348'
+  pmcid: PMC5925773
+  title: 'TCGA-assembler 2: software pipeline for retrieval and processing of TCGA/CPTAC data'
+links: {}
+added: '2026-12-29'
+evidence: In 2014, we developed TCGA-Assembler, a software pipeline for retrieval and processing of public TCGA data.

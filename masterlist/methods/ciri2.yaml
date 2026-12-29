@@ -1,0 +1,23 @@
+name: CIRI2
+category: dry
+summary: Faster circular RNA finder that matches several seeds per read.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+variant_of:
+- ciri
+reference:
+  doi: 10.1093/bib/bbx014
+  year: 2018
+  journal: Brief Bioinform
+  first_author: Gao Y
+  last_author: Zhao F
+  pmid: '28334140'
+  title: Circular RNA identification based on multiple seed matching
+links: {}
+added: '2026-12-29'
+evidence: Here, we propose an improved multithreading detection tool, CIRI2, which used an adapted maximum likelihood estimation
+  based on multiple seed matching to identify back-spliced junction reads and to filter false positives derived from repetitive
+  sequences and mapping errors.

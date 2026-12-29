@@ -1,0 +1,21 @@
+name: Piphillin
+category: dry
+summary: Predicts the gene content of a microbiome from marker-gene sequencing.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0166104
+  year: 2016
+  journal: PLoS One
+  first_author: Iwai S
+  last_author: DeSantis TZ
+  pmid: '27820856'
+  pmcid: PMC5098786
+  title: 'Piphillin: Improved Prediction of Metagenomic Content by Direct Inference from Human Microbiomes'
+links: {}
+added: '2026-12-29'
+evidence: Here we introduce Piphillin, a straightforward algorithm independent of any proposed phylogenetic tree, leveraging
+  contemporary functional databases and not obliged to any singular data pre-processing protocol.

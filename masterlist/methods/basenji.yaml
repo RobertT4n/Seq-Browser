@@ -1,0 +1,23 @@
+name: Basenji
+category: dry
+summary: Neural network that predicts chromatin and gene expression signals along chromosomes from DNA sequence.
+readouts:
+- genome-sequence
+- rna
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.227819.117
+  year: 2018
+  journal: Genome Res
+  first_author: Kelley DR
+  last_author: Snoek J
+  pmid: '29588361'
+  pmcid: PMC5932613
+  title: Sequential regulatory activity prediction across chromosomes with convolutional neural networks
+links: {}
+added: '2026-12-29'
+evidence: Here, we develop a machine-learning system to predict cell-type-specific epigenetic and transcriptional profiles
+  in large mammalian genomes from DNA sequence alone.

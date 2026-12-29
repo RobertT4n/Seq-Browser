@@ -1,0 +1,22 @@
+name: InterVar
+category: dry
+summary: Classifies genetic variants by the 2015 ACMG-AMP clinical guidelines.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.ajhg.2017.01.004
+  year: 2017
+  journal: Am J Hum Genet
+  first_author: Li Q
+  last_author: Wang K
+  pmid: '28132688'
+  pmcid: PMC5294755
+  title: 'InterVar: Clinical Interpretation of Genetic Variants by the 2015 ACMG-AMP Guidelines'
+links:
+  code: https://github.com/WGLab/InterVar
+added: '2026-12-29'
+evidence: To address these problems, we propose a suite of methods for implementing these criteria and have developed a tool
+  called InterVar to help human reviewers interpret the clinical significance of variants.

@@ -1,0 +1,22 @@
+name: IMAGE (gap closing)
+full_name: iterative mapping and assembly for gap elimination
+category: dry
+summary: Closes gaps in draft assemblies by repeated mapping and local assembly of short reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/gb-2010-11-4-r41
+  year: 2010
+  journal: Genome Biol
+  first_author: Tsai IJ
+  last_author: Berriman M
+  pmid: '20388197'
+  pmcid: PMC2884544
+  title: Improving draft assemblies by iterative mapping and assembly of short reads to eliminate gaps
+links: {}
+added: '2026-12-29'
+evidence: We present a practical approach that uses Illumina sequences to improve draft genome assemblies by aligning sequences
+  against contig ends and performing local assemblies to produce gap-spanning contigs.

@@ -1,0 +1,30 @@
+name: DELIVER
+full_name: directed evolution of AAV capsids leveraging in vivo expression of transgene RNA
+category: wet
+summary: Injects a library of AAV capsid variants into animals and sequences the RNA they express in the target tissue. Picks
+  capsids that truly deliver genes, for example to muscle.
+readouts:
+- functional-screen
+- rna
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+species:
+- mouse
+- other-vertebrate
+reference:
+  doi: 10.1016/j.cell.2021.08.028
+  year: 2021
+  journal: Cell
+  first_author: Tabebordbar M
+  last_author: Sabeti PC
+  pmid: '34506722'
+  pmcid: PMC9344975
+  title: Directed evolution of a family of AAV capsid variants enabling potent muscle-directed gene delivery across species
+links: {}
+added: '2026-12-29'
+evidence: Yet, delivering therapeutic genetic modifiers to specific cells in vivo has been challenging, particularly in large,
+  anatomically distributed tissues such as skeletal muscle.

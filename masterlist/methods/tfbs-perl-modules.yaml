@@ -1,0 +1,20 @@
+name: TFBS (Perl modules)
+category: dry
+summary: Perl modules for finding and analysing transcription factor binding sites.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/18.8.1135
+  year: 2002
+  journal: Bioinformatics
+  first_author: Lenhard B
+  last_author: Wasserman WW
+  pmid: '12176838'
+  title: 'TFBS: Computational framework for transcription factor binding site analysis'
+links: {}
+added: '2026-12-29'
+evidence: It implements objects representing specificity profile matrices, binding sites and sets thereof, pattern generators,
+  and pattern database interfaces.

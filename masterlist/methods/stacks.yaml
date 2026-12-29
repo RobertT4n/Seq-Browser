@@ -1,0 +1,21 @@
+name: Stacks
+category: dry
+summary: Builds and genotypes loci from short reads such as RAD-seq, without a reference.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1534/g3.111.000240
+  year: 2011
+  journal: G3 (Bethesda)
+  first_author: Catchen JM
+  last_author: Postlethwait JH
+  pmid: '22384329'
+  pmcid: PMC3276136
+  title: 'Stacks: building and genotyping Loci de novo from short-read sequences'
+links: {}
+added: '2026-12-29'
+evidence: Stacks is a software system that uses short-read sequence data to identify and genotype loci in a set of individuals
+  either de novo or by comparison to a reference genome.

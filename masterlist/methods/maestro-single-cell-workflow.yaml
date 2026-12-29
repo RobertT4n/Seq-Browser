@@ -1,0 +1,25 @@
+name: MAESTRO (single-cell workflow)
+full_name: model-based analyses of transcriptome and regulome
+category: dry
+summary: Workflow that processes and joins single-cell RNA-seq and ATAC-seq.
+readouts:
+- rna
+- chromatin-accessibility
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-020-02116-x
+  year: 2020
+  journal: Genome Biol
+  first_author: Wang C
+  last_author: Liu XS
+  pmid: '32767996'
+  pmcid: PMC7412809
+  title: Integrative analyses of single-cell transcriptome and regulome using MAESTRO
+links:
+  code: https://github.com/liulab-dfci/MAESTRO
+added: '2026-12-29'
+evidence: We present Model-based AnalysEs of Transcriptome and RegulOme (MAESTRO), a comprehensive open-source computational
+  workflow ( http://github.com/liulab-dfci/MAESTRO ) for the integrative analyses of single-cell RNA-seq (scRNA-seq) and ATAC-seq
+  (scATAC-seq) data from multiple platforms.

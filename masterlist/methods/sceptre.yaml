@@ -1,0 +1,23 @@
+name: SCEPTRE
+category: dry
+summary: Well-calibrated test for perturbation effects in single-cell CRISPR screens.
+readouts:
+- functional-screen
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02545-2
+  year: 2021
+  journal: Genome Biol
+  first_author: Barry T
+  last_author: Katsevich E
+  pmid: '34930414'
+  pmcid: PMC8686614
+  title: SCEPTRE improves calibration and sensitivity in single-cell CRISPR screen analysis
+links: {}
+added: '2026-12-29'
+evidence: 'We propose SCEPTRE: analysis of single-cell perturbation screens via conditional resampling, which infers associations
+  between perturbations and expression by resampling the former according to a working model for perturbation detection probability
+  in each cell.'

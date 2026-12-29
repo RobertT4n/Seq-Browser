@@ -1,0 +1,21 @@
+name: GeneMark-ES
+category: dry
+summary: Finds genes in new eukaryotic genomes by training itself on the genome.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gki937
+  year: 2005
+  journal: Nucleic Acids Res
+  first_author: Lomsadze A
+  last_author: Borodovsky M
+  pmid: '16314312'
+  pmcid: PMC1298918
+  title: Gene identification in novel eukaryotic genomes by self-training algorithm
+links: {}
+added: '2026-12-29'
+evidence: However, genomic organization of novel eukaryotic genomes is diverse and ab initio gene finding tools tuned up for
+  previously studied species are rarely suitable for efficacious gene hunting in DNA sequences of a new genome.

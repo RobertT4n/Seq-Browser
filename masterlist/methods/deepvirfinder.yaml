@@ -1,0 +1,22 @@
+name: DeepVirFinder
+category: dry
+summary: Neural network that recognizes viral sequences in metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1007/s40484-019-0187-4
+  year: 2020
+  journal: Quant Biol
+  first_author: Ren J
+  last_author: Sun F
+  pmid: '34084563'
+  pmcid: PMC8172088
+  title: Identifying viruses from metagenomic data using deep learning
+links: {}
+added: '2026-12-29'
+evidence: Methods Here we developed a reference-free and alignment-free machine learning method, DeepVirFinder, for identifying
+  viral sequences in metagenomic data using deep learning.

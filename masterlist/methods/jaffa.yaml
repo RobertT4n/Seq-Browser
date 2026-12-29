@@ -1,0 +1,22 @@
+name: JAFFA
+category: dry
+summary: Finds fusion genes in RNA-seq by comparing reads with a reference transcriptome.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13073-015-0167-x
+  year: 2015
+  journal: Genome Med
+  first_author: Davidson NM
+  last_author: Oshlack A
+  pmid: '26019724'
+  pmcid: PMC4445815
+  title: 'JAFFA: High sensitivity transcriptome-focused fusion gene detection'
+links:
+  code: https://github.com/Oshlack/JAFFA
+added: '2026-12-29'
+evidence: JAFFA (https://github.com/Oshlack/JAFFA/wiki) is a sensitive fusion detection method that outperforms other methods
+  with reads of 100 bp or greater.

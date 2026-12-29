@@ -1,0 +1,23 @@
+name: InferCNV
+category: dry
+summary: Infers large copy number changes from single-cell RNA-seq. The approach was introduced in this glioblastoma study.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1126/science.1254257
+  year: 2014
+  journal: Science
+  first_author: Patel AP
+  last_author: Bernstein BE
+  pmid: '24925914'
+  pmcid: PMC4123637
+  title: Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma
+links: {}
+added: '2026-12-29'
+evidence: We used single-cell RNA sequencing (RNA-seq) to profile 430 cells from five primary glioblastomas, which we found
+  to be inherently variable in their expression of diverse transcriptional programs related to oncogenic signaling, proliferation,
+  complement/immune response, and hypoxia.

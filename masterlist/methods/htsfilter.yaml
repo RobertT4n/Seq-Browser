@@ -1,0 +1,21 @@
+name: HTSFilter
+category: dry
+summary: Filters out genes with low constant counts before differential expression.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btt350
+  year: 2013
+  journal: Bioinformatics
+  first_author: Rau A
+  last_author: Jaffrézic F
+  pmid: '23821648'
+  pmcid: PMC3740625
+  title: Data-based filtering for replicated high-throughput transcriptome sequencing experiments
+links: {}
+added: '2026-12-29'
+evidence: Results We propose a data-driven method based on the Jaccard similarity index to calculate a filtering threshold
+  for replicated RNA sequencing data.

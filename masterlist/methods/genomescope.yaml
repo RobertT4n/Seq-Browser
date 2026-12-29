@@ -1,0 +1,22 @@
+name: GenomeScope
+category: dry
+summary: Estimates genome size, heterozygosity and repeats from short reads without a reference.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btx153
+  year: 2017
+  journal: Bioinformatics
+  first_author: Vurture GW
+  last_author: Schatz MC
+  pmid: '28369201'
+  pmcid: PMC5870704
+  title: 'GenomeScope: fast reference-free genome profiling from short reads'
+links:
+  code: https://github.com/schatzlab/genomescope
+added: '2026-12-29'
+evidence: Summary GenomeScope is an open-source web tool to rapidly estimate the overall characteristics of a genome, including
+  genome size, heterozygosity rate and repeat content from unprocessed short reads.

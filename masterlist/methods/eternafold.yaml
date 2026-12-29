@@ -1,0 +1,21 @@
+name: EternaFold
+category: dry
+summary: RNA structure model trained on data from high-throughput experiments.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-022-01605-0
+  year: 2022
+  journal: Nat Methods
+  first_author: Wayment-Steele HK
+  last_author: Das R
+  pmid: '36192461'
+  pmcid: PMC9839360
+  title: RNA secondary structure packages evaluated and improved by high-throughput experiments
+links: {}
+added: '2026-12-29'
+evidence: Indeed, the resulting model, named EternaFold, demonstrated improved performance that generalizes to diverse external
+  datasets including complete messenger RNAs, viral genomes probed in human cells and synthetic designs modeling mRNA vaccines.

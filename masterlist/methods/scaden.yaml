@@ -1,0 +1,21 @@
+name: Scaden
+category: dry
+summary: Neural network that estimates cell type proportions from bulk expression.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1126/sciadv.aba2619
+  year: 2020
+  journal: Sci Adv
+  first_author: Menden K
+  last_author: Bonn S
+  pmid: '32832661'
+  pmcid: PMC7439569
+  title: Deep learning-based cell composition analysis from tissue expression profiles
+links: {}
+added: '2026-12-29'
+evidence: We present Scaden, a deep neural network for cell deconvolution that uses gene expression information to infer the
+  cellular composition of tissues.

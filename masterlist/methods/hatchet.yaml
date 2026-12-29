@@ -1,0 +1,23 @@
+name: HATCHet
+category: dry
+summary: Infers copy number changes and whole-genome duplications of tumour clones from several samples of one patient.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-020-17967-y
+  year: 2020
+  journal: Nat Commun
+  first_author: Zaccaria S
+  last_author: Raphael BJ
+  pmid: '32879317'
+  pmcid: PMC7468132
+  title: Accurate quantification of copy-number aberrations and whole-genome duplications in multi-sample tumor sequencing
+    data
+links:
+  code: https://github.com/raphael-group/hatchet
+added: '2026-12-29'
+evidence: We introduce HATCHet (Holistic Allele-specific Tumor Copy-number Heterogeneity), an algorithm that infers allele-
+  and clone-specific CNAs and WGDs jointly across multiple tumor samples from the same patient.

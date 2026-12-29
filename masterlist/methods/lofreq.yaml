@@ -1,0 +1,23 @@
+name: LoFreq
+category: dry
+summary: Sensitive caller of rare variants that uses base quality to model sequencing errors.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gks918
+  year: 2012
+  journal: Nucleic Acids Res
+  first_author: Wilm A
+  last_author: Nagarajan N
+  pmid: '23066108'
+  pmcid: PMC3526318
+  title: 'LoFreq: a sequence-quality aware, ultra-sensitive variant caller for uncovering cell-population heterogeneity from
+    high-throughput sequencing datasets'
+links:
+  code: https://github.com/CSB5/lofreq
+added: '2026-12-29'
+evidence: We report a method (LoFreq) that models sequencing run-specific error rates to accurately call variants occurring
+  in <0.05% of a population.

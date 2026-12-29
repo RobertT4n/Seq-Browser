@@ -1,0 +1,31 @@
+name: SeqSplice
+category: wet
+summary: Barcoded minigenes carry BRCA1 or BRCA2 variants into cells, and the resulting RNA is sequenced. Shows which variants
+  disturb splicing and how strongly.
+readouts:
+- functional-screen
+- rna
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+species:
+- human
+perturbation:
+- minigene-reporter
+reference:
+  doi: 10.1101/gr.279557.124
+  year: 2025
+  journal: Genome Res
+  first_author: Canson DM
+  last_author: Spurdle AB
+  pmid: '40769711'
+  pmcid: PMC12401047
+  title: The SeqSplice multiplexed minigene splicing assay for characterization and quantitation of variant-induced BRCA1
+    and BRCA2 splice isoforms
+links: {}
+added: '2026-12-29'
+evidence: Here, we present SeqSplice , a high-throughput RNA splicing methodology utilizing barcoded minigene constructs together
+  with a bespoke bioinformatics pipeline for identifying and quantifying the impacts for splice-altering variants.

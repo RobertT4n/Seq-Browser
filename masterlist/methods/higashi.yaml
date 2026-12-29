@@ -1,0 +1,21 @@
+name: Higashi
+category: dry
+summary: Learns from single-cell Hi-C with hypergraphs, fills in missing contacts and finds 3D structures per cell.
+readouts:
+- 3d-genome
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-021-01034-y
+  year: 2022
+  journal: Nat Biotechnol
+  first_author: Zhang R
+  last_author: Ma J
+  pmid: '34635838'
+  pmcid: PMC8843812
+  title: Multiscale and integrative single-cell Hi-C analysis with Higashi
+links: {}
+added: '2026-12-29'
+evidence: Here we report Higashi, an algorithm based on hypergraph representation learning that can incorporate the latent
+  correlations among single cells to enhance overall imputation of contact maps.

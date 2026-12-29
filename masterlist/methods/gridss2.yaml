@@ -1,0 +1,23 @@
+name: GRIDSS2
+category: dry
+summary: Finds somatic structural variants, including breaks where only one side can be placed, and phases them.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02423-x
+  year: 2021
+  journal: Genome Biol
+  first_author: Cameron DL
+  last_author: Papenfuss AT
+  pmid: '34253237'
+  pmcid: PMC8274009
+  title: 'GRIDSS2: comprehensive characterisation of somatic structural variation using single breakend variants and structural
+    variant phasing'
+links:
+  code: https://github.com/PapenfussLab/gridss
+added: '2026-12-29'
+evidence: GRIDSS2 is the first structural variant caller to explicitly report single breakends-breakpoints in which only one
+  side can be unambiguously determined.

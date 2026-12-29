@@ -1,0 +1,21 @@
+name: Scallop
+category: dry
+summary: Assembles transcripts from short RNA-seq reads while keeping the phasing of splice paths.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nbt.4020
+  year: 2017
+  journal: Nat Biotechnol
+  first_author: Shao M
+  last_author: Kingsford C
+  pmid: '29131147'
+  pmcid: PMC5722698
+  title: Accurate assembly of transcripts through phase-preserving graph decomposition
+links: {}
+added: '2026-12-29'
+evidence: We introduce Scallop, an accurate reference-based transcript assembler that improves reconstruction of multi-exon
+  and lowly expressed transcripts.

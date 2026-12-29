@@ -1,0 +1,20 @@
+name: Clair3
+category: dry
+summary: Long-read variant caller that combines a fast pileup model with a full-alignment model.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s43588-022-00387-x
+  year: 2022
+  journal: Nat Comput Sci
+  first_author: Zheng Z
+  last_author: Luo R
+  pmid: '38177392'
+  title: Symphonizing pileup and full-alignment for deep learning-based long-read variant calling
+links: {}
+added: '2026-12-29'
+evidence: 'Here we present Clair3, which leverages two major method categories: pileup calling handles most variant candidates
+  with speed, and full-alignment tackles complicated candidates to maximize precision and recall.'

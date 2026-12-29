@@ -1,0 +1,22 @@
+name: LINKS
+category: dry
+summary: Scaffolds draft genomes with long reads without aligning them.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13742-015-0076-3
+  year: 2015
+  journal: Gigascience
+  first_author: Warren RL
+  last_author: Birol I
+  pmid: '26244089'
+  pmcid: PMC4524009
+  title: 'LINKS: Scalable, alignment-free scaffolding of draft genomes with long reads'
+links: {}
+added: '2026-12-29'
+evidence: Results We present LINKS, the Long Interval Nucleotide K-mer Scaffolder algorithm, a method that makes use of the
+  sequence properties of nanopore sequence data and other error-containing sequence data, to scaffold high-quality genome
+  assemblies, without the need for read alignment or base correction.

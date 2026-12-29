@@ -1,0 +1,23 @@
+name: CAGEr
+category: dry
+summary: R package that finds promoters and transcription start sites from CAGE data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkv054
+  year: 2015
+  journal: Nucleic Acids Res
+  first_author: Haberle V
+  last_author: Lenhard B
+  pmid: '25653163'
+  pmcid: PMC4417143
+  title: 'CAGEr: precise TSS data retrieval and high-resolution promoterome mining for integrative analyses'
+links:
+  code: https://www.bioconductor.org/packages/release/bioc/html/CAGEr.html
+added: '2026-12-29'
+evidence: Here we present CAGEr, an R implementation of novel methods for the analysis of differential TSS usage and promoter
+  dynamics, integrated with CAGE data processing and promoterome mining into a first comprehensive CAGE toolbox on a common
+  analysis platform.

@@ -1,0 +1,22 @@
+name: partis
+category: dry
+summary: Annotates B cell receptor sequences with a detailed model of how they rearrange.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1004409
+  year: 2016
+  journal: PLoS Comput Biol
+  first_author: Ralph DK
+  last_author: Matsen FA
+  pmid: '26751373'
+  pmcid: PMC4709141
+  title: Consistency of VDJ Rearrangement and Substitution Parameters Enables Accurate B Cell Receptor Sequence Annotation
+links:
+  code: https://github.com/psathyrella/partis
+added: '2026-12-29'
+evidence: We present an accurate and efficient BCR sequence annotation software package using a novel HMM "factorization"
+  strategy.

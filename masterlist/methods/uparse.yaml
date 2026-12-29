@@ -1,0 +1,20 @@
+name: UPARSE
+category: dry
+summary: Builds accurate groups of microbial marker-gene sequences from amplicon reads.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.2604
+  year: 2013
+  journal: Nat Methods
+  first_author: Edgar RC
+  last_author: Edgar RC
+  pmid: '23955772'
+  title: 'UPARSE: highly accurate OTU sequences from microbial amplicon reads'
+links: {}
+added: '2026-12-29'
+evidence: The UPARSE pipeline reports operational taxonomic unit (OTU) sequences with ≤1% incorrect bases in artificial microbial
+  community tests, compared with >3% incorrect bases commonly reported by other methods.

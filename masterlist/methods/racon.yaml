@@ -1,0 +1,22 @@
+name: Racon
+category: dry
+summary: Fast consensus step that turns raw long-read assemblies into accurate sequence.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.214270.116
+  year: 2017
+  journal: Genome Res
+  first_author: Vaser R
+  last_author: Šikić M
+  pmid: '28100585'
+  pmcid: PMC5411768
+  title: Fast and accurate de novo genome assembly from long uncorrected reads
+links:
+  code: https://github.com/lbcb-sci/racon
+added: '2026-12-29'
+evidence: We show that the error-correction step can be omitted and that high-quality consensus sequences can be generated
+  efficiently with a SIMD-accelerated, partial-order alignment-based, stand-alone consensus module called Racon.

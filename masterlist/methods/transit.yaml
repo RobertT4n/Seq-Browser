@@ -1,0 +1,22 @@
+name: TRANSIT
+category: dry
+summary: Finds essential bacterial genes in transposon insertion sequencing.
+readouts:
+- functional-screen
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1004401
+  year: 2015
+  journal: PLoS Comput Biol
+  first_author: DeJesus MA
+  last_author: Ioerger TR
+  pmid: '26447887'
+  pmcid: PMC4598096
+  title: TRANSIT--A Software Tool for Himar1 TnSeq Analysis
+links:
+  code: https://github.com/mad-lab/transit
+added: '2026-12-29'
+evidence: We developed a tool for analyzing Himar1 TnSeq data called TRANSIT.

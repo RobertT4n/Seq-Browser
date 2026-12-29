@@ -1,0 +1,21 @@
+name: SNVMix
+category: dry
+summary: Calls single nucleotide variants in tumour sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btq040
+  year: 2010
+  journal: Bioinformatics
+  first_author: Goya R
+  last_author: Shah SP
+  pmid: '20130035'
+  pmcid: PMC2832826
+  title: 'SNVMix: predicting single nucleotide variants from next-generation sequencing of tumors'
+links: {}
+added: '2026-12-29'
+evidence: Results We developed three implementations of a probabilistic Binomial mixture model, called SNVMix, designed to
+  infer SNVs from NGS data from tumors to address this problem.

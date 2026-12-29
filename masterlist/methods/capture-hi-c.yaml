@@ -1,0 +1,31 @@
+name: Capture Hi-C
+full_name: CHi-C
+category: wet
+summary: Hi-C followed by capture of chosen genome regions. Gives detailed contact maps of those regions, first used at breast
+  cancer risk loci.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- restriction-digest
+- proximity-ligation
+- oligo-capture
+species:
+- human
+variant_of:
+- hi-c
+reference:
+  doi: 10.1101/gr.175034.114
+  year: 2014
+  journal: Genome Res
+  first_author: Dryden NH
+  last_author: Fletcher O
+  pmid: '25122612'
+  pmcid: PMC4216926
+  title: Unbiased analysis of potential targets of breast cancer susceptibility loci by Capture Hi-C
+links: {}
+added: '2026-12-29'
+evidence: To test this, we developed Capture Hi-C (CHi-C), which, by incorporating a sequence capture step into a Hi-C protocol,
+  allows high-resolution analysis of targeted regions of the genome.

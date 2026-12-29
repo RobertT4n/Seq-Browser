@@ -1,0 +1,22 @@
+name: Panaroo
+category: dry
+summary: Builds bacterial pan genomes with a graph that corrects annotation errors.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-020-02090-4
+  year: 2020
+  journal: Genome Biol
+  first_author: Tonkin-Hill G
+  last_author: Parkhill J
+  pmid: '32698896'
+  pmcid: PMC7376924
+  title: Producing polished prokaryotic pangenomes with the Panaroo pipeline
+links:
+  code: https://github.com/gtonkinhill/panaroo
+added: '2026-12-29'
+evidence: Here, we introduce Panaroo, a graph-based pangenome clustering tool that is able to account for many of the sources
+  of error introduced during the annotation of prokaryotic genome assemblies.

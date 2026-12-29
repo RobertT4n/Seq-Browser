@@ -1,0 +1,21 @@
+name: ALLHiC
+category: dry
+summary: Builds chromosome-scale assemblies of polyploid genomes that keep the gene copies apart.
+readouts:
+- genome-sequence
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41477-019-0487-8
+  year: 2019
+  journal: Nat Plants
+  first_author: Zhang X
+  last_author: Tang H
+  pmid: '31383970'
+  title: Assembly of allele-aware, chromosomal-scale autopolyploid genomes based on Hi-C data
+links: {}
+added: '2026-12-29'
+evidence: We developed a novel algorithm (ALLHiC) that is capable of building allele-aware, chromosomal-scale assembly for
+  autopolyploid genomes using Hi-C paired-end reads with innovative 'prune' and 'optimize' steps.

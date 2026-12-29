@@ -1,0 +1,22 @@
+name: CytoTRACE
+category: dry
+summary: Predicts how far each cell has differentiated from the number of genes it expresses.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1126/science.aax0249
+  year: 2020
+  journal: Science
+  first_author: Gulati GS
+  last_author: Newman AM
+  pmid: '31974247'
+  pmcid: PMC7694873
+  title: Single-cell transcriptional diversity is a hallmark of developmental potential
+links: {}
+added: '2026-12-29'
+evidence: Here, we demonstrate a simple, yet robust, determinant of developmental potential-the number of expressed genes
+  per cell-and leverage this measure of transcriptional diversity to develop a computational framework (CytoTRACE) for predicting
+  differentiation states from scRNA-seq data.

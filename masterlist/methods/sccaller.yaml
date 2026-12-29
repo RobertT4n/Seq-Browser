@@ -1,0 +1,22 @@
+name: SCcaller
+category: dry
+summary: Calls single nucleotide variants in amplified genomes of single cells.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.4227
+  year: 2017
+  journal: Nat Methods
+  first_author: Dong X
+  last_author: Vijg J
+  pmid: '28319112'
+  pmcid: PMC5408311
+  title: Accurate identification of single-nucleotide variants in whole-genome-amplified single cells
+links:
+  code: https://github.com/biosinodx/SCcaller
+added: '2026-12-29'
+evidence: Here we addressed these issues by developing single-cell multiple displacement amplification (SCMDA) and a general-purpose
+  single-cell-variant caller, SCcaller (https://github.com/biosinodx/SCcaller/).

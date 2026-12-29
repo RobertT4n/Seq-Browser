@@ -1,0 +1,23 @@
+name: MetaEuk
+category: dry
+summary: Finds and annotates eukaryotic genes in large metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s40168-020-00808-x
+  year: 2020
+  journal: Microbiome
+  first_author: Levy Karin E
+  last_author: Söding J
+  pmid: '32245390'
+  pmcid: PMC7126354
+  title: MetaEuk-sensitive, high-throughput gene discovery, and annotation for large-scale eukaryotic metagenomics
+links:
+  code: https://github.com/soedinglab/metaeuk
+added: '2026-12-29'
+evidence: Results MetaEuk is a toolkit for high-throughput, reference-based discovery, and annotation of protein-coding genes
+  in eukaryotic metagenomic contigs.

@@ -1,0 +1,22 @@
+name: InterProScan 5
+category: dry
+summary: Scans protein sequences of whole genomes against many family databases to predict function.
+readouts:
+- genome-sequence
+- protein
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btu031
+  year: 2014
+  journal: Bioinformatics
+  first_author: Jones P
+  last_author: Hunter S
+  pmid: '24451626'
+  pmcid: PMC3998142
+  title: 'InterProScan 5: genome-scale protein function classification'
+links: {}
+added: '2026-12-29'
+evidence: Here, we describe a new Java-based architecture for the widely used protein function prediction software package
+  InterProScan.

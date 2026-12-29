@@ -1,0 +1,23 @@
+name: customProDB
+category: dry
+summary: Makes sample-specific protein databases from RNA-seq for proteomics searches.
+readouts:
+- rna
+- protein
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btt543
+  year: 2013
+  journal: Bioinformatics
+  first_author: Wang X
+  last_author: Zhang B
+  pmid: '24058055'
+  pmcid: PMC3842753
+  title: 'customProDB: an R package to generate customized protein databases from RNA-Seq data for proteomics search'
+links:
+  code: https://bioconductor.org/packages/2.13/bioc/html/customProDB.html
+added: '2026-12-29'
+evidence: Here, we report an R package customProDB that enables the easy generation of customized databases from RNA-Seq data
+  for proteomics search.

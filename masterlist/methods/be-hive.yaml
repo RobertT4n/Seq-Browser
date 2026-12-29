@@ -1,0 +1,22 @@
+name: BE-Hive
+category: dry
+summary: Predicts the outcomes of base editing, trained on a large library of target sites.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1016/j.cell.2020.05.037
+  year: 2020
+  journal: Cell
+  first_author: Arbab M
+  last_author: Liu DR
+  pmid: '32533916'
+  pmcid: PMC7384975
+  title: Determinants of Base Editing Outcomes from Target Library Analysis and Machine Learning
+links: {}
+added: '2026-12-29'
+evidence: We characterized sequence-activity relationships of 11 cytosine and adenine base editors (CBEs and ABEs) on 38,538
+  genomically integrated targets in mammalian cells and used the resulting outcomes to train BE-Hive, a machine learning model
+  that accurately predicts base editing genotypic outcomes (R ≈ 0.9) and efficiency (R ≈ 0.7).

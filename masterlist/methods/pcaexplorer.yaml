@@ -1,0 +1,23 @@
+name: pcaExplorer
+category: dry
+summary: Interactive R tool for exploring principal components of RNA-seq data.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12859-019-2879-1
+  year: 2019
+  journal: BMC Bioinformatics
+  first_author: Marini F
+  last_author: Binder H
+  pmid: '31195976'
+  pmcid: PMC6567655
+  title: 'pcaExplorer: an R/Bioconductor package for interacting with RNA-seq principal components'
+links:
+  code: https://bioconductor.org/packages/pcaExplorer/
+added: '2026-12-29'
+evidence: Results We developed the pcaExplorer software package to enhance commonly performed analysis steps with an interactive
+  and user-friendly application, which provides state saving as well as the automated creation of reproducible reports. pcaExplorer
+  is implemented in R using the Shiny framework and exploits data structures from the open-source Bioconductor project.

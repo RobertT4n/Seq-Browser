@@ -1,0 +1,21 @@
+name: AnnData
+category: dry
+summary: Python data structure for annotated matrices, widely used for single-cell data.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.21105/joss.04371
+  year: 2024
+  journal: Journal of Open Source Software
+  first_author: Virshup I
+  last_author: Wolf FA
+  title: 'anndata: Access and store annotated data matrices'
+links:
+  code: https://github.com/scverse/anndata
+added: '2026-12-29'
+evidence: Summary anndata is a Python package for handling annotated data matrices in memory and on disk ( github.com/theislab/anndata
+  ), positioned between pandas and xarray. anndata offers a broad range of computationally efficient features including, among
+  others, sparse data support, lazy operations, and a PyTorch interface.

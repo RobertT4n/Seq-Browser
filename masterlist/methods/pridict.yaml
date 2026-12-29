@@ -1,0 +1,21 @@
+name: PRIDICT
+category: dry
+summary: Predicts the efficiency and purity of prime editing with deep learning.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-022-01613-7
+  year: 2023
+  journal: Nat Biotechnol
+  first_author: Mathis N
+  last_author: Schwank G
+  pmid: '36646933'
+  pmcid: PMC7614945
+  title: Predicting prime editing efficiency and product purity by deep learning
+links: {}
+added: '2026-12-29'
+evidence: Based on this dataset, we identified sequence context features that influence prime editing and trained PRIDICT
+  (prime editing guide prediction), an attention-based bidirectional recurrent neural network.

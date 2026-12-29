@@ -1,0 +1,22 @@
+name: Deblur
+category: dry
+summary: Removes sequencing errors from amplicon reads to tell apart sequences that differ by one base.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1128/msystems.00191-16
+  year: 2017
+  journal: mSystems
+  first_author: Amir A
+  last_author: Knight R
+  pmid: '28289731'
+  pmcid: PMC5340863
+  title: Deblur Rapidly Resolves Single-Nucleotide Community Sequence Patterns
+links:
+  code: https://github.com/biocore/deblur
+added: '2026-12-29'
+evidence: Here we introduce a novel sub-operational-taxonomic-unit (sOTU) approach, Deblur, that uses error profiles to obtain
+  putative error-free sequences from Illumina MiSeq and HiSeq sequencing platforms.

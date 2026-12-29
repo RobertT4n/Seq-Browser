@@ -1,0 +1,23 @@
+name: inStrain
+category: dry
+summary: Measures small genetic differences within microbial populations and detects shared strains.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-020-00797-0
+  year: 2021
+  journal: Nat Biotechnol
+  first_author: Olm MR
+  last_author: Banfield JF
+  pmid: '33462508'
+  pmcid: PMC9223867
+  title: inStrain profiles population microdiversity from metagenomic data and sensitively detects shared microbial strains
+links: {}
+added: '2026-12-29'
+evidence: Here we present inStrain, a program that uses metagenomic paired reads to profile intra-population genetic diversity
+  (microdiversity) across whole genomes and compares microbial populations in a microdiversity-aware manner, greatly increasing
+  the accuracy of genomic comparisons when benchmarked against existing methods.

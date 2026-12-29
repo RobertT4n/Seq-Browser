@@ -1,0 +1,24 @@
+name: Basenji2
+category: dry
+summary: Neural network trained on human and mouse genomes together to predict regulatory activity from DNA.
+readouts:
+- genome-sequence
+- rna
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1008050
+  year: 2020
+  journal: PLoS Comput Biol
+  first_author: Kelley DR
+  last_author: Kelley DR
+  pmid: '32687525'
+  pmcid: PMC7392335
+  title: Cross-species regulatory sequence activity prediction
+links:
+  code: https://github.com/calico/basenji
+added: '2026-12-29'
+evidence: Here, we develop a strategy to train deep convolutional neural networks simultaneously on multiple genomes and apply
+  it to learn sequence predictors for large compendia of human and mouse data.

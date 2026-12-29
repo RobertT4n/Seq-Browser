@@ -1,0 +1,21 @@
+name: DeepSpCas9
+category: dry
+summary: Predicts SpCas9 activity, trained on more than ten thousand target sites.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1126/sciadv.aax9249
+  year: 2019
+  journal: Sci Adv
+  first_author: Kim HK
+  last_author: Kim HH
+  pmid: '31723604'
+  pmcid: PMC6834390
+  title: SpCas9 activity prediction by DeepSpCas9, a deep learning-based model with high generalization performance
+links: {}
+added: '2026-12-29'
+evidence: Deep learning-based training on this large dataset of SpCas9-induced indel frequencies led to the development of
+  a SpCas9 activity-predicting model named DeepSpCas9.

@@ -1,0 +1,21 @@
+name: Sequenza
+category: dry
+summary: Estimates tumour purity, ploidy, copy number and mutations from exome or genome sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/annonc/mdu479
+  year: 2015
+  journal: Ann Oncol
+  first_author: Favero F
+  last_author: Eklund AC
+  pmid: '25319062'
+  pmcid: PMC4269342
+  title: 'Sequenza: allele-specific copy number and mutation profiles from tumor sequencing data'
+links: {}
+added: '2026-12-29'
+evidence: Materials and methods We developed Sequenza, a software package that uses paired tumor-normal DNA sequencing data
+  to estimate tumor cellularity and ploidy, and to calculate allele-specific copy number profiles and mutation profiles.

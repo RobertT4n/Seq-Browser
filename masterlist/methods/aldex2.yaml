@@ -1,0 +1,25 @@
+name: ALDEx2
+category: dry
+summary: Compositional test for differences in sequencing counts, usable for RNA-seq, 16S and selection experiments.
+readouts:
+- microbial-composition
+- rna
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/2049-2618-2-15
+  year: 2014
+  journal: Microbiome
+  first_author: Fernandes AD
+  last_author: Gloor GB
+  pmid: '24910773'
+  pmcid: PMC4030730
+  title: 'Unifying the analysis of high-throughput sequencing datasets: characterizing RNA-seq, 16S rRNA gene sequencing and
+    selective growth experiments by compositional data analysis'
+links: {}
+added: '2026-12-29'
+evidence: Results Data from an in vitro selective growth experiment, an RNA-seq experiment and the Human Microbiome Project
+  16S rRNA gene abundance dataset were examined by ALDEx2, a compositional data analysis tool that uses Bayesian methods to
+  infer technical and statistical error.

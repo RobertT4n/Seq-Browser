@@ -1,0 +1,21 @@
+name: ReadDepth
+category: dry
+summary: Detects copy number changes from read depth of short-read sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pone.0016327
+  year: 2011
+  journal: PLoS One
+  first_author: Miller CA
+  last_author: Milosavljevic A
+  pmid: '21305028'
+  pmcid: PMC3031566
+  title: 'ReadDepth: a parallel R package for detecting copy number alterations from short sequencing reads'
+links: {}
+added: '2026-12-29'
+evidence: We present the readDepth package for R, which can detect these aberrations by measuring the depth of coverage obtained
+  by massively parallel sequencing of the genome.

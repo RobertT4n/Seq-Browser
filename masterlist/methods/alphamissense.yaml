@@ -1,0 +1,20 @@
+name: AlphaMissense
+category: dry
+summary: Predicts the effect of all possible missense variants in human proteins, building on AlphaFold.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1126/science.adg7492
+  year: 2023
+  journal: Science
+  first_author: Cheng J
+  last_author: Avsec Ž
+  pmid: '37733863'
+  title: Accurate proteome-wide missense variant effect prediction with AlphaMissense
+links: {}
+added: '2026-12-29'
+evidence: We present AlphaMissense, an adaptation of AlphaFold fine-tuned on human and primate variant population frequency
+  databases to predict missense variant pathogenicity.

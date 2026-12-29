@@ -1,0 +1,21 @@
+name: RNASeqPowerCalculator
+category: dry
+summary: Estimates how many samples an RNA-seq experiment needs.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1261/rna.046011.114
+  year: 2014
+  journal: RNA
+  first_author: Ching T
+  last_author: Garmire LX
+  pmid: '25246651'
+  pmcid: PMC4201821
+  title: Power analysis and sample size estimation for RNA-Seq differential expression
+links: {}
+added: '2026-12-29'
+evidence: In conclusion, we provide a power analysis tool (http://www2.hawaii.edu/~lgarmire/RNASeqPowerCalculator.htm) that
+  captures the dispersion in the data and can serve as a practical reference under the budget constraint of RNA-Seq experiments.

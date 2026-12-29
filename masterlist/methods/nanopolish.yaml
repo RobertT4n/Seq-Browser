@@ -1,0 +1,22 @@
+name: Nanopolish
+category: dry
+summary: Improves nanopore assemblies by using the raw electrical signal. Introduced in the first bacterial genome assembled
+  from nanopore reads alone.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.3444
+  year: 2015
+  journal: Nat Methods
+  first_author: Loman NJ
+  last_author: Simpson JT
+  pmid: '26076426'
+  title: A complete bacterial genome assembled de novo using only nanopore sequencing data
+links: {}
+added: '2026-12-29'
+evidence: 'Our method has three stages: (i) overlaps are detected between reads and then corrected by a multiple-alignment
+  process; (ii) corrected reads are assembled using the Celera Assembler; and (iii) the assembly is polished using a probabilistic
+  model of the signal-level data.'

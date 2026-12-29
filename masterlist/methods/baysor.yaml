@@ -1,0 +1,22 @@
+name: Baysor
+category: dry
+summary: Finds cell borders in imaging-based spatial transcriptomics from the positions of RNA molecules.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-imaging
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-021-01044-w
+  year: 2022
+  journal: Nat Biotechnol
+  first_author: Petukhov V
+  last_author: Kharchenko PV
+  pmid: '34650268'
+  title: Cell segmentation in imaging-based spatial transcriptomics
+links:
+  code: https://github.com/kharchenkolab/Baysor
+added: '2026-12-29'
+evidence: We describe a segmentation method, Baysor, that optimizes two-dimensional (2D) or three-dimensional (3D) cell boundaries
+  considering joint likelihood of transcriptional composition and cell morphology.

@@ -1,0 +1,20 @@
+name: IMPUTE5
+category: dry
+summary: Fills in missing genotypes with fast lookup in very large reference panels.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pgen.1009049
+  year: 2020
+  journal: PLoS Genet
+  first_author: Rubinacci S
+  last_author: Marchini J
+  pmid: '33196638'
+  pmcid: PMC7704051
+  title: Genotype imputation using the Positional Burrows Wheeler Transform
+links: {}
+added: '2026-12-29'
+evidence: Here we present IMPUTE5, a genotype imputation method that can scale to reference panels with millions of samples.

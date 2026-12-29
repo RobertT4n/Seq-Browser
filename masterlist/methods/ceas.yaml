@@ -1,0 +1,23 @@
+name: CEAS
+full_name: cis-regulatory element annotation system
+category: dry
+summary: Annotates and summarizes binding regions found by ChIP experiments.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/nar/gkl322
+  year: 2006
+  journal: Nucleic Acids Res
+  first_author: Ji X
+  last_author: Liu XS
+  pmid: '16845068'
+  pmcid: PMC1538818
+  title: 'CEAS: cis-regulatory element annotation system'
+links: {}
+added: '2026-12-29'
+evidence: Given genome-scale ChIP regions, the cis-regulatory element annotation system (CEAS) retrieves repeat-masked genomic
+  sequences, calculates GC content, plots evolutionary conservation, maps nearby genes and identifies enriched transcription
+  factor-binding motifs.

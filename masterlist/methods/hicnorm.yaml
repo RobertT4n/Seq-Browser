@@ -1,0 +1,21 @@
+name: HiCNorm
+category: dry
+summary: Removes biases from Hi-C contact maps with Poisson regression.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bts570
+  year: 2012
+  journal: Bioinformatics
+  first_author: Hu M
+  last_author: Liu JS
+  pmid: '23023982'
+  pmcid: PMC3509491
+  title: 'HiCNorm: removing biases in Hi-C data via Poisson regression'
+links: {}
+added: '2026-12-29'
+evidence: Summary We propose a parametric model, HiCNorm, to remove systematic biases in the raw Hi-C contact maps, resulting
+  in a simple, fast, yet accurate normalization procedure.

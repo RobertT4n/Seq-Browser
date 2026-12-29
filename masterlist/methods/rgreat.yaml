@@ -1,0 +1,24 @@
+name: rGREAT
+category: dry
+summary: R package for functional enrichment of genomic regions.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btac745
+  year: 2023
+  journal: Bioinformatics
+  first_author: Gu Z
+  last_author: Hübschmann D
+  pmid: '36394265'
+  pmcid: PMC9805586
+  title: 'rGREAT: an R/bioconductor package for functional enrichment on genomic regions'
+links:
+  code: https://bioconductor.org/packages/rGREAT/
+added: '2026-12-29'
+evidence: Here, we developed a new R/Bioconductorpackage named rGREAT which implements the GREAT algorithm locally. rGREAT
+  by default supports more than 600 organisms and a large number of gene set collections, as well as self-provided gene sets
+  and organisms from users.

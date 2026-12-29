@@ -1,0 +1,29 @@
+name: ISOMPRA
+full_name: Inferred Stability Optimized Massively Parallel Reporter Assay
+category: wet
+summary: Reporter assay that counts both unspliced and spliced RNA. This separates effects of a sequence on transcription
+  from effects on RNA stability.
+readouts:
+- functional-screen
+- rna
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+- amplicon-pcr
+perturbation:
+- reporter-assay
+reference:
+  doi: 10.1038/s41592-026-03302-8
+  year: 2026
+  journal: Nat Methods
+  first_author: Fischer AD
+  last_author: Dougherty JD
+  pmid: '43078929'
+  pmcid: PMC13838637
+  title: ISOMPRA enables the disambiguation of transcriptional and post-transcriptional effects of genetic variants
+links: {}
+added: '2026-12-29'
+evidence: 'Therefore, we developed an approach enabling assessment of DNA/RNA regulatory elements in parallel: Inferred Stability
+  Optimized Massively Parallel Reporter Assay (ISOMPRA).'

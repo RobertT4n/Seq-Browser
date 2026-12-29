@@ -1,0 +1,23 @@
+name: PURPLE (tumour purity and ploidy)
+category: dry
+summary: Estimates tumour purity, ploidy and copy number from whole-genome sequencing. Used in a study of metastatic tumours.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41586-019-1689-y
+  year: 2019
+  journal: Nature
+  first_author: Priestley P
+  last_author: Cuppen E
+  pmid: '31645765'
+  pmcid: PMC6872491
+  title: Pan-cancer whole-genome analyses of metastatic solid tumours
+links:
+  code: https://github.com/hartwigmedical/hmftools
+added: '2026-12-29'
+evidence: Here we describe the largest, to our knowledge, pan-cancer study of metastatic solid tumour genomes, including whole-genome
+  sequencing data for 2,520 pairs of tumour and normal tissue, analysed at median depths of 106× and 38×, respectively, and
+  surveying more than 70 million somatic variants.

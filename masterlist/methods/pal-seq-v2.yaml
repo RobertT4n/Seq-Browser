@@ -1,0 +1,30 @@
+name: PAL-seq v2
+full_name: poly(A)-tail length profiling by sequencing version 2
+category: wet
+summary: Improved PAL-seq that measures poly(A) tail length by sequencing straight through the tail. Used to follow how mRNA
+  tails shorten over time.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- mouse
+variant_of:
+- pal-seq
+reference:
+  doi: 10.1016/j.molcel.2019.12.005
+  year: 2020
+  journal: Mol Cell
+  first_author: Eisen TJ
+  last_author: Bartel DP
+  pmid: '31902669'
+  pmcid: PMC7265681
+  title: The Dynamics of Cytoplasmic mRNA Metabolism
+  preprint_doi: 10.1101/763599
+links: {}
+added: '2026-12-29'
+evidence: Here, we developed an experimental and analytical framework for examining these dynamics for mRNAs from thousands
+  of genes. mRNAs of mouse fibroblasts exit the nucleus with diverse intragenic and intergenic poly(A)-tail lengths.

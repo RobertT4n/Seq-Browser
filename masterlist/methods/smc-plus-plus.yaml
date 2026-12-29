@@ -1,0 +1,21 @@
+name: SMC++
+category: dry
+summary: Infers population history from hundreds of whole genomes without phasing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/ng.3748
+  year: 2017
+  journal: Nat Genet
+  first_author: Terhorst J
+  last_author: Song YS
+  pmid: '28024154'
+  pmcid: PMC5470542
+  title: Robust and scalable inference of population history from hundreds of unphased whole genomes
+links: {}
+added: '2026-12-29'
+evidence: Here we present SMC++, a new statistical tool capable of analyzing orders of magnitude more samples than existing
+  methods while requiring only unphased genomes (its results are independent of phasing).

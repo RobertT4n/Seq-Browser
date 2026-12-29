@@ -1,0 +1,22 @@
+name: TagCleaner
+category: dry
+summary: Finds and removes tag sequences from sequencing reads.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/1471-2105-11-341
+  year: 2010
+  journal: BMC Bioinformatics
+  first_author: Schmieder R
+  last_author: Edwards R
+  pmid: '20573248'
+  pmcid: PMC2910026
+  title: 'TagCleaner: Identification and removal of tag sequences from genomic and metagenomic datasets'
+links: {}
+added: '2026-12-29'
+evidence: Results TagCleaner is a web application developed to automatically identify and remove known or unknown tag sequences
+  allowing insertions and deletions in the dataset.

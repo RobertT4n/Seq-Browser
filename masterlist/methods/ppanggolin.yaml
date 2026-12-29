@@ -1,0 +1,22 @@
+name: PPanGGOLiN
+category: dry
+summary: Models bacterial pan genomes as a graph split into persistent, shell and cloud genes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1371/journal.pcbi.1007732
+  year: 2020
+  journal: PLoS Comput Biol
+  first_author: Gautreau G
+  last_author: Vallenet D
+  pmid: '32191703'
+  pmcid: PMC7108747
+  title: 'PPanGGOLiN: Depicting microbial diversity via a partitioned pangenome graph'
+links:
+  code: https://github.com/labgem/PPanGGOLiN
+added: '2026-12-29'
+evidence: We introduce a graph structure to model pangenomes in which nodes represent gene families and edges represent genomic
+  neighborhood.

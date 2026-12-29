@@ -1,0 +1,22 @@
+name: Phigaro
+category: dry
+summary: Finds prophage regions in genomes and metagenomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btaa250
+  year: 2020
+  journal: Bioinformatics
+  first_author: Starikova EV
+  last_author: Govorun VM
+  pmid: '32311023'
+  title: 'Phigaro: high-throughput prophage sequence annotation'
+links:
+  code: https://github.com/bobeobibo/phigaro
+added: '2026-12-29'
+evidence: Summary Phigaro is a standalone command-line application that is able to detect prophage regions taking raw genome
+  and metagenome assemblies as an input.

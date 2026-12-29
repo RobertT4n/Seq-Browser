@@ -1,0 +1,20 @@
+name: DNABERT-2
+category: dry
+summary: DNA language model trained on genomes of many species, with a new way of splitting sequence into tokens.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.48550/arXiv.2306.15006
+  year: 2023
+  journal: arXiv
+  first_author: Zhou Z
+  last_author: Liu H
+  title: 'DNABERT-2: Efficient Foundation Model and Benchmark For Multi-Species Genome'
+links: {}
+added: '2026-12-29'
+evidence: We provide conceptual and empirical insights into genome tokenization, building on which we propose to replace k-mer
+  tokenization with Byte Pair Encoding (BPE), a statistics-based data compression algorithm that constructs tokens by iteratively
+  merging the most frequent co-occurring genome segment in the corpus.

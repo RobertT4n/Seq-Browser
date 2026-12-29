@@ -1,0 +1,29 @@
+name: CIRS-seq
+full_name: chemical inference of RNA structures sequencing
+category: wet
+summary: Treats protein-free RNA with DMS and CMCT, which mark unpaired bases. Sequencing where reverse transcription stops
+  maps RNA structure across the transcriptome.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- mouse
+reference:
+  doi: 10.1186/s13059-014-0491-2
+  year: 2014
+  journal: Genome Biol
+  first_author: Incarnato D
+  last_author: Oliviero S
+  pmid: '25323333'
+  pmcid: PMC4220049
+  title: Genome-wide profiling of mouse RNA secondary structures reveals key features of the mammalian transcriptome
+links: {}
+added: '2026-12-29'
+evidence: Results By using a novel high-throughput method, named chemical inference of RNA structures, CIRS-seq, that uses
+  dimethyl sulfate, and N-cyclohexyl- N'-(2-morpholinoethyl) carbodiimide metho-p-toluenesulfonate to modify RNA residues
+  in single-stranded conformation within native deproteinized RNA secondary structures, we investigate the structural features
+  of mouse embryonic stem cell transcripts.

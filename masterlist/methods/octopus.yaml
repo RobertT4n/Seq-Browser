@@ -1,0 +1,22 @@
+name: Octopus
+category: dry
+summary: Haplotype-based variant caller that covers germline, somatic and other experiment types.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41587-021-00861-3
+  year: 2021
+  journal: Nat Biotechnol
+  first_author: Cooke DP
+  last_author: Lunter G
+  pmid: '33782612'
+  pmcid: PMC7611855
+  title: A unified haplotype-based method for accurate and comprehensive variant calling
+links:
+  code: https://github.com/luntergroup/octopus
+added: '2026-12-29'
+evidence: Here we present Octopus, a variant caller that uses a polymorphic Bayesian genotyping model capable of modeling
+  sequencing data from a range of experimental designs within a unified haplotype-aware framework.

@@ -1,0 +1,21 @@
+name: RNAEditingIndexer
+category: dry
+summary: Computes one number for the overall level of A-to-I RNA editing in a sample.
+readouts:
+- rna-a-to-i
+- rna-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-019-0610-9
+  year: 2019
+  journal: Nat Methods
+  first_author: Roth SH
+  last_author: Eisenberg E
+  pmid: '31636457'
+  title: Genome-wide quantification of ADAR adenosine-to-inosine RNA editing activity
+links:
+  code: https://github.com/a2iEditing/RNAEditingIndexer
+added: '2026-12-29'
+evidence: Here, we present the Alu editing index (AEI), a robust and simple-to-use computational tool devised for this purpose.

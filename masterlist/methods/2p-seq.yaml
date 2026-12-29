@@ -1,0 +1,28 @@
+name: 2P-seq
+full_name: poly(A)-primed sequencing
+category: wet
+summary: Simple 3-prime end sequencing that primes from the poly(A) tail. Counts how often each known 3-prime UTR version
+  of a gene is used.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+species:
+- mouse
+reference:
+  doi: 10.1101/gr.156919.113
+  year: 2013
+  journal: Genome Res
+  first_author: Spies N
+  last_author: Bartel DP
+  pmid: '24072873'
+  pmcid: PMC3847777
+  title: 3' UTR-isoform choice has limited influence on the stability and translational efficiency of most mRNAs in mouse
+    fibroblasts
+links: {}
+added: '2026-12-29'
+evidence: Here, we obtained global measurements of decay and translation rates for mRNAs with alternative 3' untranslated
+  regions (3' UTRs) in murine 3T3 cells.

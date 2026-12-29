@@ -1,0 +1,20 @@
+name: PBSIM
+category: dry
+summary: Simulates PacBio long reads.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/bts649
+  year: 2013
+  journal: Bioinformatics
+  first_author: Ono Y
+  last_author: Hamada M
+  pmid: '23129296'
+  title: 'PBSIM: PacBio reads simulator--toward accurate genome assembly'
+links: {}
+added: '2026-12-29'
+evidence: We have developed a read simulator, PBSIM, that captures these features using either a model-based or sampling-based
+  method.

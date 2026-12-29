@@ -1,0 +1,22 @@
+name: NanoCaller
+category: dry
+summary: Calls SNPs and indels from long reads, including in regions that are hard to map.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02472-2
+  year: 2021
+  journal: Genome Biol
+  first_author: Ahsan MU
+  last_author: Wang K
+  pmid: '34488830'
+  pmcid: PMC8419925
+  title: NanoCaller for accurate detection of SNPs and indels in difficult-to-map regions from long-read sequencing by haplotype-aware
+    deep neural networks
+links: {}
+added: '2026-12-29'
+evidence: To fully exploit the benefits of longer reads, here we present a deep learning method NanoCaller, which detects
+  SNPs using long-range haplotype information, then phases long reads with called SNPs and calls indels with local realignment.

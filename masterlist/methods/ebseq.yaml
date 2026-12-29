@@ -1,0 +1,21 @@
+name: EBSeq
+category: dry
+summary: Empirical Bayes model that finds differentially expressed genes and isoforms.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btt087
+  year: 2013
+  journal: Bioinformatics
+  first_author: Leng N
+  last_author: Kendziorski C
+  pmid: '23428641'
+  pmcid: PMC3624807
+  title: 'EBSeq: an empirical Bayes hierarchical model for inference in RNA-seq experiments'
+links: {}
+added: '2026-12-29'
+evidence: Results Taking advantage of the merits of empirical Bayesian methods, we have developed EBSeq for identifying DE
+  isoforms in an RNA-seq experiment comparing two or more biological conditions.

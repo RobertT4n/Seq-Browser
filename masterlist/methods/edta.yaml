@@ -1,0 +1,23 @@
+name: EDTA
+full_name: Extensive de-novo TE Annotator
+category: dry
+summary: Pipeline that annotates transposable elements by combining the best tested tools.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-019-1905-y
+  year: 2019
+  journal: Genome Biol
+  first_author: Ou S
+  last_author: Hufford MB
+  pmid: '31843001'
+  pmcid: PMC6913007
+  title: Benchmarking transposable element annotation methods for creation of a streamlined, comprehensive pipeline
+links:
+  code: https://github.com/oushujun/EDTA
+added: '2026-12-29'
+evidence: Using the most robust programs, we create a comprehensive pipeline called Extensive de-novo TE Annotator (EDTA)
+  that produces a filtered non-redundant TE library for annotation of structurally intact and fragmented elements.

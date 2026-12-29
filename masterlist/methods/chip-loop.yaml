@@ -1,0 +1,29 @@
+name: ChIP-loop
+full_name: chromatin immunoprecipitation-combined loop assay
+category: wet
+summary: Combines chromatin immunoprecipitation with chromosome conformation capture. Shows DNA loops that are held by one
+  chosen protein.
+readouts:
+- 3d-genome
+- protein-dna-binding
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- antibody-pull-down
+- restriction-digest
+- proximity-ligation
+- amplicon-pcr
+species:
+- mouse
+reference:
+  doi: 10.1038/ng1491
+  year: 2005
+  journal: Nat Genet
+  first_author: Horike S
+  last_author: Kohwi-Shigematsu T
+  pmid: '15608638'
+  title: Loss of silent-chromatin looping and impaired imprinting of DLX5 in Rett syndrome
+links: {}
+added: '2026-12-29'
+evidence: To identify genes targeted by Mecp2, we sequenced 100 in vivo Mecp2-binding sites in mouse brain.

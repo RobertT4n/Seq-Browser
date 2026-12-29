@@ -1,0 +1,22 @@
+name: ribotricer
+category: dry
+summary: Detects translated open reading frames, short or long, in ribosome profiling data.
+readouts:
+- translation
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz878
+  year: 2020
+  journal: Bioinformatics
+  first_author: Choudhary S
+  last_author: D Smith A
+  pmid: '31750902'
+  pmcid: PMC7141849
+  title: Accurate detection of short and long active ORFs using Ribo-seq data
+links:
+  code: https://github.com/smithlabcode/ribotricer
+added: '2026-12-29'
+evidence: Results We present ribotricer, a method for detecting actively translating ORFs by directly leveraging the three-nucleotide
+  periodicity of Ribo-seq data.

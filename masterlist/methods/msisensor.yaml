@@ -1,0 +1,21 @@
+name: MSIsensor
+category: dry
+summary: Detects microsatellite instability from paired tumour and normal sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btt755
+  year: 2014
+  journal: Bioinformatics
+  first_author: Niu B
+  last_author: Ding L
+  pmid: '24371154'
+  pmcid: PMC3967115
+  title: 'MSIsensor: microsatellite instability detection using paired tumor-normal sequence data'
+links:
+  code: https://github.com/ding-lab/msisensor
+added: '2026-12-29'
+evidence: We developed MSIsensor, a C++ program for automatically detecting somatic microsatellite changes.

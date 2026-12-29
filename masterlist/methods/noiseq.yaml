@@ -1,0 +1,21 @@
+name: NOISeq
+category: dry
+summary: Data-driven test for differential expression that adapts to sequencing depth.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.124321.111
+  year: 2011
+  journal: Genome Res
+  first_author: Tarazona S
+  last_author: Conesa A
+  pmid: '21903743'
+  pmcid: PMC3227109
+  title: 'Differential expression in RNA-seq: a matter of depth'
+links: {}
+added: '2026-12-29'
+evidence: We have evaluated different algorithms available for the analysis of RNA-seq and proposed a novel approach--NOISeq--that
+  differs from existing methods in that it is data-adaptive and nonparametric.

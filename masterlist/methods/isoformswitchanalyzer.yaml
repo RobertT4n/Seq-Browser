@@ -1,0 +1,21 @@
+name: IsoformSwitchAnalyzeR
+category: dry
+summary: Finds genes that switch isoforms between conditions and predicts the consequences.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btz247
+  year: 2019
+  journal: Bioinformatics
+  first_author: Vitting-Seerup K
+  last_author: Sandelin A
+  pmid: '30989184'
+  title: 'IsoformSwitchAnalyzeR: analysis of changes in genome-wide patterns of alternative splicing and its functional consequences'
+links:
+  code: https://bioconductor.org/packages/IsoformSwitchAnalyzeR/
+added: '2026-12-29'
+evidence: Therefore, we extended IsoformSwitchAnalyzeR R library to enable analysis of genome-wide changes in specific types
+  of alternative splicing and predicted functional consequences of the resulting isoform switches.

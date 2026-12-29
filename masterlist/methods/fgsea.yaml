@@ -1,0 +1,20 @@
+name: fgsea
+category: dry
+summary: Fast version of preranked gene set enrichment analysis.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/060012
+  year: 2016
+  journal: bioRxiv
+  first_author: Korotkevich G
+  last_author: Sergushichev A
+  title: Fast gene set enrichment analysis
+links:
+  code: https://bioconductor.org/packages/fgsea/
+added: '2026-12-29'
+evidence: Here we present FGSEA (Fast Gene Set Enrichment Analysis) method that is able to estimate arbitrarily low GSEA P-values
+  with a high accuracy in a matter of minutes or even seconds.

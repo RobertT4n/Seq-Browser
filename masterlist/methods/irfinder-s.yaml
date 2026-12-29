@@ -1,0 +1,22 @@
+name: IRFinder-S
+category: dry
+summary: Detects and explores intron retention, with support for long reads.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02515-8
+  year: 2021
+  journal: Genome Biol
+  first_author: Lorenzi C
+  last_author: Ritchie W
+  pmid: '34749764'
+  pmcid: PMC8573998
+  title: 'IRFinder-S: a comprehensive suite to discover and explore intron retention'
+links:
+  code: https://github.com/RitchieLabIGH/IRFinder
+added: '2026-12-29'
+evidence: Building on our previous software, we create a suite of tools called IRFinder-S, to analyze and explore intron retention
+  events in multiple samples.

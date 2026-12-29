@@ -1,0 +1,21 @@
+name: DRIMSeq
+category: dry
+summary: Tests for changes in transcript usage with a Dirichlet-multinomial model.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.12688/f1000research.8900.2
+  year: 2016
+  journal: F1000Res
+  first_author: Nowicka M
+  last_author: Robinson MD
+  pmid: '28105305'
+  pmcid: PMC5200948
+  title: 'DRIMSeq: a Dirichlet-multinomial framework for multivariate count outcomes in genomics'
+links: {}
+added: '2026-12-29'
+evidence: We propose a statistical framework based on the Dirichlet-multinomial distribution that can discover changes in
+  isoform usage between conditions and SNPs that affect relative expression of transcripts using these quantifications.

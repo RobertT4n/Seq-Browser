@@ -1,0 +1,21 @@
+name: CONTRAfold
+category: dry
+summary: Predicts RNA secondary structure with a trained statistical model instead of measured energies.
+readouts:
+- rna-structure
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btl246
+  year: 2006
+  journal: Bioinformatics
+  first_author: Do CB
+  last_author: Batzoglou S
+  pmid: '16873527'
+  title: 'CONTRAfold: RNA secondary structure prediction without physics-based models'
+links: {}
+added: '2026-12-29'
+evidence: Results In this paper, we present CONTRAfold, a novel secondary structure prediction method based on conditional
+  log-linear models (CLLMs), a flexible class of probabilistic models which generalize upon SCFGs by using discriminative
+  training and feature-rich scoring.

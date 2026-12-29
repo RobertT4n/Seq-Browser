@@ -1,0 +1,22 @@
+name: SemiBin
+category: dry
+summary: Sorts metagenomic contigs into genomes with a neural network that uses reference genomes.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-022-29843-y
+  year: 2022
+  journal: Nat Commun
+  first_author: Pan S
+  last_author: Coelho LP
+  pmid: '35484115'
+  pmcid: PMC9051138
+  title: A deep siamese neural network improves metagenome-assembled genomes in microbiome datasets across different environments
+links: {}
+added: '2026-12-29'
+evidence: Here, we introduce SemiBin, an open source tool that uses deep siamese neural networks to implement a semi-supervised
+  approach, i.e.

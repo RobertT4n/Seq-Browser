@@ -1,0 +1,22 @@
+name: VarScan 2
+category: dry
+summary: Detects somatic mutations and copy number changes in tumour and normal exome pairs.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.129684.111
+  year: 2012
+  journal: Genome Res
+  first_author: Koboldt DC
+  last_author: Wilson RK
+  pmid: '22300766'
+  pmcid: PMC3290792
+  title: 'VarScan 2: somatic mutation and copy number alteration discovery in cancer by exome sequencing'
+links:
+  code: https://github.com/dkoboldt/varscan
+added: '2026-12-29'
+evidence: Here we present an analysis tool, VarScan 2, for the detection of somatic mutations and copy number alterations
+  (CNAs) in exome data from tumor-normal pairs.

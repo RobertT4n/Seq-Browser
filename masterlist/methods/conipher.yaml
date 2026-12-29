@@ -1,0 +1,22 @@
+name: CONIPHER
+category: dry
+summary: Clusters mutations and rebuilds tumour evolution trees while correcting errors.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41596-023-00913-9
+  year: 2024
+  journal: Nat Protoc
+  first_author: Grigoriadis K
+  last_author: McGranahan N
+  pmid: '38017136'
+  title: 'CONIPHER: a computational framework for scalable phylogenetic reconstruction with error correction'
+links:
+  code: https://github.com/McGranahanLab/CONIPHER
+added: '2026-12-29'
+evidence: In this Protocol, we present a new computational framework, CONIPHER (COrrecting Noise In PHylogenetic Evaluation
+  and Reconstruction), that accurately infers subclonal structure and phylogenetic relationships from multisample tumor sequencing,
+  accounting for both copy number alterations and mutation errors.

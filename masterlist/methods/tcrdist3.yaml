@@ -1,0 +1,24 @@
+name: tcrdist3
+category: dry
+summary: Groups similar T cell receptors into meta-clonotypes that can serve as biomarkers.
+readouts:
+- immune-repertoire
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.7554/elife.68605
+  year: 2021
+  journal: Elife
+  first_author: Mayer-Blackwell K
+  last_author: Fiore-Gartland A
+  pmid: '34845983'
+  pmcid: PMC8631793
+  title: TCR meta-clonotypes for biomarker discovery with tcrdist3 enabled identification of public, HLA-restricted clusters
+    of SARS-CoV-2 TCRs
+links: {}
+added: '2026-12-29'
+evidence: We propose a new framework that leverages experimentally inferred antigen-associated TCRs to form meta-clonotypes
+  - groups of biochemically similar TCRs - that can be used to robustly quantify functionally similar TCRs in bulk repertoires
+  across individuals.

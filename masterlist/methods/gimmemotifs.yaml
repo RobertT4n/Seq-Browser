@@ -1,0 +1,22 @@
+name: GimmeMotifs
+category: dry
+summary: Pipeline that discovers sequence motifs in ChIP-seq peaks by combining several motif tools.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btq636
+  year: 2011
+  journal: Bioinformatics
+  first_author: van Heeringen SJ
+  last_author: Veenstra GJ
+  pmid: '21081511'
+  pmcid: PMC3018809
+  title: 'GimmeMotifs: a de novo motif prediction pipeline for ChIP-sequencing experiments'
+links:
+  code: https://github.com/vanheeringen-lab/gimmemotifs
+added: '2026-12-29'
+evidence: Here we report on GimmeMotifs, a pipeline that incorporates an ensemble of computational tools to predict motifs
+  de novo from ChIP-sequencing (ChIP-seq) data.

@@ -1,0 +1,22 @@
+name: Chronos (CRISPR screens)
+category: dry
+summary: Models how cell populations grow after CRISPR knockout to measure gene fitness effects.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s13059-021-02540-7
+  year: 2021
+  journal: Genome Biol
+  first_author: Dempster JM
+  last_author: McFarland JM
+  pmid: '34930405'
+  pmcid: PMC8686573
+  title: 'Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects'
+links:
+  code: https://github.com/broadinstitute/chronos
+added: '2026-12-29'
+evidence: Here, we introduce Chronos, an algorithm for inferring gene knockout fitness effects based on an explicit model
+  of cell proliferation dynamics after CRISPR gene knockout.

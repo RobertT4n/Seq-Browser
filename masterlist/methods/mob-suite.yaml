@@ -1,0 +1,22 @@
+name: MOB-suite
+category: dry
+summary: Types bacterial plasmids and predicts which hosts they can spread to.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1099/mgen.0.000435
+  year: 2020
+  journal: Microb Genom
+  first_author: Robertson J
+  last_author: Nash JHE
+  pmid: '32969786'
+  pmcid: PMC7660255
+  title: Universal whole-sequence-based plasmid typing and its utility to prediction of host range and epidemiological surveillance
+links:
+  code: https://github.com/phac-nml/mob-suite
+added: '2026-12-29'
+evidence: We developed the MOB-suite to facilitate characterization of plasmids and introduced a whole-sequence-based classification
+  system based on clustering complete plasmid sequences using Mash distances (https://github.com/phac-nml/mob-suite).

@@ -1,0 +1,21 @@
+name: SourceTracker
+category: dry
+summary: Estimates which source environments the microbes in a sample came from.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/nmeth.1650
+  year: 2011
+  journal: Nat Methods
+  first_author: Knights D
+  last_author: Kelley ST
+  pmid: '21765408'
+  pmcid: PMC3791591
+  title: Bayesian community-wide culture-independent microbial source tracking
+links: {}
+added: '2026-12-29'
+evidence: We present SourceTracker, a Bayesian approach to estimate the proportion of contaminants in a given community that
+  come from possible source environments.

@@ -1,0 +1,21 @@
+name: ADMIXTURE
+category: dry
+summary: Estimates the ancestry proportions of unrelated people from their genotypes.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.094052.109
+  year: 2009
+  journal: Genome Res
+  first_author: Alexander DH
+  last_author: Lange K
+  pmid: '19648217'
+  pmcid: PMC2752134
+  title: Fast model-based estimation of ancestry in unrelated individuals
+links: {}
+added: '2026-12-29'
+evidence: Another approach, implemented in the program EIGENSTRAT, relies on Principal Component Analysis rather than model-based
+  estimation and does not directly deliver admixture fractions.

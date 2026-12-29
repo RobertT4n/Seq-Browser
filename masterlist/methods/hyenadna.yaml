@@ -1,0 +1,21 @@
+name: HyenaDNA
+category: dry
+summary: Genome model that handles sequences of up to one million bases at single-base resolution.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.48550/arXiv.2306.15794
+  year: 2023
+  journal: arXiv
+  first_author: Nguyen E
+  last_author: Ré C
+  title: 'HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution'
+links:
+  code: https://github.com/HazyResearch/hyena-dna
+added: '2026-12-29'
+evidence: Leveraging Hyena's new long-range capabilities, we present HyenaDNA, a genomic foundation model pretrained on the
+  human reference genome with context lengths of up to 1 million tokens at the single nucleotide-level - an up to 500x increase
+  over previous dense attention-based models.

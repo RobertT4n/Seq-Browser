@@ -1,0 +1,22 @@
+name: propr
+category: dry
+summary: Finds genes whose levels stay proportional, suited to relative sequencing data.
+readouts:
+- rna
+- microbial-composition
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41598-017-16520-0
+  year: 2017
+  journal: Sci Rep
+  first_author: Quinn TP
+  last_author: Crowley TM
+  pmid: '29176663'
+  pmcid: PMC5701231
+  title: 'propr: An R-package for Identifying Proportionally Abundant Features Using Compositional Data Analysis'
+links: {}
+added: '2026-12-29'
+evidence: Awareness of the need for caution in analyzing compositional data is growing, including the understanding that correlation
+  is not appropriate for relative data.

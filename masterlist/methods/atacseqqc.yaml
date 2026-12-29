@@ -1,0 +1,22 @@
+name: ATACseqQC
+category: dry
+summary: R package that checks the quality of ATAC-seq data.
+readouts:
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/s12864-018-4559-3
+  year: 2018
+  journal: BMC Genomics
+  first_author: Ou J
+  last_author: Zhu LJ
+  pmid: '29490630'
+  pmcid: PMC5831847
+  title: 'ATACseqQC: a Bioconductor package for post-alignment quality assessment of ATAC-seq data'
+links:
+  code: https://bioconductor.org/packages/release/bioc/html/ATACseqQC.html
+added: '2026-12-29'
+evidence: Results We have developed a Bioconductor package, ATACseqQC, for easily generating various diagnostic plots to help
+  researchers quickly assess the quality of their ATAC-seq data.

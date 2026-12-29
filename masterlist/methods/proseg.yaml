@@ -1,0 +1,24 @@
+name: Proseg
+full_name: probabilistic segmentation
+category: dry
+summary: Finds cell borders in spatial transcriptomics by simulating cells that explain where the transcripts lie.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-imaging
+scope: genome-wide
+reference:
+  doi: 10.1038/s41592-025-02697-0
+  year: 2025
+  journal: Nat Methods
+  first_author: Jones DC
+  last_author: Newell EW
+  pmid: '40404994'
+  pmcid: PMC12285883
+  title: Cell simulation as cell segmentation
+links:
+  code: https://github.com/dcjones/proseg
+added: '2026-12-29'
+evidence: We adopt methods from ab initio cell simulation, in a method called Proseg (probabilistic segmentation), to rapidly
+  infer morphologically plausible cell boundaries.

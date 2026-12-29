@@ -1,0 +1,22 @@
+name: EpiNano
+category: dry
+summary: Detects m6A in direct RNA nanopore reads from patterns of base-calling errors.
+readouts:
+- rna-m6a
+- rna-modification
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1038/s41467-019-11713-9
+  year: 2019
+  journal: Nat Commun
+  first_author: Liu H
+  last_author: Novoa EM
+  pmid: '31501426'
+  pmcid: PMC6734003
+  title: Accurate detection of m 6 A RNA modifications in native RNA sequences
+links: {}
+added: '2026-12-29'
+evidence: Here, we show that using direct RNA sequencing, N 6 -methyladenosine (m 6 A) RNA modifications can be detected with
+  high accuracy, in the form of systematic errors and decreased base-calling qualities.

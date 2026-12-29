@@ -1,0 +1,22 @@
+name: RMAP
+category: dry
+summary: Maps short reads using their quality scores.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1186/1471-2105-9-128
+  year: 2008
+  journal: BMC Bioinformatics
+  first_author: Smith AD
+  last_author: Zhang MQ
+  pmid: '18307793'
+  pmcid: PMC2335322
+  title: Using quality scores and longer reads improves accuracy of Solexa read mapping
+links: {}
+added: '2026-12-29'
+evidence: Results To investigate whether these sources of information can be used to improve accuracy when mapping reads,
+  we developed the RMAP tool, which can map reads having a wide range of lengths and allows base-call quality scores to determine
+  which positions in each read are more important when mapping.

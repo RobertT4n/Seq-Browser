@@ -1,0 +1,20 @@
+name: DCC
+category: dry
+summary: Identifies and quantifies circular RNAs using replicates and strict filters.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btv656
+  year: 2016
+  journal: Bioinformatics
+  first_author: Cheng J
+  last_author: Dieterich C
+  pmid: '26556385'
+  title: Specific identification and quantification of circular RNAs from sequencing data
+links: {}
+added: '2026-12-29'
+evidence: Results We developed the software tandem, DCC and CircTest DCC uses output from the STAR read mapper to systematically
+  detect back-splice junctions in next-generation sequencing data.
