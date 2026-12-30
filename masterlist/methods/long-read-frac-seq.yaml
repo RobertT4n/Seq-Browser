@@ -1,0 +1,32 @@
+name: Long-read Frac-seq
+category: wet
+summary: Long-read subcellular fractionation and sequencing reveals the translational fate of full-length mRNA isoforms during
+  neuronal differentiation.
+readouts:
+- rna
+- translation
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- reverse-transcription
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1101/gr.279170.124
+  year: 2024
+  journal: Genome Res
+  first_author: Ritter AJ
+  last_author: Sanford JR
+  pmid: '38839373'
+  pmcid: PMC11610577
+  title: Long-read subcellular fractionation and sequencing reveals the translational fate of full-length mRNA isoforms during
+    neuronal differentiation
+  preprint_doi: 10.1101/2024.02.20.581280
+links: {}
+added: '2026-12-29'
+evidence: To rigorously investigate mRNA isoform-specific ribosome association, we generated subcellular fractionation and
+  sequencing (Frac-seq) libraries using both conventional short reads and long reads from human embryonic stem cells (ESCs)
+  and neural progenitor cells (NPCs) derived from the same ESCs.

@@ -21,7 +21,10 @@ reference:
   pmid: '41653923'
   title: 'RBPscan: A quantitative in vivo tool for profiling RNA-binding protein interactions'
   preprint_doi: 10.1101/2025.01.03.631239
-links: {}
+links:
+  code: https://github.com/cifulab/RBPscan
 added: '2026-12-11'
 evidence: Here we developed RBPscan, a method that integrates RNA editing with massively parallel reporter assays (MPRAs)
   to profile RBP binding in vivo.
+builds_on:
+- mpra

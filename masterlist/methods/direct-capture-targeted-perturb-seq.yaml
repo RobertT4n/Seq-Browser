@@ -19,7 +19,7 @@ chemistry:
 variant_of:
 - tap-seq
 builds_on:
-- direct-capture-perturb-seq   # borrowed its guide capture scaffold (pBA904) and capture strategy
+- direct-capture-perturb-seq
 reference:
   doi: 10.1101/2025.09.16.676677
   year: 2025
@@ -28,7 +28,8 @@ reference:
   first_author: Ray J
   last_author: Engreitz JM
   title: A systematic survey of distal element-gene regulatory interactions with Direct-Capture Targeted Perturb-seq
-links: {}
+links:
+  code: https://github.com/EngreitzLab/DC_TAP_Paper
 added: '2026-10-26'
 evidence: We developed a framework for highly powered CRISPR screens, consisting of Direct-Capture Targeted Perturb-seq (DC-TAP-seq),
   unbiased target selection, and a pipeline accounting for statistical power.

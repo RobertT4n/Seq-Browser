@@ -1,0 +1,24 @@
+name: QuantSeq 3' mRNA-Seq (Corley 2019)
+category: wet
+summary: Here we compared Lexogen's QuantSeq which captures only the 3′ end of RNA transcripts and Illumina's TruSeq, using
+  both Tophat2 and Salmon for gene quantification.
+readouts:
+- rna
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- reverse-transcription
+reference:
+  doi: 10.1038/s41598-019-55434-x
+  year: 2019
+  journal: Sci Rep
+  first_author: Corley SM
+  last_author: Wilkins MR
+  pmid: '31827207'
+  pmcid: PMC6906367
+  title: QuantSeq. 3' Sequencing combined with Salmon provides a fast, reliable approach for high throughput RNA expression
+    analysis
+links: {}
+added: '2026-12-29'
+evidence: These applications require cost effective, fast and reliable ways of capturing and analyzing gene expression data.

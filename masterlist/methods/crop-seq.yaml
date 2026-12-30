@@ -1,5 +1,5 @@
 name: CROP-seq
-full_name: "CRISPR droplet sequencing"
+full_name: CRISPR droplet sequencing
 category: wet
 summary: Pooled CRISPR screens read out by single-cell RNA-seq, with the guide RNA captured as a polyadenylated transcript.
 readouts:
@@ -23,7 +23,8 @@ reference:
   pmid: '28099430'
   pmcid: PMC5334791
   title: Pooled CRISPR screening with single-cell transcriptome readout
-links: {}
+links:
+  code: https://github.com/epigen/crop-seq
 added: '2026-10-26'
 perturbation:
 - crispr-knockout
