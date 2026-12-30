@@ -1,0 +1,31 @@
+name: FLEP-seq2
+category: wet
+summary: Here, we applied a poly(A)-enrichment-free, nanopore-based method to profile full-length RNA with poly(A) tail information
+  in plants.
+readouts:
+- nascent-rna
+- rna
+resolution:
+- bulk
+- single-molecule
+scope: targeted
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+- reverse-transcription
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/s41477-022-01224-9
+  year: 2022
+  journal: Nat Plants
+  first_author: Jia J
+  last_author: Zhai J
+  pmid: '35982302'
+  title: An atlas of plant full-length RNA reveals tissue-specific and monocots-dicots conserved regulation of poly(A) tail
+    length
+  preprint_doi: 10.1101/2022.01.21.477033
+links: {}
+added: '2026-12-29'
+evidence: However, a comprehensive resource for plant poly(A) tail length has yet to be established.

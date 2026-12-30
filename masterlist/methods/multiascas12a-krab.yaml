@@ -1,0 +1,26 @@
+name: multiAsCas12a-KRAB
+category: wet
+summary: We engineer an Acidaminococcus Cas12a (AsCas12a) variant, multiplexed transcriptional interference AsCas12a (multiAsCas12a),
+  that incorporates R1226A, a mutation that stabilizes the ribonucleoprotein-DNA complex via DNA nicking.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1038/s41587-024-02224-0
+  year: 2025
+  journal: Nat Biotechnol
+  first_author: Hsiung CC
+  last_author: Gilbert LA
+  pmid: '38760567'
+  pmcid: PMC11919711
+  title: Engineered CRISPR-Cas12a for higher-order combinatorial chromatin perturbations
+  preprint_doi: 10.1101/2023.09.18.558350
+links: {}
+added: '2026-12-29'
+evidence: The multiAsCas12a-KRAB fusion improves CRISPRi activity over DNase-dead AsCas12a-KRAB fusions, often rescuing the
+  activities of lentivirally delivered CRISPR RNAs (crRNA) that are inactive when used with the latter. multiAsCas12a-KRAB
+  supports CRISPRi using 6-plex crRNA arrays in high-throughput pooled screens.

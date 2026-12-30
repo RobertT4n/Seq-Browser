@@ -16,7 +16,8 @@ platform:
 - nanopore
 input_sample:
 - low-input
-aliases: [plaque-2-sequence]
+aliases:
+- plaque-2-sequence
 reference:
   doi: 10.1099/mgen.0.001672
   preprint_doi: 10.1101/2025.11.01.684647
@@ -31,3 +32,5 @@ reference:
 added: '2026-11-15'
 evidence: Plaque-2-seq combines low-input transposase-based library preparation, amplification, nanopore sequencing, and phage-specific
   assembly.
+links:
+  code: https://github.com/amillard/plaque2seq
