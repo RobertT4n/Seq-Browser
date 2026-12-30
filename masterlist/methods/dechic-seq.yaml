@@ -1,7 +1,8 @@
 name: DeChIC-seq
 full_name: DNA Deaminase-based Chromatin Immuno-Conversion sequencing
 category: wet
-summary: Antibody-tethered protein A-DddAtox deaminase converts C-to-U near bound chromatin, recording histone-mark and TF occupancy without immunoprecipitation, with a single-cell extension.
+summary: Antibody-tethered protein A-DddAtox deaminase converts C-to-U near bound chromatin, recording histone-mark and TF
+  occupancy without immunoprecipitation, with a single-cell extension.
 readouts:
 - histone-modification
 - protein-dna-binding
@@ -13,6 +14,7 @@ chemistry:
 - antibody-tethered-enzyme
 - bisulfite-or-enzymatic-conversion
 partition_unknown: not stated in the abstract
+  are isolated (checked abstract only, full text paywalled)
 reference:
   doi: 10.1038/s41422-026-01275-z
   year: 2026
@@ -21,6 +23,9 @@ reference:
   last_author: Liu X
   pmid: '42443520'
   title: Genome-wide profiling of histone modifications and transcription factor binding at single-cell resolution by DeChIC-seq
-links: {}
+links:
+  code: https://github.com/XiyangChen12/DeChIC
 added: '2026-11-09'
-evidence: Here, we establish DeChIC-seq (DNA Deaminase-based Chromatin Immuno-Conversion sequencing), a conversion-based strategy that uses a protein A-DddAtox fusion to directly record protein-DNA interactions by inducing localized C-to-U conversions near antibody-bound chromatin.
+evidence: Here, we establish DeChIC-seq (DNA Deaminase-based Chromatin Immuno-Conversion sequencing), a conversion-based strategy
+  that uses a protein A-DddAtox fusion to directly record protein-DNA interactions by inducing localized C-to-U conversions
+  near antibody-bound chromatin.

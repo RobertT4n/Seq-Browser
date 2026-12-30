@@ -9,7 +9,8 @@ resolution:
 scope: genome-wide
 chemistry:
 - droplet-microfluidics
-aliases: [Single-cell total RNA-seq on 10x Chromium]
+aliases:
+- Single-cell total RNA-seq on 10x Chromium
 reference:
   doi: 10.1038/s41587-026-03068-6
   preprint_doi: 10.1101/2025.08.08.669394
@@ -25,3 +26,5 @@ links:
 added: '2026-12-20'
 evidence: To address this, we develop a generalizable framework that adapts total RNA profiling for use in standard droplet-based
   platforms and captures a broad complement of coding and noncoding RNAs using a unified pipeline.
+builds_on:
+- smart-seq-total
