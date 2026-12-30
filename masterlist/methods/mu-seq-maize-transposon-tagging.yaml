@@ -12,8 +12,9 @@ species:
 - plant
 perturbation:
 - transposon-insertion
-chemistry: []
-chemistry_unknown: library chemistry not stated in abstract
+chemistry:
+- adapter-ligation
+- amplicon-pcr
 reference:
   doi: 10.1371/journal.pone.0077172
   year: 2013

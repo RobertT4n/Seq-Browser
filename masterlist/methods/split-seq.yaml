@@ -1,5 +1,5 @@
 name: SPLiT-seq
-full_name: "Split-pool ligation-based transcriptome sequencing"
+full_name: Split-pool ligation-based transcriptome sequencing
 category: wet
 summary: Split-pool ligation barcoding labels RNA from fixed cells or nuclei through successive rounds of barcoding, with
   no single-cell isolation.
@@ -25,3 +25,5 @@ links: {}
 added: '2026-10-26'
 evidence: To facilitate scalable profiling of single cells, we developed split-pool ligation-based transcriptome sequencing
   (SPLiT-seq), a single-cell RNA-seq (scRNA-seq) method that labels the cellular origin of RNA through combinatorial barcoding.
+builds_on:
+- single-cell-rna-seq

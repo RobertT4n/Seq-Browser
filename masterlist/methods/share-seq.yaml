@@ -1,5 +1,5 @@
 name: SHARE-seq
-full_name: "Simultaneous high-throughput ATAC and RNA expression with sequencing"
+full_name: Simultaneous high-throughput ATAC and RNA expression with sequencing
 category: wet
 summary: Split-pool ligation barcoding of accessibility and transcriptome from the same single cells.
 readouts:
@@ -15,6 +15,7 @@ chemistry:
 builds_on:
 - single-cell-rna-seq
 - scatac-seq
+- uatac-seq
 reference:
   doi: 10.1016/j.cell.2020.09.056
   year: 2020

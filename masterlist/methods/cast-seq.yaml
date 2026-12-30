@@ -8,7 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: linker-mediated PCR has no matching chemistry tag
 validated_system:
 - primary-cells
 species:
@@ -26,3 +25,6 @@ links:
 added: '2026-11-14'
 evidence: Here we describe chromosomal aberrations analysis by single targeted linker-mediated PCR sequencing (CAST-Seq),
   a preclinical assay to identify and quantify chromosomal aberrations.
+chemistry:
+- adapter-ligation
+- amplicon-pcr

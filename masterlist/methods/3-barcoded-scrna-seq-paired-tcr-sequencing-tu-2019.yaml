@@ -8,7 +8,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1038/s41590-019-0544-5
@@ -24,3 +23,9 @@ links:
 added: '2026-12-26'
 evidence: Here, we present a strategy that enables simultaneous analysis of TCR sequences and corresponding full transcriptomes
   from 3′-barcoded scRNA-seq samples.
+chemistry:
+- microwell-array
+- reverse-transcription
+- oligo-capture
+- amplicon-pcr
+- tn5

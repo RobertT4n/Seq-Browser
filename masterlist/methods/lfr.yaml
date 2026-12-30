@@ -10,7 +10,6 @@ resolution:
 scope: genome-wide
 species:
 - human
-chemistry_unknown: Library chemistry (dilution of long fragments, per-well amplification and barcoding) not described in abstract
 reference:
   doi: 10.1038/nature11236
   year: 2012
@@ -24,3 +23,6 @@ links: {}
 added: '2026-10-26'
 evidence: Here we describe a low-cost DNA sequencing and haplotyping process, long fragment read (LFR) technology, which is
   similar to sequencing long single DNA molecules without cloning or separation of metaphase chromosomes.
+chemistry:
+- plate-based
+- adapter-ligation

@@ -8,8 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: chemistry not in vocabulary (S1 nuclease plus END-seq capture) and abstract says utilized so check it is
-  first description
 species:
 - human
 reference:
@@ -27,3 +25,5 @@ evidence: To determine whether there are stable regions of ssDNA in the human ge
   regions to DNA double-strand breaks, which were then processed for high-throughput sequencing.
 builds_on:
 - end-seq
+chemistry:
+- adapter-ligation

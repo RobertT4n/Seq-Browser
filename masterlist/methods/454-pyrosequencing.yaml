@@ -9,8 +9,9 @@ resolution:
 scope: genome-wide
 species:
 - microbe
-chemistry: []
-chemistry_unknown: no taxonomy tag for emulsion-PCR / pyrosequencing platform chemistry
+chemistry:
+- adapter-ligation
+- microwell-array
 reference:
   doi: 10.1038/nature03959
   year: 2005

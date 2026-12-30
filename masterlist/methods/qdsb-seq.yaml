@@ -8,8 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: 'abstract: spike-in DSBs by site-specific endonuclease plus DSB labeling (e.g. i-BLESS); no matching chemistry
-  tag'
 reference:
   doi: 10.1038/s41467-019-10332-8
   year: 2019
@@ -24,3 +22,6 @@ links:
 added: '2026-11-14'
 evidence: Here we propose quantitative DSB sequencing (qDSB-Seq), a method providing both DSB frequencies per cell and their
   precise genomic coordinates.
+chemistry:
+- restriction-digest
+- adapter-ligation

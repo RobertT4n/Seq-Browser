@@ -12,8 +12,6 @@ species:
 - human
 validated_system:
 - cell-line
-chemistry_unknown: aldehyde-reactive-probe biotin tagging plus streptavidin pull-down has no taxonomy tag (MISSING_TAG candidate);
-  adapter-ligation removed, it described snAP-seq
 reference:
   doi: 10.1186/s13059-018-1582-2
   year: 2018
@@ -31,3 +29,5 @@ evidence: we developed a novel method, AP-seq, capable of mapping apurinic sites
 reference_review: 'resolved 2026-11-13: reference repointed to the AP-seq origin paper 10.1186/s13059-018-1582-2 (Poetsch
   2018, abstract and full text verified); the old DOI 10.1038/s41557-019-0279-9 is snAP-seq, already its own entry snap-seq,
   so no new file was needed'
+chemistry:
+- bioorthogonal-conjugation

@@ -8,8 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: targeted
-chemistry_unknown: abstract states biotinylated J primer extension with UMIs; downstream ligation/amplification chemistry
-  not stated
 reference:
   doi: 10.1016/j.celrep.2016.05.020
   year: 2016
@@ -24,3 +22,7 @@ links: {}
 added: '2026-11-14'
 evidence: Here, we describe VDJ sequencing (VDJ-seq), which accurately quantitates immunoglobulin diversity at the DNA level
   in an unbiased manner.
+chemistry:
+- adapter-ligation
+- oligo-capture
+- amplicon-pcr

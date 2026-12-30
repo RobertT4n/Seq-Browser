@@ -7,8 +7,9 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- reverse-transcription
+- adapter-ligation
 species:
 - human
 - microbe
@@ -22,3 +23,5 @@ reference:
 links: {}
 added: '2026-11-21'
 evidence: Ψ-seq enabled transcriptome-wide quantitative mapping of pseudouridine and identified sites in human and yeast RNAs.
+builds_on:
+- rna-seq

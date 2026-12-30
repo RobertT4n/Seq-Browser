@@ -7,7 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1016/j.molcel.2015.07.008
@@ -24,3 +23,6 @@ evidence: We developed Split DamID (SpDamID), a protein complementation version 
   by interacting or juxtapositioned transcription factors.
 builds_on:
 - damid
+chemistry:
+- restriction-digest
+- adapter-ligation

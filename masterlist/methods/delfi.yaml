@@ -8,7 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 species:
 - human
 reference:
@@ -20,8 +19,11 @@ reference:
   pmid: '31142840'
   pmcid: PMC6774252
   title: Genome-wide cell-free DNA fragmentation in patients with cancer
-links: {}
+links:
+  code: https://github.com/Cancer-Genomics/delfi_scripts
 added: '2026-12-28'
 evidence: Here we developed an approach to evaluate fragmentation patterns of cell-free DNA across the genome, and found that
   profiles of healthy individuals reflected nucleosomal patterns of white blood cells, whereas patients with cancer had altered
   fragmentation profiles.
+chemistry:
+- adapter-ligation

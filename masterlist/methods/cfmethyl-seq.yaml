@@ -7,8 +7,10 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- restriction-digest
+- adapter-ligation
+- bisulfite-or-enzymatic-conversion
 species:
 - human
 reference:

@@ -7,7 +7,8 @@ resolution:
 - spatial
 - subcellular
 scope: targeted
-chemistry: []
+chemistry:
+- in-situ-hybridization
 species:
 - human
 validated_system:
@@ -23,6 +24,5 @@ reference:
   title: DNA-barcoded signal amplification for imaging mass cytometry enables sensitive and highly multiplexed tissue imaging
 added: '2026-11-15'
 evidence: SABER-IMC imaged 18 amplified and 20 unamplified markers in the human melanoma tumor immune microenvironment.
-chemistry_unknown: not stated in abstract
 links:
   code: https://github.com/BodenmillerGroup/SABER-IMC_publication

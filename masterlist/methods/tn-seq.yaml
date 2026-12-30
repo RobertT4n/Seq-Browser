@@ -12,8 +12,9 @@ perturbation:
 - transposon-insertion
 species:
 - microbe
-chemistry: []
-chemistry_unknown: library-prep steps for sequencing insertion flanks not stated in abstract
+chemistry:
+- restriction-digest
+- adapter-ligation
 reference:
   doi: 10.1038/nmeth.1377
   year: 2009

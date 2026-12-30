@@ -7,7 +7,8 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
+chemistry:
+- tn5
 species:
 - human
 validated_system: []
@@ -23,6 +24,5 @@ reference:
     and accurate sequencing, haplotyping, and de novo assembly
 added: '2026-11-15'
 evidence: Microbead surfaces enable barcoding reactions that assign the same barcode to subfragments of long DNA molecules.
-chemistry_unknown: not stated in abstract
 links:
   code: https://github.com/MGI-tech-bioinformatics/stLFR_ReSeq
