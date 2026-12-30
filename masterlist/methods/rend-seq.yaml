@@ -8,7 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 reference:
   doi: 10.1016/j.cell.2018.03.007
   year: 2018
@@ -18,8 +17,11 @@ reference:
   pmid: '29606352'
   pmcid: PMC5978003
   title: Evolutionary Convergence of Pathway-Specific Enzyme Expression Stoichiometry
-links: {}
+links:
+  code: https://github.com/jblalanne/Rend_seq_core_scripts
 added: '2026-12-27'
 evidence: Using end-enriched RNA-sequencing (Rend-seq) with single-nucleotide resolution, we found that many bacterial gene
   clusters encoding conserved pathways have undergone massive divergence in transcript abundance and architectures via remodeling
   of internal promoters and terminators.
+chemistry:
+- reverse-transcription

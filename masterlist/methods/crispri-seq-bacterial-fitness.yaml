@@ -12,7 +12,6 @@ perturbation:
 - crispr-interference
 species:
 - microbe
-chemistry_unknown: library-prep chemistry not stated in abstract
 reference:
   doi: 10.1016/j.chom.2020.10.001
   year: 2021
@@ -28,3 +27,5 @@ added: '2026-11-14'
 evidence: we developed an inducible CRISPR interference system that enables genome-wide fitness testing in one sequencing
   step (CRISPRi-seq).
 _nr: Distinct from existing crispriseq (yeast pairwise genetic interactions, Jaffe 2019); chemistry not stated in abstract
+chemistry:
+- amplicon-pcr

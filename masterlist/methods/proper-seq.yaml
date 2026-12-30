@@ -10,7 +10,6 @@ resolution:
 input_sample:
 - fixed-cells
 scope: targeted
-chemistry_unknown: probe chemistry not described in abstract
 partition_unknown: not stated in the abstract
 builds_on:
 - perturb-seq
@@ -26,3 +25,5 @@ links: {}
 added: '2026-11-13'
 evidence: We developed ProPer-seq, a perturb-seq method that uses multiplexed custom DNA probe panels to measure and phenotype
   synthetic biology perturbations at single-cell resolution without barcodes, including multidomain proteins and sgRNAs.
+chemistry:
+- oligo-capture

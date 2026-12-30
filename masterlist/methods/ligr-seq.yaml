@@ -8,7 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 reference:
   doi: 10.1016/j.molcel.2016.04.030
   year: 2016
@@ -17,7 +16,10 @@ reference:
   last_author: Blencowe BJ
   pmid: '27184080'
   title: Global Mapping of Human RNA-RNA Interactions
-links: {}
+links:
+  code: https://github.com/timbitz/Aligater
 added: '2026-12-21'
 evidence: To define roles for ncRNAs, we have developed a method enabling the global-scale mapping of RNA-RNA duplexes crosslinked
   in vivo, "LIGation of interacting RNA followed by high-throughput sequencing" (LIGR-seq).
+chemistry:
+- proximity-ligation
