@@ -1,5 +1,5 @@
 name: SCITO-seq
-full_name: "Single-cell combinatorial indexed cytometry sequencing"
+full_name: Single-cell combinatorial indexed cytometry sequencing
 category: wet
 summary: Splint-oligo combinatorial indexing of DNA-barcoded antibodies on commercial microfluidics, giving high-throughput
   protein profiles and optional transcriptome co-profiling.
@@ -25,7 +25,8 @@ reference:
   pmid: '34354295'
   pmcid: PMC8643207
   title: 'SCITO-seq: single-cell combinatorial indexed cytometry sequencing'
-links: {}
+links:
+  code: https://github.com/yelabucsf/SCITO-seq
 added: '2026-10-26'
 evidence: Here, we introduce SCITO-seq, a workflow that uses splint oligonucleotides (oligos) to enable combinatorially indexed
   dsc-seq of DNA-barcoded antibodies from over 10^5 cells per reaction using commercial microfluidics.
