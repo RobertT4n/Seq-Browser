@@ -8,7 +8,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 partition_unknown: not stated in the abstract
 variant_of:
 - crop-seq
@@ -19,8 +18,11 @@ reference:
   first_author: Walton RT
   last_author: Blainey PC
   title: 'CROPseq-multi: a universal solution for multiplexed perturbation in high-content pooled CRISPR screens'
-links: {}
+links:
+  code: https://github.com/rtwalton/CROPseq-multi
 added: '2026-12-26'
 evidence: Here, we report the development of CROPseq-multi (CSM), a CROPseq-inspired lentiviral system to multiplex Streptococcus
   pyogenes (Sp) Cas9-based perturbations with versatile readout compatibility and high performance for both perturbation and
   barcode identification.
+chemistry:
+- reverse-transcription

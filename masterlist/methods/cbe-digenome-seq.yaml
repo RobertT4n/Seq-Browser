@@ -1,0 +1,23 @@
+name: CBE-Digenome-seq
+category: wet
+summary: Here we modify digested-genome sequencing (Digenome-seq) to assess the specificity of a programmable deaminase composed
+  of a Cas9 nickase (nCas9) and the deaminase APOBEC1 in the human genome.
+readouts:
+- dna-damage
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- lesion-excision
+reference:
+  doi: 10.1038/nbt.3852
+  year: 2017
+  journal: Nat Biotechnol
+  first_author: Kim D
+  last_author: Kim JS
+  pmid: '28398345'
+  title: Genome-wide target specificities of CRISPR RNA-guided programmable deaminases
+links: {}
+added: '2026-12-29'
+evidence: However, their off-target activity is largely unknown.

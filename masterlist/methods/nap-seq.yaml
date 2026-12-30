@@ -10,7 +10,8 @@ species:
 - human
 - mouse
 validated_system: []
-chemistry: []
+chemistry:
+- reverse-transcription
 reference:
   doi: 10.1038/s41467-024-46596-y
   year: 2024
@@ -23,6 +24,5 @@ reference:
 added: '2026-11-15'
 evidence: NAP-seq globally profiles full-length sequences of noncapped RNAs with various terminal modifications at single-nucleotide
   resolution.
-chemistry_unknown: not stated in the abstract; to check in the full text
 links:
   code: https://github.com/junhong-huang/napSeeker

@@ -8,7 +8,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1073/pnas.1812702115
@@ -20,8 +19,11 @@ reference:
   pmcid: PMC6196524
   title: Submegabase copy number variations arise during cerebral cortical neurogenesis as revealed by single-cell whole-genome
     sequencing
-links: {}
+links:
+  code: https://github.com/suzannerohrback/somaticCNVpipeline
 added: '2026-12-22'
 evidence: TbA-FUnC offered superior genomic coverage and removed >90% of false-positive CNV calls, allowing extensive examination
   of submegabase CNVs from over 500 cells throughout the neurogenic period of cerebral cortical development in Mus musculus
   Thousands of previously undocumented CNVs were identified.
+chemistry:
+- tn5

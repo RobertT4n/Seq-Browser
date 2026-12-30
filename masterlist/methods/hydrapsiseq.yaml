@@ -7,8 +7,8 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- reverse-transcription
 species:
 - human
 reference:
@@ -18,7 +18,8 @@ reference:
   first_author: Marchand V
   last_author: Motorin Y
   title: 'HydraPsiSeq: a method for systematic and quantitative mapping of pseudouridines in RNA'
-links: {}
+links:
+  code: https://github.com/FlorianPichot/HydraPsiSeqPipeline
 added: '2026-11-21'
 evidence: HydraPsiSeq relies on pseudouridine-specific protection from hydrazine and aniline cleavage, with signal reflecting
   modification level.

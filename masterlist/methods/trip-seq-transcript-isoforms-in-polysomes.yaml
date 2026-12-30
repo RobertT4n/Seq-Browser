@@ -9,7 +9,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 reference:
   doi: 10.7554/elife.10921
   year: 2016
@@ -19,7 +18,10 @@ reference:
   pmid: '26735365'
   pmcid: PMC4764583
   title: Tunable protein synthesis by transcript isoforms in human cells
-links: {}
+links:
+  code: https://github.com/stephenfloor/tripseq-analysis
 added: '2026-12-27'
 evidence: We fractionated a polysome profile and reconstructed transcript isoforms from each fraction, which we term Transcript
   Isoforms in Polysomes sequencing (TrIP-seq).
+chemistry:
+- reverse-transcription

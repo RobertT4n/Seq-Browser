@@ -7,7 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 reference:
   doi: 10.1038/s42003-019-0519-y
   year: 2019
@@ -25,3 +24,6 @@ evidence: We present a simplified, fast, and economically efficient Hi-C library
   sufficient non-amplified ligation products for deep sequencing from 30 million Drosophila cells.
 builds_on:
 - hi-c
+chemistry:
+- proximity-ligation
+- restriction-digest

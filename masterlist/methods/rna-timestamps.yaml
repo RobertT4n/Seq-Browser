@@ -1,7 +1,7 @@
 name: RNA timestamps
 category: wet
-summary: Reporter RNAs with MS2 motifs recruit an ADAR2 editor, so A-to-I edits build up with time. The number of edits
-  in RNA-seq reads gives the age of each RNA and the timing of past transcription.
+summary: Reporter RNAs with MS2 motifs recruit an ADAR2 editor, so A-to-I edits build up with time. The number of edits in
+  RNA-seq reads gives the age of each RNA and the timing of past transcription.
 readouts:
 - rna
 - rna-modification
@@ -10,7 +10,6 @@ resolution:
 - single-cell
 - single-molecule
 scope: targeted
-chemistry_unknown: not stated in the abstract; to check in the full text
 partition_unknown: not stated in the abstract
 temporal:
 - molecular-recording
@@ -28,3 +27,5 @@ links:
 added: '2026-12-20'
 evidence: Here we present RNA timestamps, a method for inferring the age of individual RNAs in RNA-seq data by exploiting
   RNA editing.
+chemistry:
+- reverse-transcription

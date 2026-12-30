@@ -10,8 +10,8 @@ resolution:
 perturbation:
 - reporter-assay
 scope: targeted
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- reverse-transcription
 reference:
   doi: 10.1101/gr.237354.118
   year: 2018
@@ -20,7 +20,8 @@ reference:
   last_author: Luca F
   title: High-throughput characterization of genetic effects on DNA–protein binding and gene transcription
   preprint_doi: 10.1101/270991
-links: {}
+links:
+  code: https://github.com/piquelab/QuASAR
 added: '2026-11-21'
 evidence: BiT-STARR-seq tested 75,501 oligos and identified SNPs with significant allele-specific expression.
 builds_on:

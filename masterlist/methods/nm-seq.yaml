@@ -9,7 +9,8 @@ scope: genome-wide
 species:
 - human
 validated_system: []
-chemistry: []
+chemistry:
+- reverse-transcription
 reference:
   doi: 10.1038/nmeth.4294
   year: 2017
@@ -21,4 +22,3 @@ reference:
   title: Nm-seq maps 2'-O-methylation sites in human mRNA with base precision
 added: '2026-11-15'
 evidence: Nm-seq uses differential reactivity to periodate oxidation to map thousands of Nm sites in human mRNA.
-chemistry_unknown: not stated in abstract
