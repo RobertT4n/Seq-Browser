@@ -18,7 +18,10 @@ species:
 - human
 validated_system:
 - cell-line
-targets: [LMNB1, CTCF, CENP-A]
+targets:
+- LMNB1
+- CTCF
+- CENP-A
 chemistry:
 - antibody-tethered-enzyme
 - long-read-sequencing
@@ -31,5 +34,6 @@ reference:
   pmid: '35396487'
   pmcid: PMC9189060
   title: 'DiMeLo-seq: a long-read, single-molecule method for mapping protein-DNA interactions genome wide'
-links: {}
+links:
+  code: https://github.com/amaslan/dimelo-seq
 added: '2026-11-09'
