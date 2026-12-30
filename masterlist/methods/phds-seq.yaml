@@ -9,7 +9,6 @@ readouts:
 resolution:
 - bulk
 scope: targeted
-chemistry_unknown: chemistry not in vocabulary (probe hybridization)
 perturbation:
 - chemical-perturbation
 reference:
@@ -25,3 +24,7 @@ links: {}
 added: '2026-12-19'
 evidence: The PHDs-seq (Probe Hybridization based Drug screening by sequencing) platform was developed to evaluate compound
   function based on their transcriptional effects in a wide range of signature biomarkers.
+chemistry:
+- plate-based
+- reverse-transcription
+- amplicon-pcr

@@ -7,7 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: targeted
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
 reference:
   doi: 10.1093/nar/gkag236
   year: 2026
@@ -23,3 +22,7 @@ added: '2026-12-29'
 evidence: Here, we describe two unique and cell-independent DNA mutagenesis methods that enable either a single random and
   small-scale (1-30 nt) duplication, deletion, or insertion of an entire DNA motif (RADDIM), or nucleotide-constrained mutagenesis
   of random DNA regions spanning >8 consecutive nucleotides (NSM).
+chemistry:
+- restriction-digest
+- adapter-ligation
+- long-read-sequencing

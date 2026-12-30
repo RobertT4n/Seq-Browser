@@ -8,8 +8,10 @@ readouts:
 resolution:
 - bulk
 scope: targeted
-chemistry: []
-chemistry_unknown: abstract does not state the capture/enrichment chemistry
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+- amplicon-pcr
 reference:
   doi: 10.1016/j.crmeth.2022.100318
   year: 2022

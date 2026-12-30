@@ -10,8 +10,10 @@ resolution:
 scope: targeted
 species:
 - human
-chemistry: []
-chemistry_unknown: purification and library prep chemistry not stated in abstract
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+- amplicon-pcr
 reference:
   doi: 10.1093/nar/gkaf062
   year: 2025

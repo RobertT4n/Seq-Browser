@@ -9,8 +9,12 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- facs-sorting
+- imaging-guided-selection
+- plate-based
+- bisulfite-or-enzymatic-conversion
+- reverse-transcription
 partition_unknown: not stated in the abstract
 species:
 - human

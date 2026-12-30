@@ -10,7 +10,8 @@ resolution:
 - single-cell
 - spatial
 scope: genome-wide
-chemistry: []
+chemistry:
+- spatial-barcode-array
 species:
 - human
 validated_system: []
@@ -26,5 +27,4 @@ reference:
 added: '2026-11-21'
 evidence: Spatially barcoded nuclei allow joint measurement of single-nucleus gene expression, guide RNAs, chromatin accessibility,
   and positions in intact tissue.
-chemistry_unknown: not stated in abstract
 partition_unknown: not stated in the abstract

@@ -9,8 +9,10 @@ resolution:
 scope: genome-wide
 species:
 - microbe
-chemistry: []
-chemistry_unknown: Labelling, sorting and amplification chemistry not stated in abstract
+chemistry:
+- droplet-microfluidics
+- hydrogel-compartmentalization
+- facs-sorting
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1128/msystems.00998-23

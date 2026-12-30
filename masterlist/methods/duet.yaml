@@ -8,7 +8,9 @@ readouts:
 resolution:
 - single-cell
 scope: targeted
-chemistry: []
+chemistry:
+- combinatorial-indexing
+- plate-based
 species:
 - microbe
 validated_system: []
@@ -25,5 +27,4 @@ reference:
 added: '2026-11-15'
 evidence: Oligonucleotide-tagged proteins from single yeast cells were separated by gel electrophoresis and sequenced to quantify
   H2B and H2Bub.
-chemistry_unknown: not stated in abstract
 partition_unknown: not stated in the abstract

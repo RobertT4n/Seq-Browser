@@ -7,7 +7,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: protocol chapter modifying SMART-seq and chemistry not stated in abstract
 partition_unknown: not stated in the abstract
 species:
 - mouse
@@ -25,3 +24,7 @@ evidence: Here, we describe a robust and straightforward method for single-cell 
   differentiation from mouse ESCs (mESCs).
 builds_on:
 - smart-seq
+chemistry:
+- plate-based
+- facs-sorting
+- reverse-transcription

@@ -8,7 +8,8 @@ resolution:
 scope: targeted
 species: []
 validated_system: []
-chemistry: []
+chemistry:
+- amplicon-pcr
 reference:
   doi: 10.1038/s41467-026-75767-2
   year: 2026
@@ -21,6 +22,5 @@ reference:
 added: '2026-11-15'
 evidence: UNIChro-seq digitally counts accessible chromatin molecules at target loci and was used to investigate autoimmunity
   risk alleles.
-chemistry_unknown: not stated in the abstract; to check in the full text
 links:
   code: https://github.com/hhat/UNIChro-seq-Analysis

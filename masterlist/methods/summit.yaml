@@ -9,8 +9,10 @@ readouts:
 resolution:
 - spatial
 scope: targeted
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- spatial-barcode-array
+- reverse-transcription
+- amplicon-pcr
 species:
 - human
 validated_system:

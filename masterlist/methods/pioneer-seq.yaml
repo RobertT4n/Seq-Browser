@@ -12,8 +12,9 @@ targets:
 - SOX2
 - KLF4
 - c-MYC
-chemistry: []
-chemistry_unknown: in vitro nucleosome library binding and readout steps not described in the abstract
+chemistry:
+- mnase
+- adapter-ligation
 reference:
   doi: 10.1371/journal.pgen.1011813
   year: 2025

@@ -10,7 +10,8 @@ scope: genome-wide
 species:
 - human
 validated_system: []
-chemistry: []
+chemistry:
+- adapter-ligation
 reference:
   doi: 10.1038/s41592-026-03177-9
   year: 2026
@@ -24,6 +25,5 @@ reference:
 added: '2026-11-15'
 evidence: GHT-SELEX surveys intrinsic binding of purified transcription factors to the fragmented, naked and unmodified genome,
   including 179 human transcription factors.
-chemistry_unknown: not stated in abstract
 links:
   code: https://github.com/csglab/MAGIX

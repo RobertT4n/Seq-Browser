@@ -8,8 +8,11 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- facs-sorting
+- plate-based
+- restriction-digest
+- adapter-ligation
 partition_unknown: not stated in the abstract
 species:
 - mouse

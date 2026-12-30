@@ -7,8 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: mismatch-specific endonuclease (Surveyor) cleavage enrichment has no fitting taxonomy tag; library chemistry
-  not stated in abstract
 reference:
   doi: 10.1093/nar/gky022
   year: 2018
@@ -23,3 +21,5 @@ links:
 added: '2026-11-14'
 evidence: We have developed Diff-seq, a sequencing-based mismatch detection assay for SNP discovery without the requirement
   for specialized nucleic-acid reagents.
+chemistry:
+- adapter-ligation

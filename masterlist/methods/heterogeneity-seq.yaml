@@ -7,7 +7,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1101/2024.10.28.620481
@@ -22,3 +21,7 @@ links: {}
 added: '2026-12-23'
 evidence: We developed Heterogeneity-seq, which combines single-cell RNA-seq with metabolic RNA labeling (scSLAM-seq) and
   double machine learning to overcome this limitation.
+chemistry:
+- droplet-microfluidics
+- nucleotide-labeling
+- reverse-transcription

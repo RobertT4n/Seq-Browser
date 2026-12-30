@@ -8,8 +8,10 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- chemical-cleavage
+- adapter-ligation
+- reverse-transcription
 species:
 - human
 reference:

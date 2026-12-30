@@ -7,7 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 reference:
   doi: 10.1186/s12864-023-09288-3
   year: 2023
@@ -24,3 +23,7 @@ evidence: Lenti-STARR-Seq is the first example of a genome-wide assay of CRE fun
   thousands of functional enhancers and negative regulatory elements (NREs) in human CD4+ T cells.
 builds_on:
 - starr-seq
+chemistry:
+- tn5
+- reverse-transcription
+- amplicon-pcr

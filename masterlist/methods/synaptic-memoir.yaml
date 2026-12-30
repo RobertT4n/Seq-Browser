@@ -10,9 +10,8 @@ resolution:
 - spatial
 - subcellular
 scope: targeted
-chemistry: []
-chemistry_unknown: protein barcodes read by optical imaging (no sequencing and no in-situ-hybridization step); no matching
-  chemistry tag
+chemistry:
+- in-situ-hybridization
 partition_unknown: not stated in the abstract
 species:
 - invertebrate

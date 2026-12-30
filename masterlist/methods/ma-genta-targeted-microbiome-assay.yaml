@@ -11,7 +11,6 @@ resolution:
 scope: targeted
 species:
 - microbe
-chemistry_unknown: single-primer extension with a multiplexed oligonucleotide probe pool; no matching chemistry tag in taxonomy
 reference:
   doi: 10.1128/msphere.01325-20
   year: 2021
@@ -26,3 +25,6 @@ links:
 added: '2026-11-14'
 evidence: We present an approach based on a single-primer extension reaction using a highly multiplexed oligonucleotide probe
   pool.
+chemistry:
+- adapter-ligation
+- amplicon-pcr

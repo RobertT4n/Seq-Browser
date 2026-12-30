@@ -8,12 +8,12 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
+chemistry:
+- adapter-ligation
 input_sample:
 - low-input
 species:
 - invertebrate
-chemistry_unknown: library chemistry not stated in abstract
 builds_on:
 - duplex-sequencing
 reference:

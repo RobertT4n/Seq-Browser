@@ -7,7 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 reference:
   doi: 10.1016/j.xpro.2026.104704
   year: 2026
@@ -27,3 +26,7 @@ evidence: Here, we describe individual-nucleotide resolution CLIP version 3 (iCL
   complexes, silica column-based RNA isol
 builds_on:
 - iclip
+chemistry:
+- antibody-pull-down
+- reverse-transcription
+- adapter-ligation

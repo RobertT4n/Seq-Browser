@@ -8,8 +8,9 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: abstract does not describe the library-prep steps
+chemistry:
+- restriction-digest
+- adapter-ligation
 reference:
   doi: 10.1371/journal.pone.0052257
   year: 2012

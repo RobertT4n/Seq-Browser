@@ -10,8 +10,6 @@ resolution:
 - spatial
 - spatial-imaging
 scope: genome-wide
-chemistry_unknown: abstract names antibody capture, aptamers and rolling circle amplification; how the transcriptome is captured
-  is not stated
 reference:
   doi: 10.1038/s41587-026-03192-3
   year: 2026
@@ -25,3 +23,5 @@ added: '2026-12-16'
 evidence: Spatial-EV-seq uses an antibody-engineered capture interface to preserve EVs' spatial distribution, followed by
   rolling circle amplification with EV surface-binding aptamers, enabling fluorescence imaging and molecular profiling of
   individual EVs.
+chemistry:
+- antibody-pull-down

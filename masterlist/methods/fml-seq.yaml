@@ -8,8 +8,9 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: fragmentation enzyme/chemistry not stated in abstract
+chemistry:
+- restriction-digest
+- adapter-ligation
 validated_system:
 - cell-line
 species:

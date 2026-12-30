@@ -6,8 +6,10 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: chemistry not stated in the abstract; to check in the full text
+chemistry:
+- oligo-capture
+- adapter-ligation
+- reverse-transcription
 species:
 - human
 - mouse

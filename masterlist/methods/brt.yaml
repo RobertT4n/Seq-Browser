@@ -9,7 +9,6 @@ readouts:
 resolution:
 - single-cell
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 partition_unknown: not stated in the abstract
 builds_on:
 - single-cell-rna-seq
@@ -27,3 +26,6 @@ added: '2026-12-21'
 evidence: By combining retrograde viral tracing with single-cell RNA sequencing, we developed a barcoded rabies viral tracing
   (BRT) method that enables mapping both local and long-range input connections to transcriptome-defined neurons at the single-cell
   level.
+chemistry:
+- reverse-transcription
+- amplicon-pcr

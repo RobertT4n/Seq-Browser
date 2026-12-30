@@ -9,8 +9,9 @@ resolution:
 scope: genome-wide
 species:
 - microbe
-chemistry: []
-chemistry_unknown: Library selection chemistry not stated in abstract
+chemistry:
+- facs-sorting
+- amplicon-pcr
 reference:
   doi: 10.1016/j.gpb.2021.02.008
   year: 2022
