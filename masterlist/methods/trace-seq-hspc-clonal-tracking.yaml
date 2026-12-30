@@ -15,7 +15,6 @@ validated_system:
 species:
 - human
 - mouse
-chemistry_unknown: library-prep/readout chemistry for the barcode alleles not stated in abstract
 reference:
   doi: 10.1038/s41467-020-20792-y
   year: 2021
@@ -32,3 +31,5 @@ added: '2026-11-14'
 evidence: Here, we describe Tracking Recombination Alleles in Clonal Engraftment using sequencing (TRACE-Seq), a methodology
   that utilizes barcoded AAV6 donor template libraries, carrying in-frame silent mutations or semi-randomized nucleotides
   outside the coding region, to track the in vivo lineage contribution of gene-targeted HSPC clones.
+chemistry:
+- amplicon-pcr

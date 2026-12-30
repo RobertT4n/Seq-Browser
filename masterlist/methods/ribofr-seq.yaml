@@ -11,7 +11,6 @@ resolution:
 scope: genome-wide
 species:
 - microbe
-chemistry_unknown: abstract does not state the capture chemistry (library construction details not given)
 reference:
   doi: 10.1093/nar/gkw165
   year: 2016
@@ -25,3 +24,6 @@ links: {}
 added: '2026-11-14'
 evidence: Here we propose a novel approach, RiboFR-Seq (Ribosomal RNA gene flanking region sequencing), for capturing both
   ribosomal RNA variable regions and their flanking protein-coding genes simultaneously.
+chemistry:
+- restriction-digest
+- amplicon-pcr

@@ -9,8 +9,9 @@ resolution:
 - single-cell
 - subcellular
 scope: genome-wide
-chemistry: []
-chemistry_unknown: abstract does not state sequencing/amplification chemistry
+chemistry:
+- tn5
+- adapter-ligation
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1126/science.adt2781

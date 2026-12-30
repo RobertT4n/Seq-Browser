@@ -9,7 +9,6 @@ readouts:
 resolution:
 - bulk
 scope: targeted
-chemistry_unknown: not stated in the abstract; to check in the full text
 reference:
   doi: 10.1093/nar/gkab527
   year: 2022
@@ -25,3 +24,7 @@ evidence: Here, we report a novel library-vs-library in vitro selection strategy
   Evolution of Ligands by EXponential enrichment (PD-SELEX).
 builds_on:
 - selex-seq
+chemistry:
+- oligo-capture
+- reverse-transcription
+- amplicon-pcr

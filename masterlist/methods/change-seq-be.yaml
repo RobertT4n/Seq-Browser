@@ -8,7 +8,10 @@ resolution:
 scope: genome-wide
 species: []
 validated_system: []
-chemistry: []
+chemistry:
+- tn5
+- lesion-excision
+- adapter-ligation
 perturbation:
 - base-editing
 reference:
@@ -23,4 +26,3 @@ reference:
 added: '2026-11-15'
 evidence: CHANGE-seq-BE selectively sequences base-editor-modified genomic DNA in vitro to identify genome-wide off-target
   mutations.
-chemistry_unknown: not stated in the abstract; to check in the full text

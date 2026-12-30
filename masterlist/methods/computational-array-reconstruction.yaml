@@ -8,8 +8,11 @@ readouts:
 resolution:
 - spatial
 scope: genome-wide
-chemistry: []
-chemistry_unknown: abstract does not describe the capture chemistry
+chemistry:
+- spatial-barcode-array
+- oligo-capture
+- reverse-transcription
+- cryosectioning
 builds_on:
 - dna-microscopy
 reference:

@@ -11,7 +11,6 @@ resolution:
 scope: genome-wide
 species:
 - microbe
-chemistry_unknown: Conversion chemistry is described only as "chemical-based" in the abstract
 reference:
   doi: 10.1186/s13059-022-02689-9
   year: 2022
@@ -25,3 +24,5 @@ links:
   code: https://github.com/TaoLabBCM/NT-seq
 added: '2026-11-14'
 evidence: Here, we present NT-seq for mapping all three types of methylation simultaneously.
+chemistry:
+- bisulfite-or-enzymatic-conversion

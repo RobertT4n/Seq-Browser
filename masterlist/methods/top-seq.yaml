@@ -12,7 +12,6 @@ scope: genome-wide
 species:
 - human
 - microbe
-chemistry_unknown: abstract describes covalent tagging of unmodified CG + non-homologous priming; no matching chemistry tag
 reference:
   doi: 10.1016/j.molcel.2016.12.012
   year: 2017
@@ -27,3 +26,5 @@ added: '2026-11-14'
 evidence: Here, we describe an alternative epigenome profiling approach, named TOP-seq, which is based on covalent tagging
   of individual unmodified CG sites followed by non-homologous priming of the DNA polymerase action at these sites to directly
   produce adjoining regions for their sequencing and precise genomic mapping.
+chemistry:
+- bioorthogonal-conjugation

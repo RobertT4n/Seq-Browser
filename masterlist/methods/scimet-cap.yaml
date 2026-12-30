@@ -12,7 +12,11 @@ species:
 validated_system:
 - primary-cells
 - tissue-in-vivo
-chemistry: []
+chemistry:
+- combinatorial-indexing
+- tn5
+- bisulfite-or-enzymatic-conversion
+- oligo-capture
 reference:
   doi: 10.1186/s13059-024-03306-7
   year: 2024
@@ -24,7 +28,6 @@ reference:
   title: 'sciMET-cap: high-throughput single-cell methylation analysis with a reduced sequencing burden'
 added: '2026-11-15'
 evidence: sciMET-cap uses target enrichment with sciMET and was characterized on human PBMCs and brain.
-chemistry_unknown: not stated in abstract
 partition_unknown: not stated in the abstract
 builds_on:
 - sci-met

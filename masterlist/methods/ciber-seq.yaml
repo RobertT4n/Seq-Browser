@@ -11,7 +11,6 @@ scope: genome-wide
 perturbation:
 - crispr-interference
 - reporter-assay
-chemistry_unknown: barcode library-prep steps not stated in abstract
 species:
 - microbe
 builds_on:
@@ -30,3 +29,6 @@ links:
 evidence: We addressed this challenge by profiling transcriptional, translational, and posttranslational reporters using CRISPR
   interference (CRISPRi) with barcoded expression reporter sequencing (CiBER-seq).
 added: '2026-11-13'
+chemistry:
+- reverse-transcription
+- amplicon-pcr

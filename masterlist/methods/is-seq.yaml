@@ -9,8 +9,9 @@ resolution:
 scope: targeted
 species:
 - microbe
-chemistry: []
-chemistry_unknown: library chemistry for flank amplification not stated in abstract
+chemistry:
+- adapter-ligation
+- amplicon-pcr
 reference:
   doi: 10.1186/1471-2164-13-249
   year: 2012

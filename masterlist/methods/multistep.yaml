@@ -12,8 +12,9 @@ validated_system:
 - cell-line
 species:
 - human
-chemistry: []
-chemistry_unknown: abstract does not state sorting/readout chemistry
+chemistry:
+- facs-sorting
+- amplicon-pcr
 reference:
   doi: 10.1038/s41594-025-01582-w
   year: 2025

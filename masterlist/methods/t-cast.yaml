@@ -8,7 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: linker-mediated PCR has no matching chemistry tag
 validated_system:
 - primary-cells
 species:
@@ -29,3 +28,6 @@ links: {}
 added: '2026-11-14'
 evidence: We describe the implementation and validation of TALEN-specific CAST-Seq (T-CAST), a pipeline based on CAST-Seq
   that identifies TALEN-mediated off-target effects.
+chemistry:
+- adapter-ligation
+- amplicon-pcr

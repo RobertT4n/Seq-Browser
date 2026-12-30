@@ -10,8 +10,9 @@ resolution:
 scope: genome-wide
 species:
 - plant
-chemistry: []
-chemistry_unknown: library chemistry not stated in the batch abstract
+chemistry:
+- adapter-ligation
+- reverse-transcription
 reference:
   doi: 10.1038/s41477-018-0320-9
   year: 2019

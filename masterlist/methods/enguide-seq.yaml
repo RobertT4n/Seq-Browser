@@ -7,7 +7,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: not stated in the abstract; to check in the full text
 reference:
   doi: 10.1038/s41467-025-57150-9
   year: 2025
@@ -23,3 +22,6 @@ evidence: This enhanced system, which we term enGUIDE-seq, is used to evaluate a
   of these Cas12a variants.
 builds_on:
 - guide-seq
+chemistry:
+- adapter-ligation
+- amplicon-pcr

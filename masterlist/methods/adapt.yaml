@@ -8,8 +8,6 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry_unknown: abstract describes ssODN affinity selection and sequencing of recovered ssODNs, no library-prep chemistry
-  given
 input_sample:
 - low-input
 species:
@@ -26,3 +24,5 @@ reference:
 links: {}
 added: '2026-11-14'
 evidence: 'We describe an approach that fulfils this criterion: Adaptive Dynamic Artificial Poly-ligand Targeting (ADAPT).'
+chemistry:
+- amplicon-pcr
