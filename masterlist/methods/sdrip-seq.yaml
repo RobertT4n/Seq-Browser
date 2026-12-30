@@ -1,0 +1,24 @@
+name: sDRIP-seq
+category: wet
+summary: The S9.6 antibody is broadly used to detect RNA -DNA hybrids but has significant affinity for double-stranded RNA.
+readouts:
+- r-loop
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- adapter-ligation
+reference:
+  doi: 10.1083/jcb.202004079
+  year: 2021
+  journal: J Cell Biol
+  first_author: Smolka JA
+  last_author: Chédin F
+  pmid: '33830170'
+  pmcid: PMC8040515
+  title: Recognition of RNA by the S9.6 antibody creates pervasive artifacts when imaging RNA:DNA hybrids
+links: {}
+added: '2026-12-30'
+evidence: We report that S9.6 immunofluorescence signal observed in fixed human cells arises predominantly from ribosomal
+  RNA, not RNA:DNA hybrids.

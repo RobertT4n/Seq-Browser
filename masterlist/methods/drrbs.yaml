@@ -1,0 +1,26 @@
+name: dRRBS
+category: wet
+summary: The double-enzyme RRBS increases the CpG coverage of genomic regions considerably over the previous single-enzyme
+  RRBS method, leading to more accurate detection of their average methylation levels.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- restriction-digest
+- bisulfite-or-enzymatic-conversion
+- adapter-ligation
+reference:
+  doi: 10.1186/1471-2164-14-11
+  year: 2013
+  journal: BMC Genomics
+  first_author: Wang J
+  last_author: Gao F
+  pmid: '23324053'
+  pmcid: PMC3570491
+  title: Double restriction-enzyme digestion improves the coverage and accuracy of genome-wide CpG methylation profiling by
+    reduced representation bisulfite sequencing
+links: {}
+added: '2026-12-30'
+evidence: This method could be improved to generate a more comprehensive representation.

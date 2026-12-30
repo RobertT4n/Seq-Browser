@@ -1,0 +1,27 @@
+name: SLAM-ITseq
+category: wet
+summary: SLAM-ITseq - sequencing cell type-specific transcriptomes without cell sorting.
+readouts:
+- nascent-rna
+- rna
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- bisulfite-or-enzymatic-conversion
+- reverse-transcription
+reference:
+  doi: 10.1242/dev.164640
+  year: 2018
+  journal: Development
+  first_author: Matsushima W
+  last_author: Miska EA
+  pmid: '29945865'
+  pmcid: PMC6053661
+  title: 'SLAM-ITseq: sequencing cell type-specific transcriptomes without cell sorting'
+links: {}
+added: '2026-12-30'
+evidence: Here, we report a novel in vivo metabolic RNA sequencing method, SLAM-ITseq, which metabolically labels RNA with
+  4-thiouracil in a specific cell type in vivo followed by detection through an RNA-seq-based method that specifically distinguishes
+  the thiolated uridine by base conversion.

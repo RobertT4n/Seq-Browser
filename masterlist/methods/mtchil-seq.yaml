@@ -1,0 +1,28 @@
+name: mtChIL-seq
+category: wet
+summary: Cell identity is determined by the selective activation or silencing of specific genes via transcription factor binding
+  and epigenetic modifications on the genome.
+readouts:
+- histone-modification
+- protein-dna-binding
+resolution:
+- bulk
+- single-cell
+scope: genome-wide
+chemistry:
+- antibody-tethered-enzyme
+- tn5
+- reverse-transcription
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.1038/s41596-020-0375-8
+  year: 2020
+  journal: Nat Protoc
+  first_author: Handa T
+  last_author: Kimura H
+  pmid: '32807906'
+  title: Chromatin integration labeling for mapping DNA-binding proteins and modifications with low input
+links: {}
+added: '2026-12-30'
+evidence: Here we describe the detailed protocol of ChIL-seq with assessment methods for the key steps, including ChIL probe
+  reaction, transposition, in situ transcription and sequencing library preparation.

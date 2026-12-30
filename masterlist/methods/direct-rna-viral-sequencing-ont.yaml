@@ -1,0 +1,29 @@
+name: Direct RNA Viral Sequencing (ONT)
+category: wet
+summary: We designed an adapter to short highly conserved termini of the influenza A virus genome to target the (-) sense
+  RNA into a protein nanopore on the Oxford Nanopore MinION sequencing platform.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/s41598-018-32615-8
+  year: 2018
+  journal: Sci Rep
+  first_author: Keller MW
+  last_author: Barnes JR
+  pmid: '30258076'
+  pmcid: PMC6158192
+  title: Direct RNA Sequencing of the Coding Complete Influenza A Virus Genome
+links: {}
+added: '2026-12-30'
+evidence: Previously, RNA was sequenced by the chemical degradation of radiolabeled RNA, a difficult method that produced
+  only short sequences.

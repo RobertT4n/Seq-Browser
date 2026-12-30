@@ -1,0 +1,25 @@
+name: UMI-ATAC-seq
+category: wet
+summary: ATAC-seq (Assay for Transposase-Accessible Chromatin with high-throughput sequencing) provides an efficient way to
+  analyze nucleosome-free regions and has been applied widely to identify transcription factor footprints.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- tn5
+reference:
+  doi: 10.1038/s42003-020-01403-4
+  year: 2020
+  journal: Commun Biol
+  first_author: Zhu T
+  last_author: Xie W
+  pmid: '33188264'
+  pmcid: PMC7666144
+  title: ATAC-seq with unique molecular identifiers improves quantification and footprinting
+links: {}
+added: '2026-12-30'
+evidence: To overcome this limitation, we establish a UMI-ATAC-seq technique by incorporating unique molecular identifiers
+  (UMIs) into standard ATAC-seq procedures.

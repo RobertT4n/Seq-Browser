@@ -1,0 +1,32 @@
+name: R2C2+UMI
+category: wet
+summary: R2C2 + UMI - Combining concatemeric and unique molecular identifier-based consensus sequencing enables ultra-accurate
+  sequencing of amplicons on Oxford Nanopore Technologies sequencers.
+readouts:
+- genome-sequence
+- immune-repertoire
+- microbial-composition
+resolution:
+- bulk
+- single-molecule
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1093/pnasnexus/pgae336
+  year: 2024
+  journal: PNAS Nexus
+  first_author: Deng DZQ
+  last_author: Vollmers C
+  pmid: '39238604'
+  pmcid: PMC11376274
+  title: 'R2C2 + UMI: Combining concatemeric and unique molecular identifier-based consensus sequencing enables ultra-accurate
+    sequencing of amplicons on Oxford Nanopore Technologies sequencers'
+links: {}
+added: '2026-12-30'
+evidence: Using unique molecular identifiers (UMIs), individual amplified molecules can be sequenced to very high accuracy
+  on an Illumina sequencer.

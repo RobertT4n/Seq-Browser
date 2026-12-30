@@ -1,0 +1,25 @@
+name: ToxScan
+category: wet
+summary: Microbial exposures are crucial environmental factors that impact healthspan by sculpting the immune system and microbiota.
+readouts:
+- immune-repertoire
+- protein-protein-interaction
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- antibody-pull-down
+- amplicon-pcr
+reference:
+  doi: 10.1016/j.immuni.2022.05.002
+  year: 2022
+  journal: Immunity
+  first_author: Angkeow JW
+  last_author: Larman HB
+  pmid: '35649416'
+  pmcid: PMC9203978
+  title: Phage display of environmental protein toxins and virulence factors reveals the prevalence, persistence, and genetics
+    of antibody responses
+links: {}
+added: '2026-12-30'
+evidence: We used PhIP-Seq to profile the antibodies of ∼1,000 individuals against this "ToxScan" library.

@@ -1,0 +1,27 @@
+name: scTRIP
+category: wet
+summary: Structural variation (SV), involving deletions, duplications, inversions and translocations of DNA segments, is a
+  major source of genetic variability in somatic cells and can dysregulate cancer-related pathways.
+readouts:
+- genome-sequence
+resolution:
+- single-cell
+scope: genome-wide
+chemistry:
+- nucleotide-labeling
+- mnase
+- facs-sorting
+- adapter-ligation
+reference:
+  doi: 10.1038/s41587-019-0366-x
+  year: 2020
+  journal: Nat Biotechnol
+  first_author: Sanders AD
+  last_author: Korbel JO
+  pmid: '31873213'
+  pmcid: PMC7612647
+  title: Single-cell analysis of structural variations and complex rearrangements with tri-channel processing
+links: {}
+added: '2026-12-30'
+evidence: Here we describe single-cell tri-channel processing (scTRIP), a computational framework that integrates read depth,
+  template strand and haplotype phase to comprehensively discover SVs in individual cells.

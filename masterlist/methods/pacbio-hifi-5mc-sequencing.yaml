@@ -1,0 +1,28 @@
+name: PacBio HiFi 5mC sequencing
+category: wet
+summary: 5-Methylcytosine (5mC) is an important type of epigenetic modification.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.1073/pnas.2019768118
+  year: 2021
+  journal: Proc Natl Acad Sci U S A
+  first_author: Tse OYO
+  last_author: Lo YMD
+  pmid: '33495335'
+  pmcid: PMC7865158
+  title: Genome-wide detection of cytosine methylation by single molecule real-time sequencing
+links: {}
+added: '2026-12-30'
+evidence: Using single molecule real-time sequencing, we developed a methodology to directly examine 5mC.

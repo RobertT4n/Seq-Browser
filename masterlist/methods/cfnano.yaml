@@ -1,0 +1,30 @@
+name: cfNano
+category: wet
+summary: Here, we show that cell type and cancer-specific methylation changes can also be detected, as well as cancer-associated
+  fragmentation signatures.
+readouts:
+- genome-sequence
+- dna-methylation
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1186/s13059-022-02710-1
+  year: 2022
+  journal: Genome Biol
+  first_author: Katsman E
+  last_author: Berman BP
+  pmid: '35841107'
+  pmcid: PMC9283844
+  title: Detecting cell-of-origin and cancer-specific methylation features of cell-free DNA from Nanopore sequencing
+links: {}
+added: '2026-12-30'
+evidence: We recently demonstrated ONT shallow whole-genome sequencing to detect copy number alterations (CNAs) from the circulating
+  tumor DNA (ctDNA) of cancer patients.

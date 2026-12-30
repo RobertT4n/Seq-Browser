@@ -1,0 +1,29 @@
+name: HiFi metagenomics
+category: wet
+summary: Here we show that deep sequencing using long (HiFi) reads combined with Hi-C binning can address this challenge even
+  for complex microbial communities.
+readouts:
+- microbial-composition
+- genome-sequence
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+- proximity-ligation
+platform:
+- long-read
+- pacbio
+reference:
+  doi: 10.1038/s41587-021-01130-z
+  year: 2022
+  journal: Nat Biotechnol
+  first_author: Bickhart DM
+  last_author: Smith TPL
+  pmid: '34980911'
+  title: Generating lineage-resolved, complete metagenome-assembled genomes from complex microbial communities
+links: {}
+added: '2026-12-30'
+evidence: To resolve closely related strains (lineages), we developed MAGPhase, which separates lineages of related organisms
+  by discriminating variant haplotypes across hundreds of kilobases of genomic sequence.

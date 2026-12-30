@@ -1,0 +1,28 @@
+name: ONT 2D sequencing
+category: wet
+summary: Speed, single-base sensitivity and long read lengths make nanopores a promising technology for high-throughput sequencing.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+- single-molecule
+scope: genome-wide
+chemistry:
+- adapter-ligation
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/nmeth.3290
+  year: 2015
+  journal: Nat Methods
+  first_author: Jain M
+  last_author: Akeson M
+  pmid: '25686389'
+  pmcid: PMC4907500
+  title: Improved data analysis for the MinION nanopore sequencer
+links: {}
+added: '2026-12-30'
+evidence: We present a single-nucleotide-variant detection tool that uses maximum-likelihood parameter estimates and marginalization
+  over many possible read alignments to achieve precision and recall of up to 99%.
