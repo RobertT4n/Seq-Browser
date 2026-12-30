@@ -1,0 +1,23 @@
+name: CRISPR-Cas9 protein domain screening (Shi 2015)
+category: wet
+summary: Here we overcome this limitation by targeting CRISPR-Cas9 mutagenesis to exons encoding functional protein domains.
+readouts:
+- functional-screen
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- amplicon-pcr
+reference:
+  doi: 10.1038/nbt.3235
+  year: 2015
+  journal: Nat Biotechnol
+  first_author: Shi J
+  last_author: Vakoc CR
+  pmid: '25961408'
+  pmcid: PMC4529991
+  title: Discovery of cancer drug targets by CRISPR-Cas9 screening of protein domains
+links: {}
+added: '2026-12-29'
+evidence: Current screening strategies target CRISPR-Cas9-induced mutations to the 5' exons of candidate genes, but this approach
+  often produces in-frame variants that retain functionality, which can obscure even strong genetic dependencies.

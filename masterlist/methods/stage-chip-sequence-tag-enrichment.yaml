@@ -1,0 +1,25 @@
+name: STAGE (ChIP sequence tag enrichment)
+category: wet
+summary: STAGE is based on high-throughput sequencing of concatemerized tags derived from target DNA enriched by chromatin
+  immunoprecipitation.
+readouts:
+- protein-dna-binding
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- antibody-pull-down
+- restriction-digest
+- adapter-ligation
+reference:
+  doi: 10.1038/nmeth726
+  year: 2005
+  journal: Nat Methods
+  first_author: Kim J
+  last_author: Iyer VR
+  pmid: '15782160'
+  title: Mapping DNA-protein interactions in large genomes by sequence tag analysis of genomic enrichment
+links: {}
+added: '2026-12-29'
+evidence: We have developed an unbiased genomic method called sequence tag analysis of genomic enrichment (STAGE) to identify
+  the direct binding targets of transcription factors in vivo.

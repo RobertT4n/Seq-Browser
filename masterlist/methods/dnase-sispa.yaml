@@ -1,0 +1,30 @@
+name: DNase-SISPA
+category: wet
+summary: Identification of previously unrecognized viral agents in serum or plasma samples is of great medical interest but
+  remains a major challenge, primarily because of abundant host DNA.
+readouts:
+- genome-sequence
+- microbial-composition
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- dnase-digestion
+- restriction-digest
+- adapter-ligation
+- amplicon-pcr
+reference:
+  doi: 10.1073/pnas.211424698
+  year: 2001
+  journal: Proc Natl Acad Sci U S A
+  first_author: Allander T
+  last_author: Bukh J
+  pmid: '11562506'
+  pmcid: PMC58777
+  title: A virus discovery method incorporating DNase treatment and its application to the identification of two bovine parvovirus
+    species
+links: {}
+added: '2026-12-29'
+evidence: We have developed a simple and reproducible method for discovering viruses in single serum samples that is based
+  on DNase treatment of the serum followed by restriction enzyme digestion and sequence-independent single primer amplification
+  (SISPA) of the fragments, and have evaluated its performance on known viruses.

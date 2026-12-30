@@ -1,0 +1,26 @@
+name: scDASH
+category: wet
+summary: We adapted a method called DASH (Depletion of Abundant Sequences by Hybridisation) to make it suitable for depleting
+  rRNA sequences from single-cell total RNA-seq libraries.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: targeted
+chemistry:
+- reverse-transcription
+- tn5
+partition_unknown: not stated in the abstract
+reference:
+  doi: 10.7717/peerj.10717
+  year: 2021
+  journal: PeerJ
+  first_author: Loi DSC
+  last_author: Wu AR
+  pmid: '33520469'
+  pmcid: PMC7812930
+  title: Effective ribosomal RNA depletion for single-cell total RNA-seq by scDASH
+links: {}
+added: '2026-12-29'
+evidence: Our analyses show that our single-cell DASH (scDASH) method can effectively deplete rRNAs from sequencing libraries
+  with minimal off-target non-specificity.

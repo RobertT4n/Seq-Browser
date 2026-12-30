@@ -1,0 +1,28 @@
+name: MinION rRNA operon sequencing
+category: wet
+summary: An approach utilizing the long-read capability of the Oxford Nanopore MinION to rapidly sequence bacterial ribosomal
+  operons of complex natural communities was developed.
+readouts:
+- microbial-composition
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- amplicon-pcr
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1186/s40168-017-0336-9
+  year: 2017
+  journal: Microbiome
+  first_author: Kerkhof LJ
+  last_author: McGuinness LR
+  pmid: '28911333'
+  pmcid: PMC5599880
+  title: Profiling bacterial communities by MinION sequencing of ribosomal operons
+links: {}
+added: '2026-12-29'
+evidence: Microbial fingerprinting employs domain-specific forward primers (16S rRNA subunit), reverse primers (23S rRNA subunit),
+  and a high-fidelity Taq polymerase with proofreading capabilities.

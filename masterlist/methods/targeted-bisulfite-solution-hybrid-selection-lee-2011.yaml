@@ -1,0 +1,25 @@
+name: Targeted bisulfite solution hybrid selection (Lee 2011)
+category: wet
+summary: We applied a solution hybrid selection approach to the enrichment of CpG islands (CGIs) and promoter sequences from
+  the human genome for targeted high-throughput bisulfite sequencing.
+readouts:
+- dna-methylation
+resolution:
+- bulk
+scope: targeted
+chemistry:
+- oligo-capture
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.1093/nar/gkr598
+  year: 2011
+  journal: Nucleic Acids Res
+  first_author: Lee EJ
+  last_author: Shi H
+  pmid: '21785137'
+  pmcid: PMC3201883
+  title: Targeted bisulfite sequencing by solution hybrid selection and massively parallel sequencing
+links: {}
+added: '2026-12-29'
+evidence: A single lane of Illumina sequences allowed accurate and quantitative analysis of ~1 million CpGs in more than 21,408
+  CGIs and more than 15,946 transcriptional regulatory regions.
