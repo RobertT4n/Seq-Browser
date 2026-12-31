@@ -1,0 +1,29 @@
+name: esox
+category: wet
+summary: Synthetic oligo-trained Oxford Nanopore direct DNA sequencing framework that simultaneously detects endogenous 8-oxo-dG
+  DNA lesions and 5mC on native molecules.
+readouts:
+- dna-damage
+- dna-methylation
+resolution:
+- single-molecule
+scope: genome-wide
+chemistry:
+- long-read-sequencing
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1038/s41467-025-60391-3
+  year: 2025
+  journal: Nat Commun
+  first_author: Pagès-Gallego M
+  last_author: de Ridder J
+  pmid: '40473638'
+  pmcid: PMC12141616
+  title: Direct detection of 8-oxo-dG using nanopore sequencing
+links:
+  code: https://github.com/marcpaga/esox
+added: '2026-12-31'
+evidence: Here, we develop a strategy using synthetic oligos to generate long, 8-oxo-dG context-variable DNA molecules for
+  deep learning and nanopore sequencing.
