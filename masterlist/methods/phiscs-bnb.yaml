@@ -1,5 +1,5 @@
 name: PhISCS-BnB
-full_name: "phylogeny inference using SCS via branch and bound"
+full_name: phylogeny inference using SCS via branch and bound
 category: dry
 summary: Branch and bound algorithm for perfect tumour phylogeny reconstruction from single-cell sequencing data.
 readouts:
@@ -16,7 +16,8 @@ reference:
   pmid: '32657358'
   pmcid: PMC7355310
   title: 'PhISCS-BnB: a fast branch and bound algorithm for the perfect tumor phylogeny reconstruction problem'
-links: {}
+links:
+  code: https://github.com/algo-cancer/PhISCS-BnB
 added: '2026-11-14'
 evidence: Results We introduce PhISCS-BnB (phylogeny inference using SCS via branch and bound), a branch and bound algorithm
   to compute the most likely perfect phylogeny on an input genotype matrix extracted from an SCS dataset.

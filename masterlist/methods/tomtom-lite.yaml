@@ -17,7 +17,8 @@ reference:
   pmcid: PMC12619998
   title: 'Tomtom-lite: accelerating Tomtom enables large-scale and real-time motif similarity scoring'
   preprint_doi: 10.1101/2025.05.27.656386
-links: {}
+links:
+  code: https://github.com/jmschrei/memesuite-lite
 added: '2026-12-24'
 evidence: Accordingly, we have re-implemented Tomtom as a numba-accelerated Python function that is natively multi-threaded,
   avoids cache misses, more efficiently caches intermediate values, and uses approximations at compute bottlenecks.

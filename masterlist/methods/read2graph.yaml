@@ -15,7 +15,8 @@ reference:
   pmid: '40303904'
   pmcid: PMC12040381
   title: Construction of edit-distance graphs for large sets of short reads through minimizer-bucketing
-links: {}
+links:
+  code: https://github.com/JappyPing/reads2graph
 added: '2026-12-11'
 evidence: Extensive testing demonstrates that read2graph can achieve 97%-100% completeness in most cases, outperforming brute-force
   identification in speed while providing a superior speed-completeness balance compared to using a single bucketing method
