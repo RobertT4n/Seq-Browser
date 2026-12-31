@@ -18,7 +18,8 @@ reference:
   pmid: '41114645'
   pmcid: PMC12720619
   title: Reproducible processing of TCGA regulatory networks
-links: {}
+links:
+  code: https://github.com/QuackenbushLab/tcga-data-nf
 added: '2026-12-11'
 evidence: Findings We developed tcga-data-nf, a Nextflow workflow that allows users to reproducibly infer regulatory networks
   from the thousands of samples in TCGA using a single command.
