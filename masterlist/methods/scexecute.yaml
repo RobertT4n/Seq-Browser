@@ -17,7 +17,8 @@ reference:
   pmid: '36448703'
   pmcid: PMC9825775
   title: 'SCExecute: custom cell barcode-stratified analyses of scRNA-seq data'
-links: {}
+links:
+  code: https://anaconda.org/bioconda/scexecute
 added: '2026-11-21'
 evidence: SCExecute extracts alignments for each cell barcode and runs commands on the resulting single-cell BAM files; it
   was demonstrated on expressed variants in droplet scRNA-seq data.

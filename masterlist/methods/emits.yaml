@@ -18,7 +18,8 @@ reference:
   last_author: Parada P
   title: 'EMITS : Expectation–maximization abundance estimation for fungal ITS communities from long‐read sequencing'
   preprint_doi: 10.64898/2026.03.31.715662
-links: {}
+links:
+  code: https://github.com/ayobi/emits
 added: '2026-12-11'
 evidence: Here we present EMITS, a Rust-based tool that applies EM to iteratively resolve ambiguous read-to-reference mappings
   from minimap2 alignments against the UNITE database, producing probabilistic species-level abundance estimates.
