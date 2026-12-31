@@ -15,7 +15,8 @@ reference:
   first_author: Swarna NP
   last_author: Pachter L
   title: Dimensionality Reduction for Cyclic Compositional Data
-links: {}
+links:
+  code: https://github.com/pachterlab/clrcycle
 added: '2026-11-08'
 evidence: We introduce clrcycle, which applies a centered log-ratio transformation, learns a cyclic feature ordering by maximizing
   variance captured by the first Fourier mode, and projects samples onto the corresponding cosine and sine coordinates.
