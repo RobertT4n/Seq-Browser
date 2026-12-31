@@ -9,7 +9,8 @@ resolution:
 scope: genome-wide
 species:
 - mouse
-validated_system: []
+validated_system:
+- tissue-in-vivo
 chemistry:
 - reverse-transcription
 reference:
@@ -28,3 +29,5 @@ links:
   code: https://github.com/HayderAminLab/MEA-seqX
 builds_on:
 - spatial-transcriptomics
+input_sample:
+- fresh-tissue

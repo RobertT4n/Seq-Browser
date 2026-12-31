@@ -1,7 +1,8 @@
 name: CHARM
 full_name: Single-cell four-omics sequencing of genome conformation, histone modifications, chromatin accessibility and RNA
 category: wet
-summary: Single-cell method profiling 3D genome conformation, histone modifications, chromatin accessibility and gene expression in the same cell.
+summary: Single-cell method profiling 3D genome conformation, histone modifications, chromatin accessibility and gene expression
+  in the same cell.
 readouts:
 - 3d-genome
 - histone-modification
@@ -30,3 +31,6 @@ links:
   code: https://github.com/skelviper/CHARM
 added: '2026-11-08'
 partition_unknown: not stated in the abstract
+validated_system:
+- cell-line
+- tissue-in-vivo
