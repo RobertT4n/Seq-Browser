@@ -30,3 +30,6 @@ evidence: Here, we develop CoSTseq, which detects nascent RNA base pairing withi
   transcriptome-wide in living yeast cells.
 input_sample:
 - live-cells
+builds_on:
+- mim-trnaseq
+- tgirt-seq
