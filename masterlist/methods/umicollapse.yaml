@@ -19,7 +19,8 @@ reference:
   pmcid: PMC6921982
   title: Algorithms for efficiently collapsing reads with Unique Molecular Identifiers
   preprint_doi: 10.1101/648683
-links: {}
+links:
+  code: https://anaconda.org/bioconda/umicollapse
 added: '2026-12-18'
 evidence: We implement our data structures and optimizations in a tool called UMICollapse, which is able to deduplicate over
   one million unique UMIs of length 9 at a single alignment position in around 26 seconds.
