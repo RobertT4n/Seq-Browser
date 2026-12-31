@@ -9,8 +9,10 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-chemistry: []
-chemistry_unknown: MBD2b/MBD3L1 protein-affinity capture of methylated DNA has no chemistry tag; the seminal paper detects methylation by PCR, sequencing/microarray readouts come from later protocols
+chemistry:
+- amplicon-pcr
+chemistry_unknown: MBD2b/MBD3L1 protein-affinity capture of methylated DNA has no chemistry tag; the seminal paper detects
+  methylation by PCR, sequencing/microarray readouts come from later protocols
 input_sample:
 - low-input
 reference:
