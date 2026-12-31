@@ -11,7 +11,9 @@ scope: genome-wide
 chemistry:
 - proximity-ligation
 - reverse-transcription
-builds_on: []
+builds_on:
+- 3c
+- in-situ-hi-c
 introduces:
 - rna-chromatin-interaction
 reference:
