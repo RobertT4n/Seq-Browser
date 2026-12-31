@@ -1,249 +1,600 @@
-# Computational tools: analysis-task labels (taxonomy.yaml `task`), 2026-11-12. id -> up to 2 labels. Tools with no fitting label are left out.
-{aanet: [dimensionality-visualization], aestetik: [spatial-analysis, dimensionality-visualization],
-  alea: [differential-analysis], alhena: [foundation-model, multimodal-integration],
-  alleleauto: [variants-clones, differential-analysis], ambientmapper: [preprocessing-qc],
-  ampair: [benchmark-infrastructure], ampliconsuite: [variants-clones], annoaudit: [
-    clustering-annotation], antipode: [integration, differential-analysis], arch: [
-    variants-clones], astro: [preprocessing-qc], asymmetron: [differential-analysis],
-  atacworks: [preprocessing-qc], autogenes: [spatial-analysis], babel: [multimodal-integration],
-  batchbench: [integration, benchmark-infrastructure], bayesspace: [spatial-analysis,
-    clustering-annotation], beacon: [preprocessing-qc], bearscc: [clustering-annotation],
-  bfast: [spatial-analysis, dimensionality-visualization], bihash: [benchmark-infrastructure],
-  bilbo: [benchmark-infrastructure, preprocessing-qc], binvast: [clustering-annotation,
-    spatial-analysis], birewire: [benchmark-infrastructure], bolero: [regulatory-networks],
-  bpai-tac: [regulatory-networks], bracer: [variants-clones], butler: [benchmark-infrastructure],
-  calmer: [preprocessing-qc], caper: [differential-analysis], cardelino: [variants-clones],
-  cardiochrom: [multimodal-integration], casrel: [regulatory-networks], catfishr: [
-    clustering-annotation, variants-clones], catmod: [modification-calling], causalcellinfer: [
-    differential-analysis, clustering-annotation], cautrigger: [perturbation-modelling,
-    regulatory-networks], cdbge-selector: [differential-analysis], cdge: [differential-analysis],
-  cell-lens: [foundation-model, multimodal-integration], cell-sign: [perturbation-modelling],
-  cell2home: [cell-communication, spatial-analysis], cell2location: [spatial-analysis,
-    integration], cell2space: [spatial-analysis], cellart: [spatial-analysis, clustering-annotation],
-  cellbender: [preprocessing-qc], cellcap: [perturbation-modelling, dimensionality-visualization],
-  cellcompass: [trajectory-velocity], celldeep: [differential-analysis], celldisect: [
-    perturbation-modelling], celldot: [preprocessing-qc], cellhermes: [foundation-model],
-  cellhint: [integration, clustering-annotation], cellphonedb: [cell-communication],
-  cellphonedb-v5: [cell-communication], cellrank: [trajectory-velocity], cellrank-2: [
-    trajectory-velocity, multimodal-integration], cellstaar: [differential-analysis],
-  celltypeenrich: [clustering-annotation], celltypist: [clustering-annotation], centrofinder: [
-    genome-assembly], cgcorrect: [preprocessing-qc], checkamg: [sequence-to-function,
-    foundation-model], chia-pipe: [3d-genome-analysis, preprocessing-qc], chip-array: [
-    regulatory-networks], chip-wrangler: [preprocessing-qc, differential-analysis],
-  chocallate: [variants-clones], chromatinhd: [regulatory-networks, differential-analysis],
-  chrombpnet: [regulatory-networks], chrommovie: [trajectory-velocity], chromvar: [
-    regulatory-networks], cinema-ot: [perturbation-modelling], cisofun: [clustering-annotation],
-  cistopic: [dimensionality-visualization, clustering-annotation], clifti-gpt: [foundation-model],
-  clipr: [perturbation-modelling, regulatory-networks], cloudrnaspades: [genome-assembly],
-  clrcycle: [dimensionality-visualization], clustermap: [spatial-analysis, clustering-annotation],
-  cmac: [clustering-annotation], coexpressdeconvolve: [spatial-analysis], contextsv: [
-    variants-clones], copykat: [variants-clones], copykit: [variants-clones], core: [
-    differential-analysis], cosicc: [perturbation-modelling, differential-analysis],
-  cosie: [multimodal-integration, integration], cpa: [perturbation-modelling], crisprpic: [
-    variants-clones], csomap: [spatial-analysis, cell-communication], ctdna-bert: [
-    foundation-model], cyclocross: [integration], d3e: [differential-analysis], dandelion: [
-    differential-analysis, trajectory-velocity], deep-lineage: [trajectory-velocity,
-    variants-clones], deepcelllify: [disease-classification], deepcpg: [sequence-to-function],
-  deephic: [3d-genome-analysis], deepscenic: [regulatory-networks], demuxafy: [preprocessing-qc],
-  demuxem: [preprocessing-qc], demuxlet: [preprocessing-qc, variants-clones], deopus: [
-    spatial-analysis], depass: [multimodal-integration], destiny: [dimensionality-visualization],
-  dialogue: [cell-communication, spatial-analysis], diffdomain-spectrum: [differential-analysis],
-  diffgsp: [preprocessing-qc, spatial-analysis], diffusionot: [trajectory-velocity],
-  distwiner: [clustering-annotation], dpt: [trajectory-velocity], driparf: [differential-analysis],
-  drug-seq-perturbformer: [perturbation-modelling], drug2cell: [perturbation-modelling],
-  dynavelo: [trajectory-velocity, perturbation-modelling], ec3d: [spatial-analysis],
-  ecotyper: [clustering-annotation, cell-communication], edmr: [differential-analysis],
-  elisa: [foundation-model], ember: [foundation-model, perturbation-modelling], emblem: [
-    variants-clones], emptydrops: [preprocessing-qc], emptydropsmultiome: [preprocessing-qc],
-  enhancerfinder: [regulatory-networks], epi2hit: [multimodal-integration, variants-clones],
-  epic-unmix: [clustering-annotation], epizoo: [foundation-model], esviritu: [metagenomics-taxonomy],
-  eukpan: [benchmark-infrastructure], evip2: [differential-analysis, variants-clones],
-  expso: [regulatory-networks], factera: [variants-clones], factmx: [multimodal-integration,
-    dimensionality-visualization], falcon-phase: [genome-assembly], fastaccord: [
-    regulatory-networks, multimodal-integration], fastgxc: [differential-analysis],
-  fatedriver: [regulatory-networks, trajectory-velocity], fededger: [differential-analysis],
-  fedscgen: [integration], ffperescuer: [integration, preprocessing-qc], fiberbrowser: [
-    benchmark-infrastructure], fiberfold: [3d-genome-analysis], ficture2: [spatial-analysis],
-  fire: [regulatory-networks, differential-analysis], flames: [preprocessing-qc, variants-clones],
-  flashscenic: [regulatory-networks], forge: [preprocessing-qc, regulatory-networks],
-  fotp: [disease-classification], fragmentia-ai: [foundation-model], fragmil: [disease-classification],
-  fragscaff: [genome-assembly], fungenetyper: [sequence-to-function], g4beacon2: [
-    regulatory-networks], gamtools: [preprocessing-qc, 3d-genome-analysis], gaspacho: [
-    differential-analysis], gaussf: [preprocessing-qc], gavisunk: [genome-assembly],
-  gbr: [multimodal-integration, clustering-annotation], gene-chronos: [trajectory-velocity,
-    foundation-model], gene-relevance: [dimensionality-visualization], genes2genes: [
-    trajectory-velocity], genesea-explorer: [differential-analysis, preprocessing-qc],
-  genesis: [perturbation-modelling], genespot: [spatial-analysis], genoar: [benchmark-infrastructure],
-  genome: [foundation-model, regulatory-networks], geoadvae: [multimodal-integration,
-    dimensionality-visualization], geosinkhorn-flow: [perturbation-modelling, trajectory-velocity],
-  gibd: [disease-classification], glm-prior: [regulatory-networks, foundation-model],
-  golden: [spatial-analysis, variants-clones], graphcompass: [spatial-analysis], gwas-locate: [
-    differential-analysis, clustering-annotation], hadge: [preprocessing-qc, variants-clones],
-  haptree-x: [variants-clones], hemomips: [variants-clones, preprocessing-qc], hevo: [
-    foundation-model], hi-cgan: [3d-genome-analysis], hic-lego: [3d-genome-analysis],
-  hicanu: [genome-assembly], hicpotts: [3d-genome-analysis, preprocessing-qc], hidensec: [
-    variants-clones, 3d-genome-analysis], hiscanner: [variants-clones], hprep: [preprocessing-qc],
-  hvantk: [benchmark-infrastructure, variants-clones], ifc-seq: [multimodal-integration],
-  ig-28: [preprocessing-qc], immunelens: [multimodal-integration, dimensionality-visualization],
-  immunetwins: [foundation-model, trajectory-velocity], impulsede2: [differential-analysis],
-  insitunet: [spatial-analysis], inspace: [spatial-analysis], intercom: [cell-communication],
-  interelate: [differential-analysis], invae: [integration, dimensionality-visualization],
-  irap: [benchmark-infrastructure, preprocessing-qc], iscoral: [trajectory-velocity,
-    variants-clones], isoranker: [differential-analysis, variants-clones], isp-platform: [
-    perturbation-modelling, foundation-model], jacks: [perturbation-modelling], jeepers: [
-    preprocessing-qc], julovelo: [trajectory-velocity], k-branches: [trajectory-velocity,
-    clustering-annotation], k-marvel: [variants-clones], kas-analyzer: [benchmark-infrastructure],
-  kbet: [integration], kontext: [spatial-analysis, cell-communication], l-score: [
-    spatial-analysis], lambda3: [benchmark-infrastructure], lavrefiner: [variants-clones],
-  laws-hic: [differential-analysis], lcd: [perturbation-modelling], locoflow: [trajectory-velocity],
-  longphase-to: [variants-clones], lrp2: [benchmark-infrastructure], lucacell: [foundation-model],
-  magpie: [multimodal-integration, spatial-analysis], mahi-mahi: [variants-clones],
-  majiq-v3: [differential-analysis], mamba-grn: [regulatory-networks], maps: [multimodal-integration,
-    spatial-analysis], marvel: [differential-analysis], maxfuse: [multimodal-integration,
-    integration], mcseg: [preprocessing-qc], mcspace: [spatial-analysis], medicc2: [
-    variants-clones], mefisto: [multimodal-integration, dimensionality-visualization],
-  meringue: [spatial-analysis], mern: [dimensionality-visualization], meta-plgg: [
-    clustering-annotation], metacell-2: [clustering-annotation], metamap: [metagenomics-taxonomy,
-    benchmark-infrastructure], metastaar: [differential-analysis, variants-clones],
-  metaviper: [regulatory-networks], methsig: [differential-analysis], methylcrf: [
-    modification-calling], mia-sig: [3d-genome-analysis], microexonator: [preprocessing-qc],
-  milk: [clustering-annotation], milo: [differential-analysis], milo2-0: [differential-analysis],
-  mint-block: [multimodal-integration, integration], mintflow: [perturbation-modelling,
-    spatial-analysis], mirlastic: [regulatory-networks], mito-overview: [variants-clones],
-  mito-plot: [variants-clones], mitobender: [preprocessing-qc], mitodelta: [variants-clones],
-  mitodrift: [variants-clones], mitoscope: [variants-clones, genome-assembly], mitovgp: [
-    benchmark-infrastructure], mnn: [integration], mod-sctwas: [differential-analysis],
-  mofa: [multimodal-integration, dimensionality-visualization], mofa-plus: [multimodal-integration],
-  monet: [clustering-annotation, dimensionality-visualization], monocle-2: [trajectory-velocity],
-  monopogen-indel: [variants-clones], moscot: [trajectory-velocity, integration],
-  moslin: [trajectory-velocity, integration], motrust: [multimodal-integration, integration],
-  mpranalyze: [differential-analysis], mthcell: [clustering-annotation], muat: [disease-classification],
+# Computational tools: analysis-task labels (taxonomy.yaml `task`), 2026-12-31. id -> up to 2 labels. Tools with no fitting label are left out.
+{3d-dna: [genome-assembly, 3d-genome-analysis], 3d-genome-browser: [3d-genome-analysis, genome-visualization],
+  a5-microbial-assembly: [genome-assembly], a5-miseq: [genome-assembly], aanet: [dimensionality-visualization],
+  abc-model: [regulatory-networks, 3d-genome-analysis], ablang: [foundation-model], absolute: [variants-clones],
+  abyss: [genome-assembly], abyss-2-0: [genome-assembly], achim-spatial-mapping: [spatial-analysis], actinn: [
+    clustering-annotation], activepathways: [multimodal-integration, differential-analysis], admixture: [
+    population-genetics], aestetik: [spatial-analysis, dimensionality-visualization], afterqc: [preprocessing-qc],
+  akita: [sequence-to-function, 3d-genome-analysis], aldex2: [differential-analysis], alea: [differential-analysis],
+  alevin: [transcript-quantification, preprocessing-qc], alhena: [foundation-model, multimodal-integration],
+  alleleauto: [variants-clones, differential-analysis], allhic: [genome-assembly], allpaths: [genome-assembly],
+  allpaths-lg: [genome-assembly], alphagenome: [sequence-to-function, foundation-model], alphamissense: [
+    variants-clones, disease-classification], alra: [preprocessing-qc], ambientmapper: [preprocessing-qc],
+  ampair: [benchmark-infrastructure], amphora: [metagenomics-taxonomy], ampliconsuite: [variants-clones],
+  amptk: [preprocessing-qc, metagenomics-taxonomy], ampvis2: [metagenomics-taxonomy], amr-plus-plus-3-0: [
+    metagenomics-taxonomy, variants-clones], ancom: [differential-analysis, metagenomics-taxonomy], ancom-bc: [
+    differential-analysis, metagenomics-taxonomy], aneufinder: [variants-clones], angsd: [population-genetics],
+  anndata: [benchmark-infrastructure], annoaudit: [clustering-annotation], annovar: [variants-clones],
+  antipode: [integration, differential-analysis], anvi-o: [metagenomics-taxonomy, genome-visualization],
+  apeglm: [differential-analysis], apollo: [genome-visualization], arachne: [genome-assembly], aracne: [
+    regulatory-networks], arboreto: [regulatory-networks], arcashla: [variants-clones], arch: [variants-clones],
+  archr: [clustering-annotation, peak-calling-signal], args-oap: [metagenomics-taxonomy], argweaver: [
+    population-genetics], ariba: [variants-clones, metagenomics-taxonomy], armatus: [3d-genome-analysis],
+  arriba: [variants-clones], ascat: [variants-clones], ashr: [differential-analysis], assemblytics: [
+    variants-clones], astro: [preprocessing-qc], asymmetron: [differential-analysis], atacseqqc: [preprocessing-qc],
+  atacworks: [preprocessing-qc], atlas2-suite: [variants-clones], atropos: [preprocessing-qc], augur-cell-type-prioritization: [
+    perturbation-modelling, differential-analysis], autogenes: [spatial-analysis], babel: [multimodal-integration],
+  backspin: [clustering-annotation], bactdating: [population-genetics], ballgown: [differential-analysis,
+    transcript-quantification], bambu: [transcript-quantification], bamtools: [preprocessing-qc], bandage: [
+    genome-assembly, genome-visualization], banksy: [spatial-analysis, clustering-annotation], basenji: [
+    sequence-to-function], basenji2: [sequence-to-function], basics: [preprocessing-qc, differential-analysis],
+  basset: [sequence-to-function], batchbench: [integration, benchmark-infrastructure], batman: [modification-calling],
+  battenberg: [variants-clones], bayeshammer: [preprocessing-qc], bayesian-snp-detection-for-illumina-resequencing: [
+    variants-clones], bayesprism: [clustering-annotation, integration], bayesspace: [spatial-analysis,
+    clustering-annotation], bayseq: [differential-analysis], baysor: [spatial-analysis], bbknn: [integration],
+  bbmerge: [preprocessing-qc], bcalm-2: [genome-assembly], bcftools: [variants-clones], bcftools-csq: [
+    variants-clones], bcftools-roh: [population-genetics, variants-clones], be-hive: [perturbation-modelling,
+    sequence-to-function], beacon: [preprocessing-qc], bearscc: [clustering-annotation], bfast: [spatial-analysis,
+    dimensionality-visualization], bfcounter: [preprocessing-qc], bihash: [benchmark-infrastructure],
+  bilbo: [benchmark-infrastructure, preprocessing-qc], binvast: [clustering-annotation, spatial-analysis],
+  biobakery: [metagenomics-taxonomy], biobakery-3: [metagenomics-taxonomy], biobambam: [preprocessing-qc],
+  biq-analyzer: [modification-calling, preprocessing-qc], birewire: [benchmark-infrastructure], bis-snp: [
+    variants-clones, modification-calling], biscuit: [clustering-annotation, preprocessing-qc], bismark: [
+    read-alignment, modification-calling], bisque: [integration, clustering-annotation], blasr: [read-alignment],
+  blast: [read-alignment], blast2go: [sequence-to-function], blastkoala-and-ghostkoala: [sequence-to-function,
+    metagenomics-taxonomy], blat: [read-alignment], blobtoolkit: [genome-assembly, preprocessing-qc],
+  bolero: [regulatory-networks], borzoi: [sequence-to-function], bowtie: [read-alignment], bowtie-2: [
+    read-alignment], bpai-tac: [regulatory-networks], bpnet: [sequence-to-function, regulatory-networks],
+  bracer: [variants-clones], bracken: [metagenomics-taxonomy], breakdancer: [variants-clones], bridger: [
+    genome-assembly], bs-seeker2: [read-alignment, modification-calling], bsmap: [read-alignment], bsmooth: [
+    modification-calling, differential-analysis], bugbase: [metagenomics-taxonomy, phenotype-prediction],
+  bugwas: [population-genetics, phenotype-prediction], bumphunter: [differential-analysis, modification-calling],
+  busco: [genome-assembly, preprocessing-qc], butler: [benchmark-infrastructure], bwa: [read-alignment],
+  bwa-mem: [read-alignment], bwa-mem2: [read-alignment], bwa-meth: [read-alignment], bwa-sw: [read-alignment],
+  bwtool: [peak-calling-signal], cabog: [genome-assembly], cadd: [variants-clones, sequence-to-function],
+  cager: [peak-calling-signal], calmer: [preprocessing-qc], canopy: [variants-clones], canu: [genome-assembly],
+  cap3: [genome-assembly], caper: [differential-analysis], card-spatial-deconvolution: [spatial-analysis,
+    clustering-annotation], cardelino: [variants-clones], cardiochrom: [multimodal-integration], cas-analyzer: [
+    variants-clones], casrel: [regulatory-networks], cat-and-bat: [metagenomics-taxonomy], catfishr: [
+    clustering-annotation, variants-clones], catmod: [modification-calling], catrapid-omics-v2-0: [sequence-to-function],
+  causalcellinfer: [differential-analysis, clustering-annotation], cautrigger: [perturbation-modelling,
+    regulatory-networks], cb-sniffer: [variants-clones], cbioportal: [variants-clones, genome-visualization],
+  cdbge-selector: [differential-analysis], cdge: [differential-analysis], cell-lens: [foundation-model,
+    multimodal-integration], cell-sign: [perturbation-modelling], cell2home: [cell-communication, spatial-analysis],
+  cell2location: [spatial-analysis, integration], cell2space: [spatial-analysis], cellart: [spatial-analysis,
+    clustering-annotation], cellassign: [clustering-annotation], cellbender: [preprocessing-qc], cellcall: [
+    cell-communication, regulatory-networks], cellcap: [perturbation-modelling, dimensionality-visualization],
+  cellcharter: [spatial-analysis, clustering-annotation], cellchat: [cell-communication], cellchat-v2: [
+    cell-communication, spatial-analysis], cellcompass: [trajectory-velocity], celldeep: [differential-analysis],
+  celldisect: [perturbation-modelling], celldot: [preprocessing-qc], cellhermes: [foundation-model], cellhint: [
+    integration, clustering-annotation], cellid-disco-atlas-annotation: [clustering-annotation], cellity: [
+    preprocessing-qc], cellmarker-2-0: [clustering-annotation], celloracle: [regulatory-networks, perturbation-modelling],
+  cellot: [perturbation-modelling], cellphonedb: [cell-communication], cellphonedb-v2: [cell-communication],
+  cellphonedb-v3: [cell-communication, spatial-analysis], cellphonedb-v4: [cell-communication, spatial-analysis],
+  cellphonedb-v5: [cell-communication], cellrank: [trajectory-velocity], cellrank-2: [trajectory-velocity,
+    multimodal-integration], cellsnp-lite: [variants-clones], cellstaar: [differential-analysis], celltrek: [
+    spatial-analysis, integration], celltypeenrich: [clustering-annotation], celltypist: [clustering-annotation],
+  cemitool: [regulatory-networks], centipede: [regulatory-networks], centrifuge: [metagenomics-taxonomy],
+  centrofinder: [genome-assembly], ceres: [perturbation-modelling], cgcorrect: [preprocessing-qc], cgview-server: [
+    genome-visualization], chea3: [regulatory-networks], checkamg: [sequence-to-function, foundation-model],
+  checkm: [metagenomics-taxonomy, genome-assembly], checkm2: [metagenomics-taxonomy, genome-assembly],
+  checkv: [metagenomics-taxonomy, genome-assembly], chetah: [clustering-annotation], chewbbaca: [metagenomics-taxonomy,
+    variants-clones], chia-pet-tool: [3d-genome-analysis, peak-calling-signal], chia-pipe: [3d-genome-analysis,
+    preprocessing-qc], chimerascan: [variants-clones, transcript-quantification], chip-array: [regulatory-networks],
+  chip-seq-histone-domain-clustering: [peak-calling-signal], chip-seq-peak-detection-pipeline: [peak-calling-signal],
+  chip-seq-regression-model-of-expression: [regulatory-networks, multimodal-integration], chip-wrangler: [
+    preprocessing-qc, differential-analysis], chippeakanno: [peak-calling-signal], chipseeker: [peak-calling-signal,
+    genome-visualization], chocallate: [variants-clones], chromap: [read-alignment, preprocessing-qc],
+  chromatinhd: [regulatory-networks, differential-analysis], chrombpnet: [regulatory-networks], chromhmm: [
+    peak-calling-signal], chrommovie: [trajectory-velocity], chromvar: [regulatory-networks], chronos-crispr-screens: [
+    perturbation-modelling], cidr: [clustering-annotation, dimensionality-visualization], cinema-ot: [
+    perturbation-modelling], circlator: [genome-assembly], circos: [genome-visualization], ciri: [transcript-quantification],
+  ciri2: [transcript-quantification], ciriquant: [transcript-quantification, differential-analysis], cisgenome: [
+    peak-calling-signal, regulatory-networks], cisofun: [clustering-annotation], cistopic: [dimensionality-visualization,
+    clustering-annotation], cistrome: [peak-calling-signal, regulatory-networks], citup: [variants-clones],
+  clair3: [variants-clones], clark: [metagenomics-taxonomy], clifti-gpt: [foundation-model], clinpred: [
+    variants-clones, disease-classification], clipper: [peak-calling-signal], clipr: [perturbation-modelling,
+    regulatory-networks], clonalframeml: [population-genetics], cloudrnaspades: [genome-assembly], clrcycle: [
+    dimensionality-visualization], clustermap: [spatial-analysis, clustering-annotation], cmac: [clustering-annotation],
+  cn-mops: [variants-clones], cnmf: [clustering-annotation, dimensionality-visualization], cnnc: [regulatory-networks],
+  cnv-seq: [variants-clones], cnvkit: [variants-clones, genome-visualization], cnvnator: [variants-clones],
+  coexpressdeconvolve: [spatial-analysis], combat-seq: [integration, preprocessing-qc], commot: [cell-communication,
+    spatial-analysis], compleasm: [genome-assembly, preprocessing-qc], concoct: [metagenomics-taxonomy,
+    genome-assembly], conifer: [variants-clones], conos: [integration, clustering-annotation], consed: [
+    genome-assembly, genome-visualization], constrains: [metagenomics-taxonomy], conterminator: [preprocessing-qc],
+  contest: [preprocessing-qc], contextsv: [variants-clones], contra: [variants-clones], control-freec: [
+    variants-clones], cooler: [3d-genome-analysis], coolpup-py: [3d-genome-analysis], cooltools: [3d-genome-analysis],
+  copykat: [variants-clones], copykit: [variants-clones], core: [differential-analysis], corset: [transcript-quantification,
+    differential-analysis], cosicc: [perturbation-modelling, differential-analysis], cosie: [multimodal-integration,
+    integration], coverm: [metagenomics-taxonomy, preprocessing-qc], cpa: [perturbation-modelling], cpgview: [
+    genome-visualization], crest: [metagenomics-taxonomy], crisp-id: [variants-clones], crispresso: [
+    variants-clones], crisprpic: [variants-clones], crisprscan: [sequence-to-function], crop-it: [sequence-to-function],
+  csaw: [peak-calling-signal, differential-analysis], csomap: [spatial-analysis, cell-communication],
+  ctdna-bert: [foundation-model], cuffdiff-2: [differential-analysis, transcript-quantification], cufflinks: [
+    transcript-quantification, differential-analysis], cumulus: [preprocessing-qc, clustering-annotation],
+  cutadapt: [preprocessing-qc], cutesv: [variants-clones], cwas-wgs-rare-variant-association: [variants-clones,
+    population-genetics], cyclocross: [integration], cytosig: [cell-communication], cytotrace: [trajectory-velocity],
+  cytotrace-2: [trajectory-velocity], d3e: [differential-analysis], dada2: [metagenomics-taxonomy, preprocessing-qc],
+  dandelion: [differential-analysis, trajectory-velocity], danpos: [peak-calling-signal, differential-analysis],
+  danq: [sequence-to-function], das-tool: [metagenomics-taxonomy, genome-assembly], dca: [preprocessing-qc],
+  dcc: [transcript-quantification], ddocent: [variants-clones, population-genetics], deblur: [preprocessing-qc,
+    metagenomics-taxonomy], deconrnaseq: [clustering-annotation], deconseq: [preprocessing-qc], deconstructsigs: [
+    variants-clones], decontam: [preprocessing-qc, metagenomics-taxonomy], decontx: [preprocessing-qc],
+  decoupler: [regulatory-networks], deep-lineage: [trajectory-velocity, variants-clones], deepbind: [
+    sequence-to-function], deepc: [3d-genome-analysis, sequence-to-function], deepcelllify: [disease-classification],
+  deepcpg: [sequence-to-function], deephf: [sequence-to-function, perturbation-modelling], deephic: [
+    3d-genome-analysis], deepimpute: [preprocessing-qc], deepmod: [modification-calling], deepscenic: [
+    regulatory-networks], deepsea: [sequence-to-function, variants-clones], deepsem: [regulatory-networks],
+  deepsignal: [modification-calling], deepspcas9: [sequence-to-function], deepst: [spatial-analysis],
+  deepstarr: [sequence-to-function], deeptcr: [sequence-to-function], deeptools: [peak-calling-signal,
+    genome-visualization], deepvariant: [variants-clones], deepvirfinder: [metagenomics-taxonomy], defuse: [
+    variants-clones], delly: [variants-clones], demuxafy: [preprocessing-qc], demuxem: [preprocessing-qc],
+  demuxlet: [preprocessing-qc, variants-clones], deopus: [spatial-analysis], depass: [multimodal-integration],
+  desc: [clustering-annotation, integration], deseq: [differential-analysis], deseq2: [differential-analysis],
+  desingle: [differential-analysis], destiny: [dimensionality-visualization], destvi: [spatial-analysis,
+    clustering-annotation], detonate: [benchmark-infrastructure], dexseq: [differential-analysis], dialogue: [
+    cell-communication, spatial-analysis], diamond: [read-alignment], diffbind: [differential-analysis,
+    peak-calling-signal], diffdomain-spectrum: [differential-analysis], diffgsp: [preprocessing-qc, spatial-analysis],
+  diffreps: [differential-analysis, peak-calling-signal], diffusionot: [trajectory-velocity], discovar: [
+    variants-clones], distwiner: [clustering-annotation], dittoseq: [dimensionality-visualization], dnabert: [
+    foundation-model, sequence-to-function], dnabert-2: [foundation-model, benchmark-infrastructure],
+  dndscv: [variants-clones], doubletfinder: [preprocessing-qc], dpt: [trajectory-velocity], dreg: [peak-calling-signal,
+    regulatory-networks], drep: [metagenomics-taxonomy, genome-assembly], drimpute: [preprocessing-qc],
+  drimseq: [differential-analysis], driparf: [differential-analysis], drug-seq-perturbformer: [perturbation-modelling],
+  drug2cell: [perturbation-modelling], drugz: [perturbation-modelling, differential-analysis], dss: [
+    modification-calling, differential-analysis], dstg: [spatial-analysis, clustering-annotation], dynamo-vector-fields: [
+    trajectory-velocity], dynavelo: [trajectory-velocity, perturbation-modelling], eagle-loh-2016: [population-genetics],
+  easeq: [peak-calling-signal, genome-visualization], easyamplicon: [metagenomics-taxonomy, preprocessing-qc],
+  ebseq: [differential-analysis], ec3d: [spatial-analysis], ecotyper: [clustering-annotation, cell-communication],
+  ecr-browser: [genome-visualization], edger: [differential-analysis], edger-v4: [differential-analysis],
+  edmr: [differential-analysis], eems: [population-genetics], eggnog-mapper-v2: [sequence-to-function,
+    metagenomics-taxonomy], eisa: [differential-analysis, regulatory-networks], eligos: [modification-calling],
+  elisa: [foundation-model], ember: [foundation-model, perturbation-modelling], emblem: [variants-clones],
+  emptydrops: [preprocessing-qc], emptydropsmultiome: [preprocessing-qc], enformer: [sequence-to-function],
+  enhancerfinder: [regulatory-networks], enrich2: [variants-clones, differential-analysis], ensembl: [
+    genome-visualization], epa-ng: [metagenomics-taxonomy], epi2hit: [multimodal-integration, variants-clones],
+  epic-unmix: [clustering-annotation], epinano: [modification-calling], epizoo: [foundation-model], ericscript: [
+    variants-clones], esviritu: [metagenomics-taxonomy], eukpan: [benchmark-infrastructure], eve: [variants-clones,
+    sequence-to-function], evip2: [differential-analysis, variants-clones], evo: [foundation-model, sequence-to-function],
+  evo-2: [foundation-model, sequence-to-function], exac-browser: [genome-visualization, population-genetics],
+  excavator: [variants-clones], exomecnv: [variants-clones], exomedepth: [variants-clones], expansionhunter: [
+    variants-clones], expecto: [sequence-to-function, variants-clones], express: [transcript-quantification],
+  expso: [regulatory-networks], expvip: [transcript-quantification], f-seq: [peak-calling-signal], facets: [
+    variants-clones], factera: [variants-clones], factmx: [multimodal-integration, dimensionality-visualization],
+  falco-quality-control: [preprocessing-qc], falcon: [genome-assembly], falcon-phase: [genome-assembly],
+  falcon-unzip: [genome-assembly], fan-c: [3d-genome-analysis], fastaccord: [regulatory-networks, multimodal-integration],
+  fastani: [metagenomics-taxonomy], fastgxc: [differential-analysis], fastp: [preprocessing-qc], faststructure: [
+    population-genetics], fastuniq: [preprocessing-qc], fatedriver: [regulatory-networks, trajectory-velocity],
+  fateid: [trajectory-velocity], featurecounts: [transcript-quantification], fededger: [differential-analysis],
+  fedscgen: [integration], fermi: [genome-assembly, variants-clones], ffperescuer: [integration, preprocessing-qc],
+  fgsea: [differential-analysis], fiberbrowser: [benchmark-infrastructure], fiberfold: [3d-genome-analysis],
+  ficture2: [spatial-analysis], figr: [multimodal-integration, regulatory-networks], fimo: [sequence-to-function,
+    regulatory-networks], find-circ: [transcript-quantification], findgse: [genome-assembly], findpeaks-3-1: [
+    peak-calling-signal], fineradstructure: [population-genetics], finestructure: [population-genetics],
+  fire: [regulatory-networks, differential-analysis], fit-sne: [dimensionality-visualization], fitcons: [
+    variants-clones, sequence-to-function], fithic2: [3d-genome-analysis], fithichip: [3d-genome-analysis,
+    differential-analysis], flair: [transcript-quantification, differential-analysis], flames: [preprocessing-qc,
+    variants-clones], flash: [preprocessing-qc, genome-assembly], flashscenic: [regulatory-networks],
+  flye: [genome-assembly], forge: [preprocessing-qc, regulatory-networks], fotp: [disease-classification],
+  fqc-dashboard: [preprocessing-qc], fragmentia-ai: [foundation-model], fragmil: [disease-classification],
+  fragscaff: [genome-assembly], framebot: [metagenomics-taxonomy, preprocessing-qc], freebayes: [variants-clones],
+  frogs: [metagenomics-taxonomy], fungenetyper: [sequence-to-function], funseq: [variants-clones], fusioncatcher: [
+    variants-clones], g4beacon2: [regulatory-networks], gamtools: [preprocessing-qc, 3d-genome-analysis],
+  gangstr: [variants-clones], gapfiller: [genome-assembly], gapped-blast-and-psi-blast: [read-alignment],
+  garnett: [clustering-annotation], gaspacho: [differential-analysis], gast: [metagenomics-taxonomy],
+  gatk: [variants-clones, preprocessing-qc], gaussf: [preprocessing-qc], gavisunk: [genome-assembly],
+  gbr: [multimodal-integration, clustering-annotation], gears: [perturbation-modelling], gene-chronos: [
+    trajectory-velocity, foundation-model], gene-relevance: [dimensionality-visualization], geneformer: [
+    foundation-model, regulatory-networks], genes2genes: [trajectory-velocity], genesea-explorer: [differential-analysis,
+    preprocessing-qc], genesis: [perturbation-modelling], genespot: [spatial-analysis], genie3: [regulatory-networks],
+  genmap: [preprocessing-qc], genoar: [benchmark-infrastructure], genomad: [metagenomics-taxonomy], genome: [
+    foundation-model, regulatory-networks], genome-detective: [metagenomics-taxonomy, genome-assembly],
+  genomescope: [genome-assembly, preprocessing-qc], genomescope-2-0: [preprocessing-qc, genome-assembly],
+  genomiser: [variants-clones, disease-classification], geoadvae: [multimodal-integration, dimensionality-visualization],
+  geosinkhorn-flow: [perturbation-modelling, trajectory-velocity], getorganelle: [genome-assembly], gfastats: [
+    genome-assembly, preprocessing-qc], ggpicrust2: [metagenomics-taxonomy, differential-analysis], ggsashimi: [
+    genome-visualization], ggtranscript: [genome-visualization], gibd: [disease-classification], giniclust: [
+    clustering-annotation], ginkgo: [variants-clones], giotto: [spatial-analysis], gistic2-0: [variants-clones],
+  glimpse: [population-genetics], glimpse2: [population-genetics], glm-pca: [dimensionality-visualization,
+    preprocessing-qc], glm-prior: [regulatory-networks, foundation-model], glmgampoi: [differential-analysis],
+  globetrotter: [population-genetics], glue: [multimodal-integration, regulatory-networks], gmap: [read-alignment],
+  golden: [spatial-analysis, variants-clones], gotcloud: [read-alignment, variants-clones], gpfates: [
+    trajectory-velocity], gptcelltype: [clustering-annotation], graphaligner: [read-alignment], graphcompass: [
+    spatial-analysis], graphlan: [metagenomics-taxonomy], graphmap: [read-alignment], graphst: [spatial-analysis,
+    clustering-annotation], graphtyper: [variants-clones, population-genetics], great: [regulatory-networks,
+    peak-calling-signal], gridss: [variants-clones], gsea: [differential-analysis], gsnap: [read-alignment],
+  gtdb: [metagenomics-taxonomy], gtdb-tk: [metagenomics-taxonomy], gubbins: [population-genetics], gviz: [
+    genome-visualization], gwas-locate: [differential-analysis, clustering-annotation], gwava: [variants-clones],
+  hadge: [preprocessing-qc, variants-clones], hapcut: [variants-clones], hapcut2: [variants-clones], hapmix: [
+    population-genetics], haptree-x: [variants-clones], harmonic-mean-p-value: [population-genetics],
+  harmony: [integration], hc-rcm: [variants-clones], hdwgcna: [regulatory-networks], helen: [genome-assembly],
+  hemomips: [variants-clones, preprocessing-qc], hevo: [foundation-model], hgap: [genome-assembly], hi-cgan: [
+    3d-genome-analysis], hic-lego: [3d-genome-analysis], hic-pro: [3d-genome-analysis, preprocessing-qc],
+  hicanu: [genome-assembly], hicexplorer: [3d-genome-analysis, genome-visualization], hicnorm: [3d-genome-analysis,
+    preprocessing-qc], hicpotts: [3d-genome-analysis, preprocessing-qc], hicrep: [3d-genome-analysis],
+  hicup: [3d-genome-analysis, preprocessing-qc], hidensec: [variants-clones, 3d-genome-analysis], hifiadapterfilt: [
+    preprocessing-qc], hifiasm: [genome-assembly], hifiasm-ul: [genome-assembly], higlass: [3d-genome-analysis,
+    genome-visualization], hint-atac: [peak-calling-signal, regulatory-networks], hipstr: [variants-clones],
+  hisat: [read-alignment], hisat-3n: [read-alignment], hisat-genotype: [variants-clones], hisat2: [read-alignment],
+  hiscanner: [variants-clones], hist2st: [spatial-analysis, multimodal-integration], hocomoco: [regulatory-networks],
+  homer: [peak-calling-signal, regulatory-networks], honeybadger: [variants-clones], hotspot: [regulatory-networks],
+  hprep: [preprocessing-qc], htseq: [transcript-quantification, preprocessing-qc], htseq-2-0: [transcript-quantification,
+    preprocessing-qc], htsfilter: [preprocessing-qc, differential-analysis], humann: [metagenomics-taxonomy,
+    metabolic-modelling], humann2: [metagenomics-taxonomy], hvantk: [benchmark-infrastructure, variants-clones],
+  hydra: [variants-clones], i-cistarget: [regulatory-networks], ice: [3d-genome-analysis, preprocessing-qc],
+  icellnet: [cell-communication], ichorcna: [variants-clones], idba-ud: [genome-assembly, metagenomics-taxonomy],
+  idep: [differential-analysis], idr: [peak-calling-signal, preprocessing-qc], idseq-metagenomic-pathogen-pipeline: [
+    metagenomics-taxonomy, genome-assembly], idtaxa: [metagenomics-taxonomy], ifc-seq: [multimodal-integration],
+  ig-28: [preprocessing-qc], igb: [genome-visualization], igv: [genome-visualization], image-gap-closing: [
+    genome-assembly], img-vr-v4: [metagenomics-taxonomy], immucellai: [clustering-annotation, phenotype-prediction],
+  immunedeconv: [clustering-annotation, benchmark-infrastructure], immunelens: [multimodal-integration,
+    dimensionality-visualization], immunetwins: [foundation-model, trajectory-velocity], impulsede2: [
+    differential-analysis], impute5: [population-genetics], infercnv: [variants-clones], insilicoseq: [
+    benchmark-infrastructure, metagenomics-taxonomy], insitunet: [spatial-analysis], inspace: [spatial-analysis],
+  instrain: [metagenomics-taxonomy, population-genetics], intercom: [cell-communication], interelate: [
+    differential-analysis], interproscan-5: [sequence-to-function], intervar: [variants-clones, disease-classification],
+  invae: [integration, dimensionality-visualization], ipyrad: [genome-assembly, population-genetics],
+  irap: [benchmark-infrastructure, preprocessing-qc], iregulon: [regulatory-networks], irfinder: [transcript-quantification],
+  irna-methyl: [modification-calling, sequence-to-function], iscoral: [trajectory-velocity, variants-clones],
+  ismara: [regulatory-networks], isoformswitchanalyzer: [differential-analysis, transcript-quantification],
+  isoranker: [differential-analysis, variants-clones], isp-platform: [perturbation-modelling, foundation-model],
+  istar: [spatial-analysis, multimodal-integration], italk: [cell-communication], jacks: [perturbation-modelling],
+  jbrowse: [genome-visualization], jbrowse-2: [genome-visualization], jcvi: [genome-assembly, genome-visualization],
+  jeepers: [preprocessing-qc], juicebox: [3d-genome-analysis, genome-visualization], juicer: [3d-genome-analysis],
+  julovelo: [trajectory-velocity], k-branches: [trajectory-velocity, clustering-annotation], k-marvel: [
+    variants-clones], kaiju: [metagenomics-taxonomy], kallisto: [transcript-quantification], kallisto-bustools: [
+    preprocessing-qc, transcript-quantification], karyoploter: [genome-visualization], kas-analyzer: [
+    benchmark-infrastructure], kat: [preprocessing-qc, genome-assembly], kbet: [integration], kismeth: [
+    modification-calling], kmc-3: [preprocessing-qc], kmergenie: [genome-assembly, preprocessing-qc],
+  kontext: [spatial-analysis, cell-communication], kraken: [metagenomics-taxonomy], kraken2: [metagenomics-taxonomy],
+  krakenuniq: [metagenomics-taxonomy], krona: [metagenomics-taxonomy], l-score: [spatial-analysis], lachesis-scaffolder: [
+    genome-assembly, 3d-genome-analysis], lambda3: [benchmark-infrastructure], lavrefiner: [variants-clones],
+  laws-hic: [differential-analysis], lcd: [perturbation-modelling], ldvae: [dimensionality-visualization],
+  leafcutter: [transcript-quantification, differential-analysis], leehom: [preprocessing-qc], lefse: [
+    metagenomics-taxonomy, differential-analysis], leiden: [clustering-annotation], lep-map3: [population-genetics],
+  liana-2022: [cell-communication, benchmark-infrastructure], liana-plus: [cell-communication], liger: [
+    multimodal-integration, integration], lighter: [preprocessing-qc], limits: [metagenomics-taxonomy],
+  limma: [differential-analysis], linda-microbiome: [differential-analysis, metagenomics-taxonomy], links: [
+    genome-assembly], linsight: [variants-clones, population-genetics], lisa-regulator-inference: [regulatory-networks],
+  lobstr: [variants-clones], locoflow: [trajectory-velocity], lofreq: [variants-clones], longphase-to: [
+    variants-clones], longshot: [variants-clones], lorals: [transcript-quantification, variants-clones],
+  lordec: [preprocessing-qc], lr-gapcloser: [genome-assembly], lrp2: [benchmark-infrastructure], lucacell: [
+    foundation-model], lulu: [metagenomics-taxonomy, preprocessing-qc], lumpy: [variants-clones], m3drop: [
+    preprocessing-qc], m6anet: [modification-calling], maaslin-2: [metagenomics-taxonomy, differential-analysis],
+  macs: [peak-calling-signal], mageck: [perturbation-modelling, differential-analysis], mageck-vispr: [
+    preprocessing-qc, differential-analysis], mageckflute: [differential-analysis, perturbation-modelling],
+  magi-autism-gene-networks: [regulatory-networks, variants-clones], magic: [preprocessing-qc], magic-blast: [
+    read-alignment], magpie: [multimodal-integration, spatial-analysis], mahi-mahi: [variants-clones],
+  majiq: [transcript-quantification], majiq-v3: [differential-analysis], mamba-grn: [regulatory-networks],
+  manorm: [peak-calling-signal, differential-analysis], manta: [variants-clones], map-rseq: [transcript-quantification,
+    read-alignment], mapdamage: [preprocessing-qc], maps: [multimodal-integration, spatial-analysis],
+  mapsplice: [read-alignment], maq: [read-alignment, variants-clones], marginpolish: [genome-assembly],
+  marvel: [differential-analysis], mash: [metagenomics-taxonomy], mashr: [differential-analysis], masurca: [
+    genome-assembly], matrix-eqtl: [population-genetics], mavevis: [variants-clones], maxbin: [metagenomics-taxonomy,
+    genome-assembly], maxbin-2-0: [metagenomics-taxonomy, genome-assembly], maxfuse: [multimodal-integration,
+    integration], maximum-credible-allele-frequency: [variants-clones, population-genetics], mcp-counter: [
+    clustering-annotation], mcseg: [preprocessing-qc], mcspace: [spatial-analysis], mecat: [genome-assembly,
+    read-alignment], medicc2: [variants-clones], meerkat: [variants-clones], meffil: [preprocessing-qc,
+    modification-calling], mefisto: [multimodal-integration, dimensionality-visualization], megahit: [
+    genome-assembly, metagenomics-taxonomy], megan4: [metagenomics-taxonomy], meld: [perturbation-modelling],
+  meme-suite: [sequence-to-function, regulatory-networks], meringue: [spatial-analysis], mern: [dimensionality-visualization],
+  merqury: [genome-assembly, preprocessing-qc], meta-plgg: [clustering-annotation], metabat: [metagenomics-taxonomy,
+    genome-assembly], metabat-2: [metagenomics-taxonomy, genome-assembly], metacell: [clustering-annotation],
+  metacell-2: [clustering-annotation], metacoder: [metagenomics-taxonomy], metaeuk: [metagenomics-taxonomy],
+  metaflye: [genome-assembly], metagenassist: [metagenomics-taxonomy, differential-analysis], metagenomeseq: [
+    differential-analysis, metagenomics-taxonomy], metamap: [metagenomics-taxonomy, benchmark-infrastructure],
+  metamdbg: [genome-assembly, metagenomics-taxonomy], metaml: [disease-classification, metagenomics-taxonomy],
+  metaneighbor: [clustering-annotation, integration], metaphlan: [metagenomics-taxonomy], metaphlan-4: [
+    metagenomics-taxonomy], metaquast: [genome-assembly, benchmark-infrastructure], metasim: [benchmark-infrastructure],
+  metaspades: [genome-assembly, metagenomics-taxonomy], metastaar: [differential-analysis, variants-clones],
+  metastats: [differential-analysis, metagenomics-taxonomy], metavelvet: [genome-assembly, metagenomics-taxonomy],
+  metaviper: [regulatory-networks], metaviral-spades: [genome-assembly, metagenomics-taxonomy], metawrap: [
+    metagenomics-taxonomy, genome-assembly], metaxa2: [metagenomics-taxonomy], methpipe: [modification-calling,
+    differential-analysis], methsig: [differential-analysis], methylcrf: [modification-calling], methylkit: [
+    modification-calling, differential-analysis], methylseekr: [modification-calling, regulatory-networks],
+  metilene: [modification-calling, differential-analysis], mev-rna-seq: [differential-analysis, dimensionality-visualization],
+  mexpress: [genome-visualization], mgefinder: [variants-clones], mgnify: [metagenomics-taxonomy, genome-assembly],
+  mhap: [genome-assembly], mia-sig: [3d-genome-analysis], micca: [metagenomics-taxonomy, preprocessing-qc],
+  microbiomeanalyst: [metagenomics-taxonomy, differential-analysis], microbiomemarker: [differential-analysis,
+    metagenomics-taxonomy], microexonator: [preprocessing-qc], migec: [preprocessing-qc], milk: [clustering-annotation],
+  milo: [differential-analysis], milo2-0: [differential-analysis], mines: [modification-calling], minfi: [
+    modification-calling, differential-analysis], minigraph: [genome-assembly, read-alignment], minigraph-cactus: [
+    genome-assembly, read-alignment], minimap: [read-alignment], minimap2: [read-alignment], minpath: [
+    metabolic-modelling], mint-block: [multimodal-integration, integration], mintflow: [perturbation-modelling,
+    spatial-analysis], miraest: [genome-assembly, variants-clones], miranalyzer: [transcript-quantification,
+    differential-analysis], miranda: [regulatory-networks], mirdeep-original-2008: [transcript-quantification],
+  mirdeep2: [transcript-quantification], mirlastic: [regulatory-networks], miso-isoform-estimation: [
+    transcript-quantification], misty: [spatial-analysis, cell-communication], mito-overview: [variants-clones],
+  mito-plot: [variants-clones], mitobender: [preprocessing-qc], mitobim: [genome-assembly], mitodelta: [
+    variants-clones], mitodrift: [variants-clones], mitofinder: [genome-assembly], mitohifi: [genome-assembly],
+  mitoscope: [variants-clones, genome-assembly], mitovgp: [benchmark-infrastructure], mitoz: [genome-assembly,
+    genome-visualization], mixomics: [multimodal-integration, dimensionality-visualization], mixscape: [
+    perturbation-modelling, preprocessing-qc], mmappr: [variants-clones], mmseq: [transcript-quantification],
+  mnn: [integration], moabs: [modification-calling, differential-analysis], mod-sctwas: [differential-analysis],
+  mofa: [multimodal-integration, dimensionality-visualization], mofa-plus: [multimodal-integration], monet: [
+    clustering-annotation, dimensionality-visualization], monocle: [trajectory-velocity], monocle-2: [
+    trajectory-velocity], monopogen-indel: [variants-clones], monorail: [transcript-quantification, benchmark-infrastructure],
+  moscot: [trajectory-velocity, integration], mosdepth: [preprocessing-qc], moslin: [trajectory-velocity,
+    integration], mothur: [metagenomics-taxonomy], motifbreakr: [variants-clones, regulatory-networks],
+  motrust: [multimodal-integration, integration], motus2: [metagenomics-taxonomy, population-genetics],
+  mpralm: [differential-analysis], mpranalyze: [differential-analysis], mrfast: [read-alignment, variants-clones],
+  msisensor: [variants-clones], msmc: [population-genetics], msprime: [population-genetics], mtbseq: [
+    variants-clones, population-genetics], mthcell: [clustering-annotation], muat: [disease-classification],
   multidgd: [multimodal-integration, dimensionality-visualization], multiflow: [perturbation-modelling,
-    multimodal-integration], multimap: [multimodal-integration, dimensionality-visualization],
-  multiplex-gcn: [multimodal-integration, clustering-annotation], mutseqr: [variants-clones,
-    differential-analysis], mvtcr: [multimodal-integration], mycoprofiler: [benchmark-infrastructure],
-  nanodel: [variants-clones], nanorapid: [modification-calling], nanospa: [modification-calling],
-  nclusion: [clustering-annotation], ndreamer: [integration, perturbation-modelling],
-  needlr: [variants-clones], neomers: [disease-classification], netdes-duo: [regulatory-networks,
-    differential-analysis], netnmf-sc: [dimensionality-visualization, preprocessing-qc],
-  nexust: [foundation-model, spatial-analysis], nichecompass: [spatial-analysis, cell-communication],
-  nichecorr: [differential-analysis, cell-communication], nichefinder: [spatial-analysis,
-    clustering-annotation], nicheformer: [foundation-model], novelseq: [variants-clones],
-  nvwace: [regulatory-networks], omicsresonance: [benchmark-infrastructure, clustering-annotation],
-  omnire-seq: [variants-clones, differential-analysis], ont-libqc: [preprocessing-qc],
-  orchid: [genome-assembly, variants-clones], ot-knn: [spatial-analysis], otter: [
-    preprocessing-qc], ovrlpy: [preprocessing-qc], panpipes: [benchmark-infrastructure,
-    multimodal-integration], pascient: [dimensionality-visualization], pathfa: [multimodal-integration,
-    dimensionality-visualization], pathobert: [foundation-model], pathost: [spatial-analysis],
-  pattern-filter: [preprocessing-qc], peakatail: [differential-analysis], pepapipe: [
-    genome-assembly, variants-clones], pepatac: [preprocessing-qc], pertpy: [perturbation-modelling,
+    multimodal-integration], multimap: [multimodal-integration, dimensionality-visualization], multiplex-gcn: [
+    multimodal-integration, clustering-annotation], multiqc: [preprocessing-qc], multivi: [multimodal-integration],
+  muon: [multimodal-integration], muscat: [differential-analysis], muse: [variants-clones], music: [clustering-annotation],
+  musket: [preprocessing-qc], mustache: [3d-genome-analysis], mutationtaster2: [variants-clones, disease-classification],
+  mutect: [variants-clones], mutect2: [variants-clones], mutseqr: [variants-clones, differential-analysis],
+  mutsigcv: [variants-clones], mvtcr: [multimodal-integration], mxfold2: [sequence-to-function], mycoprofiler: [
+    benchmark-infrastructure], myrna: [differential-analysis], nanocompore: [modification-calling], nanocorr: [
+    preprocessing-qc, genome-assembly], nanodel: [variants-clones], nanopack: [preprocessing-qc], nanopack2: [
+    preprocessing-qc], nanopolish: [genome-assembly], nanopolish-methylation-calling: [modification-calling],
+  nanorapid: [modification-calling], nanoraw: [modification-calling], nanorms: [modification-calling],
+  nanospa: [modification-calling], nast: [metagenomics-taxonomy], natmi: [cell-communication], nbs: [
+    clustering-annotation, disease-classification], ncem: [cell-communication, spatial-analysis], nclusion: [
+    clustering-annotation], ndreamer: [integration, perturbation-modelling], nebulosa: [dimensionality-visualization],
+  necat: [genome-assembly, preprocessing-qc], needlr: [variants-clones], neomers: [disease-classification],
+  netcomi: [metagenomics-taxonomy], netdes-duo: [regulatory-networks, differential-analysis], netnmf-sc: [
+    dimensionality-visualization, preprocessing-qc], nextdenovo: [genome-assembly, preprocessing-qc],
+  nextgenmap: [read-alignment], nextpolish: [genome-assembly], nextstrain: [population-genetics], nexust: [
+    foundation-model, spatial-analysis], ngmerge: [preprocessing-qc], ngmlr: [read-alignment], ngs-plot: [
+    genome-visualization], ngsrelatev2: [population-genetics], ngstools: [population-genetics], ngsutils: [
+    preprocessing-qc], nichecompass: [spatial-analysis, cell-communication], nichecorr: [differential-analysis,
+    cell-communication], nichefinder: [spatial-analysis, clustering-annotation], nicheformer: [foundation-model],
+  nichenet: [cell-communication, regulatory-networks], noiseq: [differential-analysis], nonpareil: [preprocessing-qc,
+    metagenomics-taxonomy], novelseq: [variants-clones], novoplasty: [genome-assembly], novosparc: [spatial-analysis],
+  npseq: [differential-analysis], nucleoatac: [peak-calling-signal], nucleotide-transformer: [foundation-model,
+    sequence-to-function], nvwace: [regulatory-networks], oases: [genome-assembly], oatk: [genome-assembly],
+  obitools: [metagenomics-taxonomy, preprocessing-qc], odgi: [genome-visualization, genome-assembly],
+  oligotyping: [metagenomics-taxonomy], omicsresonance: [benchmark-infrastructure, clustering-annotation],
+  omnire-seq: [variants-clones, differential-analysis], oncodriveclust: [variants-clones], oncodrivefml: [
+    variants-clones], onconem: [variants-clones], ont-libqc: [preprocessing-qc], opt-sne: [dimensionality-visualization],
+  optitype: [variants-clones], orchid: [genome-assembly, variants-clones], ot-knn: [spatial-analysis],
+  otter: [preprocessing-qc], outbreak-info: [variants-clones], outrider: [differential-analysis], ovrlpy: [
+    preprocessing-qc], paga: [trajectory-velocity, clustering-annotation], pairtools: [3d-genome-analysis,
+    preprocessing-qc], palantir: [trajectory-velocity], paleomix: [read-alignment, variants-clones], pandaseq: [
+    preprocessing-qc], pando: [regulatory-networks, multimodal-integration], pangenie: [variants-clones],
+  pangolin: [sequence-to-function], panpipes: [benchmark-infrastructure, multimodal-integration], paralyzer: [
+    peak-calling-signal], pascient: [dimensionality-visualization], paste: [spatial-analysis, integration],
+  pathfa: [multimodal-integration, dimensionality-visualization], pathobert: [foundation-model], pathoscope-2-0: [
+    metagenomics-taxonomy], pathost: [spatial-analysis], pattern-filter: [preprocessing-qc], pba: [trajectory-velocity],
+  pbsim: [benchmark-infrastructure], pcaexplorer: [dimensionality-visualization], pcareduce: [clustering-annotation,
+    dimensionality-visualization], pciseq: [spatial-analysis, clustering-annotation], peakatail: [differential-analysis],
+  peakseq: [peak-calling-signal], pear: [preprocessing-qc], pepapipe: [genome-assembly, variants-clones],
+  pepatac: [preprocessing-qc], pepper-margin-deepvariant: [variants-clones], pertpy: [perturbation-modelling,
     benchmark-infrastructure], perturbbridge: [perturbation-modelling], petro: [perturbation-modelling],
-  pharos: [perturbation-modelling], phasomix: [variants-clones], phenomapr: [integration,
-    spatial-analysis], phylo-hmgp: [differential-analysis], pippa: [preprocessing-qc],
-  plastic: [trajectory-velocity], poanoise: [preprocessing-qc, variants-clones], poloco: [
-    benchmark-infrastructure], pquant: [preprocessing-qc], print: [regulatory-networks],
-  prism: [dimensionality-visualization], proxinet: [integration, spatial-analysis],
-  pseudodynamics: [trajectory-velocity], pybedgraph: [benchmark-infrastructure], pycea: [
-    variants-clones], pycometh: [differential-analysis], q-intnmf: [multimodal-integration,
-    dimensionality-visualization], quicat: [variants-clones, clustering-annotation],
-  quickseg: [variants-clones], radar: [differential-analysis], raise: [regulatory-networks],
-  rapid: [metagenomics-taxonomy, preprocessing-qc], rbpnet: [sequence-to-function],
-  recon: [spatial-analysis], recordseq: [preprocessing-qc, differential-analysis],
-  reference-assisted-3d-genome-assembly: [genome-assembly, 3d-genome-analysis], reffreedma: [
-    differential-analysis], regformer: [foundation-model, regulatory-networks], regvelo: [
-    trajectory-velocity, regulatory-networks], replisage: [3d-genome-analysis], rga: [
-    variants-clones], ribotxalign: [preprocessing-qc], rif: [spatial-analysis], rima: [
-    integration], rlm: [modification-calling], rna-ode: [trajectory-velocity, regulatory-networks],
-  rna-seqc: [preprocessing-qc], rp-dmm: [differential-analysis], rpmeta: [differential-analysis],
-  rrbsmap: [preprocessing-qc], rt-states: [clustering-annotation], saarclust: [clustering-annotation],
-  sagenet: [spatial-analysis], saltafinder: [3d-genome-analysis], same-clustering: [
-    clustering-annotation], sc-linker: [differential-analysis, multimodal-integration],
-  sc3: [clustering-annotation], sc3d: [spatial-analysis], sc3s: [clustering-annotation],
-  scabc: [clustering-annotation], scacorn: [clustering-annotation, foundation-model],
-  scamp: [variants-clones], scan2: [variants-clones], scanpy: [preprocessing-qc, clustering-annotation],
-  scarches: [integration], scasfind: [differential-analysis], scasprofiler: [preprocessing-qc],
-  scatlaspy: [benchmark-infrastructure], scatlastb: [benchmark-infrastructure], scattr: [
-    variants-clones], scavenge: [differential-analysis, regulatory-networks], sccausalvi: [
-    perturbation-modelling, dimensionality-visualization], sccoda: [differential-analysis],
-  scdali: [differential-analysis], scdecaf: [clustering-annotation, dimensionality-visualization],
-  scdiagnostics: [clustering-annotation], scdiffeq: [trajectory-velocity], scdori: [
-    regulatory-networks], scdrp: [perturbation-modelling], scdt: [perturbation-modelling,
-    regulatory-networks], scenic: [regulatory-networks, clustering-annotation], scevosel: [
-    clustering-annotation], scflame: [clustering-annotation, dimensionality-visualization],
-  scgen: [perturbation-modelling], scgeo: [perturbation-modelling, trajectory-velocity],
-  scglycoai: [clustering-annotation], scgsi: [multimodal-integration], scgv: [variants-clones],
-  schag: [clustering-annotation], schicluster: [clustering-annotation, preprocessing-qc],
-  schlapers: [differential-analysis, preprocessing-qc], schot: [differential-analysis],
-  scibet: [clustering-annotation], scifi-demux: [preprocessing-qc], scigma: [multimodal-integration,
-    integration], sciphy: [variants-clones], sclvm: [clustering-annotation], scm6a: [
-    sequence-to-function, modification-calling], scmac: [multimodal-integration],
-  scmap: [integration, clustering-annotation], scmaster: [multimodal-integration,
-    variants-clones], scmeformer: [preprocessing-qc], scmgfgrn: [regulatory-networks],
-  scmomat: [multimodal-integration, clustering-annotation], scmotiph: [multimodal-integration],
-  scnat: [multimodal-integration, dimensionality-visualization], scnovel: [clustering-annotation],
-  scolar: [clustering-annotation], scooby: [regulatory-networks], scooby-2: [foundation-model,
-    regulatory-networks], scotia: [cell-communication], scpaiso: [preprocessing-qc],
-  scpfa: [dimensionality-visualization], scphere: [dimensionality-visualization],
-  scploidyr: [variants-clones], scpoli: [integration, clustering-annotation], scpower: [
-    differential-analysis], scprs: [differential-analysis], scquantum: [variants-clones],
-  screp: [foundation-model, dimensionality-visualization], scrhythmbayes: [trajectory-velocity],
-  scroshi: [clustering-annotation], scst: [multimodal-integration, spatial-analysis],
-  scstripe: [regulatory-networks], sctab: [clustering-annotation], sctacl: [dimensionality-visualization,
-    integration], sctiger: [clustering-annotation, integration], scvelo: [trajectory-velocity],
-  scvi-hub: [benchmark-infrastructure], seagall: [dimensionality-visualization, multimodal-integration],
-  seq2ribo: [sequence-to-function], seqpatch: [differential-analysis], shapejumper: [
-    modification-calling], shapemapper-2: [modification-calling, preprocessing-qc],
-  sherlock: [perturbation-modelling], shisma: [regulatory-networks, trajectory-velocity],
-  siclonefit: [variants-clones], simira: [regulatory-networks], singist: [integration,
-    differential-analysis], single-cell-clustering-assessment-framework: [clustering-annotation],
-  singlecellmqc: [preprocessing-qc], singletrack: [benchmark-infrastructure], slidecna: [
-    variants-clones], smfnet: [regulatory-networks], smoothclust: [spatial-analysis,
-    clustering-annotation], snapatac: [dimensionality-visualization, preprocessing-qc],
-  snapatac2: [dimensionality-visualization], snaphic-d: [differential-analysis], sniffcell: [
-    variants-clones, clustering-annotation], soapdenovo-trans: [genome-assembly],
-  somatix: [variants-clones], souporcell: [preprocessing-qc, variants-clones], spacedx: [
-    differential-analysis, spatial-analysis], spacna: [variants-clones, spatial-analysis],
-  spacoex: [spatial-analysis], spacraft: [benchmark-infrastructure, clustering-annotation],
-  spacut: [spatial-analysis], spagrn: [regulatory-networks, spatial-analysis], spahcc: [
-    cell-communication, spatial-analysis], spalignde: [integration, spatial-analysis],
-  spamosaic: [multimodal-integration, integration], spapros: [spatial-analysis], spareg: [
-    spatial-analysis, multimodal-integration], spase: [differential-analysis, spatial-analysis],
-  spaseg: [spatial-analysis, clustering-annotation], spatialcpie: [clustering-annotation,
-    spatial-analysis], spatialdata: [benchmark-infrastructure], spatialde: [spatial-analysis],
-  spatialglue: [multimodal-integration, spatial-analysis], spatialsnake: [benchmark-infrastructure,
-    spatial-analysis], spatnic: [clustering-annotation], spatrack: [trajectory-velocity,
-    spatial-analysis], species-ot: [integration], spenhance: [spatial-analysis], spidernet: [
-    cell-communication, spatial-analysis], spin: [spatial-analysis], spinfer: [spatial-analysis],
-  spiral: [trajectory-velocity], spl-isoquant-2: [preprocessing-qc], squidpy: [benchmark-infrastructure,
-    spatial-analysis], srnamap: [preprocessing-qc], ssam: [spatial-analysis, clustering-annotation],
-  sshicstuff: [3d-genome-analysis], st-spot-detector: [preprocessing-qc], stabmap: [
-    integration, multimodal-integration], stat3d: [preprocessing-qc], stedge: [spatial-analysis],
-  stellar: [clustering-annotation, spatial-analysis], stereosite: [cell-communication,
-    spatial-analysis], stformer: [foundation-model, spatial-analysis], stream: [trajectory-velocity,
-    dimensionality-visualization], streamline-cnv: [variants-clones, benchmark-infrastructure],
-  stride: [3d-genome-analysis], strique: [variants-clones, modification-calling],
-  sturgeon-v2: [disease-classification], subtypist: [clustering-annotation], surge: [
-    differential-analysis], systema: [benchmark-infrastructure, perturbation-modelling],
-  t2g: [preprocessing-qc], tactic: [metagenomics-taxonomy, preprocessing-qc], tangram: [
-    spatial-analysis, integration], tardis: [perturbation-modelling, spatial-analysis],
-  taxonova: [metagenomics-taxonomy], terra: [foundation-model, spatial-analysis],
-  tfactprofiler: [regulatory-networks, perturbation-modelling], tissuetypist: [spatial-analysis,
-    clustering-annotation], tofu-maapo: [benchmark-infrastructure, clustering-annotation],
-  toomanycells: [clustering-annotation, dimensionality-visualization], torino: [dimensionality-visualization],
-  tracer: [variants-clones], transbind2: [regulatory-networks], transcriptformer: [
-    foundation-model], transposonultimate: [genome-assembly, variants-clones], treearches: [
-    integration, clustering-annotation], triomix: [preprocessing-qc, variants-clones],
-  troutpy: [spatial-analysis], ts-snad: [variants-clones], tsvelo: [trajectory-velocity],
-  twinc: [regulatory-networks], uctcrp: [clustering-annotation], ume: [variants-clones],
-  umis: [preprocessing-qc], uncurl: [dimensionality-visualization], unicure: [perturbation-modelling,
-    foundation-model], uniloopnet: [regulatory-networks], unitednet: [multimodal-integration],
-  universalepi: [regulatory-networks], upm: [perturbation-modelling, integration],
-  v-phaser: [variants-clones], varporter: [variants-clones], velovi: [trajectory-velocity],
-  vep-rs: [benchmark-infrastructure], vhamster: [metagenomics-taxonomy], viral-track: [
-    metagenomics-taxonomy, preprocessing-qc], visa: [variants-clones], viscore: [
-    dimensionality-visualization], vision: [dimensionality-visualization], vivae: [
-    dimensionality-visualization], vntrtools: [variants-clones], wages: [variants-clones],
-  watershed-dl: [sequence-to-function, variants-clones], webprinses: [variants-clones],
-  xchrom: [regulatory-networks, multimodal-integration], xclone: [variants-clones],
-  xpbrew: [benchmark-infrastructure, preprocessing-qc], xplaintda: [dimensionality-visualization],
-  zymor: [variants-clones]}
+  pggb: [genome-assembly], pharos: [perturbation-modelling], phasomix: [variants-clones], phate: [dimensionality-visualization,
+    trajectory-velocity], phd-snpg: [variants-clones, disease-classification], phenix: [variants-clones,
+    disease-classification], phenomapr: [integration, spatial-analysis], phigaro: [metagenomics-taxonomy],
+  phred: [preprocessing-qc], phylo-hmgp: [differential-analysis], phyloflash: [metagenomics-taxonomy,
+    genome-assembly], phyloseq: [metagenomics-taxonomy, dimensionality-visualization], phylosift: [metagenomics-taxonomy],
+  phylosub: [variants-clones], phylowgs: [variants-clones], phymm: [metagenomics-taxonomy], picrust: [
+    metagenomics-taxonomy], picrust2: [metagenomics-taxonomy, metabolic-modelling], pidc: [regulatory-networks],
+  pilon: [genome-assembly, variants-clones], pindel: [variants-clones], piphillin: [metagenomics-taxonomy,
+    metabolic-modelling], pipits: [metagenomics-taxonomy, preprocessing-qc], pippa: [preprocessing-qc],
+  piq: [peak-calling-signal, regulatory-networks], piranha: [peak-calling-signal], plantregmap: [regulatory-networks],
+  plass: [genome-assembly, metagenomics-taxonomy], plastic: [trajectory-velocity], platanus: [genome-assembly],
+  platypus: [variants-clones], plek: [sequence-to-function], plotsr: [genome-visualization], poanoise: [
+    preprocessing-qc, variants-clones], polca: [genome-assembly], poloco: [benchmark-infrastructure],
+  polybayes: [variants-clones], polyester: [benchmark-infrastructure], polyphen-2: [variants-clones],
+  polyphred: [variants-clones], polypolish: [genome-assembly], pong: [population-genetics, dimensionality-visualization],
+  poplddecay: [population-genetics], popoolation2: [population-genetics], porechop-abi: [preprocessing-qc],
+  poretools: [preprocessing-qc], ppanggolin: [population-genetics], pquant: [preprocessing-qc], predictive-metabolomic-profiling: [
+    metabolic-modelling, metagenomics-taxonomy], presto: [preprocessing-qc], price: [transcript-quantification],
+  price-targeted-assembly: [genome-assembly], primateai: [variants-clones, disease-classification], prinseq: [
+    preprocessing-qc], print: [regulatory-networks], prism: [dimensionality-visualization], prism-4: [
+    metabolic-modelling, sequence-to-function], prismr: [3d-genome-analysis, variants-clones], progeny: [
+    regulatory-networks, perturbation-modelling], projectils: [integration, clustering-annotation], proksee: [
+    genome-assembly, genome-visualization], proovread: [preprocessing-qc], proxinet: [integration, spatial-analysis],
+  pseudodynamics: [trajectory-velocity], psmc: [population-genetics], purge-dups: [genome-assembly], purge-haplotigs: [
+    genome-assembly], purple-tumour-purity-and-ploidy: [variants-clones], pvac-seq: [variants-clones],
+  pybedgraph: [benchmark-infrastructure], pycea: [variants-clones], pyclone: [variants-clones], pycometh: [
+    differential-analysis], pydeseq2: [differential-analysis], pygenometracks: [genome-visualization],
+  pyrad: [genome-assembly, population-genetics], pyscenic: [regulatory-networks, clustering-annotation],
+  q-intnmf: [multimodal-integration, dimensionality-visualization], qiime: [metagenomics-taxonomy], qiime-2: [
+    metagenomics-taxonomy, preprocessing-qc], qorts: [preprocessing-qc], qtlseqr: [population-genetics],
+  quake: [preprocessing-qc], qualimap-2: [preprocessing-qc], quantisnp: [variants-clones], quartet: [
+    genome-assembly], quasr: [preprocessing-qc, transcript-quantification], quast: [genome-assembly, preprocessing-qc],
+  quest-chip-seq-peak-caller: [peak-calling-signal], quicat: [variants-clones, clustering-annotation],
+  quickseg: [variants-clones], quma: [modification-calling], qusage: [differential-analysis], raceid: [
+    clustering-annotation], racon: [genome-assembly], radar: [differential-analysis], radpainter: [population-genetics],
+  ragoo: [genome-assembly], ragtag: [genome-assembly], raise: [regulatory-networks], rapid: [metagenomics-taxonomy,
+    preprocessing-qc], rasqual: [population-genetics, variants-clones], raven: [genome-assembly], rbpnet: [
+    sequence-to-function], rca: [clustering-annotation], rcorrector: [preprocessing-qc], rctd: [spatial-analysis,
+    clustering-annotation], rdxplorer: [variants-clones], recon: [spatial-analysis], recordseq: [preprocessing-qc,
+    differential-analysis], rediscoverte: [transcript-quantification], reditools: [modification-calling],
+  redundans: [genome-assembly], reference-assisted-3d-genome-assembly: [genome-assembly, 3d-genome-analysis],
+  reffreedma: [differential-analysis], regformer: [foundation-model, regulatory-networks], regvelo: [
+    trajectory-velocity, regulatory-networks], relate: [population-genetics], replisage: [3d-genome-analysis],
+  rescript: [metagenomics-taxonomy], revel: [variants-clones, disease-classification], rfecs: [regulatory-networks,
+    peak-calling-signal], rfmix: [population-genetics], rga: [variants-clones], ribotxalign: [preprocessing-qc],
+  ribowaltz: [preprocessing-qc], rideogram: [genome-visualization], rif: [spatial-analysis], rima: [integration],
+  river: [variants-clones, sequence-to-function], rlm: [modification-calling], rmap: [read-alignment],
+  rmats: [differential-analysis, transcript-quantification], rmats-turbo: [differential-analysis, transcript-quantification],
+  rna-ode: [trajectory-velocity, regulatory-networks], rna-seq-isoform-poisson-estimation: [transcript-quantification],
+  rna-seqc: [preprocessing-qc], rna-velocity: [trajectory-velocity], rnacocktail: [benchmark-infrastructure,
+    transcript-quantification], rnaeditingindexer: [modification-calling], rnaspades: [genome-assembly],
+  rnbeads: [modification-calling, differential-analysis], rnbeads-2-0: [modification-calling, differential-analysis],
+  robina: [differential-analysis, preprocessing-qc], rp-dmm: [differential-analysis], rpmeta: [differential-analysis],
+  rrbsmap: [preprocessing-qc], rsat: [regulatory-networks], rsem: [transcript-quantification], rseqc: [
+    preprocessing-qc], rsubread: [read-alignment, transcript-quantification], rt-states: [clustering-annotation],
+  rtn: [regulatory-networks], rule-set-2-guide-design: [sequence-to-function], rum: [read-alignment],
+  ruvseq: [preprocessing-qc], rvtests: [population-genetics], saarclust: [clustering-annotation], sagenet: [
+    spatial-analysis], sailfish: [transcript-quantification], salmon: [transcript-quantification], salsa: [
+    genome-assembly], salsa2: [genome-assembly], saltafinder: [3d-genome-analysis], samap: [integration,
+    clustering-annotation], sambamba: [preprocessing-qc], samblaster: [preprocessing-qc, variants-clones],
+  same-clustering: [clustering-annotation], samtools: [read-alignment, preprocessing-qc], samtools-mpileup: [
+    variants-clones, population-genetics], sarek: [variants-clones], sartools: [differential-analysis],
+  saucie: [integration, clustering-annotation], saver: [preprocessing-qc], sc-linker: [differential-analysis,
+    multimodal-integration], sc3: [clustering-annotation], sc3d: [spatial-analysis], sc3s: [clustering-annotation],
+  scabc: [clustering-annotation], scacorn: [clustering-annotation, foundation-model], scaden: [clustering-annotation],
+  scale: [clustering-annotation, dimensionality-visualization], scamp: [variants-clones], scan2: [variants-clones],
+  scanorama: [integration], scanpy: [preprocessing-qc, clustering-annotation], scanvi: [integration, clustering-annotation],
+  scarches: [integration], scasfind: [differential-analysis], scasprofiler: [preprocessing-qc], scater: [
+    preprocessing-qc, dimensionality-visualization], scatlaspy: [benchmark-infrastructure], scatlastb: [
+    benchmark-infrastructure], scattr: [variants-clones], scavenge: [differential-analysis, regulatory-networks],
+  scbert: [foundation-model, clustering-annotation], sccaller: [variants-clones], sccatch: [clustering-annotation],
+  sccausalvi: [perturbation-modelling, dimensionality-visualization], sccmecfinder: [metagenomics-taxonomy,
+    variants-clones], sccoda: [differential-analysis], scdali: [differential-analysis], scdblfinder: [
+    preprocessing-qc], scdc: [clustering-annotation], scdd-differential-distributions: [differential-analysis],
+  scde: [differential-analysis], scdeal: [perturbation-modelling, phenotype-prediction], scdecaf: [clustering-annotation,
+    dimensionality-visualization], scdeepcluster: [clustering-annotation], scdiagnostics: [clustering-annotation],
+  scdiffeq: [trajectory-velocity], scdori: [regulatory-networks], scdrp: [perturbation-modelling], scdrs: [
+    disease-classification], scds: [preprocessing-qc], scdt: [perturbation-modelling, regulatory-networks],
+  scenic: [regulatory-networks, clustering-annotation], scenic-plus: [regulatory-networks, multimodal-integration],
+  scevosel: [clustering-annotation], scfea: [metabolic-modelling], scflame: [clustering-annotation, dimensionality-visualization],
+  scfoundation: [foundation-model], scgen: [perturbation-modelling], scgeo: [perturbation-modelling, trajectory-velocity],
+  scglycoai: [clustering-annotation], scgnn: [clustering-annotation, preprocessing-qc], scgpt: [foundation-model,
+    multimodal-integration], scgsi: [multimodal-integration], scgv: [variants-clones], schag: [clustering-annotation],
+  schicluster: [clustering-annotation, preprocessing-qc], schlapers: [differential-analysis, preprocessing-qc],
+  schot: [differential-analysis], scibet: [clustering-annotation], sciclone: [variants-clones], scifi-demux: [
+    preprocessing-qc], scigma: [multimodal-integration, integration], scimpute: [preprocessing-qc], scina: [
+    clustering-annotation], sciphy: [variants-clones], scite: [variants-clones], sclvm: [clustering-annotation],
+  scm6a: [sequence-to-function, modification-calling], scmac: [multimodal-integration], scmap: [integration,
+    clustering-annotation], scmaster: [multimodal-integration, variants-clones], scmc: [integration],
+  scmeformer: [preprocessing-qc], scmgfgrn: [regulatory-networks], scmomat: [multimodal-integration, clustering-annotation],
+  scmotiph: [multimodal-integration], scnat: [multimodal-integration, dimensionality-visualization], scnorm: [
+    preprocessing-qc], scnovel: [clustering-annotation], scode: [regulatory-networks], scolar: [clustering-annotation],
+  scooby: [regulatory-networks], scooby-2: [foundation-model, regulatory-networks], scotia: [cell-communication],
+  scpaiso: [preprocessing-qc], scpfa: [dimensionality-visualization], scphere: [dimensionality-visualization],
+  scploidyr: [variants-clones], scpoli: [integration, clustering-annotation], scpower: [differential-analysis],
+  scpred: [clustering-annotation], scprs: [differential-analysis], scquantum: [variants-clones], scran: [
+    preprocessing-qc], screp: [foundation-model, dimensionality-visualization], scrhythmbayes: [trajectory-velocity],
+  scripture: [transcript-quantification], scroshi: [clustering-annotation], scrublet: [preprocessing-qc],
+  scst: [multimodal-integration, spatial-analysis], scstripe: [regulatory-networks], sctab: [clustering-annotation],
+  sctacl: [dimensionality-visualization, integration], sctda: [trajectory-velocity, dimensionality-visualization],
+  sctenifoldknk: [perturbation-modelling, regulatory-networks], sctiger: [clustering-annotation, integration],
+  sctransform: [preprocessing-qc], sctype: [clustering-annotation], scuba: [trajectory-velocity], scvae: [
+    dimensionality-visualization, clustering-annotation], scvelo: [trajectory-velocity], scvi: [integration,
+    clustering-annotation], scvi-hub: [benchmark-infrastructure], scvi-tools: [integration, multimodal-integration],
+  scvis: [dimensionality-visualization], seacells: [clustering-annotation, preprocessing-qc], seacr: [
+    peak-calling-signal], seagall: [dimensionality-visualization, multimodal-integration], sedr: [spatial-analysis,
+    dimensionality-visualization], segemehl: [read-alignment], segmental-duplication-assembler: [genome-assembly],
+  segseq: [variants-clones], segway: [peak-calling-signal, regulatory-networks], sei: [sequence-to-function],
+  semibin2: [metagenomics-taxonomy, genome-assembly], seq2hla: [variants-clones, transcript-quantification],
+  seq2ribo: [sequence-to-function], seqc: [preprocessing-qc], seqkit: [preprocessing-qc], seqkit2: [preprocessing-qc],
+  seqminer: [peak-calling-signal, genome-visualization], seqpatch: [differential-analysis], seqsero2: [
+    metagenomics-taxonomy, phenotype-prediction], sequenza: [variants-clones], serratus: [read-alignment,
+    metagenomics-taxonomy], seurat-v1-spatial-reconstruction: [spatial-analysis, integration], seurat-v2: [
+    integration, clustering-annotation], seurat-v3: [integration, multimodal-integration], seurat-v4: [
+    multimodal-integration, integration], seurat-v5: [multimodal-integration, integration], sgz: [variants-clones],
+  shapeit4: [population-genetics, variants-clones], shapeit5: [population-genetics, variants-clones],
+  shapejumper: [modification-calling], shapemapper-2: [modification-calling, preprocessing-qc], shasta: [
+    genome-assembly], sherlock: [perturbation-modelling], shinycell: [dimensionality-visualization], shisma: [
+    regulatory-networks, trajectory-velocity], shorah: [variants-clones, population-genetics], shortread: [
+    preprocessing-qc], shrimp: [read-alignment], siclonefit: [variants-clones], signac: [peak-calling-signal,
+    integration], sigprofilerextractor: [variants-clones], silva: [metagenomics-taxonomy], simira: [regulatory-networks],
+  sincerities: [regulatory-networks], singist: [integration, differential-analysis], single-cell-clustering-assessment-framework: [
+    clustering-annotation], singlecellmqc: [preprocessing-qc], singlecellnet: [clustering-annotation],
+  singlecellsignalr: [cell-communication], singler: [clustering-annotation], singletrack: [benchmark-infrastructure],
+  sissrs: [peak-calling-signal], skat: [population-genetics], skewer: [preprocessing-qc], sleuth: [differential-analysis],
+  slidecna: [variants-clones], slingshot: [trajectory-velocity], smart-app: [genome-visualization], smc-plus-plus: [
+    population-genetics], smfnet: [regulatory-networks], smoothclust: [spatial-analysis, clustering-annotation],
+  smrt-sv: [variants-clones], smudgeplot: [preprocessing-qc, genome-assembly], snapatac: [dimensionality-visualization,
+    preprocessing-qc], snapatac2: [dimensionality-visualization], snaphic-d: [differential-analysis],
+  sniffcell: [variants-clones, clustering-annotation], sniffles: [variants-clones], sniffles2: [variants-clones],
+  snn-cliq: [clustering-annotation], snpeff: [variants-clones], snpir: [variants-clones], soap: [read-alignment],
+  soap2: [read-alignment], soapdenovo: [genome-assembly], soapdenovo-trans: [genome-assembly], soapdenovo2: [
+    genome-assembly], soapnuke: [preprocessing-qc], solo: [preprocessing-qc], somaticsignatures: [variants-clones],
+  somaticsniper: [variants-clones], somatix: [variants-clones], songbird: [metagenomics-taxonomy, differential-analysis],
+  sortmerna: [preprocessing-qc, metagenomics-taxonomy], souporcell: [preprocessing-qc, variants-clones],
+  soupx: [preprocessing-qc], sourcetracker: [metagenomics-taxonomy], sourmash: [metagenomics-taxonomy],
+  spacedx: [differential-analysis, spatial-analysis], spaceflow: [spatial-analysis, dimensionality-visualization],
+  spacna: [variants-clones, spatial-analysis], spacoex: [spatial-analysis], spacraft: [benchmark-infrastructure,
+    clustering-annotation], spacut: [spatial-analysis], spades: [genome-assembly], spagcn: [spatial-analysis,
+    clustering-annotation], spage: [spatial-analysis, integration], spagrn: [regulatory-networks, spatial-analysis],
+  spahcc: [cell-communication, spatial-analysis], spalignde: [integration, spatial-analysis], spamosaic: [
+    multimodal-integration, integration], spaotsc: [spatial-analysis, cell-communication], spapros: [
+    spatial-analysis], sparcc: [metagenomics-taxonomy], spareg: [spatial-analysis, multimodal-integration],
+  spark: [spatial-analysis], spark-x: [spatial-analysis], spase: [differential-analysis, spatial-analysis],
+  spaseg: [spatial-analysis, clustering-annotation], spatalk: [spatial-analysis, cell-communication],
+  spatialcpie: [clustering-annotation, spatial-analysis], spatialdata: [benchmark-infrastructure], spatialde: [
+    spatial-analysis], spatialdecon: [spatial-analysis, clustering-annotation], spatialdwls: [spatial-analysis,
+    clustering-annotation], spatialglue: [multimodal-integration, spatial-analysis], spatialpca: [spatial-analysis,
+    dimensionality-visualization], spatialsnake: [benchmark-infrastructure, spatial-analysis], spatnic: [
+    clustering-annotation], spatrack: [trajectory-velocity, spatial-analysis], speci: [metagenomics-taxonomy],
+  species-ot: [integration], speckle: [differential-analysis], speedseq: [read-alignment, variants-clones],
+  spenhance: [spatial-analysis], spidernet: [cell-communication, spatial-analysis], spiec-easi: [metagenomics-taxonomy],
+  spin: [spatial-analysis], spinfer: [spatial-analysis], spiral: [trajectory-velocity], spl-isoquant-2: [
+    preprocessing-qc], splatter: [benchmark-infrastructure], spliceai: [sequence-to-function, variants-clones],
+  splign: [read-alignment], spotlight: [spatial-analysis, clustering-annotation], spring: [dimensionality-visualization,
+    trajectory-velocity], sqanti: [preprocessing-qc, transcript-quantification], sqanti3: [preprocessing-qc,
+    transcript-quantification], squeezemeta: [metagenomics-taxonomy, genome-assembly], squidpy: [benchmark-infrastructure,
+    spatial-analysis], sramp: [modification-calling, sequence-to-function], srnamap: [preprocessing-qc],
+  ssake: [genome-assembly], ssam: [spatial-analysis, clustering-annotation], sshicstuff: [3d-genome-analysis],
+  sspace: [genome-assembly], ssw-library: [read-alignment], st-spot-detector: [preprocessing-qc], stabmap: [
+    integration, multimodal-integration], stacks: [population-genetics, variants-clones], stagate: [spatial-analysis,
+    clustering-annotation], stairway-plot-2: [population-genetics], stamp-profile-statistics: [metagenomics-taxonomy,
+    differential-analysis], stampy: [read-alignment], star: [read-alignment], star-fusion: [variants-clones],
+  starsolo: [read-alignment, transcript-quantification], stat3d: [preprocessing-qc], stdeconvolve: [spatial-analysis,
+    clustering-annotation], stedge: [spatial-analysis], stellar: [clustering-annotation, spatial-analysis],
+  stemid: [trajectory-velocity, clustering-annotation], stereoscope: [spatial-analysis, integration],
+  stereosite: [cell-communication, spatial-analysis], stformer: [foundation-model, spatial-analysis],
+  stlearn: [spatial-analysis, cell-communication], strainphlan: [metagenomics-taxonomy, population-genetics],
+  stream: [trajectory-velocity, dimensionality-visualization], streamline-cnv: [variants-clones, benchmark-infrastructure],
+  strelka: [variants-clones], strelka2: [variants-clones], streme: [regulatory-networks], stride: [3d-genome-analysis],
+  stringtie: [transcript-quantification, genome-assembly], stringtie2: [transcript-quantification], strique: [
+    variants-clones, modification-calling], sturgeon-v2: [disease-classification], stutility: [spatial-analysis,
+    multimodal-integration], subread: [read-alignment], subsampled-open-reference-otu-picking: [metagenomics-taxonomy],
+  subtypist: [clustering-annotation], supernova: [genome-assembly], suppa: [transcript-quantification],
+  suppa2: [differential-analysis, transcript-quantification], surge: [differential-analysis], surpi-plus: [
+    metagenomics-taxonomy], survivor: [variants-clones, benchmark-infrastructure], svaba: [variants-clones],
+  svca: [spatial-analysis, cell-communication], svim: [variants-clones], symphony: [integration, clustering-annotation],
+  symportal: [metagenomics-taxonomy], syri: [variants-clones], systema: [benchmark-infrastructure, perturbation-modelling],
+  t2g: [preprocessing-qc], tactic: [metagenomics-taxonomy, preprocessing-qc], tadbit: [3d-genome-analysis],
+  tagcleaner: [preprocessing-qc], tangram: [spatial-analysis, integration], tardis: [perturbation-modelling,
+    spatial-analysis], tarean: [genome-assembly], targetfinder: [regulatory-networks, 3d-genome-analysis],
+  targetscan: [regulatory-networks, sequence-to-function], tassel-gbs: [variants-clones, population-genetics],
+  tax4fun: [metagenomics-taxonomy], tax4fun2: [metagenomics-taxonomy, metabolic-modelling], taxonova: [
+    metagenomics-taxonomy], tcgabiolinks: [multimodal-integration, differential-analysis], telescope: [
+    transcript-quantification], tensorqtl: [variants-clones, regulatory-networks], terra: [foundation-model,
+    spatial-analysis], tetranscripts: [differential-analysis, transcript-quantification], tfactprofiler: [
+    regulatory-networks, perturbation-modelling], tfbstools: [regulatory-networks], tgs-gapcloser: [genome-assembly],
+  tide: [phenotype-prediction], tidk: [genome-assembly, genome-visualization], tissueenrich: [clustering-annotation],
+  tissuetypist: [spatial-analysis, clustering-annotation], titan-tumor-clonal-cna: [variants-clones],
+  tnmplot: [differential-analysis], tobias: [peak-calling-signal, regulatory-networks], tofu-maapo: [
+    benchmark-infrastructure, clustering-annotation], toomanycells: [clustering-annotation, dimensionality-visualization],
+  topdom: [3d-genome-analysis], tophat: [read-alignment], tophat-fusion: [variants-clones, transcript-quantification],
+  tophat2: [read-alignment], torino: [dimensionality-visualization], totalvi: [multimodal-integration,
+    integration], tracer: [variants-clones], tracer-single-cell-tcr-reconstruction: [variants-clones],
+  tradeseq: [trajectory-velocity, differential-analysis], trajectorynet: [trajectory-velocity], trans-abyss: [
+    genome-assembly], transbind2: [regulatory-networks], transcriptformer: [foundation-model], transit: [
+    perturbation-modelling, differential-analysis], transposonultimate: [genome-assembly, variants-clones],
+  treearches: [integration, clustering-annotation], treemix: [population-genetics], trendsceek: [spatial-analysis],
+  trimmomatic: [preprocessing-qc], trinity: [genome-assembly], trio-binning: [genome-assembly], triomix: [
+    preprocessing-qc, variants-clones], tritex: [genome-assembly], troutpy: [spatial-analysis], truvari: [
+    variants-clones], trycycler: [genome-assembly], ts-snad: [variants-clones], tsinfer: [population-genetics],
+  tsspredator: [peak-calling-signal], tsvelo: [trajectory-velocity], twinc: [regulatory-networks], tximeta: [
+    transcript-quantification, preprocessing-qc], tximport: [transcript-quantification, differential-analysis],
+  ucell: [clustering-annotation], ucsc-genome-browser: [genome-visualization], uctcrp: [clustering-annotation],
+  uea-srna-workbench: [preprocessing-qc, transcript-quantification], ufold: [sequence-to-function], ume: [
+    variants-clones], umi-tools: [preprocessing-qc, transcript-quantification], umis: [preprocessing-qc],
+  uncalled: [read-alignment], uncurl: [dimensionality-visualization], uneak: [variants-clones, population-genetics],
+  unicure: [perturbation-modelling, foundation-model], unicycler: [genome-assembly], uniloopnet: [regulatory-networks],
+  unitednet: [multimodal-integration], universalepi: [regulatory-networks], uparse: [metagenomics-taxonomy],
+  updog: [variants-clones], upm: [perturbation-modelling, integration], urd: [trajectory-velocity], usearch: [
+    metagenomics-taxonomy, read-alignment], usearch-read-merging: [preprocessing-qc], v-phaser: [variants-clones],
+  vamb: [metagenomics-taxonomy, genome-assembly], vardict: [variants-clones], variantannotation: [variants-clones],
+  varporter: [variants-clones], varscan: [variants-clones], varscan-2: [variants-clones], vcfr: [variants-clones,
+    genome-visualization], vcftools: [variants-clones, population-genetics], vcontact-2: [metagenomics-taxonomy],
+  velovi: [trajectory-velocity], velvet-assembler: [genome-assembly], vep: [variants-clones], vep-rs: [
+    benchmark-infrastructure], verkko: [genome-assembly], vg: [read-alignment, variants-clones], vhamster: [
+    metagenomics-taxonomy], vibrant: [metagenomics-taxonomy], viennarna-package-2-0: [sequence-to-function],
+  viper-regulator-protein-activity: [regulatory-networks], viral-track: [metagenomics-taxonomy, preprocessing-qc],
+  vireo: [preprocessing-qc, variants-clones], virfinder: [metagenomics-taxonomy], virsorter: [metagenomics-taxonomy],
+  virsorter2: [metagenomics-taxonomy], virusdetect: [metagenomics-taxonomy], visa: [variants-clones],
+  viscore: [dimensionality-visualization], vision: [dimensionality-visualization], visne: [dimensionality-visualization],
+  vivae: [dimensionality-visualization], vizbin: [metagenomics-taxonomy, dimensionality-visualization],
+  vntrtools: [variants-clones], voom: [differential-analysis], vsearch: [metagenomics-taxonomy, preprocessing-qc],
+  vt: [variants-clones, preprocessing-qc], waddington-ot: [trajectory-velocity, regulatory-networks],
+  wages: [variants-clones], washu-epigenome-browser: [genome-visualization], wasp: [read-alignment, population-genetics],
+  watershed-dl: [sequence-to-function, variants-clones], wavecrest: [trajectory-velocity, regulatory-networks],
+  webprinses: [variants-clones], wgcna: [regulatory-networks], whatshap: [variants-clones], whistle: [
+    modification-calling, sequence-to-function], wiggletools: [peak-calling-signal], winnowmap: [read-alignment],
+  wishbone: [trajectory-velocity], wtdbg2: [genome-assembly], xchrom: [regulatory-networks, multimodal-integration],
+  xclone: [variants-clones], xhmm: [variants-clones], xpbrew: [benchmark-infrastructure, preprocessing-qc],
+  xplaintda: [dimensionality-visualization], xpore: [modification-calling, differential-analysis], xpresso: [
+    sequence-to-function], xtail: [differential-analysis], yahs: [genome-assembly, 3d-genome-analysis],
+  zifa: [dimensionality-visualization], zinb-wave: [dimensionality-visualization, integration], zumis: [
+    preprocessing-qc, transcript-quantification], zymor: [variants-clones]}
