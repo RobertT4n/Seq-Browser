@@ -19,7 +19,8 @@ reference:
   pmcid: PMC12779563
   title: Uncertainty-aware genomic deep learning with knowledge distillation
   preprint_doi: 10.1101/2024.11.13.623485
-links: {}
+links:
+  code: https://github.com/zrcjessica/ensemble_distillation
 added: '2026-11-12'
 evidence: DEGU distills the predictions of an ensemble of DNNs into a single model, capturing both the average of the ensemble’s
   predictions and the variability across them, with the latter representing epistemic (or model-based) uncertainty.

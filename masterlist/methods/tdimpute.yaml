@@ -15,7 +15,8 @@ reference:
   first_author: Zhou X
   last_author: Yang Y
   title: Imputing missing RNA-sequencing data from DNA methylation by using a transfer learning–based neural network
-links: {}
+links:
+  code: https://github.com/sysu-yanglab/TDimpute
 added: '2026-11-21'
 evidence: TDimpute trains a general model on pan-cancer data and fine-tunes it on a specific cancer dataset to impute gene
   expression.
