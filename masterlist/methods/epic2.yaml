@@ -15,7 +15,8 @@ reference:
   last_author: Sætrom P
   pmid: '30923821'
   title: epic2 efficiently finds diffuse domains in ChIP-seq data
-links: {}
+links:
+  code: https://github.com/endrebak/epic2
 added: '2026-12-29'
 evidence: The SICER ChIP-seq caller has proven adept at finding diffuse domains in ChIP-seq data, but it is slow, requires
   much memory, needs manual installation steps and is hard to use. epic2 is a complete rewrite of SICER that is focused on

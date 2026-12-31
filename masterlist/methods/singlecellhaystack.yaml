@@ -13,7 +13,8 @@ reference:
   first_author: Vandenbon A
   last_author: Diez D
   title: A clustering-independent method for finding differentially expressed genes in single-cell transcriptome data
-links: {}
+links:
+  code: https://github.com/ddiez/singleCellHaystack-py
 added: '2026-11-21'
 evidence: singleCellHaystack uses Kullback-Leibler divergence to find genes expressed in non-randomly positioned subsets of
   cells without explicit clustering.

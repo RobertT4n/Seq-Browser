@@ -17,7 +17,8 @@ reference:
   pmcid: PMC6921391
   title: Genotype-free demultiplexing of pooled single-cell RNA-seq
   preprint_doi: 10.1101/570614
-links: {}
+links:
+  code: https://github.com/jon-xu/scSplit
 added: '2026-12-18'
 evidence: We introduce scSplit which utilises genetic differences inferred from scRNA-Seq data alone to demultiplex pooled
   samples. scSplit also extracts a minimal set of high confidence presence/absence genotypes in each cluster which can be
