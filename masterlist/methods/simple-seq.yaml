@@ -14,7 +14,7 @@ chemistry:
 - tn5
 - combinatorial-indexing
 builds_on:
-- taps   # 5mC via TAPS; 5hmC via the Yi lab's hmC-CATCH (not yet in the list), run sequentially
+- taps
 reference:
   doi: 10.1038/s41587-024-02148-9
   year: 2025
@@ -28,3 +28,8 @@ links:
 added: '2026-10-26'
 evidence: Here we present SIMPLE-seq, a scalable, base resolution method for joint analysis of 5mC and 5hmC from thousands
   of single cells.
+species:
+- mouse
+validated_system:
+- primary-cells
+- tissue-in-vivo
