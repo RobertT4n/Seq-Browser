@@ -1,0 +1,25 @@
+name: CAFE-seq
+category: wet
+summary: CAFE-seq (Chromatin Accessibility and Footprint Mapping by Enzymatic Deamination) applies enzymatic deamination to
+  simultaneously map open chromatin, single-base transcription factor footprints, and transcription factor co-occupancy patterns.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+resolution:
+- bulk
+scope: genome-wide
+chemistry:
+- bisulfite-or-enzymatic-conversion
+reference:
+  doi: 10.64898/2026.12.27.776713
+  year: 2026
+  journal: bioRxiv
+  first_author: Li L
+  last_author: Sun L
+  title: Single-base mapping of occupancy and cooperativity across plant transcription factor families using deaminase-based
+    CAFE-seq
+links: {}
+added: '2026-12-31'
+evidence: To address this, we developed "Chromatin Accessibility and Footprint Mapping by Enzymatic Deamination" (CAFE-seq),
+  enabling detection of chromatin accessibility, TF footprint occupancy, and potential co-occupancy or cooperative binding
+  patterns within endogenous open chromatin regions simultaneously.

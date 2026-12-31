@@ -1,33 +1,25 @@
-name: LIFE-Seq
-full_name: Large Integrated DNA Fragment Enrichment Sequencing
+name: LIFE-seq
 category: wet
-summary: Enriches large transgene-associated DNA fragments from GMO genomes with universal tiling probes and reads them with
-  PacBio to resolve integration sites and structures.
+summary: LIFE-seq (Living-tissue in situ nanoforest extraction for spatiotemporal transcriptomic mapping) uses high-density
+  nanoforest arrays to minimally invasively sample mRNA from living tissue and transfer it onto spatially barcoded capture
+  chips for longitudinal spatial transcriptomics.
 readouts:
-- genome-sequence
+- rna
 resolution:
-- bulk
-- single-molecule
+- spatial
 scope: targeted
-platform:
-- long-read
-- pacbio
-species:
-- plant
 chemistry:
-- oligo-capture
-- long-read-sequencing
+- spatial-barcode-array
+- reverse-transcription
 reference:
-  doi: 10.1111/pbi.13776
-  year: 2022
-  journal: Plant Biotechnol J
-  first_author: Zhang H
-  last_author: Yang L
-  pmid: '34990051'
-  pmcid: PMC9055813
-  title: 'LIFE-Seq: a universal Large Integrated DNA Fragment Enrichment Sequencing strategy for deciphering the transgene
-    integration of genetically modified organisms'
+  doi: 10.21203/rs.3.rs-11738693/v1
+  year: 2026
+  journal: Research Square
+  first_author: Zhao X
+  last_author: Yin Z
+  title: 'LIFE-seq: longitudinal spatial transcriptomics of living tissue'
 links: {}
-added: '2026-11-14'
-evidence: Herein, we developed a universal Large Integrated DNA Fragments Enrichment strategy combined with PacBio Sequencing
-  (LIFE-Seq) for deciphering transgene integration in GMOs.
+added: '2026-12-31'
+evidence: To overcome this limitation, we developed LIFE-seq (Living-tissue in situ nanoforest extraction for spatiotemporal
+  transcriptomic mapping), a minimally invasive approach that combines high-density nanoforest arrays for molecular sampling
+  with directed transfer onto spatially barcoded messenger RNA (mRNA) capture chips.
