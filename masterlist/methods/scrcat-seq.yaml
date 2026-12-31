@@ -1,5 +1,5 @@
 name: scRCAT-seq
-full_name: "Single-cell RNA cap and tail sequencing"
+full_name: Single-cell RNA cap and tail sequencing
 category: wet
 summary: Short-read single-cell method that tags both transcript ends during a modified Smart-seq2 protocol, then tagments
   and captures the 5' or 3' ends to demarcate isoform boundaries.
@@ -30,3 +30,10 @@ links:
 added: '2026-10-26'
 evidence: Here, we introduce single cell RNA Cap And Tail sequencing (scRCAT-seq), a method to demarcate the boundaries of
   isoforms based on short-read sequencing, with higher efficiency and lower cost than existing long-read sequencing methods.
+species:
+- human
+- mouse
+validated_system:
+- cell-line
+- tissue-in-vivo
+- organoid

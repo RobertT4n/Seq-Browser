@@ -11,8 +11,10 @@ scope: genome-wide
 throughput: 1e4-1e5
 validated_system:
 - tissue-in-vivo
+- cell-line
 species:
 - mouse
+- human
 chemistry:
 - proximity-ligation
 - droplet-microfluidics
@@ -32,3 +34,5 @@ evidence: Here we introduce a high-throughput single-cell Hi-C (dscHi-C) approac
   using droplet microfluidics.
 builds_on:
 - hi-c
+input_sample:
+- nuclei

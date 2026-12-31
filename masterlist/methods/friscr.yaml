@@ -12,6 +12,7 @@ chemistry:
 - reverse-transcription
 input_sample:
 - fixed-cells
+- live-cells
 species:
 - human
 reference:
@@ -29,3 +30,7 @@ evidence: we developed Fixed and Recovered Intact Single-cell RNA (FRISCR), a me
   fixed, stained and sorted cells
 builds_on:
 - smart-seq2
+validated_system:
+- cell-line
+- primary-cells
+- tissue-in-vivo

@@ -13,6 +13,8 @@ chemistry:
 partition_unknown: not stated in the abstract
 species:
 - mouse
+- human
+- microbe
 reference:
   doi: 10.1038/s41467-026-77222-8
   year: 2026
@@ -30,3 +32,6 @@ evidence: Here, we present MetTag, a single-cell barcoding and transcriptome pro
   barcodes and time-stamped batch identifiers (BC.IDs) to resolve metastasis clonality and temporal dynamics of DTC colonization.
 validated_system:
 - tissue-in-vivo
+- cell-line
+input_sample:
+- live-cells

@@ -11,7 +11,8 @@ scope: targeted
 species:
 - human
 - mouse
-validated_system: []
+validated_system:
+- cell-line
 chemistry:
 - reverse-transcription
 reference:
@@ -28,3 +29,5 @@ evidence: A heterobifunctional crosslinker fixes interacting proteins on RNA, an
   multiple bound proteins.
 builds_on:
 - shape-map
+input_sample:
+- live-cells

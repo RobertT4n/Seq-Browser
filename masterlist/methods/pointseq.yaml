@@ -15,8 +15,10 @@ chemistry:
 partition_unknown: not stated in the abstract
 species:
 - mouse
+- human
 validated_system:
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.1016/j.neuron.2026.05.005
   year: 2026
@@ -35,3 +37,5 @@ evidence: POINTseq (projections of interest by sequencing), a cell type-specific
 builds_on:
 - mapseq
 throughput: 1e3-1e4
+input_sample:
+- fixed-cells

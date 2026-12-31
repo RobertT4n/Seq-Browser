@@ -19,9 +19,12 @@ reference:
   pmid: '31819993'
   pmcid: PMC7026637
   title: 'Protect-seq: genome-wide profiling of nuclease inaccessible domains reveals physical properties of chromatin'
-links: {}
+links:
+  code: https://github.com/gspracklin/hmm_bigwigs
 added: '2026-11-14'
 evidence: Here we report a new method, Protect-seq, aimed at identifying regions of heterochromatin via resistance to nuclease
   degradation followed by next-generation sequencing (NGS).
 chemistry:
 - facs-sorting
+input_sample:
+- fixed-cells

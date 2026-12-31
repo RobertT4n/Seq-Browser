@@ -11,6 +11,7 @@ chemistry:
 - tn5
 validated_system:
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.1038/s41467-022-35086-8
   year: 2022
@@ -25,3 +26,8 @@ links:
 added: '2026-11-21'
 evidence: PEAC-seq inserts a tag at editing sites, enriches tagged regions with site-specific primers, and identifies off-target
   sites and translocations.
+species:
+- human
+- mouse
+input_sample:
+- live-cells

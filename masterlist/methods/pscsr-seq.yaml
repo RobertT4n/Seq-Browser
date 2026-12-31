@@ -13,6 +13,7 @@ partition_unknown: not stated in the abstract
 validated_system:
 - primary-cells
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.1038/s41598-023-34390-7
   year: 2023
@@ -27,3 +28,8 @@ links:
 added: '2026-11-21'
 evidence: PSCSR-seq enables high-throughput small RNA expression profiling of individual cells and was applied to PBMCs and
   lung cancer biopsies.
+species:
+- human
+input_sample:
+- nuclei
+- live-cells

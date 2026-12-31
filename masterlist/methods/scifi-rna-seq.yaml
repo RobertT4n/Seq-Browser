@@ -1,5 +1,5 @@
 name: scifi-RNA-seq
-full_name: "Single-cell combinatorial fluidic indexing RNA-seq"
+full_name: Single-cell combinatorial fluidic indexing RNA-seq
 category: wet
 summary: Combinatorial preindexing of permeabilized cells before droplet scRNA-seq, so several cells per droplet are demultiplexed
   computationally.
@@ -30,3 +30,11 @@ links:
 added: '2026-10-26'
 evidence: To enable cost-effective single-cell sequencing for millions of individual cells, we developed 'single-cell combinatorial
   fluidic indexing' (scifi).
+species:
+- human
+- mouse
+validated_system:
+- cell-line
+- primary-cells
+input_sample:
+- fixed-cells

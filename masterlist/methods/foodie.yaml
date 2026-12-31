@@ -12,6 +12,8 @@ resolution:
 scope: genome-wide
 species:
 - human
+- mouse
+- microbe
 chemistry:
 - bisulfite-or-enzymatic-conversion
 partition_unknown: not stated in the abstract
@@ -29,3 +31,9 @@ links:
 added: '2026-11-13'
 evidence: Here, we report a technique to measure TFs' binding sites on the human genome with a near single-base resolution
   by footprinting with deaminase (FOODIE) on a single-molecule and single-cell basis.
+validated_system:
+- cell-line
+- tissue-in-vivo
+input_sample:
+- nuclei
+- fixed-cells

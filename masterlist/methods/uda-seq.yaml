@@ -15,6 +15,7 @@ species:
 - human
 input_sample:
 - fresh-tissue
+- live-cells
 chemistry:
 - droplet-microfluidics
 - combinatorial-indexing
@@ -34,3 +35,6 @@ links:
 added: '2026-11-14'
 evidence: To address this, we introduce UDA-seq, a universal workflow that integrates a post-indexing step to enhance throughput
   and systematically adapt existing droplet-based single-cell multimodal methods.
+validated_system:
+- cell-line
+- primary-cells

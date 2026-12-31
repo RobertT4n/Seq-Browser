@@ -13,6 +13,7 @@ chemistry:
 - reverse-transcription
 species:
 - human
+- microbe
 reference:
   doi: 10.1038/s41467-024-45478-7
   year: 2024
@@ -28,3 +29,9 @@ links:
 added: '2026-12-28'
 evidence: Here, we present ReSisTrace that uses shared transcriptomic features of sister cells to predict the states priming
   treatment resistance.
+validated_system:
+- cell-line
+- primary-cells
+input_sample:
+- fixed-cells
+- live-cells

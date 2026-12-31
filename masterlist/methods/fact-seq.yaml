@@ -13,6 +13,8 @@ chemistry:
 - antibody-tethered-enzyme
 species:
 - human
+- mouse
+- microbe
 input_sample:
 - ffpe-archival
 - low-input
@@ -33,3 +35,6 @@ added: '2026-11-14'
 evidence: Here, we present FFPE tissue with antibody-guided chromatin tagmentation with sequencing (FACT-seq), the first highly
   sensitive method to efficiently profile histone modifications in FFPE tissues by combining a novel fusion protein of hyperactive
   Tn5 transposase and protein A (T7-pA-Tn5) transposition and T7 in vitro transcription.
+validated_system:
+- cell-line
+- tissue-in-vivo

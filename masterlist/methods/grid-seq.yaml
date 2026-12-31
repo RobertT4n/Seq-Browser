@@ -1,5 +1,5 @@
 name: GRID-seq
-full_name: "Global RNA interactions with DNA by deep sequencing"
+full_name: Global RNA interactions with DNA by deep sequencing
 category: wet
 summary: In situ ligation of RNA to adjacent chromatin DNA followed by sequencing, mapping the genome-wide RNA-chromatin interactome.
 readouts:
@@ -30,3 +30,11 @@ evidence: Here we report a method to capture in situ global RNA interactions wit
   sites.
 introduces:
 - rna-chromatin-interaction
+species:
+- human
+- mouse
+- invertebrate
+validated_system:
+- cell-line
+input_sample:
+- fixed-cells

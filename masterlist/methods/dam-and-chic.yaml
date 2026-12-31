@@ -15,6 +15,7 @@ chemistry:
 - plate-based
 species:
 - mouse
+- human
 builds_on:
 - damid
 - scchic-seq
@@ -31,3 +32,9 @@ links:
   code: https://github.com/KindLab/DamChIC
 added: '2026-11-13'
 evidence: Here we develop Dam&ChIC, a method that enables retrospective and multifactorial chromatin profiling in single cells.
+validated_system:
+- primary-cells
+input_sample:
+- nuclei
+- fixed-cells
+- live-cells

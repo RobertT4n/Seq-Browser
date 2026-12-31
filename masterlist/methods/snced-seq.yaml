@@ -10,6 +10,7 @@ scope: genome-wide
 input_sample:
 - ffpe-archival
 - nuclei
+- fixed-cells
 species:
 - mouse
 - human
@@ -32,3 +33,5 @@ links: {}
 added: '2026-11-14'
 evidence: Here, we introduce a cryogenic enzymatic dissociation (CED) strategy for rapid, high-yield and fidelity nuclei extraction
   from FFPE samples and validate its utility with snRandom-seq (snCED-seq) using male C57/BL6 mice.
+validated_system:
+- organoid

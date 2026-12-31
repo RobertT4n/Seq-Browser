@@ -12,6 +12,7 @@ chemistry:
 - long-read-sequencing
 species:
 - human
+- mouse
 platform:
 - long-read
 - nanopore
@@ -30,3 +31,5 @@ evidence: NanoRCS combines rolling circle amplification and genome-wide nanopore
   and fragmentomics.
 builds_on:
 - cyclomicsseq
+validated_system:
+- tissue-in-vivo

@@ -17,8 +17,10 @@ chemistry:
 - spatial-barcode-array
 species:
 - mouse
+- human
 validated_system:
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.1038/s41593-026-02420-y
   year: 2026
@@ -35,3 +37,5 @@ evidence: Here we present spatial NT-seq, a method that combines transgenesis-fr
   recoding on spatial transcriptomics platforms to co-map newly synthesized and pre-existing RNAs.
 builds_on:
 - spatial-transcriptomics
+input_sample:
+- fresh-tissue

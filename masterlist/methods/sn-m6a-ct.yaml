@@ -15,6 +15,7 @@ chemistry:
 - reverse-transcription
 species:
 - mouse
+- human
 input_sample:
 - nuclei
 reference:
@@ -30,3 +31,5 @@ evidence: The authors adapted m6A-CUT&Tag to a droplet-based platform for simult
   in single nuclei.
 builds_on:
 - cut-and-tag
+validated_system:
+- cell-line

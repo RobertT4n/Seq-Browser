@@ -14,8 +14,10 @@ chemistry:
 - combinatorial-indexing
 species:
 - human
+- mouse
 validated_system:
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.1002/ctm2.70584
   year: 2026
@@ -31,3 +33,5 @@ evidence: The method combines in situ GpC methylation, Tn5 tagmentation and spli
 links:
   code: https://github.com/fanxylab/SpliCOOL-seq
 throughput: 1e3-1e4
+input_sample:
+- nuclei

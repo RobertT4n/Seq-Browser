@@ -11,8 +11,12 @@ scope: targeted
 chemistry:
 - reverse-transcription
 - plate-based
-species: []
-validated_system: []
+species:
+- human
+- microbe
+validated_system:
+- cell-line
+- primary-cells
 reference:
   doi: 10.1038/s41592-025-02907-9
   year: 2026
@@ -30,3 +34,5 @@ links:
 builds_on:
 - pairseq
 - smart-seq3xpress
+input_sample:
+- live-cells

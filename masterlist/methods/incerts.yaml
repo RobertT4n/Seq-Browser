@@ -14,6 +14,7 @@ species:
 - human
 validated_system:
 - primary-cells
+- cell-line
 reference:
   doi: 10.1016/j.crmeth.2023.100600
   year: 2023
@@ -28,3 +29,5 @@ added: '2026-11-21'
 evidence: INCERTS indexes receptor repertoires within intact cells and sorts pooled human PBMC samples while retaining associations
   between TCR sequences and phenotypes.
 throughput: gt-1e6
+input_sample:
+- fixed-cells

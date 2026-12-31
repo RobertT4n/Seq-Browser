@@ -11,7 +11,8 @@ chemistry:
 - droplet-microfluidics
 species:
 - human
-validated_system: []
+validated_system:
+- cell-line
 perturbation:
 - crispr-interference
 reference:
@@ -30,3 +31,5 @@ builds_on:
 - perturb-seq
 links:
   code: https://github.com/theheking/isoform_specific_perturb_seq
+input_sample:
+- live-cells

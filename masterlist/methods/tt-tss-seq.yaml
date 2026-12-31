@@ -10,8 +10,11 @@ scope: genome-wide
 chemistry:
 - nucleotide-labeling
 - reverse-transcription
-species: []
-validated_system: []
+species:
+- mouse
+- microbe
+validated_system:
+- cell-line
 temporal:
 - metabolic-labeling
 reference:
@@ -28,3 +31,5 @@ evidence: TT-TSS-seq combines transient transcriptome sequencing with TSS sequen
   transcripts.
 builds_on:
 - tt-seq
+input_sample:
+- low-input

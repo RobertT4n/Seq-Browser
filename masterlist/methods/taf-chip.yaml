@@ -9,6 +9,7 @@ resolution:
 scope: genome-wide
 input_sample:
 - low-input
+- nuclei
 chemistry:
 - antibody-pull-down
 - tn5
@@ -25,3 +26,7 @@ evidence: Here, we present a tagmentation-assisted fragmentation ChIP (TAF-ChIP)
   histone profiles from low cell numbers.
 links: {}
 added: '2026-11-14'
+species:
+- human
+validated_system:
+- cell-line

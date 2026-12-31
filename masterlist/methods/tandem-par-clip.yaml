@@ -11,6 +11,7 @@ chemistry:
 - nucleotide-labeling
 species:
 - mouse
+- human
 reference:
   doi: 10.1016/j.molcel.2026.09.010
   year: 2026
@@ -29,3 +30,7 @@ evidence: Here, we developed Tandem PAR-CLIP and identified a DND1-NANOS3 ribonu
   regulators, such as CDK1.
 builds_on:
 - par-clip
+validated_system:
+- cell-line
+input_sample:
+- live-cells

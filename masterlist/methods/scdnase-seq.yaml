@@ -1,5 +1,5 @@
 name: scDNase-seq
-full_name: "Single-cell DNase sequencing"
+full_name: Single-cell DNase sequencing
 category: wet
 summary: DNase I digestion of single cells with carrier-DNA-assisted library prep maps genome-wide DNase hypersensitive sites
   in individual cells.
@@ -28,3 +28,12 @@ links: {}
 added: '2026-10-26'
 evidence: Here we report an ultrasensitive strategy, called single-cell DNase sequencing (scDNase-seq) for detection of genome-wide
   DHSs in single cells.
+species:
+- human
+- mouse
+validated_system:
+- cell-line
+- tissue-in-vivo
+input_sample:
+- ffpe-archival
+- live-cells

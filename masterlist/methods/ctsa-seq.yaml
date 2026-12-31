@@ -12,6 +12,10 @@ chemistry:
 - antibody-tethered-enzyme
 input_sample:
 - low-input
+- fresh-tissue
+- nuclei
+- fixed-cells
+- live-cells
 variant_of:
 - tsa-seq
 reference:
@@ -28,3 +32,9 @@ reference:
 links: {}
 added: '2026-11-21'
 evidence: cTSA-seq maps chromatin regions at or near the nuclear lamina from as few as 50,000 cells.
+species:
+- human
+- mouse
+validated_system:
+- cell-line
+- tissue-in-vivo

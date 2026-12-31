@@ -12,6 +12,7 @@ chemistry:
 - restriction-digest
 validated_system:
 - cell-line
+- tissue-in-vivo
 reference:
   doi: 10.1038/s41467-019-12570-2
   year: 2019
@@ -24,3 +25,8 @@ links:
 added: '2026-11-21'
 evidence: CUTseq was assessed in cell lines and FFPE samples and used for multi-region copy number profiling within tumor
   sections.
+species:
+- human
+input_sample:
+- ffpe-archival
+- low-input

@@ -10,8 +10,10 @@ resolution:
 scope: genome-wide
 species:
 - mouse
+- human
 input_sample:
 - low-input
+- live-cells
 chemistry:
 - microfluidic-chip
 - reverse-transcription
@@ -32,3 +34,5 @@ links:
 added: '2026-11-13'
 evidence: Here, to address this challenge, we developed a novel microfluidic isotachophoresis (ITP) approach, named RIBOsome
   profiling via ITP (Ribo-ITP), and characterized translation in single oocytes and embryos during early mouse development.
+validated_system:
+- cell-line

@@ -9,7 +9,8 @@ scope: genome-wide
 species:
 - human
 - mouse
-validated_system: []
+validated_system:
+- cell-line
 chemistry:
 - reverse-transcription
 reference:
@@ -26,3 +27,5 @@ evidence: NAP-seq globally profiles full-length sequences of noncapped RNAs with
   resolution.
 links:
   code: https://github.com/junhong-huang/napSeeker
+input_sample:
+- fixed-cells

@@ -11,6 +11,7 @@ resolution:
 scope: genome-wide
 species:
 - microbe
+- human
 chemistry:
 - reverse-transcription
 chemistry_unknown: Rhodamine chemical labelling has no fitting taxonomy tag
@@ -28,3 +29,5 @@ links:
   code: https://github.com/cyaguesa/Rho-seq
 added: '2026-11-14'
 evidence: Rho-Seq relies on specific rhodamine-labeling of a subset of modified nucleotides that hinders reverse transcription.
+validated_system:
+- cell-line

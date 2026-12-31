@@ -9,7 +9,8 @@ resolution:
 scope: genome-wide
 species:
 - human
-validated_system: []
+validated_system:
+- cell-line
 chemistry:
 - adapter-ligation
 reference:
@@ -27,3 +28,5 @@ evidence: GHT-SELEX surveys intrinsic binding of purified transcription factors 
   including 179 human transcription factors.
 links:
   code: https://github.com/csglab/MAGIX
+variant_of:
+- mpselex

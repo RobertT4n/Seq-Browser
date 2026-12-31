@@ -12,6 +12,7 @@ scope: genome-wide
 throughput: 1e4-1e5
 species:
 - human
+- mouse
 chemistry:
 - droplet-microfluidics
 - combinatorial-indexing
@@ -33,3 +34,5 @@ evidence: We propose HIPSD&R-seq (HIgh-throughPut Single-cell Dna and Rna-seq), 
   to profile low-coverage DNA and RNA in thousands of cells in parallel.
 builds_on:
 - 10x-chromium-single-cell-atac
+input_sample:
+- nuclei

@@ -11,8 +11,10 @@ resolution:
 scope: genome-wide
 validated_system:
 - tissue-in-vivo
+- cell-line
 species:
 - mouse
+- human
 chemistry:
 - in-situ-hybridization
 - reverse-transcription
@@ -33,3 +35,6 @@ links:
 added: '2026-11-13'
 evidence: Here, we present Perturb-Multimodal (Perturb-Multi), a paired imaging and sequencing method to construct large-scale,
   multimodal genotype-phenotype maps in tissues with pooled genetic perturbations.
+input_sample:
+- fresh-tissue
+- fixed-cells

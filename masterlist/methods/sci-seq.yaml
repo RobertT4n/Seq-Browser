@@ -12,6 +12,7 @@ chemistry:
 species:
 - human
 - other-vertebrate
+- mouse
 validated_system:
 - cell-line
 - tissue-in-vivo
@@ -30,3 +31,5 @@ evidence: SCI-seq generated low-pass libraries for 16,698 single cells from cult
 builds_on:
 - sci-atac-seq
 - cpt-seq
+input_sample:
+- nuclei

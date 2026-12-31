@@ -13,6 +13,7 @@ resolution:
 scope: genome-wide
 species:
 - human
+- mouse
 chemistry:
 - spatial-barcode-array
 - reverse-transcription
@@ -33,3 +34,8 @@ evidence: a method that utilizes polyadenine-tailed epigenomic libraries to enab
 builds_on:
 - atac-seq
 - 10x-visium
+validated_system:
+- tissue-in-vivo
+input_sample:
+- fresh-tissue
+- live-cells

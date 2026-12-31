@@ -15,6 +15,7 @@ species:
 validated_system:
 - organoid
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.1038/s41467-026-73325-4
   year: 2026
@@ -29,3 +30,5 @@ evidence: CmeCUT&Tag targets methylated DNA with methylation-binding domain fusi
   for base-pair resolution.
 builds_on:
 - cut-and-tag
+input_sample:
+- nuclei

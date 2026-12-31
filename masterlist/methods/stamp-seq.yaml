@@ -10,13 +10,16 @@ resolution:
 scope: genome-wide
 species:
 - human
+- mouse
 validated_system:
 - tissue-in-vivo
+- cell-line
 chemistry:
 - spatial-barcode-array
 - reverse-transcription
 input_sample:
 - nuclei
+- fresh-tissue
 reference:
   doi: 10.1038/s41421-025-00861-6
   year: 2026

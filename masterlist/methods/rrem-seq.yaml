@@ -14,6 +14,7 @@ chemistry:
 species:
 - mouse
 - human
+- microbe
 validated_system:
 - primary-cells
 reference:
@@ -30,3 +31,5 @@ evidence: RREM-seq detected methylation differences in mouse CD4+ T cell populat
   SARS-CoV-2 pneumonia.
 builds_on:
 - em-seq
+input_sample:
+- low-input

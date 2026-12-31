@@ -9,7 +9,10 @@ resolution:
 scope: genome-wide
 species:
 - human
-validated_system: []
+- mouse
+validated_system:
+- cell-line
+- primary-cells
 chemistry:
 - combinatorial-indexing
 targets:
@@ -33,3 +36,5 @@ evidence: uCoTarget uses split-pool barcoding for single-cell profiling of multi
   modifications.
 links:
   code: https://github.com/Helab-bioinformatics/uCoTarget
+input_sample:
+- fixed-cells

@@ -11,6 +11,7 @@ resolution:
 scope: genome-wide
 species:
 - mouse
+- human
 chemistry:
 - reverse-transcription
 - adapter-ligation
@@ -27,3 +28,6 @@ links: {}
 added: '2026-11-14'
 evidence: Here we develop Cap-Clip acid pyrophosphatase (Cap-Clip), T4 polynucleotide kinase (PNK) and AlkB/AlkB(D135S)-facilitated
   small ncRNA sequencing (CPA-seq) to detect and quantify sRNAs with terminus multiplicities and nucleoside methylations.
+validated_system:
+- cell-line
+- primary-cells

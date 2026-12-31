@@ -1,5 +1,5 @@
 name: sci-ATAC-seq3
-full_name: "Single-cell combinatorial indexing ATAC-seq 3"
+full_name: Single-cell combinatorial indexing ATAC-seq 3
 category: wet
 summary: Three-level combinatorial indexing in which barcodes are added by split-pool ligation, so standard Tn5 can be used
   instead of indexed Tn5.
@@ -28,3 +28,10 @@ links:
 added: '2026-10-26'
 evidence: For chromatin accessibility, we devised a three-level combinatorial indexing assay and applied it to 53 samples
   representing 15 organs, profiling ~800,000 single cells.
+species:
+- human
+- mouse
+validated_system:
+- cell-line
+input_sample:
+- fixed-cells

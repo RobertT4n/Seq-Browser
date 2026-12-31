@@ -14,6 +14,7 @@ chemistry:
 - in-situ-hybridization
 validated_system:
 - tissue-in-vivo
+- cell-line
 partition_unknown: not stated in the abstract
 reference:
   doi: 10.1016/j.cell.2025.09.006
@@ -30,3 +31,8 @@ evidence: an image-based spatial transcriptomics method with whole-genome covera
   tissues
 builds_on:
 - merfish
+species:
+- human
+- mouse
+input_sample:
+- fresh-tissue

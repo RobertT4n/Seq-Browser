@@ -1,5 +1,5 @@
 name: DBiTplus
-full_name: "Deterministic barcoding in tissue sequencing plus"
+full_name: Deterministic barcoding in tissue sequencing plus
 category: wet
 summary: Sequencing-based spatial transcriptomics combined with multiplexed protein imaging on one tissue section, using DBiT
   barcoding with RNase H-mediated cDNA retrieval.
@@ -31,3 +31,11 @@ added: '2026-10-26'
 evidence: Here we present Deterministic Barcoding in Tissue sequencing plus (DBiTplus), an integrative multimodal spatial
   omics approach combining sequencing-based spatial transcriptomics and multiplexed protein imaging on the same section, enabling
   both single-cell-resolution cell typing and transcriptome-wide interrogation of biological pathways.
+species:
+- human
+- mouse
+validated_system:
+- tissue-in-vivo
+input_sample:
+- ffpe-archival
+- fixed-cells

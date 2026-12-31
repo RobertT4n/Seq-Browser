@@ -15,6 +15,7 @@ validated_system:
 - tissue-in-vivo
 species:
 - mouse
+- human
 chemistry:
 - reverse-transcription
 - in-situ-hybridization
@@ -35,3 +36,5 @@ evidence: We develop Spatial Perturb-Seq, an in vivo CRISPR technology that inte
   of intact tissues, compatible with both sequencing-based and probe-based spatial technologies.
 builds_on:
 - perturb-seq
+input_sample:
+- fresh-tissue

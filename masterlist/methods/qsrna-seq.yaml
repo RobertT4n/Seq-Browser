@@ -9,6 +9,7 @@ resolution:
 scope: genome-wide
 species:
 - invertebrate
+- human
 chemistry:
 - adapter-ligation
 - reverse-transcription
@@ -27,3 +28,5 @@ evidence: We developed QsRNA-seq, a method for preparation of sRNA libraries for
   this difficulty by enabling a gel-free separation of fragments shorter than 100 nt that differ only by 20 nt in length.
 variant_of:
 - srna-seq
+validated_system:
+- tissue-in-vivo

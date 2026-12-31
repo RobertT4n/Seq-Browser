@@ -16,6 +16,8 @@ species:
 - human
 validated_system:
 - tissue-in-vivo
+- cell-line
+- primary-cells
 reference:
   doi: 10.1016/j.xgen.2025.101036
   year: 2026
@@ -32,3 +34,6 @@ evidence: Genotyping of Transcriptomes for multiple targets and sample types (Go
   single-cell multi-omics for co-detection of multiple somatic genotypes and whole transcriptomes
 input_sample:
 - ffpe-archival
+- live-cells
+variant_of:
+- got

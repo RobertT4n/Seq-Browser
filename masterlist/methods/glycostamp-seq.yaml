@@ -10,8 +10,11 @@ resolution:
 - single-cell
 species:
 - mouse
+- human
 validated_system:
 - tissue-in-vivo
+- cell-line
+- primary-cells
 chemistry:
 - bioorthogonal-conjugation
 - reverse-transcription
@@ -35,3 +38,5 @@ links:
 added: '2026-11-13'
 evidence: Here, we present GlycoStamp-seq, a method to profile nascent sialoglycan dynamics by coupling Ac₄ManNAz-based metabolic
   glycoengineering with single-cell RNA/TCR sequencing (scRNA/TCR-seq) and scDyna-seq.
+input_sample:
+- live-cells

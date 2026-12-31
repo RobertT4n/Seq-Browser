@@ -12,6 +12,7 @@ chemistry:
 - reverse-transcription
 input_sample:
 - low-input
+- nuclei
 reference:
   doi: 10.1016/j.crmeth.2021.100041
   year: 2021
@@ -27,3 +28,7 @@ added: '2026-11-21'
 evidence: The method obtains ATAC-seq and mRNA-seq data simultaneously from the same cells with just thousands of cells.
 builds_on:
 - atac-seq
+species:
+- mouse
+validated_system:
+- cell-line

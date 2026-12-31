@@ -22,10 +22,13 @@ reference:
   last_author: Kwok JB
   title: Single-cell DNA methylation sequencing by combinatorial indexing and enzymatic DNA methylation conversion
   preprint_doi: 10.1101/2022.10.09.511389
-links: {}
+links:
+  code: https://github.com/zchatt/sciem_scripts
 added: '2026-11-21'
 evidence: sciEM couples single-cell combinatorial indexing with enzymatic conversion of unmethylated cytosines and was applied
   to human brain regions.
 builds_on:
 - em-seq
 - sci-met
+input_sample:
+- nuclei

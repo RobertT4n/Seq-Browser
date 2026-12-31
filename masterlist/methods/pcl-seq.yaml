@@ -11,12 +11,14 @@ resolution:
 scope: genome-wide
 species:
 - mouse
+- human
 input_sample:
 - fresh-tissue
 - ffpe-archival
 - fixed-cells
 validated_system:
 - tissue-in-vivo
+- cell-line
 chemistry:
 - cryosectioning
 - imaging-guided-selection

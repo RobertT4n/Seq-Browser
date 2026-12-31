@@ -1,5 +1,5 @@
 name: Strand-seq
-full_name: "Single-cell DNA template strand sequencing"
+full_name: Single-cell DNA template strand sequencing
 category: wet
 summary: BrdU-labels one parental DNA strand over a single replication round so each single cell's template strands are sequenced
   separately, mapping sister chromatid exchanges and inversions.
@@ -25,3 +25,8 @@ links: {}
 added: '2026-10-26'
 evidence: We developed Strand-seq to independently sequence parental DNA template strands from single cells, making it possible
   to map SCEs at orders-of-magnitude greater resolution than was previously possible.
+species:
+- mouse
+input_sample:
+- nuclei
+- fixed-cells

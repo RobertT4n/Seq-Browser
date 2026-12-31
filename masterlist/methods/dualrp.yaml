@@ -10,6 +10,7 @@ resolution:
 scope: genome-wide
 species:
 - mouse
+- human
 chemistry:
 - reverse-transcription
 - adapter-ligation
@@ -29,3 +30,5 @@ evidence: Here, we introduce Dual Ribosome Profiling (DualRP) to simultaneously 
   in multiple tumor cell populations.
 variant_of:
 - ribosome-profiling
+input_sample:
+- live-cells

@@ -8,6 +8,7 @@ resolution:
 scope: genome-wide
 input_sample:
 - low-input
+- nuclei
 species:
 - mouse
 targets:
@@ -33,3 +34,5 @@ builds_on:
 - chip-seq
 aliases:
 - native MOWChIP-seq
+validated_system:
+- tissue-in-vivo

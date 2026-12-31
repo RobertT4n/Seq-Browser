@@ -15,6 +15,7 @@ species:
 - human
 validated_system:
 - cell-line
+- primary-cells
 reference:
   doi: 10.1038/s41592-026-03319-z
   preprint_doi: 10.1101/2025.02.07.636966
@@ -27,3 +28,6 @@ added: '2026-11-21'
 evidence: Superb-seq captures single-cell edits and measures their effects on the transcriptome by integrating Cas9 editing,
   T7 transcription, and single-cell RNA sequencing
 throughput: 1e4-1e5
+input_sample:
+- fixed-cells
+- live-cells

@@ -10,6 +10,7 @@ resolution:
 scope: genome-wide
 species:
 - human
+- mouse
 chemistry:
 - imaging-guided-selection
 - reverse-transcription
@@ -29,3 +30,9 @@ links: {}
 added: '2026-11-13'
 evidence: Here we report a robust and highly efficient strategy for LCM coupled with full-length mRNA-sequencing (LCM-seq)
   developed for single-cell transcriptomics.
+validated_system:
+- cell-line
+input_sample:
+- fresh-tissue
+- fixed-cells
+- live-cells

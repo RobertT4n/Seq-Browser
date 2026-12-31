@@ -14,9 +14,11 @@ chemistry:
 species:
 - other-vertebrate
 - microbe
+- human
 validated_system:
 - primary-cells
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.3389/fimmu.2026.1823042
   year: 2026
@@ -33,3 +35,5 @@ evidence: The method uses scRNA/TCR-seq to identify responding TCRs and then use
 partition_unknown: not stated in the abstract
 links:
   code: https://github.com/BimberLab/RIRA
+input_sample:
+- live-cells

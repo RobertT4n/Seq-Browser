@@ -1,7 +1,7 @@
 name: scWGS+ATAC
 category: wet
-summary: Profiles chromatin accessibility and whole-genome copy number in the same single cells, using sequential indexed tagmentation
-  and nucleosome disruption on the 10x Genomics ATAC-seq workflow.
+summary: Profiles chromatin accessibility and whole-genome copy number in the same single cells, using sequential indexed
+  tagmentation and nucleosome disruption on the 10x Genomics ATAC-seq workflow.
 readouts:
 - genome-sequence
 - chromatin-accessibility
@@ -26,3 +26,7 @@ links: {}
 added: '2026-12-20'
 evidence: We present a technique that leverages nucleosome disruption methodologies with the widely adopted 10× Genomics ATAC-seq
   workflow to produce scWGS profiles for high-throughput copy-number analysis without new equipment or custom reagents.
+species:
+- human
+validated_system:
+- cell-line

@@ -10,7 +10,8 @@ scope: genome-wide
 chemistry:
 - antibody-tethered-enzyme
 - plate-based
-species: []
+species:
+- mouse
 validated_system: []
 reference:
   doi: 10.1038/s41587-022-01560-3
@@ -25,3 +26,6 @@ added: '2026-11-15'
 evidence: The framework multiplexes two histone marks in single cells and uses training profiles to deconvolve the signal.
 links:
   code: https://github.com/jakeyeung/scChIX
+input_sample:
+- fixed-cells
+- live-cells

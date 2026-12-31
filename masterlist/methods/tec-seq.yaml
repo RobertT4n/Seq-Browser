@@ -9,7 +9,8 @@ resolution:
 scope: targeted
 species:
 - human
-validated_system: []
+validated_system:
+- tissue-in-vivo
 chemistry:
 - oligo-capture
 reference:
@@ -24,3 +25,5 @@ reference:
 added: '2026-11-15'
 evidence: TEC-Seq was used to examine 58 cancer-related genes in plasma and detected somatic mutations in patients with early-stage
   cancers.
+input_sample:
+- ffpe-archival

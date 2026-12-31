@@ -13,6 +13,7 @@ scope: genome-wide
 throughput: 1e3-1e4
 validated_system:
 - primary-cells
+- cell-line
 species:
 - human
 chemistry:
@@ -33,3 +34,6 @@ added: '2026-11-11'
 evidence: We present proximity sequencing (Prox-seq) for simultaneous measurement of proteins, protein complexes and mRNAs
   in thousands of single cells.
 partition_unknown: not stated in the abstract
+input_sample:
+- fixed-cells
+- live-cells

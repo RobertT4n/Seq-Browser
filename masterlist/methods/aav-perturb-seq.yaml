@@ -15,8 +15,10 @@ chemistry:
 - droplet-microfluidics
 species:
 - mouse
+- human
 validated_system:
 - tissue-in-vivo
+- cell-line
 reference:
   doi: 10.1038/s41586-023-06570-y
   year: 2023
@@ -33,3 +35,5 @@ evidence: AAV-Perturb-seq used gene editing and transcriptional inhibition to st
   adult mouse prefrontal cortex.
 variant_of:
 - perturb-seq
+input_sample:
+- nuclei

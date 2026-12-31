@@ -11,8 +11,11 @@ chemistry:
 - proximity-ligation
 species:
 - mouse
+- human
+- invertebrate
 validated_system:
 - cell-line
+- tissue-in-vivo
 reference:
   doi: 10.1038/s41587-020-0643-8
   year: 2021
@@ -27,3 +30,5 @@ links:
 added: '2026-11-12'
 evidence: Here we introduce chemical-crosslinking assisted proximity capture (CAP-C), a method that uses multifunctional chemical
   crosslinkers with defined sizes to capture chromatin contacts.
+input_sample:
+- fixed-cells
