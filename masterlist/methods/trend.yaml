@@ -12,6 +12,7 @@ chemistry:
 - reverse-transcription
 species:
 - human
+- mouse
 perturbation:
 - reporter-assay
 reference:
@@ -21,7 +22,12 @@ reference:
   first_author: Jia Y
   last_author: Wu M
   title: 'TREND: A generalizable synthetic enhancer discovery platform for targeted immunotherapy'
-links: {}
+links:
+  code: https://github.com/SyntheticImmunity/TREND-Bioinformatics-Pipeline
 added: '2026-12-11'
 evidence: Here, we developed TREND (transcription factor-responsive enhancer discovery), a massively parallel reporter assay
   of [~]2.7 million enhancer-barcode constructs representing 57,715 designs.
+variant_of:
+- mpra
+validated_system:
+- tissue-in-vivo

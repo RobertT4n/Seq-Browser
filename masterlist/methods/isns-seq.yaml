@@ -11,6 +11,7 @@ chemistry:
 - organic-extraction
 species:
 - human
+- microbe
 reference:
   doi: 10.64898/2025.12.22.696044
   year: 2025
@@ -19,7 +20,8 @@ reference:
   last_author: Gerbi SA
   title: Improved short nascent strand sequencing (iSNS-seq) enhances DNA replication origin detection and reduces non-origin
     biases
-links: {}
+links:
+  code: https://github.com/MiikoSokka/iSNS-seq
 added: '2026-12-11'
 evidence: A popular method, short nascent strand sequencing (SNS-seq), enriches newly replicated short single-stranded DNA
   by size selection and {lambda}-exonuclease ({lambda}-exo) digestion of parental DNA.

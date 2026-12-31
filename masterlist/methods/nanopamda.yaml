@@ -10,7 +10,8 @@ resolution:
 scope: targeted
 chemistry:
 - long-read-sequencing
-species: []
+species:
+- microbe
 validated_system: []
 platform:
 - long-read
@@ -24,3 +25,5 @@ reference:
   title: NanoPAMDA enables rapid PAM characterization of metagenome-derived Cas9 effectors
 added: '2026-11-21'
 evidence: The assay enables time-resolved kinetic PAM profiling across many Cas9 candidates in parallel.
+links:
+  code: https://github.com/igenel/NanoPAMDA

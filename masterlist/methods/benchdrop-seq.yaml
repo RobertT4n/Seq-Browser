@@ -17,10 +17,15 @@ reference:
   first_author: Bregman J
   last_author: Srivastava A
   title: 'BenchDrop-seq: a microfluidics-free platform for benchtop single-cell long-read RNA sequencing'
-links: {}
+links:
+  code: https://github.com/JamieBregman/BenchDrop-seq_Analysis
 added: '2026-11-21'
 evidence: a benchtop platform for single-cell long-read transcriptomics that leverages particle-templated partitioning for
   single-cell molecular barcoding
 platform:
 - long-read
 - nanopore
+validated_system:
+- cell-line
+- tissue-in-vivo
+throughput: 1e3-1e4

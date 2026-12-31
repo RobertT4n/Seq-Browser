@@ -19,7 +19,16 @@ reference:
   first_author: Catalano JA
   last_author: Lu C
   title: Microfluidic low-input profiling reveals lncRNA roles in disease
-links: {}
+links:
+  code: https://github.com/changlulab/Catalano_et_al_2026
 added: '2026-12-11'
 evidence: We validate our technology, muChIRP-seq, on two lncRNAs of different sizes (GOMAFU and TERC) in human and mouse
   cell lines and in brain tissues.
+builds_on:
+- chirp-seq
+validated_system:
+- cell-line
+- tissue-in-vivo
+input_sample:
+- nuclei
+- low-input

@@ -13,6 +13,7 @@ chemistry:
 - spatial-barcode-array
 species:
 - human
+- microbe
 validated_system:
 - tissue-in-vivo
 reference:
@@ -26,3 +27,7 @@ links: {}
 added: '2026-11-21'
 evidence: HOst MicrobE Spatial-seq (HOMES-seq), a Visium-based workflow for joint spatial profiling of microbial species and
   the host transcriptome in FFPE colorectal tumours
+builds_on:
+- 10x-visium
+input_sample:
+- ffpe-archival

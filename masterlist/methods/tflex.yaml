@@ -8,7 +8,7 @@ resolution:
 - bulk
 scope: genome-wide
 chemistry:
-- adapter-ligation   # placeholder: transposon-tagging chemistry has no taxonomy tag (see needs_review)
+- adapter-ligation
 targets:
 - TOX
 - TOX2
@@ -27,7 +27,10 @@ reference:
   last_author: Puram SV
   title: Scalable transcription factor mapping uncovers the regulatory dynamics of natural and synthetic transcription factors
     in human T cell states
-links: {}
+links:
+  code: https://github.com/rileymullins/TFlex
 added: '2026-11-13'
 evidence: To further scale our TF analysis platform, we modified Calling Cards to create TFlex - a method uniquely suited
   for multiplexed mapping of paralogous TFs.
+builds_on:
+- calling-cards

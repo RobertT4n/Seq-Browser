@@ -21,8 +21,11 @@ reference:
   first_author: McGee AV
   last_author: Shendure J
   title: Locus-Scale Massively Parallel Reporter Assays
-links: {}
+links:
+  code: https://github.com/shendurelab/LAMPRA
 added: '2026-12-11'
 evidence: Long @$$ massively parallel reporter assays (LAMPRAs) integrate combinatorial cloning, molecular barcoding and long-
   and short-read sequencing, to scalably measure how CRE identities, numbers, spacings, orders, orientations, and interactions
   shape regulatory output at multi-kilobase length scales.
+builds_on:
+- mpra

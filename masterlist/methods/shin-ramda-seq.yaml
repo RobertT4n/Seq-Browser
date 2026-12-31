@@ -19,7 +19,14 @@ reference:
   last_author: Nikaido I
   title: 'Shin-RamDA-seq: High-sensitivity stranded total RNA sequencing for identifying genomic structural variations through
     breakpoint detection at single-base and single-cell resolution'
-links: {}
+links:
+  code: https://github.com/rikenbit/shin-ramda-seq-paper
 added: '2026-12-27'
 evidence: This streamlined, cost-effective protocol combines modified RT-RamDA cDNA amplification with Tn5 tagmentation to
   reduce rRNA-derived reads and preserve transcriptional directionality.
+builds_on:
+- ramda-seq
+species:
+- human
+validated_system:
+- cell-line

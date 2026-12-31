@@ -23,8 +23,16 @@ reference:
   pmcid: PMC13726271
   title: GAMETE maps the genetic architecture of chromatin accessibility in rice pollen at single-nucleus resolution
   preprint_doi: 10.64898/2026.07.04.736471
-links: {}
+links:
+  code: https://github.com/yinmengLiu/GAMETE
 added: '2026-12-29'
 evidence: We present GAMETE (Genetic Architecture Mapping of Epigenetic Traits at single-nucleus resolution), an integrated
   framework combining MPS-ATAC-seq, a high-throughput single-nucleus ATAC-seq method, with robust computational approaches
   for genotype inference and genetic mapping from sparse single-nucleus data.
+variant_of:
+- snatac-seq
+validated_system:
+- primary-cells
+input_sample:
+- nuclei
+throughput: 1e3-1e4

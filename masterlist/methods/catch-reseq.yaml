@@ -9,6 +9,7 @@ scope: targeted
 chemistry:
 - reverse-transcription
 partition_unknown: not stated in the abstract
+  needs review.
 chemistry_unknown: Target-enrichment chemistry requires verification against the full preprint.
 reference:
   doi: 10.64898/2026.11.12.763766
@@ -18,6 +19,16 @@ reference:
   first_author: Grody EI
   last_author: Goyal Y
   title: Catch*ReSeq resolves rare splice isoforms and their host cell states at single-cell resolution
-links: {}
+links:
+  code: https://github.com/emanuellegrody/CatchReSeq
 added: '2026-11-19'
-evidence: Here, we present Catch*ReSeq, a targeted enrichment method that yields isoform-resolved readouts linked to host transcriptomes from standard single-cell libraries
+evidence: Here, we present Catch*ReSeq, a targeted enrichment method that yields isoform-resolved readouts linked to host
+  transcriptomes from standard single-cell libraries
+species:
+- human
+- mouse
+- other-vertebrate
+- microbe
+validated_system:
+- primary-cells
+- tissue-in-vivo

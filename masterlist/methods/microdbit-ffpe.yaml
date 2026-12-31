@@ -14,6 +14,8 @@ chemistry:
 - microfluidic-chip
 species:
 - mouse
+- human
+- microbe
 reference:
   doi: 10.64898/2026.12.03.771104
   year: 2026
@@ -21,8 +23,15 @@ reference:
   first_author: He S
   last_author: Liu Y
   title: Spatially resolved host and microbial RNA profiling in FFPE tissues
-links: {}
+links:
+  code: https://github.com/shujiehe/FFPE-MicroDBiT
 added: '2026-12-14'
 evidence: Here, we developed microDBiT-FFPE, a deterministic microfluidic barcoding workflow that combines bacterial cell-wall
   permeabilization, in situ RNA polyadenylation, oligo(dT)- and random-primed capture, and rRNA depletion to profile host
   and microbial RNAs within the same FFPE section.
+variant_of:
+- dbit-seq
+validated_system:
+- tissue-in-vivo
+input_sample:
+- ffpe-archival
