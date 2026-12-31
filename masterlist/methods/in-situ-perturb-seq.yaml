@@ -8,6 +8,7 @@ readouts:
 resolution:
 - spatial
 - single-cell
+- spatial-imaging
 scope: targeted
 partition_unknown: not stated in the abstract
 reference:
@@ -38,3 +39,5 @@ variant_of:
 - perturb-seq
 input_sample:
 - low-input
+perturbation:
+- crispr-activation

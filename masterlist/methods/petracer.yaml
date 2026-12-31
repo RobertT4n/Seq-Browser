@@ -9,6 +9,7 @@ readouts:
 resolution:
 - single-cell
 - spatial
+- spatial-imaging
 scope: genome-wide
 chemistry:
 - in-situ-hybridization
@@ -41,3 +42,5 @@ builds_on:
 - merfish-original-2015
 input_sample:
 - low-input
+perturbation:
+- prime-editing

@@ -1,12 +1,20 @@
 name: Vizgen MERSCOPE
 category: wet
-summary: Commercial MERFISH-based imaging platform (instrument, reagents, software) for single-cell in situ spatial transcriptomics at subcellular resolution.
-readouts: [rna]
-resolution: [spatial, subcellular]
+summary: Commercial MERFISH-based imaging platform (instrument, reagents, software) for single-cell in situ spatial transcriptomics
+  at subcellular resolution.
+readouts:
+- rna
+resolution:
+- spatial
+- subcellular
+- spatial-imaging
 scope: targeted
-chemistry: [in-situ-hybridization]
-builds_on: [merfish]
-aliases: [MERSCOPE]
+chemistry:
+- in-situ-hybridization
+builds_on:
+- merfish
+aliases:
+- MERSCOPE
 reference:
   year: 2021
   url: https://vizgen.com/merscope-platform/
