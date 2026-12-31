@@ -1,4 +1,4 @@
-name: Illumina 16S rRNA amplicon sequencing (Caporaso 2011)
+name: Illumina 16S rRNA amplicon sequencing
 category: wet
 summary: Profiles microbial communities by deep Illumina sequencing of 16S rRNA amplicons, first shown on the GAIIx and extended
   to HiSeq2000 and MiSeq in a 2012 protocol.
@@ -26,3 +26,7 @@ evidence: Here we report the next stage in this coevolutionary arms race, using 
   sample.
 builds_on:
 - 454-pyrosequencing
+aliases:
+- 16S amplicon
+- Illumina 16S rRNA amplicon sequencing (Caporaso 2011)
+legacy_id_reason: Ed75 title standardization (stripped redundant Author-Year suffix; stable slug/accession preserved)

@@ -1,4 +1,4 @@
-name: hicGAN (Liu 2019)
+name: hicGAN
 category: dry
 summary: Generative adversarial network that infers high-resolution Hi-C from low-resolution data. Not the Hi-cGAN conditional
   GAN predicting whole-genome Hi-C matrices from chromatin-factor occupancy tracks (Krauth/Wolff 2026) that shares the name.
@@ -20,3 +20,6 @@ links: {}
 added: '2026-11-30'
 evidence: Results We proposed hicGAN, an open-sourced framework, for inferring high resolution Hi-C data from low resolution
   Hi-C data with generative adversarial networks (GANs).
+aliases:
+- hicGAN (Liu 2019)
+legacy_id_reason: Ed75 title standardization (stripped redundant Author-Year suffix; stable slug/accession preserved)

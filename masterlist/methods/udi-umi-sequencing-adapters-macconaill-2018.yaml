@@ -1,4 +1,4 @@
-name: UDI-UMI sequencing adapters (MacConaill 2018)
+name: UDI-UMI sequencing adapters
 category: wet
 summary: Sequencing adapters with matched unique dual indexes and unique molecular identifiers, which cut index cross-talk
   to about one misassigned read per lane.
@@ -23,3 +23,6 @@ evidence: Here, we demonstrate that using unique, dual-matched indexed adapters 
   misassigned reads per flow cell lane.
 chemistry:
 - adapter-ligation
+aliases:
+- UDI-UMI sequencing adapters (MacConaill 2018)
+legacy_id_reason: Ed75 title standardization (stripped redundant Author-Year suffix; stable slug/accession preserved)
