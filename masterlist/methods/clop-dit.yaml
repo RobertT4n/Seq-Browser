@@ -15,7 +15,8 @@ reference:
   title: 'CLOP-DiT: Structured-metadata-conditioned single-cell latent generation via contrastive language-omics pretraining
     and Diffusion Transformers'
   preprint_doi: 10.64898/2026.03.26.714457
-links: {}
+links:
+  code: https://github.com/PeterPonyu/CLOP-DiT
 added: '2026-12-11'
 evidence: 'We present CLOP-DiT, a modular three-stage pipeline: (1) a contrastive aligner (CLOP) maps BiomedBERT text embeddings
   and scGPT cell embeddings into a shared 512-dimensional space; (2) a conditional Diffusion Transformer (DiT) generates scGPT-compatible

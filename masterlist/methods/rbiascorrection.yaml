@@ -15,7 +15,8 @@ reference:
   last_author: Moskalev EA
   title: '<scp>BiasCorrector</scp>: Fast and accurate correction of all types of experimental biases in quantitative <scp>DNA</scp>
     methylation data derived by different technologies'
-links: {}
+links:
+  code: https://github.com/kapsner/rBiasCorrection
 added: '2026-11-21'
 evidence: rBiasCorrection uses regression on calibration DNA samples to estimate coefficients that compensate for experimental
   bias.
