@@ -1,0 +1,27 @@
+name: LCSR
+full_name: Locus-to-cell Conservation-constrained Spatial Routing
+category: dry
+summary: Conservation-constrained spatial routing framework allocating fine-mapped genetic association signals across variants,
+  genes, and spatial cellular locations.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+species:
+- human
+- mouse
+reference:
+  doi: 10.64898/2026.12.21.26371183
+  year: 2026
+  journal: medRxiv
+  first_author: Yang B
+  last_author: Tian J
+  title: Conservation-constrained spatial routing of genetic signals to trait-relevant cells
+links: {}
+added: '2026-12-31'
+evidence: Here we introduce Locus-to-cell Conservation-constrained Spatial Routing (LCSR), which allocates evidence from fine-mapped
+  signals across variants, genes and spatial locations while conserving each signal’s total evidence and tracking individual
+  routes.

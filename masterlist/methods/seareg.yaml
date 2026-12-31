@@ -1,0 +1,27 @@
+name: SEAReg
+category: dry
+summary: Heterogeneous graph representation-learning framework embedding tissue spots, peaks, and transcription factor motifs
+  to decode spatial epigenomic domains and regulation.
+readouts:
+- chromatin-accessibility
+- histone-modification
+resolution:
+- spatial
+- spatial-barcoded
+scope: genome-wide
+species:
+- human
+- mouse
+reference:
+  doi: 10.64898/2026.12.18.775202
+  year: 2026
+  journal: bioRxiv
+  first_author: Xie M
+  last_author: Zhang S
+  title: SEAReg decodes multi-scale chromatin regulation from spatial epigenomics data across diverse tissues, modalities
+    and developmental stages
+links: {}
+added: '2026-12-31'
+evidence: Here, we present SEAReg, a multi-relational heterogeneous graph representation-learning framework that integrates
+  spatial, epigenomic and sequence information to jointly embed tissue spots, genomic peaks and TF motifs in a shared latent
+  space.

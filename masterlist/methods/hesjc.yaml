@@ -1,0 +1,26 @@
+name: hesjc
+category: dry
+summary: Compact block-indexed RNA-seq alignment format and tool separating read storage from counting rules for fast splicing,
+  gene, and coverage quantification.
+readouts:
+- rna
+resolution:
+- bulk
+- single-cell
+- spatial
+scope: genome-wide
+species:
+- human
+platform:
+- long-read
+reference:
+  doi: 10.21203/rs.3.rs-12230964/v1
+  year: 2026
+  journal: Research Square
+  first_author: Guo W
+  last_author: Guo W
+  title: 'hesjc: compact storage and rapid splicing and expression analysis of bulk, single-cell and long-read RNA-seq alignments'
+links: {}
+added: '2026-12-31'
+evidence: Here we present hesjc, a file format and program that separates the storage of alignments from the choice of counting
+  rules.

@@ -1,0 +1,22 @@
+name: LoCo
+full_name: Local Correlation
+category: dry
+summary: Laplacian-smoothed local neighborhood correlation method detecting context-specific gene and protein co-expression
+  patterns across continuous single-cell state spaces.
+readouts:
+- rna
+- protein
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.21.775762
+  year: 2026
+  journal: bioRxiv
+  first_author: Stohn T
+  last_author: Wessels LF
+  title: Detecting local correlation patterns in single-cell data with LoCo
+links: {}
+added: '2026-12-31'
+evidence: To address this limitation, we introduce Local Correlation (LoCo), a novel method designed to detect context-specific
+  correlation patterns directly within the continuous single-cell space.

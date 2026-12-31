@@ -1,0 +1,24 @@
+name: Pyntegrate
+category: dry
+summary: Out-of-core Python framework using memory-mapped interval signal matrices for parallelized joint analysis and visualization
+  of RNA-seq, ChIP-seq, and ATAC-seq.
+readouts:
+- rna
+- protein-dna-binding
+- chromatin-accessibility
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.18.775207
+  year: 2026
+  journal: bioRxiv
+  first_author: Martínez SG
+  last_author: Sanchez-Arevalo VJ
+  title: 'Pyntegrate: a scalable Python framework for integrated RNA-seq, ChIP-seq and ATAC-seq analysis'
+links: {}
+added: '2026-12-31'
+evidence: Results We present Pyntegrate, an open-source Python framework that ingests the three assays through a single API
+  and produces publication-ready cross-omic visualisations.

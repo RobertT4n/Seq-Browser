@@ -1,0 +1,24 @@
+name: gkmPWM
+category: dry
+summary: Algorithm extracting nucleotide-resolution transcription factor binding sites from gkm-SVM and hybrid deep neural
+  network models trained on chromatin accessibility and ChIP-seq.
+readouts:
+- chromatin-accessibility
+- protein-dna-binding
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.20.770038
+  year: 2026
+  journal: bioRxiv
+  first_author: Shigaki D
+  last_author: Beer MA
+  title: Systematic identification of cell-specific transcription factor activity and binding site mapping in 1644 human ENCODE
+    chromatin accessibility datasets
+links: {}
+added: '2026-12-31'
+evidence: We present a novel algorithm, gkmPWM, to extract TFBS from machine learning models trained on regulatory DNA sequence.

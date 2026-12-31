@@ -1,0 +1,25 @@
+name: epiDELO
+category: dry
+summary: Computational pipeline clustering Oxford Nanopore long reads by shared methylation patterns to deconvolve inter-
+  and intra-cellular DNA methylation heterogeneity.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- single-molecule
+scope: genome-wide
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.64898/2026.12.21.775794
+  year: 2026
+  journal: bioRxiv
+  first_author: Denkena J
+  last_author: Colomé-Tatché M
+  title: epiDELO resolves inter- and intra-cellular DNA methylation heterogeneity from nanopore long reads
+links: {}
+added: '2026-12-31'
+evidence: Here, we present epiDELO, a computational pipeline for deconvoluting DNA methylation signatures from Oxford Nanopore
+  long-read sequencing data. epiDELO groups reads according to shared methylation patterns without requiring a predefined
+  number or biological origin of the resulting clusters.

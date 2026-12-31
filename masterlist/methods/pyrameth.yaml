@@ -1,0 +1,25 @@
+name: PyraMeth
+category: dry
+summary: Two-stage read-to-site framework coupling a hierarchical temporal encoder with a distribution estimator for accurate
+  low-coverage nanopore 5mC quantification.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- single-molecule
+- bulk
+scope: genome-wide
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.64898/2026.12.27.777027
+  year: 2026
+  journal: bioRxiv
+  first_author: Xiao Y
+  last_author: Wang J
+  title: 'PyraMeth: A Lightweight Framework for Low-Coverage Nanopore 5mC Methylation Quantification'
+links: {}
+added: '2026-12-31'
+evidence: We introduce PyraMeth, a lightweight two-stage read-to-site framework that couples a compact hierarchical temporal
+  encoder with a distribution-to-frequency estimator using read-probability distributions and neighboring-CpG context.

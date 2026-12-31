@@ -1,0 +1,24 @@
+name: scLineagePred
+category: dry
+summary: Dynamic optimal transport and spatiotemporal deep learning framework reconstructing pseudoclonal trajectories and
+  predicting cell fate from incomplete clonal labels.
+readouts:
+- rna
+- lineage
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.1101/gr.282468.126
+  year: 2026
+  journal: Genome Res
+  first_author: Wang H
+  last_author: Liu R
+  pmid: '43251219'
+  title: Single-cell lineage prediction and cell-state transition marker discovery with the spatiotemporal dynamic deep learning
+    framework scLineagePred
+links: {}
+added: '2026-12-31'
+evidence: Here, we introduce scLineagePred, a spatiotemporal dynamical deep learning framework for predicting cell lineage
+  progression from single-cell data with incomplete clonal annotations. scLineagePred first employs a dynamic optimal transport
+  strategy to reconstruct continuous pseudoclonal trajectories from single-cell data lacking explicit clonal labels.

@@ -1,0 +1,23 @@
+name: PA-ConST
+category: dry
+summary: Closed-loop virtual spatial transcriptomics framework combining expression predictability gradient gating with OOD
+  risk scoring and localized conformal calibration.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-barcoded
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.25.776771
+  year: 2026
+  journal: bioRxiv
+  first_author: Cao Y
+  last_author: Wang F
+  title: 'PA-ConST: Predictability-Aware Gradient Gating and Mean-Decorrelated Localized Conformal Calibration for Virtual
+    Spatial Transcriptomics'
+links: {}
+added: '2026-12-31'
+evidence: 'Results: We introduce PA-ConST, a closed-loop framework combining leak-free training-fold GMRF-EPS estimation,
+  straight-through EPS gradient gating (Module A), unified detached-aleatoric and pathology-manifold out-of-distribution (OOD)
+  risk scoring (Module B), and morphology-localized weighted conformal calibration (Module C).'

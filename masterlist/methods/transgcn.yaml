@@ -1,0 +1,22 @@
+name: TransGCN
+category: dry
+summary: Hybrid transformer and graph convolutional network integrating gene-gene co-expression priors and spatial context
+  to impute and rank unmeasured spatial transcripts.
+readouts:
+- rna
+resolution:
+- spatial
+scope: genome-wide
+reference:
+  doi: 10.1158/0008-5472.can-26-3010
+  year: 2026
+  journal: Cancer Res
+  first_author: Yan S
+  last_author: Guo Y
+  pmid: '43233008'
+  title: The TransGCN Framework Combines Hybrid Transformer-Graph Convolutional Network Modeling with Monte Carlo Variability
+    for Spatial Transcriptomics Imputation
+links: {}
+added: '2026-12-31'
+evidence: Here, we developed TransGCN, a spatial gene expression imputation framework that jointly models global gene-to-gene
+  dependency structure and local spatial cellular context to infer unmeasured transcripts.

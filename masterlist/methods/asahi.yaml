@@ -1,0 +1,21 @@
+name: ASAHI
+category: dry
+summary: Slice-based self-supervised transformer jointly denoising and imputing genome-wide CpG methylation profiles from
+  low-depth whole-genome bisulfite sequencing.
+readouts:
+- dna-methylation
+- dna-5mc
+resolution:
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.22.776055
+  year: 2026
+  journal: bioRxiv
+  first_author: Singh J
+  last_author: Yao V
+  title: Recovering high-fidelity DNA methylation profiles from low-depth whole-genome bisulfite sequencing data with ASAHI
+links: {}
+added: '2026-12-31'
+evidence: We introduce ASAHI, a slice-based, self-supervised transformer model that jointly denoises and imputes genome-wide
+  methylation profiles from low-depth WGBS data.

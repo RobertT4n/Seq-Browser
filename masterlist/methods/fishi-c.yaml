@@ -1,0 +1,25 @@
+name: FISHi-C
+category: dry
+summary: Multimodal masked-diffusion Mixture-of-Experts foundation model pretrained across Hi-C and DNA FISH for cross-modal
+  3D genome imputation and enhancement.
+readouts:
+- 3d-genome
+resolution:
+- bulk
+- single-cell
+- spatial
+- spatial-imaging
+scope: genome-wide
+species:
+- mouse
+reference:
+  doi: 10.64898/2026.12.17.774990
+  year: 2026
+  journal: bioRxiv
+  first_author: Xu K
+  last_author: Chen H
+  title: 'FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data'
+links: {}
+added: '2026-12-31'
+evidence: Here, we introduce FISHi-C, a multimodal foundation model pretrained on 3.6 million sequencing- and imaging-derived
+  genomic fragments from over 90 cell lines.

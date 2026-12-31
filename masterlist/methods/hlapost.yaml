@@ -1,0 +1,24 @@
+name: HLApost
+category: dry
+summary: Probabilistic tool that infers HLA class I genotypes and estimates allele-specific transcript fractions from sparse
+  single-cell or bulk RNA-seq reads.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.24.776709
+  year: 2026
+  journal: bioRxiv
+  first_author: Liang J
+  last_author: Chen D
+  title: 'HLApost: Robust HLA Genotyping from Limited RNA-seq Evidence'
+links: {}
+added: '2026-12-31'
+evidence: 'Results: We introduce HLApost, a probabilistic method that infers HLA class I genotypes from single-cell or bulk
+  RNA-seq data and estimates the fraction of transcripts attributable to each allele at a locus given its genotype.'

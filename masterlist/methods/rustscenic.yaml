@@ -1,0 +1,21 @@
+name: RustScenic
+category: dry
+summary: Compiled Rust implementation of the SCENIC and GRNBoost2 gene regulatory network inference workflow enabling atlas-scale
+  single-cell regulon discovery with low memory footprint.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+species:
+- mouse
+reference:
+  doi: 10.64898/2026.12.19.775521
+  year: 2026
+  journal: bioRxiv
+  first_author: Kahraman E
+  last_author: Huang KL
+  title: RustScenic accelerates atlas-scale SCENIC and shows how a scikit-learn update silently truncates GRNBoost2 training
+links: {}
+added: '2026-12-31'
+evidence: 'Results: We present RustScenic, a compiled implementation of the SCENIC workflow.'

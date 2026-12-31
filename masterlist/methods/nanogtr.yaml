@@ -1,0 +1,28 @@
+name: NanoGTR
+category: dry
+summary: Nanopore direct RNA sequencing models trained on synthetic 325-mer ground-truth RNAs to predict single-molecule m6A
+  status across all 256 NNm6ANN motifs.
+readouts:
+- rna
+- rna-modification
+- rna-m6a
+resolution:
+- single-molecule
+scope: genome-wide
+species:
+- human
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.1016/j.molcel.2026.12.004
+  year: 2026
+  journal: Mol Cell
+  first_author: Zhu C
+  last_author: Liu D
+  pmid: '43240562'
+  title: Single-molecule m 6 A nanopore profiling using ground-truth RNAs reveals compartmentalized gene expression regulation
+links: {}
+added: '2026-12-31'
+evidence: By applying these GTRs to nanopore DRS, we developed NanoGTR models for predicting m 6 A status in individual molecules
+  at single-nucleotide resolution and estimating site-level modification fractions.

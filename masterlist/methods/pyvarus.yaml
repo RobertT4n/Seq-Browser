@@ -1,0 +1,25 @@
+name: pyVARUS
+category: dry
+summary: Asynchronous Python tool overlapping SRA download, alignment, and read counting
+  to rapidly sample short- and long-read RNA-seq batches for genome annotation.
+readouts:
+- rna
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- mouse
+platform:
+- long-read
+reference:
+  doi: 10.48550/arxiv.2612.30653
+  title: 'pyVARUS: fast sampling of RNA-Seq reads from the Sequence Read Archive for
+    genome annotation'
+  year: 2026
+  journal: arXiv
+links: {}
+added: '2026-12-31'
+evidence: Here, we describe pyVARUS, a reimplementation of VARUS in Python that overlaps
+  download, alignment, and counting of batches in time, and that also samples long
+  reads.

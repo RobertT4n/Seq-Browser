@@ -1,0 +1,24 @@
+name: accumap
+category: dry
+summary: Python package reconstructing optics-free spatial transcriptomics bead arrays by fitting a Poisson bead-to-bead transfer
+  model with density and isotropy constraints.
+readouts:
+- spatial-position
+- rna
+resolution:
+- spatial
+- spatial-barcoded
+scope: genome-wide
+reference:
+  doi: 10.1093/bioinformatics/btag947
+  year: 2026
+  journal: Bioinformatics
+  first_author: Oakes C
+  last_author: Pachter L
+  pmid: '43235460'
+  title: Computational array reconstruction with accumap for spatial transcriptomics
+links: {}
+added: '2026-12-31'
+evidence: We present accumap, which reconstructs bead arrays by fitting a Poisson model of bead-to-bead transfer together
+  with two physical constraints, that beads are deposited at uniform density and that the directions between touching beads
+  are isotropic, and which requires no imaging or calibration data.

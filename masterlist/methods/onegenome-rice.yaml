@@ -1,0 +1,26 @@
+name: OneGenome-Rice
+category: dry
+summary: Mixture-of-Experts genomic foundation model with 1.25 billion parameters and 1 Mb single-nucleotide context pretrained
+  on 422 cultivated and wild rice genomes.
+readouts:
+- genome-sequence
+- chromatin-accessibility
+- histone-modification
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- plant
+reference:
+  doi: 10.1016/j.molp.2026.12.017
+  year: 2026
+  journal: Mol Plant
+  first_author: Qian B
+  last_author: Deng Z
+  pmid: '43254957'
+  title: 'OneGenome-Rice: A genomic foundation model for rice'
+links: {}
+added: '2026-12-31'
+evidence: Here we introduce OneGenome-Rice (OGR), a rice genomic foundation model pre-trained on 422 high-quality genomes
+  of cultivated and wild rice.

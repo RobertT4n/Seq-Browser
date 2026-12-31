@@ -1,0 +1,22 @@
+name: Pan4NGS
+category: dry
+summary: Nextflow pangenome pipeline building personalized haplotype graphs for germline and somatic SNV, indel, structural
+  variant, and repeat calling from short-read WGS.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+reference:
+  doi: 10.64898/2026.12.21.775863
+  year: 2026
+  journal: bioRxiv
+  first_author: Chai Y
+  last_author: Chinese Pangenome Consortium (CPC)
+  title: 'Pan4NGS: A pangenome-guided framework for germline and somatic variant analysis from short-read whole-genome sequencing'
+links: {}
+added: '2026-12-31'
+evidence: Here, we present Pan4NGS, a Nextflow-based pipeline for population-scale analysis of human short-read whole-genome
+  sequencing data using near-telomere-to-telomere pangenome references.

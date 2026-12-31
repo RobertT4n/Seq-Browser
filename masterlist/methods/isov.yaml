@@ -1,0 +1,24 @@
+name: iSOV
+category: dry
+summary: Out-of-core HDF5 format, desktop viewer, and CLI for bounded-memory inspection of cell segmentation outlines against
+  native-resolution spatial transcriptomics and stain images.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.21.775700
+  year: 2026
+  journal: bioRxiv
+  first_author: Xu Z
+  last_author: Guo S
+  title: 'iSOV: an out-of-core format and viewer for cross-platform inspection of cell segmentation in high-resolution spatial
+    transcriptomics'
+links: {}
+added: '2026-12-31'
+evidence: Here we present iSOV, an out-of-core, cross-platform file format, desktop viewer and command-line interface for
+  inspecting cell outlines against native-resolution expression and stain images. iSOV stores native-resolution records in
+  standard HDF5, sorted by gene and then along a space-filling curve, allowing any gene within a spatial quadtree node to
+  be read as a single contiguous range and aggreg

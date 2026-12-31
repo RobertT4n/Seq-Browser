@@ -1,21 +1,23 @@
 name: SIGMA
 category: dry
-summary: Measures clusterability in single-cell transcriptomics data to identify cell clusters with non-random substructure.
+summary: Gaussian mixture model workflow for scRNA-seq quality control, doublet removal, and signature-based extraction of
+  target cell populations from AnnData matrices.
 readouts:
 - rna
 resolution:
 - single-cell
 scope: genome-wide
+species:
+- mouse
 reference:
-  doi: 10.1186/s13059-021-02590-x
-  year: 2022
-  journal: Genome Biology
-  first_author: Mircea M
-  last_author: Semrau S
-  title: 'Phiclust: a clusterability measure for single-cell transcriptomics reveals phenotypic subpopulations'
-  preprint_doi: 10.1101/2021.05.11.443685
+  doi: 10.1093/gigascience/giag109
+  year: 2026
+  journal: Gigascience
+  first_author: Lemaire G
+  last_author: Droit A
+  pmid: '43226442'
+  title: 'SIGMA: Signature-based identification of targeted cell types in scRNA-seq using Gaussian mixture models'
 links: {}
-added: '2026-11-21'
-evidence: SIGMA uses a random matrix theory-derived measure to identify clusters that may contain previously overlooked phenotypes.
-aliases:
-- phiclust
+added: '2026-12-31'
+evidence: Findings We present SIGMA, a workflow for extracting user-defined cell populations from AnnData files containing
+  count matrices using Gaussian mixture models applied to target and exclusion gene signatures.

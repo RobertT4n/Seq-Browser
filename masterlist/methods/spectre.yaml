@@ -1,0 +1,23 @@
+name: Spectre
+category: dry
+summary: Fast long-read CNV caller combining normalized coverage with optional allele-frequency and breakpoint evidence and
+  supporting population-scale inheritance analysis.
+readouts:
+- genome-sequence
+resolution:
+- bulk
+scope: genome-wide
+platform:
+- long-read
+- nanopore
+reference:
+  doi: 10.64898/2026.12.18.775254
+  year: 2026
+  journal: bioRxiv
+  first_author: Sanio P
+  last_author: Sedlazeck FJ
+  title: 'Spectre: A rapid copy number caller for long reads'
+links: {}
+added: '2026-12-31'
+evidence: We present Spectre, a fast CNV caller for long-read sequencing data that combines normalized coverage with optional
+  allele-frequency and breakpoint evidence.
