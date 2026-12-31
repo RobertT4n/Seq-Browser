@@ -15,7 +15,8 @@ reference:
   last_author: Li X
   pmid: '35821114'
   title: Propensity score matching enables batch-effect-corrected imputation in single-cell RNA-seq analysis
-links: {}
+links:
+  code: https://github.com/eleozzr/scPSM
 added: '2026-12-18'
 evidence: Here, inspired by the idea of causal inference, we propose a novel propensity score matching method for scRNA-seq
   data (scPSM) by borrowing information and taking the weighted average from similar cells in the deep sequenced batch, which
