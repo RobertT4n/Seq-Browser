@@ -8,7 +8,8 @@ resolution:
 scope: genome-wide
 species:
 - human
-validated_system: []
+validated_system:
+- tissue-in-vivo
 chemistry:
 - facs-sorting
 - restriction-digest
@@ -23,3 +24,4 @@ reference:
 added: '2026-11-15'
 evidence: The authors developed scNanoSeq chemistry and profiled 842 single cells from 21 human breast cancer samples.
 partition_unknown: not stated in the abstract
+throughput: lt-1e3

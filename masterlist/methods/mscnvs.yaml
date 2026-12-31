@@ -11,6 +11,7 @@ chemistry:
 - plate-based
 species:
 - human
+- mouse
 reference:
   doi: 10.1016/j.jare.2025.11.005
   year: 2026
@@ -24,3 +25,7 @@ links:
   code: https://github.com/PanXinghuaLab/msCNVS
 added: '2026-11-21'
 evidence: traceable medium-throughput scCNV-seq (msCNVS) directly labels cells in a microplate
+validated_system:
+- cell-line
+- primary-cells
+throughput: lt-1e3

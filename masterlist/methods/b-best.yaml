@@ -14,6 +14,8 @@ chemistry:
 - reverse-transcription
 species:
 - human
+- mouse
+- microbe
 reference:
   doi: 10.1097/hep.0000000000001750
   year: 2026
@@ -28,3 +30,8 @@ added: '2026-12-29'
 evidence: To overcome this, we developed B-BEST (HBV can BE Seen on host Transcriptome), a targeted sc/snRNA-seq approach
   using custom beads conjugated with HBV-specific probes to simultaneously quantify 5 viral genomic regions (S, X, pgRNA,
   rcDNA, cccDNA).
+validated_system:
+- cell-line
+- tissue-in-vivo
+input_sample:
+- nuclei

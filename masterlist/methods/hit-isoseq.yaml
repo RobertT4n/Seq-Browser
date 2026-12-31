@@ -1,7 +1,7 @@
 name: HIT-ISOseq
 category: wet
-summary: We present the HIT-ISOseq method tailored for bulk sample analysis, significantly enhancing RNA sequencing throughput
-  on the PacBio platform by concatenating cDNA.
+summary: Bulk cDNA concatenation long-read RNA sequencing workflow (HIT-ISOseq) that substantially increases PacBio single-molecule
+  isoform sequencing throughput for tissue-specific transcriptome profiling.
 readouts:
 - rna
 resolution:
@@ -30,3 +30,7 @@ links:
 added: '2026-12-30'
 evidence: We present the HIT-ISOseq method tailored for bulk sample analysis, significantly enhancing RNA sequencing throughput
   on the PacBio platform by concatenating cDNA.
+species:
+- plant
+validated_system:
+- tissue-in-vivo

@@ -12,7 +12,8 @@ chemistry:
 platform:
 - long-read
 - nanopore
-species: []
+species:
+- microbe
 validated_system: []
 reference:
   doi: 10.1177/10430342261454324
@@ -28,3 +29,5 @@ evidence: AviNP-seq uses one-end-sufficient ligation and Cas9-RNP linearization 
   and plasmid impurities.
 links:
   code: https://github.com/XBlab-Bioinfo/AviNP-seq
+input_sample:
+- low-input

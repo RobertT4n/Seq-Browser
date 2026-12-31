@@ -1,7 +1,7 @@
 name: MEDUSA (methylation duplex cfDNA sequencing)
 category: wet
-summary: Here, we report MEDUSA (Maintaining Entire DNA Duplexes for Utmost Sequencing Accuracy), which minimizes dsDNA resynthesis
-  to maximize duplex sequencing accuracy and yield.
+summary: Duplex DNA sequencing library method (MEDUSA) that minimizes double-stranded DNA resynthesis to maximize duplex recovery,
+  sequencing yield, and error-corrected accuracy in cell-free DNA.
 readouts:
 - genome-sequence
 resolution:
@@ -18,7 +18,8 @@ reference:
   last_author: Adalsteinsson VA
   pmid: '42300967'
   title: 'MEDUSA: Maintaining Entire DNA Duplexes for Utmost Sequencing Accuracy'
-links: {}
+links:
+  code: https://github.com/broadinstitute/TAG-public
 added: '2026-12-30'
 evidence: Methods Here, we report MEDUSA (Maintaining Entire DNA Duplexes for Utmost Sequencing Accuracy), which minimizes
   dsDNA resynthesis to maximize duplex sequencing accuracy and yield.

@@ -13,9 +13,11 @@ scope: genome-wide
 chemistry:
 - reverse-transcription
 species: []
-validated_system: []
+validated_system:
+- tissue-in-vivo
 input_sample:
 - ffpe-archival
+- nuclei
 reference:
   doi: 10.1038/s41467-026-74203-9
   year: 2026

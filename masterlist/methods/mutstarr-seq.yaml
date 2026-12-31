@@ -1,7 +1,7 @@
 name: MutSTARR-seq
 category: wet
-summary: We functionally validate a subset of these enhancers using mutation STARR-sequencing and CRISPR deletions, demonstrating
-  the effects of genetic variation on enhancer activity and enhancer deletion on gene expression.
+summary: Capture STARR-sequencing assay with systematic mutagenesis used to functionally validate active enhancers and quantify
+  how genetic variants alter enhancer activity in human neural progenitors.
 readouts:
 - functional-screen
 resolution:
@@ -24,3 +24,7 @@ links: {}
 added: '2026-12-29'
 evidence: Here, we perform capture STARR-sequencing of over 70,000 candidate regions to identify active enhancers in primary
   human neural progenitor cells (phNPCs).
+species:
+- human
+validated_system:
+- primary-cells
