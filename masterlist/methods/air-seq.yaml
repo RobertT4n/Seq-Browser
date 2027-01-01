@@ -12,8 +12,10 @@ resolution:
 scope: genome-wide
 temporal:
 - metabolic-labeling
-species: []
-validated_system: []
+species:
+- human
+validated_system:
+- cell-line
 chemistry:
 - nucleotide-labeling
 - reverse-transcription
@@ -33,3 +35,4 @@ builds_on:
 input_sample:
 - live-cells
 - low-input
+throughput: 1e3-1e4

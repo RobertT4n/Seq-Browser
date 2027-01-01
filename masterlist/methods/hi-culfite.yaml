@@ -8,8 +8,10 @@ readouts:
 resolution:
 - bulk
 scope: genome-wide
-species: []
-validated_system: []
+species:
+- human
+validated_system:
+- cell-line
 chemistry:
 - proximity-ligation
 - bisulfite-or-enzymatic-conversion
@@ -27,3 +29,5 @@ added: '2026-11-15'
 evidence: Hi-Culfite combines Hi-C and WGBS to determine chromatin contacts and DNA methylation simultaneously.
 links:
   code: https://github.com/aidenlab/JuiceMe
+input_sample:
+- fixed-cells
