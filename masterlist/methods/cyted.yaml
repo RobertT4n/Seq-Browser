@@ -1,0 +1,23 @@
+name: CytED
+full_name: Cytokine Expression Database
+category: dry
+summary: Curated cytokine perturbation transcriptomics database and Bayesian statistical framework for inferring cell-state-specific
+  cytokine signaling activities across bulk and single-cell RNA-seq datasets.
+readouts:
+- rna
+resolution:
+- single-cell
+- bulk
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.05.04.722753
+  year: 2026
+  journal: bioRxiv
+  first_author: Oesinghaus L
+  last_author: Seelig G
+  title: Transforming the cytokine literature into a resource for experimental analysis and discovery
+links:
+  code: https://github.com/immune-context/pyCytED
+added: '2026-12-31'
+evidence: We present the Cytokine Effect Database (CytED), a framework for interfacing user-supplied experimental datasets
+  with literature knowledge at scale.
