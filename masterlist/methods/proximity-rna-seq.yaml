@@ -7,8 +7,10 @@ readouts:
 resolution:
 - subcellular
 scope: genome-wide
-species: []
-validated_system: []
+species:
+- human
+validated_system:
+- cell-line
 chemistry:
 - reverse-transcription
 reference:
@@ -26,3 +28,5 @@ links:
   code: https://github.com/StevenWingett/CloseCall
 variant_of:
 - rna-seq
+input_sample:
+- nuclei
