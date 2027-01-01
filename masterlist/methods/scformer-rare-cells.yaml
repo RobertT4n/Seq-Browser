@@ -1,4 +1,4 @@
-name: scFormer (rare cells)
+name: scFormer
 category: dry
 summary: Heterogeneous graph transformer that finds rare cell states by linking cells through highly specific marker genes.
   Not the scFormer universal single-cell transformer representation-learning framework (Cui/Wang 2022) that shares the name.
@@ -25,3 +25,7 @@ evidence: Here, we present scFormer, a heterogeneous graph transformer (HGT) fra
   discovery. scFormer constructs a Z-score-guided cell-gene heterogeneous graph in which highly specific marker genes serve
   as informational bridges, embedding rare-cell features directly into the graph topology rather than inferring them from
   global neighbors.
+full_name: Rare cells
+aliases:
+- scFormer (rare cells)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

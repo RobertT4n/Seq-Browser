@@ -1,7 +1,8 @@
-name: CLEAR (scRNA-seq contrastive learning)
+name: CLEAR
 full_name: Contrastive LEArning framework for scRNA-seq
 aliases:
 - CLEAR
+- CLEAR (scRNA-seq contrastive learning)
 category: dry
 summary: Self-supervised contrastive representation learning for scRNA-seq that handles batch effects and dropout for clustering,
   visualisation and pseudotime. Not the CLEAR coverage-based transcript-selection workflow for limiting-cell RNA-seq that
@@ -25,3 +26,4 @@ links:
 added: '2026-11-14'
 evidence: We present a novel self-supervised Contrastive LEArning framework for single-cell ribonucleic acid (RNA)-sequencing
   (CLEAR) data representation and the downstream analysis.
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

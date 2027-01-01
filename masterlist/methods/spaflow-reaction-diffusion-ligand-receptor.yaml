@@ -1,4 +1,4 @@
-name: SpaFlow (reaction-diffusion ligand-receptor)
+name: SpaFlow
 category: dry
 summary: Reaction-diffusion model of ligand binding and turnover to infer spatial interaction activity. Not the SpaFlow Nextflow
   QC and clustering pipeline for multiplexed immunofluorescence (Novotny/Wang 2025) that shares the name.
@@ -19,3 +19,7 @@ links:
 added: '2026-12-11'
 evidence: Here we present SpaFlow, a reaction-diffusion framework that models ligand diffusion, binding, dissociation, production
   and degradation to infer spatially resolved LRI activity and hotspots from ST data.
+full_name: Reaction-diffusion ligand-receptor
+aliases:
+- SpaFlow (reaction-diffusion ligand-receptor)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

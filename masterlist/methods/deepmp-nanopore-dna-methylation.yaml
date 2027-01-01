@@ -1,4 +1,4 @@
-name: DeepMP (nanopore DNA methylation)
+name: DeepMP
 category: dry
 summary: Deep-learning detection of DNA base modifications (methylation) from nanopore sequencing signals. Not the DeepMp
   deep-learning framework for plant microprotein discovery in maize that shares the name.
@@ -24,3 +24,7 @@ evidence: 'DeepMP: a deep learning tool to detect DNA base modifications on Nano
 platform:
 - nanopore
 - long-read
+full_name: Nanopore DNA methylation
+aliases:
+- DeepMP (nanopore DNA methylation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: TIP-seq (transcriptome and intracellular protein)
+name: TIP-seq
 category: wet
 summary: Droplet capture of mRNA and intracellular proteins with oligo-labelled antibodies on hydrogel beads. Not the TIP-seq
   targeted-insertion-of-promoters linear-IVT single-cell epigenomic profiling assay (Bartlett/Gilbert 2021) that shares the
@@ -34,3 +34,7 @@ builds_on:
 - trap-seq
 input_sample:
 - low-input
+full_name: Transcriptome and intracellular protein
+aliases:
+- TIP-seq (transcriptome and intracellular protein)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: SNAPseq (HBB clinical amplicon)
+name: SNAPseq
 full_name: Scalable noninvasive amplicon-based precision sequencing
 category: wet
 summary: An extraction-free, single-amplicon sequencing assay screens the HBB gene for variants associated with beta-hemoglobinopathies.
@@ -32,3 +32,6 @@ validated_system:
 - primary-cells
 builds_on:
 - sanger-sequencing
+aliases:
+- SNAPseq (HBB clinical amplicon)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

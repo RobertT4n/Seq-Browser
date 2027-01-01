@@ -1,4 +1,4 @@
-name: SAGE (serial analysis of gene expression)
+name: SAGE
 full_name: Serial analysis of gene expression
 category: wet
 summary: Joins short tags from many transcripts end to end, then clones and sequences them to count expressed genes. Not SAGE,
@@ -24,3 +24,6 @@ evidence: A method was developed, called serial analysis of gene expression (SAG
   analysis of a large number of transcripts.
 validated_system:
 - tissue-in-vivo
+aliases:
+- SAGE (serial analysis of gene expression)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

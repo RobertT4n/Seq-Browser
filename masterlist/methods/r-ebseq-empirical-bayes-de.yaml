@@ -1,4 +1,4 @@
-name: R-EBSeq (empirical Bayes DE)
+name: R-EBSeq
 category: dry
 summary: Hierarchical empirical Bayes differential expression method for RNA-seq combining Cufflinks FPKM with the EBArrays
   framework, supporting more than pairwise comparisons. Not the REB-seq ADAR/APOBEC1 RNA-editing-based allele-specific RBP-binding
@@ -21,3 +21,7 @@ links: {}
 added: '2026-11-14'
 evidence: we propose an hierarchical, empirical Bayes approach (R-EBSeq) that combines the Cufflinks model for generating
   relative transcript abundance measurements, known as FPKM with the EBArrays framework
+full_name: Empirical Bayes DE
+aliases:
+- R-EBSeq (empirical Bayes DE)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: TRACER (imaging transcriptomics profiles)
+name: TRACER
 category: dry
 summary: Refines cellular profiles in imaging-based transcriptomics using gene coherence and transcript co-localisation. Not
   the TraCeR computational paired-TCR clonality reconstruction tool from scRNA-seq (Stubbington/Teichmann 2016) that shares
@@ -21,3 +21,7 @@ added: '2026-12-11'
 evidence: We present TRACER, which refines cellular representations in imaging-based transcriptomics by leveraging gene-gene
   coherence and spatial co-localization of transcripts observed directly in the data, without requiring external annotations
   or reference atlases.
+full_name: Imaging transcriptomics profiles
+aliases:
+- TRACER (imaging transcriptomics profiles)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: CAP-seq (proximity RNA labeling)
+name: CAP-seq
 full_name: Chromophore-assisted proximity labeling and sequencing
 category: wet
 summary: Blue-light illumination of subcellularly targeted miniSOG oxidizes nearby RNA guanosines for propargylamine bioorthogonal
@@ -29,3 +29,6 @@ input_sample:
 - live-cells
 builds_on:
 - rna-seq
+aliases:
+- CAP-seq (proximity RNA labeling)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

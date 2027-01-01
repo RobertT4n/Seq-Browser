@@ -1,4 +1,4 @@
-name: PAST (histopathology foundation model)
+name: PAST
 category: dry
 summary: Morpho-molecular foundation model trained on paired cell images and transcriptomes to predict gene expression from
   H&E slides.
@@ -22,3 +22,7 @@ added: '2026-12-14'
 evidence: Here, we present PAST, a single-cell morpho-molecular foundation model trained on ∼20 million paired cell image-transcriptome
   instances from 49 tissue sections (42 human sections from 40 patients and 7 mouse sections) spanning 15 tumor and tissue
   contexts.
+full_name: Histopathology foundation model
+aliases:
+- PAST (histopathology foundation model)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: TOP (transcription orientation pipeline)
+name: TOP
 full_name: Transcription Orientation Pipeline
 category: dry
 summary: Determines the transcription direction of selected sequences from transcriptome reads. Not the TOP (TF occupancy
@@ -20,3 +20,6 @@ links:
   code: https://github.com/i2bc/TOP
 added: '2026-11-21'
 evidence: TOP retrieves transcriptome reads corresponding to a selected sequence and determines its transcription direction.
+aliases:
+- TOP (transcription orientation pipeline)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

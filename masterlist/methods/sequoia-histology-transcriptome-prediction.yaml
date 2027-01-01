@@ -1,4 +1,4 @@
-name: SEQUOIA (histology transcriptome prediction)
+name: SEQUOIA
 category: dry
 summary: Linearised transformer predicting tumour transcriptomes from whole-slide images. Not the Sequoia somatic-mutation
   clonal phylogeny reconstruction pipeline (Coorens/Campbell 2024) that shares the name.
@@ -22,3 +22,7 @@ links:
   code: https://github.com/gevaertlab/sequoia-pub
 added: '2026-12-11'
 evidence: Here, we introduce SEQUOIA, a linearized transformer model that predicts cancer transcriptomic profiles from WSIs.
+full_name: Histology transcriptome prediction
+aliases:
+- SEQUOIA (histology transcriptome prediction)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

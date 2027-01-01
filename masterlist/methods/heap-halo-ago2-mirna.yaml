@@ -1,4 +1,4 @@
-name: HEAP (Halo-Ago2 miRNA)
+name: HEAP
 category: wet
 summary: In vivo Halo-enhanced Ago2 pull-down sequencing method using a conditional endogenous Halo-Ago2 knock-in mouse to
   map high-resolution miRNA-mRNA binding targets in tissues.
@@ -34,3 +34,7 @@ input_sample:
 - fresh-tissue
 builds_on:
 - eclip
+full_name: Halo-Ago2 miRNA
+aliases:
+- HEAP (Halo-Ago2 miRNA)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

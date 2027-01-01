@@ -1,4 +1,4 @@
-name: DMS-seq (RNA structure)
+name: DMS-seq
 category: wet
 summary: In vivo dimethyl sulfate modification of unpaired A and C followed by deep sequencing to probe RNA structure genome-wide
   at single-nucleotide resolution. Not the DMS-seq (protein-DNA footprinting) genomic chromatin-footprinting and nucleosome-center
@@ -33,3 +33,7 @@ builds_on:
 - ribosome-profiling
 input_sample:
 - live-cells
+full_name: RNA structure
+aliases:
+- DMS-seq (RNA structure)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

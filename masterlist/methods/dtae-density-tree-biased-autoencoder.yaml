@@ -1,4 +1,4 @@
-name: DTAE (density tree-biased autoencoder)
+name: DTAE
 full_name: Density tree-biased autoencoder
 category: dry
 summary: Extracts a density-based tree from scRNA-seq data and uses a tree-biased autoencoder to visualise hierarchical differentiation
@@ -22,3 +22,6 @@ links:
 added: '2026-12-19'
 evidence: We then introduce density-tree biased autoencoder (DTAE), a tree-biased autoencoder that emphasizes the tree structure
   of the data in low dimensional space.
+aliases:
+- DTAE (density tree-biased autoencoder)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: muSeq (bisulfite template barcoding)
+name: muSeq
 full_name: mutational sequencing
 category: wet
 summary: muSeq marks template molecules with random bisulfite-induced mutation patterns to support molecule counting and long-range
@@ -29,3 +29,6 @@ builds_on:
 - bisulfite-sequencing-frommer-1992
 input_sample:
 - live-cells
+aliases:
+- muSeq (bisulfite template barcoding)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

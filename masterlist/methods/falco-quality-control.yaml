@@ -1,4 +1,4 @@
-name: Falco (quality control)
+name: Falco
 category: dry
 summary: Faster replacement for FastQC that checks raw read quality.
 readouts:
@@ -20,3 +20,7 @@ links:
 added: '2026-12-29'
 evidence: We present Falco, an emulation of the popular FastQC tool that runs on average three times faster while generating
   equivalent results.
+full_name: Quality control
+aliases:
+- Falco (quality control)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: scMEB (differential expression)
+name: scMEB
 category: dry
 summary: Clustering-independent detection of differentially expressed genes in scRNA-seq using a single-cell minimum enclosing
   ball. Not the SC-MEB hidden Markov random field empirical-Bayes spatial clustering tool (Yang/Liu 2021) that shares the
@@ -24,3 +24,7 @@ added: '2026-12-18'
 evidence: To address these difficulties, a new, accurate, and fast method for detecting DEGs in scRNA-seq data is needed.ResultsHere,
   we propose single-cell minimum enclosing ball (scMEB), a novel and fast method for detecting single-cell DEGs without prior
   cell clustering results.
+full_name: Differential expression
+aliases:
+- scMEB (differential expression)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

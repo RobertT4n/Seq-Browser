@@ -1,4 +1,4 @@
-name: CaTCH (CRISPRa clone tracing)
+name: CaTCH
 category: wet
 summary: Functional lineage tracing system using expressed barcodes and CRISPRa-inducible fluorescent reporters to isolate
   live clonal subpopulations from heterogeneous cell pools.
@@ -32,3 +32,7 @@ input_sample:
 - live-cells
 perturbation:
 - crispr-activation
+full_name: CRISPRa clone tracing
+aliases:
+- CaTCH (CRISPRa clone tracing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

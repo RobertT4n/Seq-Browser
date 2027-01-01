@@ -1,4 +1,4 @@
-name: SNS (single-nucleus sequencing)
+name: SNS
 full_name: Single-nucleus genome sequencing
 category: wet
 summary: Combines flow-sorted single nuclei, whole-genome amplification, and next-generation sequencing to quantify single-cell
@@ -31,3 +31,6 @@ throughput: lt-1e3
 validated_system:
 - cell-line
 - tissue-in-vivo
+aliases:
+- SNS (single-nucleus sequencing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: RECON (H&E whole-slide reconstruction)
+name: RECON
 category: dry
 summary: Two-stage deep learning framework that selects a representative ROI from H&E images and reconstructs single-cell
   transcriptomic or proteomic profiles across the slide. Not the ReCoN (multicellular coordination networks) multilayer intracellular/intercellular
@@ -21,3 +21,7 @@ links: {}
 added: '2026-11-08'
 evidence: Here we present RECON, a two-stage framework that performs ROI inference and whole-slide molecular reconstruction
   at single-cell resolution
+full_name: H&E whole-slide reconstruction
+aliases:
+- RECON (H&E whole-slide reconstruction)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

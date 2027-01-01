@@ -1,4 +1,4 @@
-name: STAGE (ChIP sequence tag enrichment)
+name: STAGE
 category: wet
 summary: STAGE is based on high-throughput sequencing of concatemerized tags derived from target DNA enriched by chromatin
   immunoprecipitation.
@@ -28,3 +28,7 @@ species:
 targets:
 - TBP
 - E2F4
+full_name: ChIP sequence tag enrichment
+aliases:
+- STAGE (ChIP sequence tag enrichment)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

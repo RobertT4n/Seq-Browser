@@ -1,4 +1,4 @@
-name: DiffFormer (bulk deconvolution)
+name: DiffFormer
 category: dry
 summary: Conditional diffusion transformer for bulk RNA-seq deconvolution.
 readouts:
@@ -20,3 +20,7 @@ links:
 added: '2026-12-11'
 evidence: Methods In this study, we introduce DiffFormer, a novel deconvolution model that, for the first time, integrates
   a conditional diffusion model with a Transformer architecture.
+full_name: Bulk deconvolution
+aliases:
+- DiffFormer (bulk deconvolution)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

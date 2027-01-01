@@ -1,4 +1,4 @@
-name: Dynamo (vector fields)
+name: Dynamo
 category: dry
 summary: Learns RNA velocity and a continuous vector field of cell states, and predicts cell fates from it.
 readouts:
@@ -22,3 +22,7 @@ added: '2026-12-28'
 evidence: Here, we introduce an analytical framework dynamo (https://github.com/aristoteleo/dynamo-release), which infers
   absolute RNA velocity, reconstructs continuous vector fields that predict cell fates, employs differential geometry to extract
   underlying regulations, and ultimately predicts optimal reprogramming paths and perturbation outcomes.
+full_name: Vector fields
+aliases:
+- Dynamo (vector fields)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: SIGMA (scRNA-seq clusterability)
+name: SIGMA
 category: dry
 summary: Measures clusterability in single-cell transcriptomics data to identify cell clusters with non-random substructure.
   Not the SIGMA (signalling cascades) mechanistic receptor-to-TF signalling framework (Liaskos/Hatzimanikatis 2026) that shares
@@ -22,3 +22,6 @@ added: '2026-11-21'
 evidence: SIGMA uses a random matrix theory-derived measure to identify clusters that may contain previously overlooked phenotypes.
 aliases:
 - phiclust
+- SIGMA (scRNA-seq clusterability)
+full_name: scRNA-seq clusterability
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

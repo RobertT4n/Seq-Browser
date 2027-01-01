@@ -1,4 +1,4 @@
-name: μDamID (microfluidic single-cell DamID)
+name: μDamID
 category: wet
 summary: Isolates, images and sorts single cells on a microfluidic chip and then runs DamID, giving paired imaging and sequencing
   of protein-DNA contacts for each cell.
@@ -35,3 +35,7 @@ input_sample:
 - live-cells
 targets:
 - LMNB1
+full_name: Microfluidic single-cell DamID
+aliases:
+- μDamID (microfluidic single-cell DamID)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

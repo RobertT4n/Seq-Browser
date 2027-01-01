@@ -1,4 +1,4 @@
-name: FOCUS (spatial multi-omics preprocessing)
+name: FOCUS
 category: dry
 summary: Preprocessing, alignment and resolution-matched integration of spatial omics and imaging. Not the FOCUS alignment-free
   non-negative least-squares metagenomic taxonomic profiler that shares the name.
@@ -23,3 +23,7 @@ evidence: We present FOCUS, an open-source Python package that takes raw data fr
   imaging, Raman spectroscopy imaging and brightfield or fluorescence microscopy through modality-specific preprocessing,
   interactive spatial alignment and resolution-matching registration to a unified MuData object, driven by a single configuration
   file.
+full_name: Spatial multi-omics preprocessing
+aliases:
+- FOCUS (spatial multi-omics preprocessing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

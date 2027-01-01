@@ -1,4 +1,4 @@
-name: ChAMP (antibody-guided methylation)
+name: ChAMP
 full_name: Chromatin Antibody-mediated Methylating Protein
 category: wet
 summary: A GpC methyltransferase fused to protein G is tethered to an antibody in situ, and the methylation it leaves marks
@@ -39,3 +39,6 @@ targets:
 - H3K27ac
 builds_on:
 - chip-seq
+aliases:
+- ChAMP (antibody-guided methylation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

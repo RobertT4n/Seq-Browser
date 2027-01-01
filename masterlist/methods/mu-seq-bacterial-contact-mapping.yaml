@@ -1,4 +1,4 @@
-name: Mu-seq (bacterial contact mapping)
+name: Mu-seq
 category: wet
 summary: Crosslinking-free mapping of DNA proximity in live bacteria by tracking transposition from barcoded Mu prophages.
   Not Mu-seq (maize transposon tagging) or muSeq (bisulfite template barcoding) that share the name.
@@ -28,3 +28,7 @@ input_sample:
 - live-cells
 builds_on:
 - hi-c
+full_name: Bacterial contact mapping
+aliases:
+- Mu-seq (bacterial contact mapping)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

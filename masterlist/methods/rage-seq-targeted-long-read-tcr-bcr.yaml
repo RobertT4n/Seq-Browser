@@ -1,4 +1,4 @@
-name: RAGE-seq (targeted long-read TCR/BCR)
+name: RAGE-seq
 full_name: Repertoire and Gene Expression by Sequencing
 category: wet
 summary: Targeted long-read capture of TCR/BCR transcripts from droplet-barcoded single-cell libraries, paired with short-read
@@ -42,3 +42,6 @@ input_sample:
 throughput: 1e3-1e4
 builds_on:
 - single-cell-rna-seq
+aliases:
+- RAGE-seq (targeted long-read TCR/BCR)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: SCDD (scRNA-seq imputation)
+name: SCDD
 category: dry
 summary: Two-stage diffusion and denoising imputation of scRNA-seq dropouts that avoids over-smoothing. Not the scDD statistical
   framework for identifying differential expression distributions in scRNA-seq (Korthauer/Kendziorski 2016) that shares the
@@ -20,3 +20,7 @@ links: {}
 added: '2026-12-19'
 evidence: To solve this difficulty, we propose a novel two-stage diffusion-denoising method called SCDD for large-scale single-cell
   RNA-seq imputation in this paper.
+full_name: scRNA-seq imputation
+aliases:
+- SCDD (scRNA-seq imputation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

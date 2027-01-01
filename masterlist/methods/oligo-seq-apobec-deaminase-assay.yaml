@@ -1,4 +1,4 @@
-name: Oligo-seq (APOBEC deaminase assay)
+name: Oligo-seq
 category: wet
 summary: An in vitro sequencing assay identifies DNA sequence contexts that promote APOBEC3A and APOBEC3B deaminase activity.
   Not the OligoSeq rapid nanopore sequencing workflow for single-stranded DNA oligonucleotides (Ramirez-Garcia/Heinis 2026)
@@ -30,3 +30,7 @@ validated_system:
 - cell-line
 builds_on:
 - ribosome-profiling
+full_name: APOBEC deaminase assay
+aliases:
+- Oligo-seq (APOBEC deaminase assay)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

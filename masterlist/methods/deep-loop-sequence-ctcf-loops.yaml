@@ -1,4 +1,4 @@
-name: Deep-loop (sequence CTCF loops)
+name: Deep-loop
 category: dry
 summary: A convolutional neural network predicts CTCF-mediated chromatin loops from genomic sequence features. Not the DeepLoop
   Hi-C bias-correction and deep-learning signal-enhancement tool (Zhang/Jin 2022) that shares the name.
@@ -18,3 +18,7 @@ links:
   code: https://github.com/linDing-group/Deep-loop
 added: '2026-11-21'
 evidence: Deep-loop integrates nucleotide and other sequence-derived features to predict chromatin loops across cell types.
+full_name: Sequence CTCF loops
+aliases:
+- Deep-loop (sequence CTCF loops)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

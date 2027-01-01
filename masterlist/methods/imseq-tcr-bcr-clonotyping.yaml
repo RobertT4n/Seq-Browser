@@ -1,4 +1,4 @@
-name: IMSEQ (TCR/BCR clonotyping)
+name: IMSEQ
 category: dry
 summary: Tool for clonotype assignment from TCR/BCR NGS reads with error-aware V, J and CDR3 identification. Not the Im-seq
   multimodal microfluidic droplet imaging-and-scRNA-seq wet assay (Xu/Guck 2025) that shares the name.
@@ -20,3 +20,7 @@ links:
 added: '2026-11-13'
 evidence: Results We present IMSEQ, a method to derive clonotype repertoires from NGS data with sophisticated routines for
   handling errors stemming from PCR and sequencing artefacts.
+full_name: TCR/BCR clonotyping
+aliases:
+- IMSEQ (TCR/BCR clonotyping)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

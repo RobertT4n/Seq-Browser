@@ -1,4 +1,4 @@
-name: MOSAIC (Hi-C compartments)
+name: MOSAIC
 full_name: MOdularity and Singular vAlue decomposition-based Identification of Compartments
 category: dry
 summary: Detects chromatin compartment states, including fine-scale micro-compartments, from Hi-C data. Not the MOSAIC (Salter-Townshend
@@ -20,3 +20,6 @@ reference:
 links: {}
 added: '2026-11-21'
 evidence: MOSAIC identifies two additional compartmental states in regions ambiguous under the A/B compartment scheme.
+aliases:
+- MOSAIC (Hi-C compartments)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

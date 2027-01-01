@@ -1,4 +1,4 @@
-name: 5' RACE-Seq (template-switching nanopore)
+name: 5' RACE-Seq
 full_name: 5' rapid amplification of cDNA ends sequencing
 category: wet
 summary: Template-switching 5' RACE with hybrid DNA/RNA oligonucleotides coupled to targeted nanopore sequencing to define
@@ -34,3 +34,6 @@ builds_on:
 - race-seq
 validated_system:
 - cell-line
+aliases:
+- 5' RACE-Seq (template-switching nanopore)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

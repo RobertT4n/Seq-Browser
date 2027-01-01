@@ -1,4 +1,4 @@
-name: bcSeq (screen barcode mapping)
+name: bcSeq
 category: dry
 summary: A tool that maps sequencing reads to barcode libraries in shRNA and CRISPR screens while accounting for sequencing
   error. Not the BC-seq live-imaging behavior-coupled single-cell RNA-seq assay that shares the name.
@@ -18,3 +18,7 @@ links:
   code: https://github.com/jl354/bcSeq
 added: '2026-11-21'
 evidence: bcSeq maps reads to a barcode library and resolves ambiguous mappings using a sequencing error model.
+full_name: screen barcode mapping
+aliases:
+- bcSeq (screen barcode mapping)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: TAS-seq (adenosine profiling)
+name: TAS-seq
 full_name: TadA-8e adenosine sequencing
 category: wet
 summary: Subcellular-targeted TadA-8e deaminase edits single-stranded adenosines, mapping RNA structure and compartment-specific
@@ -39,3 +39,6 @@ input_sample:
 - low-input
 builds_on:
 - apex-seq
+aliases:
+- TAS-seq (adenosine profiling)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

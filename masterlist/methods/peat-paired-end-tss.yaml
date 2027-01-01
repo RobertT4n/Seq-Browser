@@ -1,4 +1,4 @@
-name: PEAT (paired-end TSS)
+name: PEAT
 category: wet
 summary: Paired-end analysis of transcription start sites sequencing strategy that captures paired 5' and internal tags for
   robust genome-wide mapping of capped transcripts.
@@ -29,3 +29,7 @@ validated_system:
 - tissue-in-vivo
 input_sample:
 - fresh-tissue
+full_name: Paired-end TSS
+aliases:
+- PEAT (paired-end TSS)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

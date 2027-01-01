@@ -1,4 +1,4 @@
-name: DreaM (repetitive-region pipeline)
+name: DreaM
 full_name: Deduplication of Reads for Enhanced and Accurate Mapping
 category: dry
 summary: Pipeline that removes PCR duplicates and trims reads before mapping to improve peak detection in repetitive regions
@@ -20,3 +20,6 @@ links: {}
 added: '2026-11-14'
 evidence: we developed DreaM (Deduplication of Reads for Enhanced and Accurate Mapping), a computational pipeline that prioritises
   the preprocessing of raw sequencing data.
+aliases:
+- DreaM (repetitive-region pipeline)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

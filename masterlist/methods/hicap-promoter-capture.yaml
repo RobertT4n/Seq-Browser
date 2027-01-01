@@ -1,4 +1,4 @@
-name: HiCap (promoter capture)
+name: HiCap
 category: wet
 summary: Hi-C with a frequent-cutting enzyme followed by capture of promoter fragments. Maps promoter contacts at close to
   single-enhancer resolution.
@@ -32,3 +32,7 @@ validated_system:
 - cell-line
 input_sample:
 - nuclei
+full_name: Promoter capture
+aliases:
+- HiCap (promoter capture)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

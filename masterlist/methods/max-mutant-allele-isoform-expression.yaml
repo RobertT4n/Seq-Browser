@@ -1,4 +1,4 @@
-name: MAX (mutant-allele isoform expression)
+name: MAX
 category: dry
 summary: Quantifies mutant-allele expression at isoform level from RNA-seq given a list of mutations by building mutant reference
   transcripts.
@@ -21,3 +21,7 @@ links:
 added: '2026-12-19'
 evidence: We have developed and implemented a method, named MAX, for quantifying mutant-allele expression given a list of
   mutations.
+full_name: Mutant-allele isoform expression
+aliases:
+- MAX (mutant-allele isoform expression)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

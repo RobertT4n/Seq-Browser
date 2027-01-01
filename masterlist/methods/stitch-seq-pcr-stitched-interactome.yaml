@@ -1,4 +1,4 @@
-name: Stitch-seq (PCR-stitched interactome)
+name: Stitch-seq
 category: wet
 summary: Joins the two genes of each interacting protein pair by PCR so that pooled sequencing keeps the pairing. Not Stitch-seq,
   the 2026 CRISPR response assay.
@@ -24,3 +24,7 @@ evidence: We describe a massively parallel interactome-mapping pipeline, Stitch-
   sequencing and used it to generate a new human interactome dataset.
 species:
 - human
+full_name: PCR-stitched interactome
+aliases:
+- Stitch-seq (PCR-stitched interactome)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

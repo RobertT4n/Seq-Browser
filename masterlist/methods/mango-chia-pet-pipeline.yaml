@@ -1,4 +1,4 @@
-name: Mango (ChIA-PET pipeline)
+name: Mango
 category: dry
 summary: Processes ChIA-PET data to identify chromatin interactions while correcting biases and estimating statistical confidence.
   Not the MANGO (spatial relationships) multi-scale spatial-omics cellular-neighborhood analysis tool that shares the name.
@@ -21,3 +21,7 @@ links:
 added: '2026-11-21'
 evidence: Mango provides statistical confidence estimates for ChIA-PET interactions and corrects for biases including peak
   enrichment and genomic proximity.
+full_name: ChIA-PET pipeline
+aliases:
+- Mango (ChIA-PET pipeline)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

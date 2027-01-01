@@ -1,4 +1,4 @@
-name: STEP (SRT embedding)
+name: STEP
 full_name: Spatial Transcriptomics Embedding Procedure
 category: dry
 summary: Model combines transcriptional, batch and spatial information to identify cell types and spatial domains across transcriptomics
@@ -21,3 +21,6 @@ reference:
 links: {}
 added: '2026-11-21'
 evidence: STEP combines a Transformer and variational autoencoder backbone with batch-effect and spatial models.
+aliases:
+- STEP (SRT embedding)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

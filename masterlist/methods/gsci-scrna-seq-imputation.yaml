@@ -1,4 +1,4 @@
-name: GSCI (scRNA-seq imputation)
+name: GSCI
 full_name: Generative and Sparse Compressed Sensing Imputation
 category: dry
 summary: Imputes single-cell dropouts with probabilistic modelling and sparse optimization. Not the G-SCI ChIP-seq chromatin-altering
@@ -22,3 +22,6 @@ links:
 added: '2026-12-11'
 evidence: To address the dual challenges of data imputation and dimensionality reduction, we propose an integrated recovery
   framework that combines probabilistic modeling with sparse optimization.
+aliases:
+- GSCI (scRNA-seq imputation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

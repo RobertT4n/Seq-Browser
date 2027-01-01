@@ -1,4 +1,4 @@
-name: Synapse-seq (synaptic barcoding)
+name: Synapse-seq
 category: wet
 summary: In vivo method that routes cell-identifying barcoded mRNAs to synapses via targeting proteins, read out by single-cell
   and spatial genomics. Not the T-B immune synapse method that shares the name.
@@ -31,3 +31,7 @@ evidence: We present Synapse-seq, an in vivo strategy in which cell-identifying 
 input_sample:
 - nuclei
 throughput: 1e4-1e5
+full_name: Synaptic barcoding
+aliases:
+- Synapse-seq (synaptic barcoding)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

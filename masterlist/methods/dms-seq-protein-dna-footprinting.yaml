@@ -1,4 +1,4 @@
-name: DMS-seq (protein-DNA footprinting)
+name: DMS-seq
 category: wet
 summary: Genomic footprinting by in vivo dimethyl sulfate treatment of cells, mapping protein-DNA interactions and nucleosome
   centers. Not the DMS-seq (RNA structure) in vivo RNA secondary-structure probing assay (Rouskin/Weissman 2014) that shares
@@ -25,3 +25,7 @@ chemistry:
 - lesion-excision
 input_sample:
 - live-cells
+full_name: Protein-DNA footprinting
+aliases:
+- DMS-seq (protein-DNA footprinting)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

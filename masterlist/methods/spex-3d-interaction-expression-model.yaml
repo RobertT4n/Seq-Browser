@@ -1,4 +1,4 @@
-name: SpEx (3D-interaction expression model)
+name: SpEx
 full_name: Spatial Gene Expression
 category: dry
 summary: Predicts gene expression using a model that incorporates protein-mediated spatial chromatin interactions. Not the
@@ -23,3 +23,6 @@ added: '2026-11-15'
 evidence: SpEx adds cohesin-, CTCF- and RNAPOL2-mediated ChIA-PET interactions to a gene expression prediction model.
 links:
   code: https://github.com/SFGLab/spex
+aliases:
+- SpEx (3D-interaction expression model)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

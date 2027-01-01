@@ -1,4 +1,4 @@
-name: Cell-ID (gene signatures)
+name: Cell-ID
 category: dry
 summary: A clustering-free statistical method that extracts per-cell gene signatures for cell identity recognition. Not the
   CELLiD atlas-mapping cell-type annotation tool in DISCO (Li/Chen 2021) that shares the name.
@@ -20,3 +20,7 @@ links:
 added: '2026-11-21'
 evidence: Cell-ID extracts per-cell gene signatures and uses them for cell identity recognition across donors, tissues, organisms
   and single-cell omics technologies.
+full_name: Gene signatures
+aliases:
+- Cell-ID (gene signatures)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

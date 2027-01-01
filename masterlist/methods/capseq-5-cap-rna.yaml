@@ -1,4 +1,4 @@
-name: CapSeq (5'-cap RNA)
+name: CapSeq
 category: wet
 summary: CapSeq uses enzymatic 5'-anchored RNA profiling to identify candidate transcription start sites. Not the CAP-seq
   hydrogel single-microbe long-read genome sequencing platform that shares the name.
@@ -27,3 +27,7 @@ builds_on:
 - cage
 validated_system:
 - tissue-in-vivo
+full_name: 5'-cap RNA
+aliases:
+- CapSeq (5'-cap RNA)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: ACAPseq (polyribosome PPI)
+name: ACAPseq
 full_name: Affinity Capture of Polyribosomes followed by RNA sequencing
 category: wet
 summary: Polyribosomes are captured on an immobilised protein bait through their nascent polypeptides and the enriched mRNAs
@@ -35,3 +35,6 @@ validated_system:
 - cell-line
 builds_on:
 - rna-seq
+aliases:
+- ACAPseq (polyribosome PPI)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

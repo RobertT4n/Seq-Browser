@@ -1,4 +1,4 @@
-name: TRIDENT (tandem repeats)
+name: TRIDENT
 category: dry
 summary: Profile hidden Markov model tool that genotypes multi-motif tandem repeats on individual long reads without assuming
   ploidy. Not TRIDENT (eDNA vertebrate taxonomy) or TrIdent (transductomics R package) that share the name.
@@ -25,3 +25,7 @@ added: '2026-12-11'
 evidence: To address this gap, we developed TRIDENT, a profile hidden Markov model-based tool that deconvolutes multi-motif
   repeat architectures across thousands of individual reads and reconstructs within-sample repeat population structures without
   assumptions of ploidy.
+full_name: Tandem repeats
+aliases:
+- TRIDENT (tandem repeats)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

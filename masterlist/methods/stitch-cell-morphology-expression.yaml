@@ -1,4 +1,4 @@
-name: STITCH (cell morphology-expression)
+name: STITCH
 category: dry
 summary: Links cell boundary shape to gene expression in spatial data. Not the STITCH (spatial imputation) flow-matching spatial
   transcriptomics imputation framework (Wang/Li 2026) that shares the name.
@@ -20,3 +20,7 @@ links:
 added: '2026-12-11'
 evidence: We present an interpretable representation of cellular boundary contours, based on tangent principal component analysis
   (TPCA) in a Kendall shape manifold, that captures size-independent contour shape features.
+full_name: Cell morphology-expression
+aliases:
+- STITCH (cell morphology-expression)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: FragSeq (RNA structure)
+name: FragSeq
 full_name: Fragmentation sequencing for RNA structure probing
 category: wet
 summary: Transcriptome-wide RNA secondary-structure probing that cleaves single-stranded RNA with nuclease P1 and sequences
@@ -34,3 +34,6 @@ input_sample:
 - live-cells
 validated_system:
 - cell-line
+aliases:
+- FragSeq (RNA structure)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

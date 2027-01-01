@@ -1,4 +1,4 @@
-name: MEDUSA (methylation duplex cfDNA sequencing)
+name: MEDUSA
 category: wet
 summary: Duplex DNA sequencing library method (MEDUSA) that minimizes double-stranded DNA resynthesis to maximize duplex recovery,
   sequencing yield, and error-corrected accuracy in cell-free DNA.
@@ -30,3 +30,7 @@ input_sample:
 validated_system:
 - tissue-in-vivo
 - primary-cells
+full_name: Methylation duplex cfDNA sequencing
+aliases:
+- MEDUSA (methylation duplex cfDNA sequencing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

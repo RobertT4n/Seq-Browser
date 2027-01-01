@@ -1,4 +1,4 @@
-name: scFormer (single-cell transformer)
+name: scFormer
 category: dry
 summary: Uses a transformer architecture to learn universal cell and gene representations from single-cell sequencing data
   for diverse downstream tasks. Not the scFormer (rare cells) heterogeneous cell-gene graph transformer for rare cell states
@@ -20,3 +20,7 @@ links:
 added: '2026-12-18'
 evidence: We hereby propose scFormer, a novel transformer-based deep learning framework to jointly optimize cell and gene
   embeddings for single-cell biology in an unsupervised manner.
+full_name: Single-cell transformer
+aliases:
+- scFormer (single-cell transformer)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

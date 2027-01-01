@@ -1,4 +1,4 @@
-name: ClickSeq (click-chemistry RNA-seq)
+name: ClickSeq
 category: wet
 summary: NGS library synthesis that ligates Illumina adaptors by click chemistry after azido-dideoxynucleotide random termination
   of reverse transcription. Not the click-seq pooled yeast CYP2C9 variant activity/abundance screen that shares the name.
@@ -29,3 +29,7 @@ builds_on:
 - sanger-sequencing
 input_sample:
 - low-input
+full_name: Click-chemistry RNA-seq
+aliases:
+- ClickSeq (click-chemistry RNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: ID-seq (antibody-oligo phenotyping)
+name: ID-seq
 full_name: Immuno-Detection by sequencing
 category: wet
 summary: DNA-tagged antibodies and sequencing quantify multiple proteins across samples for cellular phenotyping and compound
@@ -33,3 +33,6 @@ input_sample:
 - fixed-cells
 perturbation:
 - chemical-perturbation
+aliases:
+- ID-seq (antibody-oligo phenotyping)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

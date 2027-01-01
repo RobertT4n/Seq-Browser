@@ -1,4 +1,4 @@
-name: INSERT-seq (RNAPII elongation screen)
+name: INSERT-seq
 full_name: INtegrated Sequences on Expression of RNA and Translation
 category: wet
 summary: Screens thousands of integrated test sequences for their effect on transcription elongation and RNA output by high-throughput
@@ -35,3 +35,6 @@ validated_system:
 builds_on:
 - sort-seq
 - pro-cap
+aliases:
+- INSERT-seq (RNAPII elongation screen)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

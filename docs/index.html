@@ -7,7 +7,7 @@
 <meta name="description" content="A curated, continuously updated catalogue of sequencing assays and analysis tools.">
 <link rel="alternate" type="application/json" href="methods.json" title="Seq-Browser database (JSON)">
 <link rel="icon" href="brand/seqbrowser-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261228-bar">
+<link rel="stylesheet" href="style.css?v=20270101-status">
 <style>
 @media (min-width:641px) {
   main > table { table-layout:fixed; }
@@ -47,9 +47,11 @@
     <button class="chip" id="new30" type="button" aria-pressed="false" title="Papers first published in the 30 days before the last update">New (30 days)</button>
     <button class="btn" id="dl" type="button" title="Downloads exactly the methods currently shown, with your filters applied">Download CSV</button>
   </div>
-  <div class="count subbar" id="count" aria-live="polite"></div>
   <details id="fwrap" class="fw" open><summary>Filters <span id="fcount"></span></summary><div id="facets"></div></details>
-  <p style="margin:6px 0 2px;color:var(--muted);font-size:12px">All selected filters must match; selecting both scope values matches either.</p>
+  <div class="table-status">
+    <div class="count" id="count" aria-live="polite"></div>
+    <span class="filter-note">All selected filters must match; selecting both scope values matches either.</span>
+  </div>
   <div id="active"></div>
   <table>
     <thead><tr>
@@ -191,7 +193,7 @@ function render() {
   });
   document.querySelectorAll("th.sort").forEach(th => th.dataset.dir = th.dataset.key === sortKey ? sortDir : "");
   const queryWords = q.split(/\s+/).filter(Boolean), suggestsReadouts = queryWords.length === 2 && queryWords.includes("rna") && queryWords.includes("atac");
-  document.getElementById("count").innerHTML = `${rows.length} of ${pool.length} methods` + (new30 ? " · papers published in the last 30 days" : "") + (hiddenDry ? ` · <button type="button" class="showdry" id="showdry">${hiddenDry} computational tool${hiddenDry > 1 ? "s" : ""} also match: show</button>` : "") + (suggestsReadouts ? ' · <button type="button" class="showdry" id="readout-suggestion">Filter for RNA + chromatin accessibility</button>' : "");
+  document.getElementById("count").innerHTML = `<strong>${rows.length.toLocaleString()}</strong> of ${pool.length.toLocaleString()} methods` + (new30 ? " · papers published in the last 30 days" : "") + (hiddenDry ? ` · <button type="button" class="showdry" id="showdry">${hiddenDry} computational tool${hiddenDry > 1 ? "s" : ""} also match: show</button>` : "") + (suggestsReadouts ? ' · <button type="button" class="showdry" id="readout-suggestion">Filter for RNA + chromatin accessibility</button>' : "");
   { const b = document.getElementById("showdry"); if (b) b.onclick = () => { document.getElementById("kind").value = "all"; render(); }; }
   { const b = document.getElementById("readout-suggestion"); if (b) b.onclick = () => { ["rna", "chromatin-accessibility"].forEach(v => { on.readouts.add(v); const cb = [...document.querySelectorAll('#facets input[data-k="readouts"]')].find(x => x.dataset.v === v); if (cb) cb.checked = true; }); document.getElementById("q").value = ""; render(); }; }
   document.querySelector(".drytog").classList.toggle("hint", hiddenDry > 0);

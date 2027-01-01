@@ -1,4 +1,4 @@
-name: Im-seq (imaging-coupled droplet scRNA-seq)
+name: Im-seq
 category: wet
 summary: Multimodal droplet barcoding that tracks each microfluidic droplet across imaging and single-cell gene expression,
   linking phenotype to transcriptome. Not the IMSEQ computational TCR/BCR repertoire clonotyping tool (Kuchenbecker/Robinson
@@ -28,3 +28,7 @@ builds_on:
 validated_system:
 - cell-line
 throughput: lt-1e3
+full_name: Imaging-coupled droplet scRNA-seq
+aliases:
+- Im-seq (imaging-coupled droplet scRNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

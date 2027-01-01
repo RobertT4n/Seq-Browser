@@ -1,4 +1,4 @@
-name: SPARC (single-cell mRNA + protein)
+name: SPARC
 category: wet
 summary: Single-cell RNA-seq combined with proximity extension assays to co-measure mRNA and 89 intracellular proteins in
   the same cells. Not the SPARC (histology expression programs) H&E-derived spatial gene-expression survival predictor (Ayed/Barzilay
@@ -36,3 +36,7 @@ validated_system:
 input_sample:
 - live-cells
 throughput: lt-1e3
+full_name: Single-cell mRNA + protein
+aliases:
+- SPARC (single-cell mRNA + protein)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

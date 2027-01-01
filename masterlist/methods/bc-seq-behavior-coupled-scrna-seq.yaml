@@ -1,4 +1,4 @@
-name: BC-seq (behavior-coupled scRNA-seq)
+name: BC-seq
 full_name: behavior-coupled single-cell sequencing
 category: wet
 summary: BC-seq uses live-cell imaging to identify and isolate cells by migratory behavior for single-cell transcriptomic
@@ -30,3 +30,6 @@ input_sample:
 - live-cells
 builds_on:
 - single-cell-rna-seq
+aliases:
+- BC-seq (behavior-coupled scRNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

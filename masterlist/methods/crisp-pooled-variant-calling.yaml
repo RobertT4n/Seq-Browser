@@ -1,4 +1,4 @@
-name: CRISP (pooled variant calling)
+name: CRISP
 category: dry
 summary: Finds rare and common variants in sequencing of pooled DNA samples.
 readouts:
@@ -21,3 +21,7 @@ evidence: 'We describe a novel statistical approach, CRISP [Comprehensive Read a
   Polymorphisms (SNPs) from Pooled sequencing] that is able to identify both rare and common variants by using two approaches:
   (i) comparing the distribution of allele counts across multiple pools using contingency tables and (ii) evaluating the probability
   of observing multiple non-r'
+full_name: Pooled variant calling
+aliases:
+- CRISP (pooled variant calling)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

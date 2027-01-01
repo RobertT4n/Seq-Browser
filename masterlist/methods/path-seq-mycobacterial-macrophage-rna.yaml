@@ -1,4 +1,4 @@
-name: Path-seq (mycobacterial macrophage RNA)
+name: Path-seq
 category: wet
 summary: Method to sequence tiny amounts of Mycobacterium tuberculosis transcripts within up to million-fold excess host RNA.
   Not the PATHseq non-human-primer preferential cDNA amplification assay for viral/clinical pathogens (Ge/Chen 2015) that
@@ -30,3 +30,7 @@ chemistry:
 - reverse-transcription
 input_sample:
 - live-cells
+full_name: Mycobacterial macrophage RNA
+aliases:
+- Path-seq (mycobacterial macrophage RNA)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

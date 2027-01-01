@@ -1,4 +1,4 @@
-name: CRISPRi-seq (bacterial fitness)
+name: CRISPRi-seq
 category: wet
 summary: Inducible CRISPR interference system for genome-wide fitness testing of Streptococcus pneumoniae in one sequencing
   step, applied in a mouse pneumonia model. Not the CRISPRiSeq yeast pairwise genetic-interaction screen across environments
@@ -34,3 +34,7 @@ variant_of:
 - crispri-a-pooled-screening
 validated_system:
 - tissue-in-vivo
+full_name: Bacterial fitness
+aliases:
+- CRISPRi-seq (bacterial fitness)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

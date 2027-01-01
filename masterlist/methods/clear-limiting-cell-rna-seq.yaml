@@ -1,4 +1,4 @@
-name: CLEAR (limiting-cell RNA-seq)
+name: CLEAR
 full_name: coverage-based limiting-cell experiment analysis for RNA-seq
 category: dry
 summary: Coverage-based workflow that selects reliably quantifiable transcripts in limiting-cell RNA-seq data before differential
@@ -23,3 +23,6 @@ links:
 added: '2026-11-14'
 evidence: Herein, we present CLEAR, a workflow that identifies reliably quantifiable transcripts in lcRNA-seq data for differentially
   expressed genes (DEG) analysis.
+aliases:
+- CLEAR (limiting-cell RNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

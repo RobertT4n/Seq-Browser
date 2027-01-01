@@ -1,4 +1,4 @@
-name: STORM-seq (single-cell total RNA)
+name: STORM-seq
 full_name: Single-cell TOtal RNA-seq Miniaturized
 category: wet
 summary: Random-hexamer-primed, ribo-reduced single-cell total RNA-seq protocol using standard laboratory equipment. Not the
@@ -32,3 +32,6 @@ validated_system:
 - cell-line
 input_sample:
 - low-input
+aliases:
+- STORM-seq (single-cell total RNA)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

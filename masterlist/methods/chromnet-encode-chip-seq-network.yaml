@@ -1,4 +1,4 @@
-name: ChromNet (ENCODE ChIP-seq network)
+name: ChromNet
 category: dry
 summary: Infers a chromatin network of conditional dependencies among transcription-factor and histone ChIP-seq datasets,
   applied to all ENCODE ChIP-seq data. Not the ChromNet multi-task deep-learning model predicting 3D chromatin interactions
@@ -23,3 +23,7 @@ links:
 added: '2026-11-13'
 evidence: We developed a novel statistical method, ChromNet, to infer a network of these interactions, the chromatin network,
   by inferring conditional-dependence relationships among a large number of ChIP-seq data sets.
+full_name: ENCODE ChIP-seq network
+aliases:
+- ChromNet (ENCODE ChIP-seq network)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

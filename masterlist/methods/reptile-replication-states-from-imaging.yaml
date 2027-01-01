@@ -1,4 +1,4 @@
-name: RepTile (replication states from imaging)
+name: RepTile
 category: dry
 summary: Infers allele-resolved replication states from multiplexed FISH and chromosome tracing. Not the REPTILE histone-and-methylation
   tissue-specific enhancer prediction algorithm (He/Ecker 2017) that shares the name.
@@ -22,3 +22,7 @@ links: {}
 added: '2026-12-11'
 evidence: Here, we introduce RepTile, the first systematic framework that infers allele-resolved, single-cell replication
   states directly from multiplexed FISH and chromosome tracing experiments.
+full_name: Replication states from imaging
+aliases:
+- RepTile (replication states from imaging)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: QuEST (ChIP-seq peak caller)
+name: QuEST
 full_name: Quantitative Enrichment of Sequence Tags
 category: dry
 summary: Statistical framework using kernel density estimation to determine positions of protein-DNA contact from ChIP-Seq
@@ -21,3 +21,6 @@ links: {}
 added: '2026-12-19'
 evidence: We here introduce quantitative enrichment of sequence tags (QuEST), a powerful statistical framework based on the
   kernel density estimation approach, which uses ChIP-Seq data to determine positions where protein complexes contact DNA.
+aliases:
+- QuEST (ChIP-seq peak caller)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

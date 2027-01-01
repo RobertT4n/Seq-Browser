@@ -1,4 +1,4 @@
-name: REB-seq (RNA-editing RBP mapping)
+name: REB-seq
 full_name: RNA-Editing-Based-RNA-seq
 category: wet
 summary: An RBP fused to ADAR or APOBEC1 marks its bound transcripts with A-to-I or C-to-U edits, which RNA-seq reads out,
@@ -29,3 +29,6 @@ validated_system:
 - cell-line
 builds_on:
 - rna-seq
+aliases:
+- REB-seq (RNA-editing RBP mapping)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

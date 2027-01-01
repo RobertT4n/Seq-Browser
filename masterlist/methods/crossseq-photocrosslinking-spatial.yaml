@@ -1,4 +1,4 @@
-name: CrossSeq (photocrosslinking spatial)
+name: CrossSeq
 category: wet
 summary: Spatial transcriptomics workflow using photocrosslinking fluorescent probes and confocal microscopy photoactivation
   to selectively label and sequence user-defined regions of interest in fixed cells.
@@ -32,3 +32,7 @@ input_sample:
 - fixed-cells
 variant_of:
 - spatial-transcriptomics
+full_name: Photocrosslinking spatial
+aliases:
+- CrossSeq (photocrosslinking spatial)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

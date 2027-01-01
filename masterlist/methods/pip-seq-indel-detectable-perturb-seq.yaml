@@ -1,4 +1,4 @@
-name: PIP-seq (indel-detectable Perturb-seq)
+name: PIP-seq
 full_name: Probe-based indel-detectable Perturb-seq
 category: wet
 summary: High-throughput in vivo Perturb-seq on fixed nuclei that reads out guide identity, infers gene editing and profiles
@@ -41,3 +41,6 @@ input_sample:
 - fresh-tissue
 - nuclei
 throughput: 1e4-1e5
+aliases:
+- PIP-seq (indel-detectable Perturb-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

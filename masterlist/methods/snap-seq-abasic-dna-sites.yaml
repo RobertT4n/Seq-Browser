@@ -1,4 +1,4 @@
-name: snAP-seq (abasic DNA sites)
+name: snAP-seq
 category: wet
 summary: Chemically selects abasic sites via their aldehyde group and sequences them to map abasic lesions at single-nucleotide
   resolution. Not the SNAPseq extraction-free single-amplicon HBB clinical screening assay for beta-hemoglobinopathies (Gupta/Ramalingam
@@ -30,3 +30,7 @@ validated_system:
 - cell-line
 builds_on:
 - ap-seq
+full_name: Abasic DNA sites
+aliases:
+- snAP-seq (abasic DNA sites)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

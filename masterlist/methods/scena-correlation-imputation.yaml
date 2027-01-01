@@ -1,4 +1,4 @@
-name: SCENA (correlation imputation)
+name: SCENA
 full_name: Single-cell RNA-seq Correlation completion by ENsemble learning and Auxiliary information
 category: dry
 summary: Imputes scRNA-seq dropout zeros by ensemble learning on gene correlations with auxiliary information. Not the SCENA
@@ -21,3 +21,6 @@ links: {}
 added: '2026-12-19'
 evidence: To address these challenges, we propose Single-cell RNA-seq Correlation completion by ENsemble learning and Auxiliary
   information (SCENA), a novel approach that imputes the correlation matrix of the data of interest instead of the data itself.
+aliases:
+- SCENA (correlation imputation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

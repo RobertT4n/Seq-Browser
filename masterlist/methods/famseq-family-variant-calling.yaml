@@ -1,4 +1,4 @@
-name: FamSeq (family variant calling)
+name: FamSeq
 full_name: Family-Based Sequencing Program
 category: dry
 summary: Calls variants from family sequencing data by combining Mendelian transmission information with sequencing reads.
@@ -23,3 +23,6 @@ evidence: FamSeq integrates Mendelian transmission information and raw sequencin
   be missed.
 links:
   code: https://github.com/wwylab/FamSeq
+aliases:
+- FamSeq (family variant calling)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

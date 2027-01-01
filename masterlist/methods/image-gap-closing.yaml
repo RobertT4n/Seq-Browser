@@ -1,4 +1,4 @@
-name: IMAGE (gap closing)
+name: IMAGE
 full_name: iterative mapping and assembly for gap elimination
 category: dry
 summary: Closes gaps in draft assemblies by repeated mapping and local assembly of short reads.
@@ -21,3 +21,6 @@ links:
 added: '2026-12-29'
 evidence: We present a practical approach that uses Illumina sequences to improve draft genome assemblies by aligning sequences
   against contig ends and performing local assemblies to produce gap-spanning contigs.
+aliases:
+- IMAGE (gap closing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

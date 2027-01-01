@@ -1,4 +1,4 @@
-name: TrIP-seq (transcript isoforms in polysomes)
+name: TrIP-seq
 full_name: Transcript Isoforms in Polysomes sequencing
 category: wet
 summary: Fractionates polysomes and sequences the RNA in each fraction to measure how strongly each transcript isoform is
@@ -31,3 +31,6 @@ validated_system:
 - cell-line
 input_sample:
 - live-cells
+aliases:
+- TrIP-seq (transcript isoforms in polysomes)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

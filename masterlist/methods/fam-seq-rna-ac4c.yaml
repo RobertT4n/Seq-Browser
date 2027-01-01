@@ -1,4 +1,4 @@
-name: FAM-seq (RNA ac4C)
+name: FAM-seq
 full_name: fluorine-assisted metabolic sequencing
 category: wet
 summary: Antibody-free metabolic sequencing maps RNA N4-acetylcytidine across the transcriptome. Not the FamSeq family-based
@@ -30,3 +30,6 @@ added: '2026-11-21'
 evidence: FAM-seq was used to profile ac4C landscapes in human 293T, HeLa, and MDA cell lines.
 builds_on:
 - acrip-seq
+aliases:
+- FAM-seq (RNA ac4C)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

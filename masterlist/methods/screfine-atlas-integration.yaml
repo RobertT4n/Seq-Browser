@@ -1,4 +1,4 @@
-name: scRefine (atlas integration)
+name: scRefine
 category: dry
 summary: Hierarchical and contrastive learning for biologically faithful integration of large heterogeneous single-cell atlases.
   Not the scREFINE label-efficient semi-supervised scGPT embedding refinement tool (Sadik/Progga 2026) that shares the name.
@@ -20,3 +20,7 @@ added: '2026-12-07'
 evidence: We present scRefine, an annotation-aware contrastive learning framework for integrating heterogeneous single-cell
   RNA-seq datasets while refining cell identities from partially labelled data. scRefine learns a biologically structured
   latent space, enabling improved resolution of rare and transcriptionally similar populations.
+full_name: Atlas integration
+aliases:
+- scRefine (atlas integration)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

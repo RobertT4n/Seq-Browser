@@ -1,4 +1,4 @@
-name: LIFE-Seq (GMO transgene enrichment)
+name: LIFE-Seq
 full_name: Large Integrated DNA Fragment Enrichment Sequencing
 category: wet
 summary: Enriches large transgene-associated DNA fragments from GMO genomes with universal tiling probes and reads them with
@@ -37,3 +37,6 @@ builds_on:
 - smrtbell
 validated_system:
 - tissue-in-vivo
+aliases:
+- LIFE-Seq (GMO transgene enrichment)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

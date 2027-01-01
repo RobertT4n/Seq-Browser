@@ -1,4 +1,4 @@
-name: PBS (pair-barcode sequencing)
+name: PBS
 full_name: Pair-barcode sequencing
 category: wet
 summary: Combinatorial forward and reverse pair-barcoding strategy for large-scale multiplexed high-throughput sequencing
@@ -30,3 +30,6 @@ validated_system:
 - tissue-in-vivo
 input_sample:
 - fresh-tissue
+aliases:
+- PBS (pair-barcode sequencing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: BARseq (in situ neuronal projection)
+name: BARseq
 category: wet
 summary: Uses RNA barcoding and in situ barcode sequencing to map projections of spatially resolved neurons. Not the BAR-seq
   amplicon clonal-tracking protocol for gene-edited cells that shares the name.
@@ -33,3 +33,7 @@ builds_on:
 throughput: 1e3-1e4
 input_sample:
 - fresh-tissue
+full_name: In situ neuronal projection
+aliases:
+- BARseq (in situ neuronal projection)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

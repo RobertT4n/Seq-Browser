@@ -1,4 +1,4 @@
-name: BRICseq (brain-wide connectivity)
+name: BRICseq
 category: wet
 summary: DNA barcoding and sequencing map region-to-region neuronal connectivity in individual brains. Not the BRIC-seq BrU
   metabolic-labeling assay for genome-wide RNA half-lives that shares the name.
@@ -33,3 +33,7 @@ builds_on:
 - mapseq
 input_sample:
 - fresh-tissue
+full_name: Brain-wide connectivity
+aliases:
+- BRICseq (brain-wide connectivity)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

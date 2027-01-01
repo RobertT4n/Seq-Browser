@@ -1,4 +1,4 @@
-name: DISC (scRNA-seq dropout inference)
+name: DISC
 category: dry
 summary: A semi-supervised deep learning method that infers gene expression and structure obscured by dropout in single-cell
   transcriptomes. Not the DiSC (differential expression) individual-level multi-sample scRNA-seq DE tool that shares the name.
@@ -20,3 +20,7 @@ links:
 added: '2026-11-21'
 evidence: DISC uses semi-supervised learning to recover gene expression and improve cell type identification in sparse scRNA-seq
   data.
+full_name: scRNA-seq dropout inference
+aliases:
+- DISC (scRNA-seq dropout inference)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

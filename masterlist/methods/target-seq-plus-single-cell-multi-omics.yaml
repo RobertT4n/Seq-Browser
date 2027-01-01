@@ -1,4 +1,4 @@
-name: TARGET-seq+ (single-cell multi-omics)
+name: TARGET-seq+
 category: wet
 summary: Plate-based single-cell multi-omics protocol integrating high-fidelity targeted somatic genotyping with full-length
   single-cell transcriptomics to characterize clonal hematopoiesis in human bone marrow.
@@ -39,3 +39,7 @@ validated_system:
 throughput: 1e3-1e4
 input_sample:
 - low-input
+full_name: Single-cell multi-omics
+aliases:
+- TARGET-seq+ (single-cell multi-omics)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

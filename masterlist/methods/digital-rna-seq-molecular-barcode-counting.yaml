@@ -1,4 +1,4 @@
-name: Digital RNA-Seq (molecular barcode counting)
+name: Digital RNA-Seq
 category: wet
 summary: Attaches random barcodes to both ends of each cDNA molecule before PCR so RNA abundance is counted from unique barcodes.
   Not the digital microfluidic single-cell method digital-RNA-seq.
@@ -25,3 +25,7 @@ species:
 - microbe
 variant_of:
 - rna-seq
+full_name: Molecular barcode counting
+aliases:
+- Digital RNA-Seq (molecular barcode counting)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

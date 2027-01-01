@@ -1,4 +1,4 @@
-name: GPseq (generalized Poisson model)
+name: GPseq
 category: dry
 summary: Models RNA sequencing counts with a two-parameter Poisson model to compare expression.
 readouts:
@@ -18,3 +18,7 @@ reference:
 links: {}
 added: '2026-12-29'
 evidence: Specifically, we propose a two-parameter generalized Poisson (GP) model to the position-level read counts.
+full_name: Generalized Poisson model
+aliases:
+- GPseq (generalized Poisson model)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

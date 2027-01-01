@@ -1,4 +1,4 @@
-name: FLASH (CRISPR enrichment)
+name: FLASH
 full_name: Finding Low Abundance Sequences by Hybridization
 category: wet
 summary: CRISPR/Cas9-guided targeted cleavage and enrichment sequencing method for ultra-sensitive detection of low-abundance
@@ -31,3 +31,6 @@ input_sample:
 - low-input
 builds_on:
 - dash-depletion-of-abundant-sequences
+aliases:
+- FLASH (CRISPR enrichment)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

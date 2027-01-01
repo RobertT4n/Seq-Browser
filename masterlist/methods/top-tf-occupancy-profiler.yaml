@@ -1,4 +1,4 @@
-name: TOP (TF occupancy profiler)
+name: TOP
 full_name: TF occupancy profiler
 category: dry
 summary: Bayesian hierarchical regression predicting quantitative occupancy of many transcription factors from one accessibility
@@ -25,3 +25,6 @@ links:
 added: '2026-11-30'
 evidence: We developed TF occupancy profiler (TOP), a Bayesian hierarchical regression framework, to profile genome-wide quantitative
   occupancy of numerous TFs using data from a single chromatin accessibility experiment (DNase- or ATAC-seq).
+aliases:
+- TOP (TF occupancy profiler)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

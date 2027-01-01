@@ -1,4 +1,4 @@
-name: CoSMIC (hybrid 16S profiling)
+name: CoSMIC
 full_name: Comprehensive Small Ribosomal Subunit Mapping and Identification of Communities
 category: wet
 summary: 'Hybrid 16S profiling: long-read full-length 16S with LNA primers on pooled samples, then multi-region short-read
@@ -33,3 +33,6 @@ builds_on:
 - loopseq-synthetic-long-read
 validated_system:
 - tissue-in-vivo
+aliases:
+- CoSMIC (hybrid 16S profiling)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

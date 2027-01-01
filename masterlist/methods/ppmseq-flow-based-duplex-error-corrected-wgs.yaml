@@ -1,4 +1,4 @@
-name: ppmSeq (Flow-based Duplex Error-Corrected WGS)
+name: ppmSeq
 category: wet
 summary: Flow-based duplex error-corrected whole-genome sequencing of circulating cell-free DNA achieving sub-part-per-million
   error rates (7.7e-7) for tumor-naive cancer burden assessment.
@@ -33,3 +33,7 @@ validated_system:
 - tissue-in-vivo
 input_sample:
 - low-input
+full_name: Flow-based Duplex Error-Corrected WGS
+aliases:
+- ppmSeq (Flow-based Duplex Error-Corrected WGS)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

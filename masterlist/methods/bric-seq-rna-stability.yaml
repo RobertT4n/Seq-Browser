@@ -1,4 +1,4 @@
-name: BRIC-seq (RNA stability)
+name: BRIC-seq
 full_name: 5'-bromo-uridine immunoprecipitation chase-deep sequencing analysis
 category: wet
 summary: Genome-wide RNA half-life measurement by chasing the decrease of BrU-labelled RNAs, immunoprecipitated and deep sequenced
@@ -37,3 +37,6 @@ input_sample:
 - live-cells
 builds_on:
 - rna-seq
+aliases:
+- BRIC-seq (RNA stability)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

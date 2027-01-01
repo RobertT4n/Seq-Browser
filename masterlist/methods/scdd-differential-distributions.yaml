@@ -1,4 +1,4 @@
-name: scDD (differential distributions)
+name: scDD
 category: dry
 summary: Statistical framework detecting differential expression distributions (multimodality, shifts in proportions) between
   conditions in scRNA-seq data. Not the SCDD (scRNA-seq imputation) two-stage diffusion and denoising dropout-imputation method
@@ -22,3 +22,7 @@ links:
 added: '2026-11-14'
 evidence: We present a novel method to characterize differences in expression in the presence of distinct expression states
   within and among biological conditions.
+full_name: Differential distributions
+aliases:
+- scDD (differential distributions)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

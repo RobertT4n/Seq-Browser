@@ -1,4 +1,4 @@
-name: DASH (depletion of abundant sequences)
+name: DASH
 full_name: Depletion of Abundant Sequences by Hybridization
 category: wet
 summary: Depletion of Abundant Sequences by Hybridization uses Cas9 to remove unwanted abundant sequences from sequencing
@@ -33,3 +33,6 @@ input_sample:
 - low-input
 builds_on:
 - rna-seq
+aliases:
+- DASH (depletion of abundant sequences)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

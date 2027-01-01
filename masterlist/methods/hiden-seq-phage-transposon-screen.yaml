@@ -1,4 +1,4 @@
-name: HIDEN-SEQ (phage transposon screen)
+name: HIDEN-SEQ
 category: wet
 summary: Transposon-insertion sequencing for phages linking viral genes to selectable phenotypes. Not the HiDenSeq DNA-barcoded
   Luria-Delbruck microbial adaptation assay (Husain/Murugan 2026) that shares the name.
@@ -34,3 +34,7 @@ builds_on:
 - tn-seq
 input_sample:
 - live-cells
+full_name: Phage transposon screen
+aliases:
+- HIDEN-SEQ (phage transposon screen)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

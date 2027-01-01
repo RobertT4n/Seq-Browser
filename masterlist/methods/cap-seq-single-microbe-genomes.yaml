@@ -1,4 +1,4 @@
-name: CAP-seq (single-microbe genomes)
+name: CAP-seq
 category: wet
 summary: CAP-seq uses hydrogel encapsulation and long reads to recover genomes from thousands of individual microbes. Not
   the CapSeq enzymatic 5'-anchored RNA transcription-start-site profiling assay that shares the name.
@@ -31,3 +31,7 @@ evidence: CAP-seq combines hydrogel-based semi-permeable encapsulation with mini
 throughput: 1e4-1e5
 input_sample:
 - low-input
+full_name: Single-microbe genomes
+aliases:
+- CAP-seq (single-microbe genomes)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

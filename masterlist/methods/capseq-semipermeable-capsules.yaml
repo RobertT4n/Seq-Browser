@@ -1,4 +1,4 @@
-name: CapSeq (semipermeable capsules)
+name: CapSeq
 full_name: Semipermeable capsule single-cell RNA sequencing
 category: wet
 summary: Encapsulates single cells in porous hydrogel semipermeable capsules that retain nucleic acids while permitting reagent
@@ -36,3 +36,6 @@ validated_system:
 input_sample:
 - live-cells
 throughput: 1e4-1e5
+aliases:
+- CapSeq (semipermeable capsules)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

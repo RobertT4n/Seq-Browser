@@ -1,4 +1,4 @@
-name: TAS-Seq (nanowell scRNA-seq)
+name: TAS-Seq
 full_name: terminator-assisted solid-phase cDNA amplification and sequencing
 category: wet
 summary: Terminator and terminal-transferase cDNA amplification on a nanowell/bead scRNA-seq platform with higher gene detection
@@ -39,3 +39,6 @@ input_sample:
 - live-cells
 - low-input
 throughput: 1e3-1e4
+aliases:
+- TAS-Seq (nanowell scRNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

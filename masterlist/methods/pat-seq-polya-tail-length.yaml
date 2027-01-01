@@ -1,4 +1,4 @@
-name: PAT-seq (polyA tail length)
+name: PAT-seq
 full_name: Poly(A)-Test RNA-sequencing
 category: wet
 summary: Targeted 3-prime sequencing of polyadenylated RNA that includes the full native poly(A) tail to report expression,
@@ -33,3 +33,6 @@ input_sample:
 - live-cells
 variant_of:
 - rna-seq
+aliases:
+- PAT-seq (polyA tail length)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

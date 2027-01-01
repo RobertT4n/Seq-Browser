@@ -1,4 +1,4 @@
-name: MutFormer (mutation risk)
+name: MutFormer
 category: dry
 summary: Predicts base-resolution somatic mutation risk per signature to find non-coding hotspots.
 readouts:
@@ -19,3 +19,7 @@ links: {}
 added: '2026-12-11'
 evidence: We developed MutFormer, a transformer/convolutional neural net model that predicts base-pair-resolution somatic
   mutation risk from DNA sequence alone, separately for COSMIC signatures.
+full_name: Mutation risk
+aliases:
+- MutFormer (mutation risk)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: MUSIC (multinucleic acid interaction mapping in single cells)
+name: MUSIC
 category: wet
 summary: Combinatorial-indexing single-nucleus assay that concurrently profiles multiplex 3D chromatin interactions, gene
   expression, and RNA-chromatin associations within individual nuclei.
@@ -37,3 +37,7 @@ input_sample:
 throughput: 1e3-1e4
 builds_on:
 - scsprite
+full_name: Multinucleic acid interaction mapping in single cells
+aliases:
+- MUSIC (multinucleic acid interaction mapping in single cells)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: Hap-seq (haplotype phasing)
+name: Hap-seq
 category: dry
 summary: Dynamic-programming haplotype phasing and imputation algorithm that uses low-coverage sequencing reads and a reference
   panel. Not the HapSeq (genotype calling) LD-based multi-individual genotype-calling tool (Zhi/Zhang 2012) that shares the
@@ -21,3 +21,7 @@ links: {}
 added: '2026-11-14'
 evidence: We show that our method requires only low sequencing coverage and can reconstruct haplotypes containing both common
   and rare alleles with higher accuracy compared to the state-of-the-art imputation methods.
+full_name: Haplotype phasing
+aliases:
+- Hap-seq (haplotype phasing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

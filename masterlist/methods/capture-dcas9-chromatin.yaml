@@ -1,4 +1,4 @@
-name: CAPTURE (dCas9 chromatin)
+name: CAPTURE
 full_name: CRISPR affinity purification in situ of regulatory elements
 category: wet
 summary: Pulls down one chosen genomic locus with biotinylated dCas9. The bound proteins are identified, and the DNA it contacts
@@ -35,3 +35,6 @@ input_sample:
 - fixed-cells
 builds_on:
 - hi-c
+aliases:
+- CAPTURE (dCas9 chromatin)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

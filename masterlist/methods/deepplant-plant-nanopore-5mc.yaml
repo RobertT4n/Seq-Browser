@@ -1,4 +1,4 @@
-name: DeepPlant (plant nanopore 5mC)
+name: DeepPlant
 category: dry
 summary: DeepPlant uses deep learning to detect plant DNA 5mC from nanopore sequencing data. Not the Deep-Plant supervised
   foundation model for plant regulatory chromatin state that shares the name.
@@ -25,3 +25,7 @@ links:
   code: https://github.com/xiaochuanle/DeepPlant
 added: '2026-11-21'
 evidence: DeepPlant improves CHH methylation detection and also performs well for CpG and CHG motifs across plant species.
+full_name: Plant nanopore 5mC
+aliases:
+- DeepPlant (plant nanopore 5mC)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

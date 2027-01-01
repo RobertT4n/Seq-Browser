@@ -1,4 +1,4 @@
-name: DART-seq (droplet targeted scRNA-seq)
+name: DART-seq
 full_name: Droplet Assisted RNA Targeting by single cell sequencing
 category: wet
 summary: Droplet-based single-cell method for multiplexed amplicon sequencing of targeted RNAs alongside transcriptome profiling
@@ -37,3 +37,6 @@ input_sample:
 species:
 - human
 - mouse
+aliases:
+- DART-seq (droplet targeted scRNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

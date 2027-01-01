@@ -1,4 +1,4 @@
-name: TF-COMB (TF binding grammar)
+name: TF-COMB
 full_name: Transcription Factor Co-Occurrence using Market Basket analysis
 category: dry
 summary: Analyzes transcription factor co-occurrence and binding grammar within regulatory regions. Not the TFcomb inverse-problem
@@ -24,3 +24,6 @@ links:
 added: '2026-11-21'
 evidence: TF-COMB identifies co-occurring transcription factors from ChIP-seq and analyzes their orientation and distance
   using ATAC-seq footprints and motifs.
+aliases:
+- TF-COMB (TF binding grammar)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

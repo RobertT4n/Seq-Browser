@@ -1,4 +1,4 @@
-name: SpikeSeq (CDC spike amplicon)
+name: SpikeSeq
 category: wet
 summary: A targeted amplicon sequencing method profiles the SARS-CoV-2 spike gene. Not the Spike-Seq nested-PCR wastewater
   SARS-CoV-2 S-gene amplicon assay (Adamopoulos/Scorilas 2024) that shares the name.
@@ -31,3 +31,7 @@ validated_system:
 - cell-line
 builds_on:
 - sanger-sequencing
+full_name: CDC spike amplicon
+aliases:
+- SpikeSeq (CDC spike amplicon)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

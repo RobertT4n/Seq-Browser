@@ -1,4 +1,4 @@
-name: Venus (missense variant effects)
+name: Venus
 category: dry
 summary: Web tool assessing how missense variants affect protein structure and function beyond stability. Not the Venus (virus
   detection) viral infection and integration-site caller for bulk/scRNA-seq (Lee/Zhang 2022) that shares the name.
@@ -23,3 +23,7 @@ evidence: Venus is a web application which, given a protein substitution, rapidl
   stability of the variant, flags if the variant affects a post-translational modification site, a predicted linear motif
   or known annotation, and determines the effect on protein stability of variants which affect nearby residues and have been
   identified in healthy populations.
+full_name: Missense variant effects
+aliases:
+- Venus (missense variant effects)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

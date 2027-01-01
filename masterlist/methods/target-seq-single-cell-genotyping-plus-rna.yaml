@@ -1,4 +1,4 @@
-name: TARGET-seq (single-cell genotyping + RNA)
+name: TARGET-seq
 category: wet
 summary: Single-cell targeted mutation detection from genomic and coding DNA, paired with whole-transcriptome RNA-seq from
   the same cell. Not the Target-seq (editing integration sites) gene-therapy integration, translocation, and off-target assay
@@ -39,3 +39,7 @@ validated_system:
 throughput: 1e3-1e4
 input_sample:
 - low-input
+full_name: Single-cell genotyping + RNA
+aliases:
+- TARGET-seq (single-cell genotyping + RNA)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

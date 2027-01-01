@@ -1,4 +1,4 @@
-name: PRISM (scATAC-seq variability)
+name: PRISM
 category: dry
 summary: Cosine-distance multidimensional scaling with a centroid-distance term that quantifies cell-to-cell chromatin accessibility
   variability from scATAC-seq. Not PRISM (multiplexed tissue microarray analysis) or PRISM (seamless protein tagging) that
@@ -22,3 +22,7 @@ links:
 added: '2026-11-09'
 evidence: To overcome these difficulties, we developed PRISM, a computational workflow that quantifies cell-to-cell chromatin
   accessibility variation while controlling for technical biases.
+full_name: scATAC-seq variability
+aliases:
+- PRISM (scATAC-seq variability)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

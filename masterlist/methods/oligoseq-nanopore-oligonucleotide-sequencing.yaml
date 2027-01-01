@@ -1,4 +1,4 @@
-name: OligoSeq (nanopore oligonucleotide sequencing)
+name: OligoSeq
 category: wet
 summary: Nanopore workflow that combines AmpliSeq and RevSeq to sequence single-stranded DNA oligonucleotides and resolve
   their reference sequence from basecall frequencies. Not the Oligo-seq in vitro APOBEC3A/3B deaminase substrate-context assay
@@ -26,3 +26,7 @@ added: '2026-11-08'
 evidence: To address this gap, OligoSeq is presented as an innovative approach that integrates two complementary techniques
 platform:
 - nanopore
+full_name: Nanopore oligonucleotide sequencing
+aliases:
+- OligoSeq (nanopore oligonucleotide sequencing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: dipSeq (genomic inversions)
+name: dipSeq
 category: dry
 summary: Algorithm that discovers large genomic inversions (>500 kbp) from pooled clone sequencing data. Not the DIP-seq experimental
   domain-insertion profiling assay
@@ -21,3 +21,7 @@ reference:
   preprint_doi: 10.1101/015156
 added: '2026-11-12'
 evidence: we developed a novel algorithm, dipSeq, to discover large inversions (>500 Kbp)
+full_name: Genomic inversions
+aliases:
+- dipSeq (genomic inversions)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

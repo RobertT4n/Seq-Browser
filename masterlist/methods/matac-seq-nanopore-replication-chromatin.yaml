@@ -1,4 +1,4 @@
-name: MATAC-Seq (nanopore replication chromatin)
+name: MATAC-Seq
 full_name: Methylation Accessibility of TArgeted Chromatin domain Sequencing
 category: wet
 summary: Methyltransferase-based single-molecule chromatin accessibility at targeted yeast replication origins, read out by
@@ -35,3 +35,6 @@ input_sample:
 builds_on:
 - nome-seq
 - smac-seq
+aliases:
+- MATAC-Seq (nanopore replication chromatin)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: Ouro-seq (full-length circRNA)
+name: Ouro-seq
 full_name: Ouro-seq (full-length circRNA)
 category: wet
 summary: Long-read sequencing library protocol optimized for full-length circular RNA recovery from low-input RNA samples,
@@ -34,3 +34,6 @@ platform:
 - nanopore
 builds_on:
 - rna-seq
+aliases:
+- Ouro-seq (full-length circRNA)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

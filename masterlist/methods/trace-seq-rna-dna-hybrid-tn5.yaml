@@ -1,4 +1,4 @@
-name: TRACE-seq (RNA/DNA hybrid Tn5)
+name: TRACE-seq
 full_name: Transposase-assisted RNA/DNA hybrids Co-tagmEntation
 category: wet
 summary: Tn5 directly tagments RNA/DNA hybrids, giving rapid one-tube low-input RNA-seq library construction. Not TRACE-seq
@@ -33,3 +33,6 @@ builds_on:
 - tagmentation-nextera
 input_sample:
 - low-input
+aliases:
+- TRACE-seq (RNA/DNA hybrid Tn5)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

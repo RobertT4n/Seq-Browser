@@ -1,4 +1,4 @@
-name: PEPseq (peptide-enhanced RNA pull-down)
+name: PEPseq
 full_name: Peptide-enhanced pull-down for RNA sequencing
 category: wet
 summary: Measures transcriptome-wide protein occupancy on RNA using 4-thiouridine crosslinking and NHS chemistry to isolate
@@ -35,3 +35,6 @@ input_sample:
 - live-cells
 temporal:
 - metabolic-labeling
+aliases:
+- PEPseq (peptide-enhanced RNA pull-down)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

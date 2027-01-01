@@ -1,4 +1,4 @@
-name: scREFINE (scGPT clustering)
+name: scREFINE
 category: dry
 summary: Refines pretrained single-cell embeddings using limited labels and neighborhood regularization for cell clustering.
   Not the scRefine (atlas integration) hierarchical contrastive single-cell atlas integration framework (Hauns/Alkhnbashi
@@ -21,3 +21,7 @@ evidence: A refinement head maps cells into a clustering space using 5% labeled 
   cells.
 links:
   code: https://github.com/sadik080023/scREFINE
+full_name: scGPT clustering
+aliases:
+- scREFINE (scGPT clustering)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

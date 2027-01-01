@@ -1,4 +1,4 @@
-name: MetaDiff (isoform meta-regression)
+name: MetaDiff
 category: dry
 summary: Tests for differential isoform expression using random-effects meta-regression that accounts for estimation uncertainty
   and covariates. Not the META-DIFF annotation-free k-mer pipeline for differentially abundant metagenomic sequences (Gueguen/Droit
@@ -22,3 +22,7 @@ links:
 added: '2026-11-21'
 evidence: MetaDiff uses random-effects meta-regression for differential isoform expression analysis while allowing adjustment
   for covariates.
+full_name: Isoform meta-regression
+aliases:
+- MetaDiff (isoform meta-regression)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

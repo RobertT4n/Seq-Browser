@@ -1,4 +1,4 @@
-name: PMA (Phi29 mRNA Amplification)
+name: PMA
 category: wet
 summary: The semirandom primed PCR procedure is more sensitive and reproducible at low transcript levels or with low quantities
   of cells.
@@ -33,3 +33,7 @@ variant_of:
 - rna-seq
 input_sample:
 - low-input
+full_name: Phi29 mRNA Amplification
+aliases:
+- PMA (Phi29 mRNA Amplification)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

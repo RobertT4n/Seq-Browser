@@ -1,4 +1,4 @@
-name: UMI (Unique Molecular Identifiers)
+name: UMI
 category: wet
 summary: Tags each molecule with a distinct identifier before amplification so that original molecules, not reads, are counted.
   Shown for human karyotyping and Drosophila mRNA sequencing.
@@ -24,3 +24,7 @@ chemistry:
 - reverse-transcription
 species:
 - invertebrate
+full_name: Unique Molecular Identifiers
+aliases:
+- UMI (Unique Molecular Identifiers)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

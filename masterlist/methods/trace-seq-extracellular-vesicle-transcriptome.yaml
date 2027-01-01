@@ -1,4 +1,4 @@
-name: TRACE-seq (extracellular vesicle transcriptome)
+name: TRACE-seq
 full_name: TRanscriptomic Analysis Captured in Extracellular vesicles using sequencing
 category: wet
 summary: Transgene expressed in a chosen cell type loads cellular transcripts into extracellular vesicles so the transcriptome
@@ -33,3 +33,6 @@ validated_system:
 - cell-line
 builds_on:
 - smart-seq2
+aliases:
+- TRACE-seq (extracellular vesicle transcriptome)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

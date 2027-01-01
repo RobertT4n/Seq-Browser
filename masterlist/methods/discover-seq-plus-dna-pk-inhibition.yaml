@@ -1,4 +1,4 @@
-name: DISCOVER-Seq+ (DNA-PK inhibition)
+name: DISCOVER-Seq+
 full_name: DISCOVER-Seq plus
 category: wet
 summary: Inhibiting DNA-PKcs accumulates MRE11 at Cas-cut sites so MRE11 ChIP-seq maps up to fivefold more CRISPR off-target
@@ -40,3 +40,6 @@ input_sample:
 - fresh-tissue
 targets:
 - MRE11
+aliases:
+- DISCOVER-Seq+ (DNA-PK inhibition)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: scBiG (bipartite-graph scRNA-seq)
+name: scBiG
 category: dry
 summary: Learns cell and gene embeddings from single-cell expression data using a bipartite graph and graph convolutional
   network. Not the SC-BIG hierarchical Bayesian bulk-informed single-cell SNV caller (Schutte/Schwarz 2026) that shares the
@@ -22,3 +22,7 @@ links:
 added: '2026-11-21'
 evidence: scBiG connects cells and expressed genes in a bipartite graph and learns cell and gene embeddings with a multilayer
   graph convolutional network.
+full_name: Bipartite-graph scRNA-seq
+aliases:
+- scBiG (bipartite-graph scRNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

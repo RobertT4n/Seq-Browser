@@ -1,4 +1,4 @@
-name: PIP-seq (RNase protein footprint)
+name: PIP-seq
 full_name: Protein interaction profile sequencing
 category: wet
 summary: Ribonuclease footprinting of cross-linked versus deproteinized RNA followed by deep sequencing maps protein-bound
@@ -32,3 +32,6 @@ input_sample:
 - fixed-cells
 builds_on:
 - dsrna-seq-ssrna-seq
+aliases:
+- PIP-seq (RNase protein footprint)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

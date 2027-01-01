@@ -1,4 +1,4 @@
-name: BaM-seq (bacterial RNA-seq)
+name: BaM-seq
 full_name: bacterial-multiplexed-seq
 category: wet
 summary: Simple barcoding of many bacterial RNA samples to cut the time and cost of RNA-seq library preparation. Not the BAmSeq
@@ -31,3 +31,6 @@ variant_of:
 - rna-seq
 input_sample:
 - fixed-cells
+aliases:
+- BaM-seq (bacterial RNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

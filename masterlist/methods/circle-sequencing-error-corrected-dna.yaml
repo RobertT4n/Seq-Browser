@@ -1,5 +1,5 @@
-name: Circle sequencing (error-corrected DNA)
-full_name: Circle sequencing
+name: Circle sequencing
+full_name: Error-corrected DNA
 category: wet
 summary: Library preparation by DNA circularization and rolling-circle amplification so that sequencing errors can be computationally
   corrected from repeated copies of the same molecule. Not the CIRCLE-seq off-target assay.
@@ -26,3 +26,6 @@ evidence: We have developed a unique library preparation strategy, "circle seque
   computational correction of these errors.
 builds_on:
 - sanger-sequencing
+aliases:
+- Circle sequencing (error-corrected DNA)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

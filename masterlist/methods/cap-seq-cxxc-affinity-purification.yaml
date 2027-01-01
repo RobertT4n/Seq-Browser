@@ -1,4 +1,4 @@
-name: CAP-seq (CXXC affinity purification)
+name: CAP-seq
 full_name: CXXC Affinity Purification plus deep sequencing
 category: wet
 summary: Enriches CpG islands by CXXC affinity purification and sequences them, to count CpG islands in the mouse and human
@@ -32,3 +32,6 @@ validated_system:
 input_sample:
 - fixed-cells
 - fresh-tissue
+aliases:
+- CAP-seq (CXXC affinity purification)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

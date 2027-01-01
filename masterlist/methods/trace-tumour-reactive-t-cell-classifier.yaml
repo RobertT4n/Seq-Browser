@@ -1,4 +1,4 @@
-name: TRACE (tumour-reactive T cell classifier)
+name: TRACE
 category: dry
 summary: Clonotype-level classifier of tumour-reactive CD8 T cells from scRNA-seq. Not TRACE (combinatorial mutation tracking),
   TRACE (RNA recording enzyme screen), or TRACE (spatial deconvolution) that share the name.
@@ -25,3 +25,7 @@ links:
 added: '2026-12-11'
 evidence: In situ TIL are composed of T cells that recognize tumor antigens (Tumor Reactive T cells, or TRTs) as well as bystander
   T cells with specificity for other antigens.
+full_name: Tumour-reactive T cell classifier
+aliases:
+- TRACE (tumour-reactive T cell classifier)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

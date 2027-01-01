@@ -1,4 +1,4 @@
-name: TraCe-seq (clonal drug response)
+name: TraCe-seq
 full_name: Tracking differential clonal response by scRNA-seq
 category: wet
 summary: Expressed barcodes plus scRNA-seq capture the origin, fate and early adaptive transcriptional programs of clones
@@ -33,3 +33,6 @@ chemistry:
 - reverse-transcription
 input_sample:
 - low-input
+aliases:
+- TraCe-seq (clonal drug response)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

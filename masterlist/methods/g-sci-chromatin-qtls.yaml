@@ -1,4 +1,4 @@
-name: G-SCI (chromatin QTLs)
+name: G-SCI
 full_name: genotype-independent signal correlation and imbalance
 category: dry
 summary: Detects regulatory quantitative trait loci from ChIP-seq data by jointly testing signal correlation and allelic imbalance.
@@ -21,3 +21,6 @@ links: {}
 added: '2026-11-21'
 evidence: The G-SCI test simultaneously scores peak height correlation and allelic imbalance to detect regulatory QTLs without
   separate genotyping.
+aliases:
+- G-SCI (chromatin QTLs)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

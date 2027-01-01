@@ -1,4 +1,4 @@
-name: RADAR (MeRIP-seq differential methylation)
+name: RADAR
 category: dry
 summary: Differential-methylation caller for MeRIP-seq that models pre-IP expression and post-IP counts with a random-effect
   model. Not the RADAR (RNA accessibility) evolved-deaminase enzymatic RNA structure probing wet assay (Yan/Tang 2026) that
@@ -21,3 +21,7 @@ links:
   code: https://github.com/scottzijiezhang/RADAR
 added: '2026-10-27'
 evidence: We develop RADAR, a comprehensive analytical tool for detecting differentially methylated loci in MeRIP-seq data.
+full_name: MeRIP-seq differential methylation
+aliases:
+- RADAR (MeRIP-seq differential methylation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

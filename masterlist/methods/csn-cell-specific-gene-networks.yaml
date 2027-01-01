@@ -1,4 +1,4 @@
-name: CSN (cell-specific gene networks)
+name: CSN
 full_name: cell-specific network
 category: dry
 summary: Constructs gene-association networks for individual cells from single-cell RNA-seq data. Not the CSN clinical variant-annotation
@@ -21,3 +21,6 @@ links:
 added: '2026-11-21'
 evidence: CSN constructs one gene-association network per cell and can also construct networks for individual bulk RNA-seq
   samples.
+aliases:
+- CSN (cell-specific gene networks)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

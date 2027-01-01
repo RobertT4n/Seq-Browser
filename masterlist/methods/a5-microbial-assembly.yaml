@@ -1,4 +1,4 @@
-name: A5 (microbial assembly)
+name: A5
 category: dry
 summary: Pipeline that cleans, assembles, scaffolds and checks microbial genomes from short reads.
 readouts:
@@ -20,3 +20,7 @@ added: '2026-12-28'
 evidence: We present an assembly pipeline called A5 (Andrew And Aaron's Awesome Assembly pipeline) that simplifies the entire
   genome assembly process by automating these stages, by integrating several previously published algorithms with new algorithms
   for quality control and automated assembly parameter selection.
+full_name: Microbial assembly
+aliases:
+- A5 (microbial assembly)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

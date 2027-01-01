@@ -1,4 +1,4 @@
-name: ABC (allele-specific binding)
+name: ABC
 category: dry
 summary: Identifies allele-specific transcription factor binding at heterozygous variants from aligned ChIP-seq reads. Not
   the antibody-barcode eCLIP (ABC) wet-lab RBP profiling assay that shares the alias.
@@ -21,3 +21,7 @@ links:
   code: https://github.com/mlupien/ABC
 added: '2026-11-21'
 evidence: ABC detects allelic binding imbalances at heterozygous SNVs while controlling for biases associated with short reads.
+full_name: Allele-specific binding
+aliases:
+- ABC (allele-specific binding)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

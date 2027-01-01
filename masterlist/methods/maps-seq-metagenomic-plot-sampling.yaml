@@ -1,4 +1,4 @@
-name: MaPS-seq (metagenomic plot sampling)
+name: MaPS-seq
 full_name: Metagenomic Plot Sampling by Sequencing
 category: wet
 summary: Embeds intact gut microbiome samples in a hydrogel matrix, cryofractures into micron-scale clusters, and co-encapsulates
@@ -36,3 +36,6 @@ builds_on:
 - indrop
 - single-cell-rna-printing-and-microwell-sequencing-bose-2015
 throughput: lt-1e3
+aliases:
+- MaPS-seq (metagenomic plot sampling)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: MAB-seq (5fC/5caC methylation)
+name: MAB-seq
 full_name: M.SssI methylase-assisted bisulfite sequencing
 category: wet
 summary: Methylase-assisted bisulfite sequencing maps 5-formylcytosine and 5-carboxylcytosine genome-wide at single-base resolution.
@@ -34,3 +34,6 @@ validated_system:
 input_sample:
 - fixed-cells
 - nuclei
+aliases:
+- MAB-seq (5fC/5caC methylation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

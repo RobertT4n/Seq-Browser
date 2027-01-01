@@ -1,4 +1,4 @@
-name: DiSC (differential expression)
+name: DiSC
 category: dry
 summary: Individual-level differential expression for multi-sample scRNA-seq by jointly testing several distributional characteristics.
   Not the DISC semi-supervised deep-learning dropout-inference tool for scRNA-seq that shares the name.
@@ -23,3 +23,7 @@ evidence: The surge in scRNA-seq data across multiple individuals calls for effi
   differential expression (DE) analysis that addresses individual-level biological variability.ResultsWe introduced DiSC,
   a method for conducting individual-level DE analysis by extracting multiple distributional characteristics, jointly testing
   their association with a variable of inte
+full_name: Differential expression
+aliases:
+- DiSC (differential expression)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

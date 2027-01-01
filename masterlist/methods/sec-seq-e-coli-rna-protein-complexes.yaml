@@ -1,4 +1,4 @@
-name: SEC-seq (E. coli RNA-protein complexes)
+name: SEC-seq
 full_name: Size-exclusion chromatography sequencing
 category: wet
 summary: Separates RNA and protein complexes of Escherichia coli by size-exclusion chromatography followed by RNA-seq and
@@ -29,3 +29,6 @@ chemistry:
 - reverse-transcription
 builds_on:
 - grad-seq
+aliases:
+- SEC-seq (E. coli RNA-protein complexes)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

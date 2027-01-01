@@ -1,4 +1,4 @@
-name: EMA (barcoded read alignment)
+name: EMA
 category: dry
 summary: Aligns barcoded sequencing reads using a statistical model that assigns reads to read clouds and positions within
   them. Not the EMA (cirDNA end motif analysis) shallow-WGS cancer fragmentomics classifier that shares the name.
@@ -18,3 +18,7 @@ links:
   code: https://github.com/arshajii/ema
 added: '2026-11-21'
 evidence: EMA probabilistically maps reads to read clouds and then within clouds using non-uniform read densities.
+full_name: Barcoded read alignment
+aliases:
+- EMA (barcoded read alignment)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

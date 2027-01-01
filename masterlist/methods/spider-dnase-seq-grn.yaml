@@ -1,4 +1,4 @@
-name: SPIDER (DNase-seq GRN)
+name: SPIDER
 category: dry
 summary: Message-passing framework that incorporates DNase-seq data to estimate gene regulatory networks. Not the SPIDER (cyclic
   regulatory networks) sparse perturbation-guided cyclic GRN inference method (Lu/Sun 2026) that shares the name.
@@ -19,3 +19,7 @@ links:
   code: https://github.com/kimberlyglass/spider
 added: '2026-11-21'
 evidence: SPIDER incorporates DNase-seq into a message-passing framework and validates predictions using ENCODE ChIP-seq data.
+full_name: DNase-seq GRN
+aliases:
+- SPIDER (DNase-seq GRN)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: DeepLoop (sparse Hi-C enhancement)
+name: DeepLoop
 category: dry
 summary: Corrects bias and enhances sparse Hi-C signals to map chromatin interactions, including loops in single cells. Not
   the Deep-loop DNA-sequence CNN predictor of CTCF chromatin loops (Lv/Lin 2021) that shares the name.
@@ -22,3 +22,7 @@ evidence: DeepLoop performs bias correction followed by deep-learning-based sign
   low-depth Hi-C data.
 links:
   code: https://github.com/JinLabBioinfo/DeepLoop
+full_name: Sparse Hi-C enhancement
+aliases:
+- DeepLoop (sparse Hi-C enhancement)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

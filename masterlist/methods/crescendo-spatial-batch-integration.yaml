@@ -1,4 +1,4 @@
-name: Crescendo (spatial batch integration)
+name: Crescendo
 category: dry
 summary: Corrects spatial transcriptomics expression counts for technical variation across samples and technologies. Not the
   CREscendo tool for cell-type-specific cis-regulatory element activity from scATAC-seq that shares the name.
@@ -20,3 +20,7 @@ links: {}
 added: '2026-11-21'
 evidence: Crescendo corrects gene expression counts for technical confounders and integrates spatial transcriptomics with
   scRNA-seq data.
+full_name: Spatial batch integration
+aliases:
+- Crescendo (spatial batch integration)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

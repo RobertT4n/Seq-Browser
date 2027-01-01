@@ -1,7 +1,8 @@
-name: TIP-seq (single-cell chromatin)
+name: TIP-seq
 full_name: Targeted insertion of promoters sequencing
 aliases:
 - Targeted Insertion of Promoters
+- TIP-seq (single-cell chromatin)
 category: wet
 summary: Antibody-tethered Tn5 inserts a T7 promoter at target sites; in vitro transcription amplifies them linearly for single-cell
   chromatin profiling. Not the TIP-seq (transcriptome and intracellular protein) hydrogel-bead droplet mRNA+protein co-profiling
@@ -44,3 +45,4 @@ targets:
 - CTCF
 validated_system:
 - cell-line
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

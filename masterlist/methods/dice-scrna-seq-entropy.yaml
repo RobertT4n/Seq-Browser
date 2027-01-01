@@ -1,4 +1,4 @@
-name: DICE (scRNA-seq entropy)
+name: DICE
 full_name: Distance Covariance Entropy
 category: dry
 summary: Entropy of expression covariation patterns in scRNA-seq data predicts multipotent primed states and bifurcation dynamics
@@ -23,3 +23,6 @@ links:
 added: '2026-12-19'
 evidence: Here we present a computational method called DICE, which analyzes the entropy of expression covariation patterns
   and which is applicable to static and dynamically changing cell populations.
+aliases:
+- DICE (scRNA-seq entropy)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

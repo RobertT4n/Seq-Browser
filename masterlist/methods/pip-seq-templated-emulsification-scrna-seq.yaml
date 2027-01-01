@@ -1,4 +1,4 @@
-name: PIP-seq (templated-emulsification scRNA-seq)
+name: PIP-seq
 full_name: Particle-templated instant partition sequencing
 category: wet
 summary: Particle-templated emulsification encapsulates single cells and barcodes cDNA in uniform droplets with only a vortexer,
@@ -36,3 +36,6 @@ input_sample:
 throughput: 1e4-1e5
 builds_on:
 - single-cell-rna-seq
+aliases:
+- PIP-seq (templated-emulsification scRNA-seq)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

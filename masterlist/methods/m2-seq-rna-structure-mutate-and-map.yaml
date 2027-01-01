@@ -1,4 +1,4 @@
-name: M2-seq (RNA structure mutate-and-map)
+name: M2-seq
 full_name: Mutate-and-map read out through next-generation sequencing
 category: wet
 summary: Sparse random mutagenesis coupled with DMS chemical probing and mutational profiling detects base-pair perturbations
@@ -29,3 +29,6 @@ builds_on:
 - shape-map
 species:
 - other-vertebrate
+aliases:
+- M2-seq (RNA structure mutate-and-map)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

@@ -1,4 +1,4 @@
-name: CytoType (ESM-2 cell classifier)
+name: CytoType
 category: dry
 summary: Small interpretable cell-type classifier using protein language model embeddings of transcripts.
 readouts:
@@ -18,3 +18,7 @@ links: {}
 added: '2026-12-11'
 evidence: Here, we introduce CytoType, a simple and interpretable model for cell type classification that leverages pre-trained
   ESM-2 protein embeddings of protein-coding transcripts.
+full_name: ESM-2 cell classifier
+aliases:
+- CytoType (ESM-2 cell classifier)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

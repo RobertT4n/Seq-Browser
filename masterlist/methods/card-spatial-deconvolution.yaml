@@ -1,4 +1,4 @@
-name: CARD (spatial deconvolution)
+name: CARD
 full_name: conditional autoregressive-based deconvolution
 category: dry
 summary: A spatially informed deconvolution method estimates cell-type composition and imputes expression at unmeasured tissue
@@ -22,3 +22,6 @@ links: {}
 added: '2026-11-21'
 evidence: CARD combines cell-type-specific expression from single-cell RNA sequencing with spatial correlation in cell-type
   composition.
+aliases:
+- CARD (spatial deconvolution)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

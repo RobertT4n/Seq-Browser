@@ -1,4 +1,4 @@
-name: EAGLE (variant likelihood evaluator)
+name: EAGLE
 full_name: Explicit Alternative Genome Likelihood Evaluator
 category: dry
 summary: Method that evaluates sequencing support for candidate genomic variants using explicit genome hypotheses. Not the
@@ -19,3 +19,6 @@ links:
   code: https://github.com/tony-kuo/eagle
 added: '2026-11-21'
 evidence: EAGLE computes the probability of observed sequencing reads under hypotheses incorporating candidate variants.
+aliases:
+- EAGLE (variant likelihood evaluator)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

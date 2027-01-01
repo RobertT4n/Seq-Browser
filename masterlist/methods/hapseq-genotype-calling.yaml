@@ -1,4 +1,4 @@
-name: HapSeq (genotype calling)
+name: HapSeq
 category: dry
 summary: Genotype calling from sequencing data using haplotype information carried by reads. Not the Hap-seq dynamic-programming
   haplotype phasing and imputation algorithm (He/Eskin 2013) that shares the name.
@@ -20,3 +20,7 @@ links: {}
 added: '2026-11-30'
 evidence: Results In this article, we introduce a new Hidden Markov Model (HMM)-based method that can take into account jumping
   reads information across adjacent PPSs and implement it in the HapSeq program.
+full_name: Genotype calling
+aliases:
+- HapSeq (genotype calling)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

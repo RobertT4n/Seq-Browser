@@ -1,4 +1,4 @@
-name: Double indexing (Illumina multiplex sequencing)
+name: Double indexing
 category: wet
 summary: Places sample indexes in both Illumina library adapters to detect and remove reads assigned to the wrong sample in
   multiplexed runs.
@@ -22,3 +22,7 @@ evidence: By introducing indexes into both library adapters (double indexing), w
   rate of sample misidentification within current multiplex sequencing experiments.
 chemistry:
 - adapter-ligation
+full_name: Illumina multiplex sequencing
+aliases:
+- Double indexing (Illumina multiplex sequencing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

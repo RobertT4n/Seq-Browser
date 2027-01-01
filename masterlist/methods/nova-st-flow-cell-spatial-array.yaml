@@ -1,4 +1,4 @@
-name: Nova-ST (flow-cell spatial array)
+name: Nova-ST
 category: wet
 summary: Low-cost, ultra-dense spatial transcriptomics array made from randomly barcoded Illumina flow cells. Not the NovAST
   deep-learning automated label-transfer and novel cell-type discovery framework (Zhu/Ma 2026) that shares the name.
@@ -33,3 +33,7 @@ validated_system:
 - tissue-in-vivo
 input_sample:
 - fresh-tissue
+full_name: Flow-cell spatial array
+aliases:
+- Nova-ST (flow-cell spatial array)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

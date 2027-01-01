@@ -1,4 +1,4 @@
-name: INSERT-seq (nanopore integration mapping)
+name: INSERT-seq
 category: wet
 summary: Targeted amplification of integrated DNA with UMI PCR-bias correction and nanopore long reads maps genome-engineering
   insertions, including in repeats. Not the INSERT-seq pooled reporter screen of RNAPII transcription elongation determinants
@@ -35,3 +35,7 @@ validated_system:
 - cell-line
 input_sample:
 - low-input
+full_name: Nanopore integration mapping
+aliases:
+- INSERT-seq (nanopore integration mapping)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

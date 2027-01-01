@@ -1,4 +1,4 @@
-name: Coda (ChIP-seq denoising)
+name: Coda
 category: dry
 summary: Convolutional neural network denoising algorithm that maps suboptimal histone ChIP-seq data to high-quality profiles.
   Not the CODA machine-guided synthetic cis-regulatory element design framework (Gosai/Tewhey 2024) that shares the name.
@@ -21,3 +21,7 @@ links:
 added: '2026-11-12'
 evidence: We introduce a convolutional denoising algorithm, Coda, that uses convolutional neural networks to learn a mapping
   from suboptimal to high-quality histone ChIP-seq data.
+full_name: ChIP-seq denoising
+aliases:
+- Coda (ChIP-seq denoising)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

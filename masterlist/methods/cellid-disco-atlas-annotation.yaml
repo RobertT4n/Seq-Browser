@@ -1,4 +1,4 @@
-name: CELLiD (DISCO atlas annotation)
+name: CELLiD
 category: dry
 summary: Identifies cell types automatically by mapping single-cell RNA-seq data to an atlas. Not the Cell-ID clustering-free
   per-cell gene-signature method (Cortal/Rausell 2021) that shares the name.
@@ -17,3 +17,7 @@ reference:
 links: {}
 added: '2026-11-21'
 evidence: CELLiD is an atlas-guided automatic cell type identification tool for uploaded single-cell RNA-seq data.
+full_name: DISCO atlas annotation
+aliases:
+- CELLiD (DISCO atlas annotation)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

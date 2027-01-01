@@ -1,4 +1,4 @@
-name: SC-MEB (spatial clustering)
+name: SC-MEB
 full_name: spatial clustering with hidden Markov random field using empirical Bayes
 category: dry
 summary: Clusters spatial transcriptomics data using an empirical Bayes model that incorporates spatial information. Not the
@@ -22,3 +22,6 @@ links:
 added: '2026-11-21'
 evidence: SC-MEB performs spatial clustering with a hidden Markov random field and selects the smoothness parameter and number
   of clusters.
+aliases:
+- SC-MEB (spatial clustering)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

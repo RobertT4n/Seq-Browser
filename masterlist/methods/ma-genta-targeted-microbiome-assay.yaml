@@ -1,4 +1,4 @@
-name: MA-GenTA (targeted microbiome assay)
+name: MA-GenTA
 full_name: microbial abundances from genome tagged analysis
 category: wet
 summary: Microbiome profiling by single-primer extension with a multiplexed genome-derived probe pool, then sequencing. Not
@@ -29,3 +29,6 @@ evidence: We present an approach based on a single-primer extension reaction usi
 chemistry:
 - adapter-ligation
 - amplicon-pcr
+aliases:
+- MA-GenTA (targeted microbiome assay)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

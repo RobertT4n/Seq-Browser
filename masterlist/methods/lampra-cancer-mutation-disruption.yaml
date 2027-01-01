@@ -1,4 +1,4 @@
-name: LAMPRA (cancer mutation disruption)
+name: LAMPRA
 category: dry
 summary: Aggregates sequence-model predictions of somatic variant effects into patient-gene disruption profiles across molecular
   modalities. Not the LAMPRA (locus-scale MPRA) combinatorial long-construct reporter assay (McGee/Shendure 2026) that shares
@@ -21,3 +21,7 @@ reference:
 added: '2026-11-15'
 evidence: Predictions from AlphaGenome and AlphaMissense were aggregated into patient-gene profiles capturing transcription,
   accessibility, transcription factor binding and splicing.
+full_name: Cancer mutation disruption
+aliases:
+- LAMPRA (cancer mutation disruption)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

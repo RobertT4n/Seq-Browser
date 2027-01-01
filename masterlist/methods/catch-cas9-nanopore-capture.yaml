@@ -1,4 +1,4 @@
-name: CATCH (Cas9 nanopore capture)
+name: CATCH
 full_name: Cas9-assisted targeting of chromosome segments
 category: wet
 summary: In-vitro Cas9 excision releases intact large genomic regions from agarose-embedded DNA for targeted long-read nanopore
@@ -32,3 +32,6 @@ platform:
 - nanopore
 input_sample:
 - low-input
+aliases:
+- CATCH (Cas9 nanopore capture)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

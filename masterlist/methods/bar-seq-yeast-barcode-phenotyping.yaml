@@ -1,4 +1,4 @@
-name: Bar-seq (yeast barcode phenotyping)
+name: Bar-seq
 full_name: Barcode analysis by sequencing
 category: wet
 summary: Sequences the strain barcodes of pooled yeast deletion collections to measure fitness and find drug targets. Not
@@ -25,3 +25,6 @@ chemistry:
 - amplicon-pcr
 species:
 - microbe
+aliases:
+- Bar-seq (yeast barcode phenotyping)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

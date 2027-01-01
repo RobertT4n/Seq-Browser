@@ -1,4 +1,4 @@
-name: DM-seq (6mA deaminase-mediated sequencing)
+name: DM-seq
 full_name: Deaminase-mediated sequencing for N6-methyladenine
 category: wet
 summary: Maps N6-methyladenine in genomic DNA at single-base resolution with an evolved adenine deaminase (ABE8e) that converts
@@ -35,3 +35,6 @@ builds_on:
 - da-6ma-seq
 perturbation:
 - base-editing
+aliases:
+- DM-seq (6mA deaminase-mediated sequencing)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs

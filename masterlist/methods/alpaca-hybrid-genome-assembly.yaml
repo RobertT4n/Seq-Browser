@@ -1,4 +1,4 @@
-name: Alpaca (hybrid genome assembly)
+name: Alpaca
 category: dry
 summary: Hybrid assembly pipeline combining long reads with short-insert and long-insert short reads to resolve tandem repeats
   and gene family expansions. Not the ALPACA method for allele-specific phylogenetic copy-number evolution in tumors that
@@ -24,3 +24,7 @@ links:
 added: '2026-11-12'
 evidence: We developed a hybrid assembly pipeline called "Alpaca" that can operate on 20X long-read coverage plus about 50X
   short-insert and 50X long-insert short-read coverage.
+full_name: Hybrid genome assembly
+aliases:
+- Alpaca (hybrid genome assembly)
+legacy_id_reason: Moved inline parenthetical expansion from bold name to full_name; preserved filename for stable IDs
