@@ -1,0 +1,20 @@
+name: BoundCell
+category: dry
+summary: Statistical framework combining sharp bound theory with sequential donor-level testing to quantify responding cell
+  proportions in paired scRNA-seq perturbation studies.
+readouts:
+- rna
+resolution:
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.64898/2026.12.20.775644
+  year: 2026
+  journal: bioRxiv
+  first_author: Weng G
+  last_author: Won KJ
+  title: How many donors does a single-cell perturbation study need? Guaranteed bounds on responding cell proportions
+links: {}
+added: '2027-01-02'
+evidence: We develop BoundCell, a framework that addresses both problems by combining sharp bound theory with sequential donor-level
+  testing to deliver a guaranteed minimum proportion of responding cells at a controlled error rate.

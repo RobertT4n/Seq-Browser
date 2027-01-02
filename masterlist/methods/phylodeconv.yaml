@@ -1,0 +1,25 @@
+name: phylodeconv
+category: dry
+summary: Open-source Python package for cell-size-calibrated, phylogenetically reconciled bulk RNA-seq immune deconvolution
+  across vertebrates.
+readouts:
+- rna
+resolution:
+- bulk
+scope: genome-wide
+species:
+- human
+- other-vertebrate
+reference:
+  doi: 10.21203/rs.3.rs-12241058/v1
+  year: 2026
+  journal: Research Square
+  first_author: Singh G
+  last_author: Singh G
+  title: 'Counting cells, not transcripts: cell-size-calibrated, phylogenetically reconciled immune deconvolution across species'
+links: {}
+added: '2027-01-02'
+evidence: We present phylodeconv v0.9.0, an open-source, offline Python package built on a seven-species single-cell atlas
+  (39 donors; 230,986 annotated cells; 11 supported vertebrates) combining leukocyte cell-size calibration, divergence-time-weighted
+  phylogenetic borrowing, a conserved granulocyte tissue gate (AUROC = 0.985; n = 290), and an exploratory opt-in Stage 2
+  cell-state overlay.

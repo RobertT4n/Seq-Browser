@@ -1,0 +1,29 @@
+name: HybRISS
+full_name: Hybridization-based RNA In Situ Sequencing
+category: wet
+summary: Direct RNA targeted in situ sequencing combining padlock probes, rolling circle amplification, and HybISS hybridization
+  decoding without reverse transcription.
+readouts:
+- rna
+resolution:
+- spatial
+- spatial-imaging
+scope: targeted
+chemistry:
+- in-situ-hybridization
+- oligo-capture
+species:
+- mouse
+reference:
+  doi: 10.1101/2020.12.02.408781
+  year: 2020
+  journal: bioRxiv
+  first_author: Lee H
+  last_author: Nilsson M
+  title: Direct RNA targeted transcriptomic profiling in tissue using Hybridization-based RNA In Situ Sequencing (HybRISS)
+links: {}
+added: '2027-01-02'
+evidence: Here we explore the possibilities of a direct RNA (dRNA) detection approach incorporating the use of padlock probes
+  and rolling circle amplification in combination with hybridization-based in situ sequencing (HybISS) chemistry.
+builds_on:
+- hybiss

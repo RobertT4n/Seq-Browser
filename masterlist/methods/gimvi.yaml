@@ -1,0 +1,18 @@
+name: gimVI
+category: dry
+summary: Deep generative variational autoencoder jointly modeling unpaired scRNA-seq and spatial transcriptomics data to impute
+  missing spatial gene expression.
+readouts:
+- rna
+resolution:
+- spatial
+- single-cell
+scope: genome-wide
+reference:
+  doi: 10.48550/arXiv.1905.02269
+  first_author: Lopez R
+  last_author: Yosef N
+links: {}
+added: '2027-01-02'
+evidence: We present gimVI, a deep generative model for jointly modeling unpaired single-cell RNA sequencing and spatial transcriptomics
+  datasets to impute unmeasured genes in spatial assays.
